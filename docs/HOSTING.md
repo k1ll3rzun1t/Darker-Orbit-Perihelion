@@ -153,10 +153,20 @@ tar -xzf dorr-server.tar.gz
 bash dorr-server/install.sh
 ```
 
+- **A DLC** is put in again after each update, in the version made for it (below).
 - **Worlds, accounts and settings** are in `~/dorr-data`, apart from the program. An update does not touch them. Keep a copy on another machine now and then.
 - **`~/dorr-data/compiled`** is no data: the game's code as Node compiled it (17 MB), so that starts and joining take less. The server makes it by itself and makes it again after an update. It may be
   deleted while the server is stopped, and needs no copy.
 - **Never start an older version on newer data.** Go back by putting back a copy.
+
+**Put in a DLC:** it is a small file of its own, `darker-orbit-perihelion-expansion-<version>.tar.gz`. Download the one for your version from [Releases](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases). Copy it over as in step 1, then:
+
+```bash
+tar -xzf darker-orbit-perihelion-expansion-*.tar.gz -C dorr-server/server
+sudo systemctl restart dorr
+```
+
+A world that plays with a DLC does not start while the server has it not, or has the one for another version. The dashboard then says which is missing. You can also turn it off for the world there, under **World settings**: what players have from it is kept.
 
 **Start over with a new world:** on the dashboard, **Backups and reset**, **Reset the world**. Or here: `bash new-world.sh` in `dorr-server`. Then create it as in step 3. The old one is kept in `~/dorr-data/before-new-world`, and the page can go back to it. Accounts and settings stay.
 
@@ -227,6 +237,6 @@ The Multiplayer page of the profile says "Your tunnel works" once somebody has c
 
 The same version of the game as your server, on Windows or Linux. The server list tells them when the two differ, and the game says when there is a newer one.
 
-- **DLCs.** What your world plays with is on for everybody on it. The server list shows it, "Plays with Expansion" for example. If you set that players must have a DLC, the list says "Needs Expansion", and somebody who has turned it off in their main menu (**DLCs**) is asked to turn it on before they join.
+- **DLCs.** What your world plays with is on for everybody on it. The server list shows it, "Plays with Expansion" for example. Somebody who has not got it can join all the same. If you set that players must have a DLC, the list says "Needs Expansion": somebody who has turned it off in their main menu is asked to turn it on before they join, and somebody who has not got it has to install it first.
 - **Rules.** The game's own rules are shown when it is installed (on Linux, when it is first opened) and when an account is made. Yours can go into the server's description, which players see before they join. Whether bots and macros are allowed is yours to say (**Server settings**, **Rules for players**, **Bots and macros**), and the server list shows it. You can mute, kick and ban on the dashboard, under Players.
 - **You are responsible for your server:** who may join, what is written there, and what you do with what you can see of your players.

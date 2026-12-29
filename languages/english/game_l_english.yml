@@ -2,6 +2,7 @@ l_english:
  # The small windows of the game, its log and its messages. (Written from the code of the game: a change made here is lost.)
 
  # index.html
+ STANDING_YOUR_STANDING:0 "Your Standing"
  USER_USER:0 "User"
  GROUP_GROUP:0 "Group"
  GROUP_ENTER_NAME_HERE:0 "Enter name here..."
@@ -199,6 +200,21 @@ l_english:
  BAR_PING:0 "PING"
  BAR_LOSS:0 "LOSS"
  HELP_SEARCH_THE_WIKI:0 "Search the wiki"
+
+ # standing.js
+ STANDING_GREEN:0 "No outstanding issues."
+ STANDING_YELLOW:0 "Minor infractions. Nothing is blocked."
+ STANDING_ORANGE:0 "Major infractions. More may get you banned."
+ STANDING_RED:0 "Severe or repeated infractions. Your account is at risk of a ban."
+ STANDING_NODE_GOOD:0 "Good"
+ STANDING_NODE_MINOR:0 "Minor"
+ STANDING_NODE_MAJOR:0 "Major"
+ STANDING_NODE_SEVERE:0 "Severe"
+ STANDING_BANNED_UNTIL:0 "Banned until $WHEN$."
+ STANDING_BANNED:0 "Permanently banned."
+ STANDING_CHECKING:0 "Checking your standing…"
+ STANDING_AWAY:0 "Your standing cannot be checked at the moment."
+ BAR_PLAYER_ID:0 "ID $ID$"
 
  # dps-meter.js
  DPS_OTHER:0 "Other ($COUNT$)"
@@ -402,10 +418,11 @@ l_english:
  BAR_NO_TIME_LIMIT:0 "No time limit"
  BAR_MORE_one:0 "$N$ more"
  BAR_MORE_other:0 "$N$ more"
+ BAR_YOUR_PLAYER_ID:0 "Your Player ID"
+ BAR_PLAYER_ID_IS_FOR:0 "It belongs to your account alone. Give it when you ask for help with your account."
  BAR_THE_GAMES_NAME:0 "Darker Orbit: Perihelion"
  BAR_VERSION:0 "$STAGE$ version $NUMBER$, “$NAME$”"
  BAR_INSTALLED_AND_ON:0 "Installed and on."
- BAR_DLC_ADDS:0 "Adds $PARTS$."
  BAR_FRAMES_A_SECOND:0 "Frames a second"
  BAR_HOW_OFTEN_THE_PICTURE_IS_DRAWN:0 "How often the picture is drawn anew. Your screen's own rate is the most it can be."
  BAR_SLOWEST_FRAME_OF_THE_LAST_SECOND:0 "Slowest frame of the last second: $PERF_FRAME_WORST$ ms"

@@ -7,7 +7,7 @@ A free, fan-made space game based on DarkOrbit as it was in 2019. Play it alone 
 - **A living world.** Hundreds of AI pilots hunt, trade, chat, join clans, fight over battle stations and grow stronger beside you.
 - **Alone or together.** Your own worlds stay on your PC and need no account. To play with others, join a server or [host one](docs/PRIVATE-SERVER.md) from the game itself.
 - **Your rules.** Each world has its own difficulty, its own age and its own rates.
-- **DLCs are a choice.** Turn each one on or off in the main menu. A server tells you before you join if it needs one.
+- **DLCs are a choice.** Turn each one on or off with a click on its icon in the main menu. A server tells you before you join if it needs one.
 
 This is a beta (v0.9). It can have faults, and it can change.
 
@@ -19,7 +19,9 @@ This is a beta (v0.9). It can have faults, and it can change.
 |---|---|---|
 | Client | The game | Windows 10 and 11, and Linux, 64-bit. About 1.1 GB. |
 | Server | A server that is always on, without pictures or sound | Ubuntu, 64-bit |
-| DLC: Expansion | Unboxing, Module Upgrades, Coffers, Accolades, the IDB-125 battery and the PRC boosters | The client and the server |
+| DLC: Expansion | Boxes to open, module upgrades, clan coffers, accolade rewards, the IDB-125 battery and the PRC boosters | The client and the server |
+
+![DLC: Expansion](docs/dlc-expansion.jpg)
 
 Everybody who plays together needs the same version. The game tells you when there is a newer one.
 
@@ -39,7 +41,7 @@ English (UK) is the original, and English (US) is made from it by a word list. E
 | English (UK) | 100% | 100% | The original | Kxawzitan |
 | English (US) | 100% | 100% | The original, in American spelling | Made from it by a word list |
 
-The first percentage is of the game's 13,660 texts, its Help and the server dashboard among them. The second is of the 8,753 lines and words the AI pilots talk with. No translation has been started yet.
+The first percentage is of the game's 13,707 texts, its Help and the server dashboard among them. The second is of the 8,753 lines and words the AI pilots talk with. No translation has been started yet.
 
 **Would you like to help?** [Translating the game](docs/LANGUAGES.md) says how. You need a text editor and nothing else.
 

@@ -236,6 +236,9 @@ l_language:
  # "There is no such DLC."
  SAID_THERE_IS_NO_SUCH_DLC:0 ""
 
+ # "That DLC is for another version of the game."
+ SAID_THAT_DLC_IS_FOR_ANOTHER_VERSION_OF_THE:0 ""
+
  # "That DLC is not in this copy of the game."
  SAID_THAT_DLC_IS_NOT_IN_THIS_COPY_OF:0 ""
 

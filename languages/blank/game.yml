@@ -1,6 +1,9 @@
 l_language:
  # index.html
 
+ # "Your Standing"
+ STANDING_YOUR_STANDING:0 ""
+
  # "User"
  USER_USER:0 ""
 
@@ -592,6 +595,47 @@ l_language:
  # "Search the wiki"
  HELP_SEARCH_THE_WIKI:0 ""
 
+ # standing.js
+
+ # "No outstanding issues."
+ STANDING_GREEN:0 ""
+
+ # "Minor infractions. Nothing is blocked."
+ STANDING_YELLOW:0 ""
+
+ # "Major infractions. More may get you banned."
+ STANDING_ORANGE:0 ""
+
+ # "Severe or repeated infractions. Your account is at risk of a ban."
+ STANDING_RED:0 ""
+
+ # "Good"
+ STANDING_NODE_GOOD:0 ""
+
+ # "Minor"
+ STANDING_NODE_MINOR:0 ""
+
+ # "Major"
+ STANDING_NODE_MAJOR:0 ""
+
+ # "Severe"
+ STANDING_NODE_SEVERE:0 ""
+
+ # "Banned until $WHEN$."
+ STANDING_BANNED_UNTIL:0 ""
+
+ # "Permanently banned."
+ STANDING_BANNED:0 ""
+
+ # "Checking your standing…"
+ STANDING_CHECKING:0 ""
+
+ # "Your standing cannot be checked at the moment."
+ STANDING_AWAY:0 ""
+
+ # "ID $ID$"
+ BAR_PLAYER_ID:0 ""
+
  # dps-meter.js
 
  # "Other ($COUNT$)"
@@ -1179,6 +1223,12 @@ l_language:
  BAR_MORE_many:0 ""   # leave it empty if your language has no form of its own for this
  BAR_MORE_other:0 ""   # every other number
 
+ # "Your Player ID"
+ BAR_YOUR_PLAYER_ID:0 ""
+
+ # "It belongs to your account alone. Give it when you ask for help with your account."
+ BAR_PLAYER_ID_IS_FOR:0 ""
+
  # "Darker Orbit: Perihelion"
  BAR_THE_GAMES_NAME:0 ""
 
@@ -1187,9 +1237,6 @@ l_language:
 
  # "Installed and on."
  BAR_INSTALLED_AND_ON:0 ""
-
- # "Adds $PARTS$."
- BAR_DLC_ADDS:0 ""
 
  # "Frames a second"
  BAR_FRAMES_A_SECOND:0 ""

@@ -22,6 +22,9 @@ l_language:
  # "New Profile"
  MENU_NEW_PROFILE:0 ""
 
+ # "Account"
+ ACCOUNT_ACCOUNT:0 ""
+
  # "Rules and terms"
  MENU_RULES_AND_TERMS:0 ""
 
@@ -246,14 +249,29 @@ l_language:
 
  # dlc-page.js
 
- # "Choose the DLCs you play with. When one is off, your own worlds run without it. What you have from it is kept for when you turn it on again."
- DLC_CHOOSE_THE_DLCS_YOU_PLAY_WITH:0 ""
+ # "Update the game first"
+ DLC_UPDATE_THE_GAME_FIRST:0 ""
 
- # "Some servers and profiles need a DLC. You are told before you join or play."
- DLC_SOME_SERVERS_AND_PROFILES_NEED_A:0 ""
+ # "Click to get it. It is a small download."
+ DLC_CLICK_TO_GET_IT:0 ""
+
+ # "Adds $PARTS$."
+ BAR_DLC_ADDS:0 ""
+
+ # "Needs an update"
+ DLC_NEEDS_AN_UPDATE:0 ""
 
  # "Not in this copy of the game"
  DLC_NOT_IN_THIS_COPY_OF_THE:0 ""
+
+ # "Click to turn it off. What you have from it is kept."
+ DLC_CLICK_TO_TURN_IT_OFF:0 ""
+
+ # "Click to turn it on."
+ DLC_CLICK_TO_TURN_IT_ON:0 ""
+
+ # "A newer version is out"
+ DLC_A_NEWER_VERSION_IS_OUT:0 ""
 
  # "Your DLCs could not be read. The game server is not answering."
  DLC_YOUR_DLCS_COULD_NOT_BE_READ:0 ""
@@ -376,11 +394,17 @@ l_language:
  # "Its database could not be read."
  MENU_ITS_DATABASE_COULD_NOT_BE_READ:0 ""
 
+ # "Played without $DLC$, which needs an update."
+ MENU_DLC_WITHOUT_OLD:0 ""
+
  # "Played without $DLC$, which is not in this copy of the game."
  MENU_DLC_WITHOUT_ABSENT:0 ""
 
  # "Played without $DLC$, which you have turned off."
  MENU_DLC_WITHOUT_OFF:0 ""
+
+ # "Plays with $DLC$, which needs an update."
+ MENU_DLC_WITH_OLD:0 ""
 
  # "Plays with $DLC$, which is not in this copy of the game."
  MENU_DLC_WITH_ABSENT:0 ""
@@ -403,8 +427,11 @@ l_language:
  # "unknown"
  MENU_SECTOR_UNKNOWN:0 ""
 
- # "This profile plays with $DLC$, which is not in this copy of the game. You can play it without: what you have from it is kept for when you turn it on again."
- MENU_DLC_ASK_ABSENT:0 ""
+ # "This profile plays with $DLC$, which needs an update. You can play it without: what you have from it is kept for when it is updated."
+ MENU_DLC_ASK_OLD:0 ""
+
+ # "This profile plays with $DLC$, which is not in this copy of the game. You can play it without: what you have from it is kept for when you add it."
+ MENU_DLC_ASK_ABSENT:1 ""
 
  # "This profile plays with $DLC$, which you have turned off. You can play it without: what you have from it is kept for when you turn it on again."
  MENU_DLC_ASK_OFF:0 ""
@@ -599,6 +626,9 @@ l_language:
  # "Point at a trait to see what it does."
  NP_POINT_AT_A_TRAIT_TO_SEE:0 ""
 
+ # "Needs an update."
+ NP_DLC_NEEDS_AN_UPDATE:0 ""
+
  # "You have turned it off in your DLCs. Creating this profile turns it on again."
  NP_DLC_OFF_CREATE:0 ""
 
@@ -756,6 +786,9 @@ l_language:
  # "Runs an older version of the game than yours"
  SERVERS_OLDER:0 ""
 
+ # "$NAMES$ needs an update."
+ SERVERS_DLC_NEEDS_AN_UPDATE:0 ""
+
  # "$NAMES$ is not in this copy of the game."
  SERVERS_IS_NOT_IN_THIS_COPY_OF:0 ""
 
@@ -765,8 +798,17 @@ l_language:
  # "You have turned $NAMES$ off, but it is on for everyone on this server."
  SERVERS_YOU_HAVE_TURNED_OFF_BUT_IT:0 ""
 
+ # "Plays with $NAMES$, and yours needs an update. You can join without."
+ SERVERS_PLAYS_WITH_YOURS_IS_OLD:1 ""
+
+ # "Plays with $NAMES$, which you do not have. You can join without."
+ SERVERS_PLAYS_WITH_YOU_HAVE_IT_NOT:1 ""
+
  # "Not quite the same copy of the game as yours (theirs is build $BUILD$): some things may look or behave differently."
  SERVERS_NOT_QUITE_THE_SAME_COPY_OF:0 ""
+
+ # "Not quite the same $NAMES$ as yours: some things may look or behave differently."
+ SERVERS_DLC_NOT_QUITE_THE_SAME:0 ""
 
  # "$PLAYERS$/$MAX$ players"
  SERVERS_PLAYERS_zero:0 ""   # leave it empty if your language has no form of its own for this

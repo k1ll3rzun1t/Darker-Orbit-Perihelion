@@ -38,11 +38,8 @@ l_language:
  # "Get it where you got this one."
  ACCOUNT_GET_IT_WHERE_YOU_GOT_THIS:0 ""
 
- # "Servers"
- ACCOUNT_SERVERS:0 ""
-
- # "Account"
- ACCOUNT_ACCOUNT:0 ""
+ # "Player ID $ID$"
+ ACCOUNT_PLAYER_ID:0 ""
 
  # "Remember me"
  ACCOUNT_REMEMBER_ME:0 ""
@@ -310,6 +307,12 @@ l_language:
 
  # "Done"
  ACCOUNT_DONE:0 ""
+
+ # "Log in to play online"
+ ACCOUNT_LOG_IN_TO_PLAY_ONLINE:0 ""
+
+ # "You need an account to join a server. Singleplayer works without one."
+ ACCOUNT_YOU_NEED_AN_ACCOUNT_TO_JOIN:0 ""
 
  # "You cannot join servers."
  ACCOUNT_YOU_CANNOT_JOIN_SERVERS:0 ""

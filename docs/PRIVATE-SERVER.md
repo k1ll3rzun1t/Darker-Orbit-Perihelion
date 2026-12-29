@@ -7,7 +7,7 @@ This guide is for hosting from the game itself, on Windows or Linux. Others can 
 ## 1. What you need
 
 - The game, installed on your computer and on every player's. All must have the same version. Windows and Linux players can be on the same server.
-- An account for each player who joins. They make one in the game, under **Multiplayer**, then **Create account**. You do not need one to host.
+- An account for each player who joins. They make one in the main menu: **Log in** in its top right corner, then **Create account**. You do not need one to host.
 - About 60 MB of free memory for each player.
 
 ## 2. Make the world and open it to players
@@ -39,8 +39,8 @@ Everybody you give your internet address to can see it. To keep it hidden, put t
 
 ## 4. What your players do
 
-1. In the main menu, press **Multiplayer** and log in.
-2. Under **Add a server**, type the address you gave them and press **Add**. No port is needed.
+1. In the main menu, press **Log in** in the top right corner.
+2. Press **Multiplayer**. Under **Add a server**, type the address you gave them and press **Add**. No port is needed.
 3. Press **Join**, and type the password if there is one.
 
 Each player starts with a new pilot in your world. Their other pilots and worlds are not touched.
@@ -58,7 +58,7 @@ The first time, choose a username and a password for it. They have nothing to do
 - **World settings:** the world's rates and rules.
 - **Server settings:** the server itself. To let a friend help, add their username to **Admins from elsewhere**, under **Admins and accounts**. They need an authenticator on their account.
 - **Bots and macros:** not allowed unless you say so. Under **Server settings**, **Rules for players**, set **Bots and macros** to **Allowed**. Players then see "Bots allowed" in the server list.
-- **DLCs:** what your world plays with is on for everybody on it. A DLC you turn off in the main menu, under **DLCs**, is off in your world too, for as long as you leave it off. Nothing anybody has from it is lost.
+- **DLCs:** what your world plays with is on for everybody on it. A DLC you turn off in the main menu, by a click on its icon, is off in your world too, for as long as you leave it off. Nothing anybody has from it is lost. A DLC is installed apart from the game, and again with each new version of it.
 - **Backups and reset:** make a backup, go back to an earlier world, or start a new one. The world of now is always kept. A profile's own world is reset in the game's menu instead: delete it, and make another.
 
 Closing the game closes the server. The world is saved first, and players can come back when you open it again.

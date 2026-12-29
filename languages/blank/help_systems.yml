@@ -3239,8 +3239,8 @@ l_language:
  # "An account is for multiplayer: a username, an email and a password. Singleplayer needs none."
  HELP_AN_ACCOUNT_IS_FOR_MULTIPLAYER_A:0 ""
 
- # "On the main menu, under Multiplayer"
- HELP_ON_THE_MAIN_MENU_UNDER_MULTIPLAYER:0 ""
+ # "In the corner of the main menu"
+ HELP_IN_THE_MAIN_MENUS_CORNER:0 ""
 
  # "Needed for"
  HELP_NEEDED_FOR:0 ""
@@ -3272,8 +3272,8 @@ l_language:
  # "At once, by you"
  HELP_AT_ONCE_BY_YOU:0 ""
 
- # "Create one on the main menu, under Multiplayer, to join other players' servers: see [[topic:multiplayer|Multiplayer]]. Your singleplayer profiles have nothing to do with it."
- HELP_CREATE_ONE_ON_THE_MAIN_MENU:0 ""
+ # "Create one with the button in the corner of the main menu, to join other players' servers: see [[topic:multiplayer|Multiplayer]]. Your singleplayer profiles have nothing to do with it."
+ HELP_CREATE_ONE_IN_THE_CORNER_OF:0 ""
 
  # "Logging in"
  HELP_LOGGING_IN:0 ""
@@ -3307,6 +3307,30 @@ l_language:
 
  # "**Lost your phone:** with your password, the key also turns the authenticator off."
  HELP_LOST_YOUR_PHONE_WITH_YOUR_PASSWORD:0 ""
+
+ # "Your Player ID"
+ HELP_YOUR_PLAYER_ID:0 ""
+
+ # "Nine digits that belong to your account alone. They stand at the foot of the main menu and in the bar at the bottom of the game. Give them when you ask for help with your account. Nobody can log in with them."
+ HELP_NINE_DIGITS_THAT_BELONG_TO_YOUR:0 ""
+
+ # "Your standing"
+ HELP_YOUR_STANDING:0 ""
+
+ # "A bar with four signs shows how your account stands: on the Multiplayer page, on your account page, and under the login bonus on another player's server. Only yours is lit, and only you see it."
+ HELP_A_BAR_WITH_FOUR_SIGNS_SHOWS:0 ""
+
+ # "**Good:** no outstanding issues."
+ HELP_STANDING_GOOD:0 ""
+
+ # "**Minor:** a yellow alert is in force."
+ HELP_STANDING_MINOR:0 ""
+
+ # "**Major:** an orange warning is in force."
+ HELP_STANDING_MAJOR:0 ""
+
+ # "**Severe:** more than one orange warning is in force, a ban ended in the last 90 days, or you are banned."
+ HELP_STANDING_SEVERE:0 ""
 
  # "Alerts and bans"
  HELP_ALERTS_AND_BANS:0 ""
@@ -3374,8 +3398,8 @@ l_language:
  # "Joining a server"
  HELP_JOINING_A_SERVER:0 ""
 
- # "Log in under **Multiplayer** on the main menu. The Servers page lists the public ones, and yours: add a friend's by the address they give you."
- HELP_LOG_IN_UNDER_MULTIPLAYER_ON_THE:0 ""
+ # "Log in with the button in the corner of the main menu, then open **Multiplayer**. It lists the public servers, and yours: add a friend's by the address they give you."
+ HELP_LOG_IN_AND_OPEN_MULTIPLAYER:0 ""
 
  # "A server may ask for a password, take only the players on its list, or need a DLC. Its line says so."
  HELP_A_SERVER_MAY_ASK_FOR_A:0 ""

@@ -78,6 +78,7 @@ l_english:
  SAID_PORT_IS_TAKEN_BY_ANOTHER_PROGRAM:0 "Port $PORT$ is taken by another program."
  SAID_IT_COULD_NOT_BE_OPENED:0 "It could not be opened."
  SAID_THERE_IS_NO_SUCH_DLC:0 "There is no such DLC."
+ SAID_THAT_DLC_IS_FOR_ANOTHER_VERSION_OF_THE:0 "That DLC is for another version of the game."
  SAID_THAT_DLC_IS_NOT_IN_THIS_COPY_OF:0 "That DLC is not in this copy of the game."
  SAID_YOUR_CHOICE_COULD_NOT_BE_SAVED:0 "Your choice could not be saved: $WHY$"
  SAID_THERE_IS_NO_SUCH_LANGUAGE:0 "There is no such language."
