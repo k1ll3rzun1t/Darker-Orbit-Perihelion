@@ -834,8 +834,14 @@ l_language:
  # "Shield bonus"
  ASSEMBLY_SHIELD_BONUS:0 ""
 
+ # "At once"
+ ASSEMBLY_AT_ONCE:0 ""
+
  # "Skip"
  ASSEMBLY_SKIP:0 ""
+
+ # "Upgrade Again"
+ ASSEMBLY_UPGRADE_AGAIN:0 ""
 
  # "Max Level"
  ASSEMBLY_MAX_LEVEL:0 ""
@@ -1353,6 +1359,12 @@ l_language:
 
  # "Assembly: upgrading $ITEM$ to level $LEVEL$."
  ASSEMBLY_UPGRADING_TO:0 ""
+
+ # "Assembly: $ITEM$ is now $RARITY$!"
+ ASSEMBLY_NOW_RARITY:0 ""
+
+ # "it cannot get any better"
+ ASSEMBLY_NOTHING_TO_GAIN:0 ""
 
  # "Assembly: the $ITEM$ being upgraded is gone."
  ASSEMBLY_UPGRADED_IS_GONE:0 ""

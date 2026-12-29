@@ -1543,6 +1543,9 @@ l_language:
  # "Collected to build a Zeus drone at the Assembly."
  ITIP_ABOUT_ZEUS_PARTS:0 ""
 
+ # "Its quality is random: $A$ Junk, $B$ Common, $C$ Uncommon."
+ ITIP_BOUGHT_ODDS:0 ""
+
  # "Only for the $SHIPS$."
  ITIP_ONLY_FOR:0 ""
 
@@ -1569,6 +1572,12 @@ l_language:
 
  # "$PERCENT$ damage"
  ITIP_PLUS_DAMAGE:0 ""
+
+ # "For its rarity"
+ ITIP_FOR_ITS_RARITY:0 ""
+
+ # "Quality"
+ ITIP_QUALITY:0 ""
 
  # "Charges left"
  ITIP_CHARGES:0 ""
@@ -1622,6 +1631,20 @@ l_language:
  ITIP_SET_LOOK_few:0 ""   # leave it empty if your language has no form of its own for this
  ITIP_SET_LOOK_many:0 ""   # leave it empty if your language has no form of its own for this
  ITIP_SET_LOOK_other:0 ""   # every other number
+
+ # quality-card.js
+
+ # "Each level gained is a try at the next rarity, which gives $GAIN$. A failed try raises the quality, and with it the chance."
+ QCARD_TIP:1 ""
+
+ # "The highest rarity there is."
+ QCARD_TIP_TOP:0 ""
+
+ # "Quality"
+ QCARD_QUALITY:0 ""
+
+ # "$RARITY$, quality $QUALITY$"
+ QCARD_COPY:0 ""
 
  # tooltip-cosmetics.js
 

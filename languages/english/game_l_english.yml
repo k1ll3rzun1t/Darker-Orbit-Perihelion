@@ -528,6 +528,7 @@ l_english:
  ITIP_ABOUT_APIS_PARTS:0 "Collected to build an Apis drone at the Assembly."
  ITEM_ZEUS_PARTS:0 "Zeus Parts"
  ITIP_ABOUT_ZEUS_PARTS:0 "Collected to build a Zeus drone at the Assembly."
+ ITIP_BOUGHT_ODDS:0 "Its quality is random: $A$ Junk, $B$ Common, $C$ Uncommon."
  ITIP_ONLY_FOR:0 "Only for the $SHIPS$."
  ITIP_WORKS_UP_TO:0 "Works up to"
  ITIP_LEVEL:0 "level $LEVEL$"
@@ -537,6 +538,8 @@ l_english:
  ITIP_UPGRADED_TO:0 "Upgraded to level $LEVEL$ of $MOST$"
  ITIP_PLUS_SHIELD:0 "$PERCENT$ shield"
  ITIP_PLUS_DAMAGE:0 "$PERCENT$ damage"
+ ITIP_FOR_ITS_RARITY:0 "For its rarity"
+ ITIP_QUALITY:0 "Quality"
  ITIP_CHARGES:0 "Charges left"
  ITIP_OF:0 "$HAVE$ of $MOST$"
  ITIP_INSTALLED:0 "Installed"
@@ -554,6 +557,12 @@ l_english:
  ITIP_MATERIAL:0 "Material"
  ITIP_SET_LOOK_one:0 "Its own border and effect come with it."
  ITIP_SET_LOOK_other:0 "Own all $COUNT$ designs of this set for its own border and effect: you have $HAVE$."
+
+ # quality-card.js
+ QCARD_TIP:1 "Each level gained is a try at the next rarity, which gives $GAIN$. A failed try raises the quality, and with it the chance."
+ QCARD_TIP_TOP:0 "The highest rarity there is."
+ QCARD_QUALITY:0 "Quality"
+ QCARD_COPY:0 "$RARITY$, quality $QUALITY$"
 
  # tooltip-cosmetics.js
  TIPS_WHOLE_BORDER:0 "Whole border"

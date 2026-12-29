@@ -1564,8 +1564,8 @@ l_language:
  # "Inventory"
  WR_DLC_INVENTORY:0 ""
 
- # "A window with everything a pilot owns, and how rare each item is. Items have a tooltip of their own."
- WR_DLC_INVENTORY_ABOUT:0 ""
+ # "A window with everything a pilot owns, and how rare each item is. A weapon's or shield's rarity can climb with its upgrades."
+ WR_DLC_INVENTORY_ABOUT:1 ""
 
  # "Module Upgrades"
  WR_DLC_MODULE_UPGRADES:0 ""

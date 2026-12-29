@@ -249,6 +249,39 @@ l_language:
 
  # inventory-help.js
 
+ # "Lasers, rocket launchers and shield generators have a quality, and it decides their rarity. Each rarity above Common gives $DAMAGE$ more damage or $SHIELD$ more shield, and Junk takes as much away."
+ HELP_QUALITY_TEXT:1 ""
+
+ # "**Bought or won at auction,** its quality is random: $A$ Junk, $B$ Common, $C$ Uncommon."
+ HELP_QUALITY_BOUGHT:0 ""
+
+ # "**Built at the Assembly or won as a prize,** it is never Junk: $A$ Common, $B$ Uncommon, $C$ Rare."
+ HELP_QUALITY_BUILT:1 ""
+
+ # "**Always Epic:** $ITEMS$."
+ HELP_QUALITY_EPIC:0 ""
+
+ # "**Every level** an item gains at the [[topic:assembly|Assembly]] is a try at the next rarity."
+ HELP_QUALITY_LEVELS:0 ""
+
+ # "**A failed try** raises the quality, and with it the chance of the next try. When the bar is full, the next rarity is certain."
+ HELP_QUALITY_FAILED:0 ""
+
+ # "**At its highest level** an item can be upgraded again for the price of its last level, and an Ultra Rare one for $CHROMIN$ [[item:chromin|Chromin]] more. That is one more try, and it takes no time."
+ HELP_QUALITY_AGAIN:1 ""
+
+ # "Rarity"
+ HELP_RARITY:0 ""
+
+ # "Quality from"
+ HELP_QUALITY_FROM:0 ""
+
+ # "Chance of the next"
+ HELP_QUALITY_NEXT:0 ""
+
+ # "Upgrades cost"
+ HELP_QUALITY_COST:0 ""
+
  # "Everything you own in one window, how rare each item is, and the borders of the tooltips."
  HELP_INVENTORY_SUMMARY:0 ""
 
@@ -306,11 +339,8 @@ l_language:
  # "Rarities"
  HELP_RARITIES:0 ""
 
- # "An item's rarity gives its name and its border their colour. It changes nothing about what the item does."
- HELP_RARITIES_TEXT:0 ""
-
- # "Rarity"
- HELP_RARITY:0 ""
+ # "An item's rarity gives its name and its border their colour. A weapon's or shield generator's can climb (see Quality below)."
+ HELP_RARITIES_TEXT:1 ""
 
  # "In Settings > Cosmetics, Item tooltips can wear a border of your own. Every corner, side and centrepiece is chosen by itself and takes the item's colour. Basic tooltips has the border of all the others."
  HELP_TOOLTIP_BORDERS_TEXT:0 ""
@@ -326,6 +356,9 @@ l_language:
 
  # "From the start"
  HELP_FROM_THE_START:0 ""
+
+ # "Each level is also a try at a higher rarity: see [[dlc:inventory|Inventory]]."
+ HELP_QUALITY_SEE:0 ""
 
  # module-upgrades-help.js
 

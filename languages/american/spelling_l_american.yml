@@ -226,7 +226,7 @@ l_american:
  HELP_EVERY_ACCOLADE_POINT_YOU_EARN_FROM:1 "Every Accolade Point you earn from achievements counts toward rewards that open at a set number of points and then grow as you climb, toward their top. On the Achievements page, the info button by your Accolade Points (and the one by your titles count) opens the Accolade Rewards window: every reward with its figure now, how far it has to climb, and a hover with an example worked from your own figure."
  HELP_THE_ETERNAL_GATES_ACHIEVEMENTS_EACH_MOVES:1 "The Eternal Gate's achievements: each moves the gate's card odds toward Super ($PERCENT$% with all of them) and Hyper ($PERCENT2$%), and adds $PERCENT3$% to the Black Light Shards the gate pays. With every one, the Ultra card ($PERCENT4$%) appears too."
  HELP_TITLE_COLOURS_CHOSEN_IN:0 "**Title colors:** $COLOURS$, chosen in Settings > Cosmetics. $COLOURS2$ each have a look of their own: the gems cut and sparkling, Pearl and Aurora moving inside the letters."
- HELP_RARITIES_TEXT:0 "An item's rarity gives its name and its border their color. It changes nothing about what the item does."
+ HELP_RARITIES_TEXT:1 "An item's rarity gives its name and its border their color. A weapon's or shield generator's can climb (see Quality below)."
  HELP_TOOLTIP_BORDERS_TEXT:0 "In Settings > Cosmetics, Item tooltips can wear a border of your own. Every corner, side and centerpiece is chosen by itself and takes the item's color. Basic tooltips has the border of all the others."
  HELP_EVERY_PRIZE_HAS_A_TIER_SHOWN:0 "Every prize has a tier, shown in its color in the window, around the prize as it is unboxed and on its tile in the results:"
  HELP_THE_LAST_16_PRIZES_STAY_ON:0 "The last 16 prizes stay on show as tiles framed in their tier's color."
