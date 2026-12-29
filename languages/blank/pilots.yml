@@ -1,12 +1,8 @@
 l_language:
-
  # pilot-traits.js
 
  # "$AMOUNT$ $STAT$ $WHEN$"
  TRAIT_EFFECT_WHEN:0 ""
-
- # "$AMOUNT$ $STAT$"
- TRAIT_EFFECT:0 ""
 
  # "Balanced"
  TRAIT_BALANCED:0 ""
@@ -260,17 +256,26 @@ l_language:
  # "All in, every time. You stay in a fight long after the odds have turned."
  TRAIT_RECKLESS_ABOUT:0 ""
 
+ # "stays past bad odds, fires the Hellstorm at once, starts fights at 40% hull; quick to open fire, careless when busy"
+ TRAIT_RECKLESS_AI:0 ""
+
  # "Coward"
  TRAIT_COWARD:0 ""
 
  # "You live to fight another day, and run at the first sign of trouble."
  TRAIT_COWARD_ABOUT:0 ""
 
+ # "runs at half hull, avoids hostile maps, logs off when hunted; jumpy when hit, slow to start a fight"
+ TRAIT_COWARD_AI:0 ""
+
  # "Farmer"
  TRAIT_FARMER:0 ""
 
  # "Aliens are your living. Pilots are a nuisance unless they shoot first."
  TRAIT_FARMER_ABOUT:0 ""
+
+ # "aliens over pilots; ignores pilots unless shot first; slow to notice an attack while farming"
+ TRAIT_FARMER_AI:0 ""
 
  # "Vengeful"
  TRAIT_VENGEFUL:0 ""
@@ -281,6 +286,9 @@ l_language:
  # "Go back for the pilots who kill you."
  TRAIT_VENGEFUL_UNLOCK:0 ""
 
+ # "goes back for its killer more often and for longer"
+ TRAIT_VENGEFUL_AI:0 ""
+
  # "Ruthless"
  TRAIT_RUTHLESS:0 ""
 
@@ -289,6 +297,9 @@ l_language:
 
  # "Finish off fleeing pilots and take their cargo."
  TRAIT_RUTHLESS_UNLOCK:0 ""
+
+ # "finishes off fleeing pilots, takes others' boxes despite the honour cost"
+ TRAIT_RUTHLESS_AI:0 ""
 
  # "Honourable"
  TRAIT_HONOURABLE:0 ""
@@ -299,6 +310,9 @@ l_language:
  # "Fight pilots fairly: no theft, no first strike on the weak."
  TRAIT_HONOURABLE_UNLOCK:0 ""
 
+ # "never steals boxes, never baits low levels"
+ TRAIT_HONOURABLE_AI:0 ""
+
  # "Defender"
  TRAIT_DEFENDER:0 ""
 
@@ -308,11 +322,17 @@ l_language:
  # "Defend your home maps and your stations."
  TRAIT_DEFENDER_UNLOCK:0 ""
 
+ # "answers mates and its company under attack, mines its station"
+ TRAIT_DEFENDER_AI:0 ""
+
  # "Hoarder"
  TRAIT_HOARDER:0 ""
 
  # "Uridium is for keeping. You spend it only when you must."
  TRAIT_HOARDER_ABOUT:0 ""
+
+ # "high uridium floor, rarely spins or bids"
+ TRAIT_HOARDER_AI:0 ""
 
  # "Big Spender"
  TRAIT_BIG_SPENDER:0 ""
@@ -320,11 +340,17 @@ l_language:
  # "Boosters, bid wars and spins on a whim: you always fly fully kitted."
  TRAIT_BIG_SPENDER_ABOUT:0 ""
 
+ # "boosters, bid wars, spins on a whim"
+ TRAIT_BIG_SPENDER_AI:0 ""
+
  # "Haggler"
  TRAIT_HAGGLER:0 ""
 
  # "You never pay a credit more than you have to."
  TRAIT_HAGGLER_ABOUT:0 ""
+
+ # "snipes auctions late, never overpays"
+ TRAIT_HAGGLER_AI:0 ""
 
  # "Team Player"
  TRAIT_TEAM_PLAYER:0 ""
@@ -332,11 +358,17 @@ l_language:
  # "Better together: you group up, assist and stay."
  TRAIT_TEAM_PLAYER_ABOUT:0 ""
 
+ # "groups, assists, stays"
+ TRAIT_TEAM_PLAYER_AI:0 ""
+
  # "Lone Wolf"
  TRAIT_LONE_WOLF:0 ""
 
  # "You fly alone and like it that way."
  TRAIT_LONE_WOLF_ABOUT:0 ""
+
+ # "solo, never applies to clans"
+ TRAIT_LONE_WOLF_AI:0 ""
 
  # "Loyal"
  TRAIT_LOYAL:0 ""
@@ -347,11 +379,17 @@ l_language:
  # "Stay in one clan for a long time and keep every promise."
  TRAIT_LOYAL_UNLOCK:0 ""
 
+ # "stays in its clan and group, always keeps a promise"
+ TRAIT_LOYAL_AI:0 ""
+
  # "Flaky"
  TRAIT_FLAKY:0 ""
 
  # "You mean well, but plans change. Not everyone forgives a broken promise."
  TRAIT_FLAKY_ABOUT:0 ""
+
+ # "sometimes breaks a promise, then apologises"
+ TRAIT_FLAKY_AI:0 ""
 
  # "Mentor"
  TRAIT_MENTOR:0 ""
@@ -362,6 +400,9 @@ l_language:
  # "Train weaker clan mates."
  TRAIT_MENTOR_UNLOCK:0 ""
 
+ # "trains clan mates, groups with newcomers, gives advice"
+ TRAIT_MENTOR_AI:0 ""
+
  # "Leader"
  TRAIT_LEADER:0 ""
 
@@ -371,11 +412,17 @@ l_language:
  # "Lead groups, or take a role in your clan."
  TRAIT_LEADER_UNLOCK:0 ""
 
+ # "forms groups, calls targets, takes clan roles"
+ TRAIT_LEADER_AI:0 ""
+
  # "Hothead"
  TRAIT_HOTHEAD:0 ""
 
  # "Quick to anger, quicker to type."
  TRAIT_HOTHEAD_ABOUT:0 ""
+
+ # "chat: a short temper"
+ TRAIT_HOTHEAD_AI:0 ""
 
  # "Polite"
  TRAIT_POLITE:0 ""
@@ -383,11 +430,17 @@ l_language:
  # "Courteous to friend and foe alike."
  TRAIT_POLITE_ABOUT:0 ""
 
+ # "chat: courteous"
+ TRAIT_POLITE_AI:0 ""
+
  # "Joker"
  TRAIT_JOKER:0 ""
 
  # "Never misses a chance for a joke."
  TRAIT_JOKER_ABOUT:0 ""
+
+ # "chat: humour"
+ TRAIT_JOKER_AI:0 ""
 
  # "Chatterbox"
  TRAIT_CHATTERBOX:0 ""
@@ -395,11 +448,17 @@ l_language:
  # "Always has something to say."
  TRAIT_CHATTERBOX_ABOUT:0 ""
 
+ # "chat: talks a lot"
+ TRAIT_CHATTERBOX_AI:0 ""
+
  # "Night Owl"
  TRAIT_NIGHT_OWL:0 ""
 
  # "You come alive after dark."
  TRAIT_NIGHT_OWL_ABOUT:0 ""
+
+ # "its bedtime and wake time: late; a beat slower off its hours"
+ TRAIT_NIGHT_OWL_AI:0 ""
 
  # "Early Bird"
  TRAIT_EARLY_BIRD:0 ""
@@ -407,11 +466,17 @@ l_language:
  # "First in the sector every morning."
  TRAIT_EARLY_BIRD_ABOUT:0 ""
 
+ # "its bedtime and wake time: early; a beat slower off its hours"
+ TRAIT_EARLY_BIRD_AI:0 ""
+
  # "Weekend Warrior"
  TRAIT_WEEKEND_WARRIOR:0 ""
 
  # "Weekdays are for work; weekends are for war."
  TRAIT_WEEKEND_WARRIOR_ABOUT:0 ""
+
+ # "plays mostly at weekends, binges gates"
+ TRAIT_WEEKEND_WARRIOR_AI:0 ""
 
  # "Grinder"
  TRAIT_GRINDER:0 ""
@@ -419,11 +484,17 @@ l_language:
  # "Long sessions, every day, wearing you down a little."
  TRAIT_GRINDER_ABOUT:0 ""
 
+ # "long sessions, high stamina, keen at endgame; eyes on the grind, slow to notice an attack"
+ TRAIT_GRINDER_AI:0 ""
+
  # "Casual"
  TRAIT_CASUAL:0 ""
 
  # "A little play now and then, and fresh every time."
  TRAIT_CASUAL_ABOUT:0 ""
+
+ # "short sessions, slower goals; a beat slower to react"
+ TRAIT_CASUAL_AI:0 ""
 
  # "Completionist"
  TRAIT_COMPLETIONIST:0 ""
@@ -434,11 +505,17 @@ l_language:
  # "Finish every mission of your level."
  TRAIT_COMPLETIONIST_UNLOCK:0 ""
 
+ # "works the whole mission chain"
+ TRAIT_COMPLETIONIST_AI:0 ""
+
  # "Fast Learner"
  TRAIT_FAST_LEARNER:0 ""
 
  # "Every fight teaches you something."
  TRAIT_FAST_LEARNER_ABOUT:0 ""
+
+ # "Combat Efficacy grows x1.5"
+ TRAIT_FAST_LEARNER_AI:0 ""
 
  # "Quick Study"
  TRAIT_QUICK_STUDY:0 ""
@@ -446,14 +523,23 @@ l_language:
  # "You read the briefs and remember them."
  TRAIT_QUICK_STUDY_ABOUT:0 ""
 
+ # "Game Knowledge grows x1.5"
+ TRAIT_QUICK_STUDY_AI:0 ""
+
  # "Stubborn"
  TRAIT_STUBBORN:0 ""
 
  # "Your build, your way, whatever anyone says."
  TRAIT_STUBBORN_ABOUT:0 ""
 
+ # "keeps its build after losses, ignores advice"
+ TRAIT_STUBBORN_AI:0 ""
+
  # "Adaptable"
  TRAIT_ADAPTABLE:0 ""
 
  # "Lose once, refit, come back different."
  TRAIT_ADAPTABLE_ABOUT:0 ""
+
+ # "refits after one or two losses"
+ TRAIT_ADAPTABLE_AI:0 ""

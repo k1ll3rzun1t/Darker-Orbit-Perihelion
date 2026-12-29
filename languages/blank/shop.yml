@@ -1,0 +1,549 @@
+l_language:
+ # chat-auction.js
+
+ # "$N$ min"
+ CHAT_MINUTES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ CHAT_MINUTES_one:0 ""   # leave it empty if your language has no form of its own for this
+ CHAT_MINUTES_two:0 ""   # leave it empty if your language has no form of its own for this
+ CHAT_MINUTES_few:0 ""   # leave it empty if your language has no form of its own for this
+ CHAT_MINUTES_many:0 ""   # leave it empty if your language has no form of its own for this
+ CHAT_MINUTES_other:0 ""   # every other number
+
+ # "$N$ h"
+ CHAT_HOURS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ CHAT_HOURS_one:0 ""   # leave it empty if your language has no form of its own for this
+ CHAT_HOURS_two:0 ""   # leave it empty if your language has no form of its own for this
+ CHAT_HOURS_few:0 ""   # leave it empty if your language has no form of its own for this
+ CHAT_HOURS_many:0 ""   # leave it empty if your language has no form of its own for this
+ CHAT_HOURS_other:0 ""   # every other number
+
+ # "$N$ days"
+ CHAT_DAYS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ CHAT_DAYS_one:0 ""   # leave it empty if your language has no form of its own for this
+ CHAT_DAYS_two:0 ""   # leave it empty if your language has no form of its own for this
+ CHAT_DAYS_few:0 ""   # leave it empty if your language has no form of its own for this
+ CHAT_DAYS_many:0 ""   # leave it empty if your language has no form of its own for this
+ CHAT_DAYS_other:0 ""   # every other number
+
+ # "$PRICE$ a round in the shop"
+ CHAT_LOT_A_ROUND:0 ""
+
+ # "$PRICE$ in the shop"
+ CHAT_LOT_IN_SHOP:0 ""
+
+ # "not sold in the shop"
+ CHAT_LOT_NOT_SOLD:0 ""
+
+ # "$AMOUNT$ uridium"
+ CHAT_LOT_URIDIUM:0 ""
+
+ # "Hourly auction"
+ CHAT_LOT_HOURLY:0 ""
+
+ # "Daily auction"
+ CHAT_LOT_DAILY:0 ""
+
+ # "Weekly auction"
+ CHAT_LOT_WEEKLY:0 ""
+
+ # "Auction"
+ CHAT_LOT_AUCTION:0 ""
+
+ # "ends in $TIME$"
+ CHAT_LOT_ENDS_IN:0 ""
+
+ # "ended"
+ CHAT_LOT_ENDED:0 ""
+
+ # "Bid:"
+ CHAT_LOT_BID:0 ""
+
+ # "$AMOUNT$ credits"
+ CHAT_LOT_CREDITS:0 ""
+
+ # "No bids yet"
+ CHAT_LOT_NO_BIDS:0 ""
+
+ # "Instant buy: $PRICE$"
+ CHAT_LOT_INSTANT:0 ""
+
+ # "As it stood when said"
+ CHAT_LOT_AS_SAID:0 ""
+
+ # event-vouchers-shop.js
+
+ # "$ITEM$ (level $LEVEL$)"
+ ITEM_OF_LEVEL:0 ""
+
+ # "$EFFECT$ for $N$ hours"
+ EVENT_FX_FOR_HOURS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_FX_FOR_HOURS_one:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_FX_FOR_HOURS_two:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_FX_FOR_HOURS_few:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_FX_FOR_HOURS_many:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_FX_FOR_HOURS_other:0 ""   # every other number
+
+ # "$EFFECT$ to keep"
+ EVENT_FX_TO_KEEP:0 ""
+
+ # "$EFFECT$ on your name for $N$ hours"
+ EVENT_FX_ON_YOUR_NAME_zero:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_FX_ON_YOUR_NAME_one:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_FX_ON_YOUR_NAME_two:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_FX_ON_YOUR_NAME_few:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_FX_ON_YOUR_NAME_many:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_FX_ON_YOUR_NAME_other:0 ""   # every other number
+
+ # "$EFFECT$ -- yours to keep"
+ EVENT_FX_YOURS:0 ""
+
+ # "$EFFECT$ to keep, $COUNT$ of $ALL$"
+ EVENT_FX_TO_KEEP_STEP:0 ""
+
+ # "Bought with Event Vouchers: $ITEM$ for $PRICE$ ($LEFT$ left)."
+ EVENT_BOUGHT_WITH_VOUCHERS:0 ""
+
+ # shop.js
+
+ # "Range"
+ STAT_RANGE:0 ""
+
+ # "Trade Bonus"
+ STAT_TRADE_BONUS:0 ""
+
+ # "Repair Effect"
+ STAT_REPAIR_EFFECT:0 ""
+
+ # "Duration"
+ STAT_DURATION:0 ""
+
+ # "Splash Damage"
+ STAT_SPLASH_DAMAGE:0 ""
+
+ # "Radius"
+ STAT_RADIUS:0 ""
+
+ # "Shield Cost"
+ STAT_SHIELD_COST:0 ""
+
+ # "Fuel Cost"
+ STAT_FUEL_COST:0 ""
+
+ # "Additional Fuel Cost"
+ STAT_ADDITIONAL_FUEL_COST:0 ""
+
+ # "Shield Transfer"
+ STAT_SHIELD_TRANSFER:0 ""
+
+ # "Heat Reduction"
+ STAT_HEAT_REDUCTION:0 ""
+
+ # "Damage/s"
+ STAT_DAMAGE_S:0 ""
+
+ # "$AMOUNT$ U."
+ COST_U:0 ""
+
+ # "$AMOUNT$ J."
+ COST_J:0 ""
+
+ # "$AMOUNT$ C."
+ COST_C:0 ""
+
+ # "$AMOUNT$ x $ITEM$"
+ SHOP_SOME:0 ""
+
+ # "OWNED"
+ SHOP_OWNED:0 ""
+
+ # "MAXED"
+ SHOP_MAXED:0 ""
+
+ # "MAXED OUT"
+ SHOP_MAXED_OUT:0 ""
+
+ # "Cargo space"
+ STAT_CARGO_SPACE:0 ""
+
+ # "Lasers"
+ STAT_LASERS:0 ""
+
+ # "Generators"
+ ITEM_TYPE_GENERATORS_SMALL:0 ""
+
+ # "Max. hit points"
+ STAT_MAX_HIT_POINTS:0 ""
+
+ # "Extras"
+ ITEM_TYPE_EXTRAS_SMALL:0 ""
+
+ # "Ship Upgrade Modules"
+ STAT_SHIP_MODULES:0 ""
+
+ # "Effect"
+ STAT_EFFECT:0 ""
+
+ # "Cost"
+ STAT_COST:0 ""
+
+ # "Value 4"
+ STAT_VALUE_4:0 ""
+
+ # "Value 5"
+ STAT_VALUE_5:0 ""
+
+ # "Stat $NUMBER$"
+ SHOP_STAT_NUMBER:0 ""
+
+ # "Value"
+ SHOP_VALUE:0 ""
+
+ # "Free"
+ SHOP_FREE:0 ""
+
+ # "Level"
+ SHOP_LEVEL:0 ""
+
+ # "Purchase Failed: $REASON$"
+ SHOP_PURCHASE_FAILED:0 ""
+
+ # "Purchase Failed: Your drone bay is full!"
+ SHOP_DRONE_BAY_FULL:0 ""
+
+ # "Buy $WHAT$ for $PRICE$?"
+ SHOP_BUY_WHAT:0 ""
+
+ # "Purchased $AMOUNT$x $ITEM$ for $PRICE$"
+ SHOP_PURCHASED:0 ""
+
+ # "Contains: $ITEMS$."
+ SHOP_CONTAINS:0 ""
+
+ # "You already own the $ITEM$: not given again."
+ SHOP_OWNED_NOT_GIVEN:0 ""
+
+ # "The $ITEM$ is yours: wear it from the shipyard."
+ SHOP_DESIGN_YOURS:0 ""
+
+ # "Coming Soon!"
+ SHOP_COMING_SOON:0 ""
+
+ # "You already have all active buffs in this category!"
+ SHOP_ALL_BUFFS_ACTIVE:0 ""
+
+ # "All Active"
+ SHOP_ALL_ACTIVE:0 ""
+
+ # "You already own the $ITEM$."
+ SHOP_ALREADY_OWN:0 ""
+
+ # "$ITEM$ can only be bought once."
+ SHOP_ONLY_ONCE:0 ""
+
+ # "The Super Booster is sold on Super Booster Day only - see the event calendar."
+ SHOP_SUPER_BOOSTER_DAY_ONLY:0 ""
+
+ # "$ITEM$ is not sold today."
+ SHOP_NOT_TODAY:0 ""
+
+ # "Insufficient Jackpot to purchase $ITEM$!"
+ SHOP_NO_JACKPOT:0 ""
+
+ # "Buy $WHAT$ for $AMOUNT$ Jackpot?"
+ SHOP_BUY_WHAT_JACKPOT:0 ""
+
+ # "Successfully purchased $AMOUNT$x $ITEM$ for $COST$"
+ SHOP_PURCHASED_SOME:0 ""
+
+ # "Premium Package: Premium, Rebate, Doubler and Weekly Uridium active for $WEEKS$ weeks!"
+ SHOP_PACKAGE_ACTIVE:0 ""
+
+ # "Premium Package: Premium, Rebate, Doubler and Weekly Uridium active for $WEEKS$ weeks! First 10,000 U. deposited."
+ SHOP_PACKAGE_ACTIVE_PAID:0 ""
+
+ # "Super Booster: DMG-B02, SHD-B02 and HP-B02 for $HOURS$ hours."
+ SHOP_SUPER_BOOSTER_ON:0 ""
+
+ # "UAP extended."
+ SHOP_UAP_EXTENDED:0 ""
+
+ # "UAP Activated! 10,000 U. allowance deposited."
+ SHOP_UAP_ACTIVATED:0 ""
+
+ # "Purchased $AMOUNT$ Uridium. (x$TIMES$ Event Active!)"
+ SHOP_PURCHASED_URIDIUM_EVENT:0 ""
+
+ # "Purchased $AMOUNT$ Uridium."
+ SHOP_PURCHASED_URIDIUM:0 ""
+
+ # "Last $N$ auctions"
+ AUCTION_LAST_zero:0 ""   # leave it empty if your language has no form of its own for this
+ AUCTION_LAST_one:0 ""   # leave it empty if your language has no form of its own for this
+ AUCTION_LAST_two:0 ""   # leave it empty if your language has no form of its own for this
+ AUCTION_LAST_few:0 ""   # leave it empty if your language has no form of its own for this
+ AUCTION_LAST_many:0 ""   # leave it empty if your language has no form of its own for this
+ AUCTION_LAST_other:0 ""   # every other number
+
+ # "Price history"
+ AUCTION_PRICE_HISTORY:0 ""
+
+ # "Lowest: $AMOUNT$ Credits"
+ AUCTION_LOWEST:0 ""
+
+ # "Not sold in any of them"
+ AUCTION_SOLD_IN_NONE:0 ""
+
+ # "No auctions yet"
+ AUCTION_NONE_YET:0 ""
+
+ # "Average: $AMOUNT$ Credits"
+ AUCTION_AVERAGE:0 ""
+
+ # "Highest: $AMOUNT$ Credits"
+ AUCTION_HIGHEST:0 ""
+
+ # "Sold in $AMOUNT$ of them"
+ AUCTION_SOLD_IN:0 ""
+
+ # "(You)"
+ AUCTION_YOU:0 ""
+
+ # "Hour rolled over! Processing Hourly Auctions..."
+ AUCTION_HOUR_OVER:0 ""
+
+ # "Day rolled over! Processing Daily Auctions..."
+ AUCTION_DAY_OVER:0 ""
+
+ # "Week rolled over! Processing Weekly Auctions..."
+ AUCTION_WEEK_OVER:0 ""
+
+ # "Bid placed"
+ AUCTION_BID_PLACED:0 ""
+
+ # "Bid refused"
+ AUCTION_BID_REFUSED:0 ""
+
+ # "Bid too low! The minimum bid on $ITEM$ is $AMOUNT$ C."
+ AUCTION_BID_TOO_LOW:0 ""
+
+ # "Your bid on $ITEM$ is now $AMOUNT$ C. ($MORE$ C. more). You are still the highest bidder."
+ AUCTION_BID_RAISED:0 ""
+
+ # "Bid placed on $ITEM$: $AMOUNT$ C. You are the highest bidder."
+ AUCTION_BID_PLACED_ON:0 ""
+
+ # "Select a lot to bid on first."
+ AUCTION_SELECT_LOT:0 ""
+
+ # "Bidding is not open to players visiting another player's server yet. Instant Buy is."
+ AUCTION_NOT_FOR_VISITORS:0 ""
+
+ # "Insufficient Credits to place this bid! It needs up to $COST$ C.; you have $CREDITS$ C. beside the bid you just placed."
+ AUCTION_NO_CREDITS_BESIDE:0 ""
+
+ # "Insufficient Credits to place this bid! It needs up to $COST$ C.; you have $CREDITS$ C."
+ AUCTION_NO_CREDITS_UP_TO:0 ""
+
+ # "Insufficient Credits to place this bid! It needs $COST$ C.; you have $CREDITS$ C."
+ AUCTION_NO_CREDITS:0 ""
+
+ # "Bid of $AMOUNT$ C. successfully placed on $ITEM$. You are the highest bidder."
+ AUCTION_BID_OF:0 ""
+
+ # "Insufficient Uridium for Instant Buy!"
+ AUCTION_NO_URIDIUM:0 ""
+
+ # "Successfully purchased $ITEM$ for $COST$"
+ AUCTION_PURCHASED:0 ""
+
+ # "Auction Ended! You won $ITEM$, but it could not engage ($REASON$). $AMOUNT$ Credits refunded."
+ AUCTION_WON_NO_CLOAK:0 ""
+
+ # "Auction Ended! You won $ITEM$, but it could not be delivered. $AMOUNT$ Credits refunded."
+ AUCTION_WON_NOT_DELIVERED:0 ""
+
+ # "Auction Ended! You won: $ITEM$."
+ AUCTION_WON:0 ""
+
+ # "Cloaking Device purchased and used: your ship was already cloaked."
+ CLOAK_BOUGHT_USED:0 ""
+
+ # "Cloaking Device purchased and instantly engaged!"
+ CLOAK_BOUGHT:0 ""
+
+ # "Cloaking Device won and used: your ship was already cloaked."
+ CLOAK_WON_USED:0 ""
+
+ # "Cloaking Device won and instantly engaged!"
+ CLOAK_WON:0 ""
+
+ # "Cloaking Device delivered and used: your ship was already cloaked."
+ CLOAK_DELIVERED_USED:0 ""
+
+ # "Cloaking Device delivered and instantly engaged!"
+ CLOAK_DELIVERED:0 ""
+
+ # "Battle station modules go to your clan -- join one before bidding."
+ AUCTION_MODULES_NEED_CLAN:0 ""
+
+ # "No free drone bay for the $ITEM$."
+ AUCTION_NO_DRONE_BAY:0 ""
+
+ # "$ITEM$ needs a clan to deliver to."
+ AUCTION_NEEDS_CLAN:0 ""
+
+ # "No history available for this cycle yet."
+ AUCTION_NO_HISTORY:0 ""
+
+ # "Cycle Ended: $DATE$"
+ AUCTION_CYCLE_ENDED:0 ""
+
+ # "Nothing awarded this cycle."
+ AUCTION_NOTHING_AWARDED:0 ""
+
+ # "$ITEM$ won by $PILOT$ for $COST$"
+ AUCTION_WON_BY:0 ""
+
+ # "You were outbid on $ITEM$! $AMOUNT$ C. refunded."
+ AUCTION_OUTBID:0 ""
+
+ # "Filter"
+ AUCTION_FILTER:0 ""
+
+ # "All Items"
+ AUCTION_ALL_ITEMS:0 ""
+
+ # "Your UAP subscription has expired."
+ SHOP_UAP_EXPIRED:0 ""
+
+ # "UAP: 10,000 Uridium weekly allowance deposited!"
+ SHOP_UAP_PAID:0 ""
+
+ # "Daily Salary: Received $AMOUNT$ J. (Loyalty: Day $DAY$/28)"
+ SALARY_RECEIVED:0 ""
+
+ # "Daily Salary: Outlaws (Rank 0) do not receive a company salary!"
+ SALARY_OUTLAW:0 ""
+
+ # "WARNING: Company changed. Loyalty Salary reset to Day 1."
+ SALARY_COMPANY_CHANGED:0 ""
+
+ # "Starter drone with one slot."
+ SHOP_ABOUT_BD_01_F:0 ""
+
+ # "Power drone with two slots."
+ SHOP_ABOUT_BD_02_I:0 ""
+
+ # "Reinforces your P.E.T.'s hull and increases its HP"
+ SHOP_ABOUT_G_HP1:1 ""
+
+ # "The P.E.T. 10 is designed to accompany your ship and assist when it can. You can upgrade it with gear and AI protocols to enhance its effectiveness. It also collects experience and can level up, becoming a powerful companion."
+ SHOP_ABOUT_P_E_T_10:1 ""
+
+ # "Your P.E.T. only runs when it's got fuel."
+ SHOP_ABOUT_P_E_T_FUEL:0 ""
+
+ # "More bang for your buck: x2 laser damage per round. (1,000 units)"
+ AUCTION_ABOUT_0:0 ""
+
+ # "This is the best standard laser ammo on the market. x3 damage per round. (1,000 units)"
+ AUCTION_ABOUT_1:0 ""
+
+ # "Special ammunition that reinforces your Shield, strengthening it by tapping into enemy shields (Shield Leech). (1,000 units)"
+ AUCTION_ABOUT_2:0 ""
+
+ # "Each rocket inflicts a max. of 6,000 HP of damage, but has a lower accuracy rate due to its impressive firepower. An exceptional weapon when used in combination with the Assembly's precision targeter. (100 units)"
+ AUCTION_ABOUT_3:0 ""
+
+ # "Long-range rocket: causes up to 4,000 points per rocket fired (100 units)"
+ AUCTION_ABOUT_4:0 ""
+
+ # "Proximity mine: 20% damage on player ships within range upon detonation (10 units)"
+ AUCTION_ABOUT_5:0 ""
+
+ # "Increases ship speed by 10"
+ AUCTION_ABOUT_6:0 ""
+
+ # "10,000 shield strength / 80% less damage"
+ AUCTION_ABOUT_7:0 ""
+
+ # "Ship stays cloaked until your first attack"
+ AUCTION_ABOUT_8:0 ""
+
+ # "10 ship cloakings (active until your first attack)"
+ AUCTION_ABOUT_9:0 ""
+
+ # "+4 new slots for extras"
+ AUCTION_ABOUT_11:0 ""
+
+ # "+6 new slots for extras"
+ AUCTION_ABOUT_12:0 ""
+
+ # "+10 new slots for extras"
+ AUCTION_ABOUT_13:0 ""
+
+ # "Displays diplomacy status on minimap"
+ AUCTION_ABOUT_17:1 ""
+
+ # "This CPU automatically repairs your drones when they have received the maximum damage upon ship destruction, as long as you have enough Uridium or Credits (depends on the drone type). Good for 32 repairs."
+ AUCTION_ABOUT_18:0 ""
+
+ # "Automatically buys 10,000 laser rounds if there are fewer than 1,000 rounds on board. Settings can be adjusted in Equipment."
+ AUCTION_ABOUT_19:1 ""
+
+ # "Instant bomb made from 10 mines and 100 Xenomit; doesn't cause any damage to your ship"
+ AUCTION_ABOUT_20:0 ""
+
+ # "3-second protection against enemies; 10 mines and 100 Xenomit used every time"
+ AUCTION_ABOUT_21:0 ""
+
+ # "Automatically gives your generators a boost using the best resources available"
+ AUCTION_ABOUT_22:0 ""
+
+ # "Allows you to jump to any of the valid target maps. May not be used during battle."
+ AUCTION_ABOUT_25:0 ""
+
+ # "Automatically buys 1,000 rockets of the selected rocket type when you have fewer than 100 left on board. To set the rocket type, click on Hangar -> Equipment."
+ AUCTION_ABOUT_26:1 ""
+
+ # "50% less chance that lasers will miss their target; 10 Xenomit used per volley"
+ AUCTION_ABOUT_28:0 ""
+
+ # "Doubles rocket firing speed"
+ AUCTION_ABOUT_29:0 ""
+
+ # "Automatically activates an available repair robot"
+ AUCTION_ABOUT_30:1 ""
+
+ # "Boosts rockets and lasers with raw materials currently in lab use"
+ AUCTION_ABOUT_31:0 ""
+
+ # "x2 cargo space thanks to molecular compression"
+ AUCTION_ABOUT_32:0 ""
+
+ # "Much stronger laser: Causes up to 175 damage points per round. Damage is increased by 15% against non-player characters."
+ AUCTION_ABOUT_33:0 ""
+
+ # "The rapid reloader! This upgraded version of the Hellstorm launcher 1 makes it possible to win the battle before it's even begun. One little rocket makes a world of difference on the battlefield - firing up to 5 rockets, this rocket launcher unleashes a broadside of destruction, giving a whole new meaning to the word firepower. This highly sophisticated piece of weaponry can only be equipped with specially designed rockets."
+ AUCTION_ABOUT_34:0 ""
+
+ # "Required to create Promerium on your ship and in the Skylab (10 units)"
+ AUCTION_ABOUT_35:0 ""
+
+ # "Log-disks can be exchanged for Research Points. (3 units)"
+ AUCTION_ABOUT_36:0 ""
+
+ # "The best Star Hunter: you'll have (almost) nothing to fear in this ship!"
+ AUCTION_ABOUT_38:0 ""
+
+ # "The Leonov is worth every scrap of Uridium asked for her. Versatile, agile, and with an unbeatable home advantage: more cargo space and more speed when you're in your Company's sectors! Your Company has your back - and now, you can return the favour!"
+ AUCTION_ABOUT_40:1 ""
+
+ # "The Aegis tips the scales one way or the other in every battle she's flown in. This versatile engineering ship's support and repair abilities have often made the difference between defeat and victory - so make sure she's on your side!"
+ AUCTION_ABOUT_61:0 ""
+
+ # "A Citadel is often affectionately called a \"Clank Tank\" - or just The Tank - by her crew. She's a hulking Heavy Cruiser with two rocket launcher slots and various abilities that make her a mobile shield for her allies. Now this bulwark among spaceships can be yours!"
+ AUCTION_ABOUT_64:0 ""
+
+ # "An agile reconnaissance ship, ideal for the ruthless, cold-blooded lone wolf. Spearheads can penetrate unseen deep into enemy territory as scouts, disable enemy ships' skills, or even mark them for their allies."
+ AUCTION_ABOUT_67:1 ""

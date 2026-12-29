@@ -1,0 +1,1514 @@
+l_english:
+ # What the pilots with a character of their own say: each keeps their own way of talking. (Written from the code of the game: a change made here is lost.)
+ # The AI pilots speak this language in a world whose settings say so. Write each line as a player of your language would chat it: short, and not word for word.
+ # A line may be left empty: it is not said then, and the others are. Of an occasion that has none in your language, the English ones are said.
+ # {name}, {map}, {item} are filled in by the game; use those of the English line, in any order, or leave one out if the line still says enough. {hi}, {lol}, {gg} is one of the words in chat_words.
+ # {:)} {:D} {:P} {:(} is a smile that some of them add. Small letters, without a full stop: the game writes a capital, a full stop or a typing slip for those pilots who would.
+
+ # Razor, of revenge_threat
+ SAY_REVENGE_THREAT_50:0 "you just bought yourself a problem {killer}"
+ SAY_REVENGE_THREAT_51:0 "ill be waiting at the top"
+
+ # Razor, of pvp_kill
+ SAY_PVP_KILL_61:0 "stay down {victim}"
+ SAY_PVP_KILL_62:0 "thats why im #1"
+ SAY_PVP_KILL_63:0 "you were never close"
+ SAY_PVP_KILL_64:0 "know your place"
+
+ # Razor, of pvp_died
+ SAY_PVP_DIED_52:0 "enjoy it, it wont happen twice"
+ SAY_PVP_DIED_53:0 "lucky. thats all that was"
+
+ # Razor, of spat_reply
+ SAY_SPAT_REPLY_15:0 "im #1 for a reason {foe}"
+ SAY_SPAT_REPLY_16:0 "talk when youre on the list"
+ SAY_SPAT_REPLY_17:0 "cute"
+
+ # Razor, of hello
+ SAY_HELLO_19:0 "im on. dont embarrass me"
+ SAY_HELLO_20:0 "back. try to keep up"
+ SAY_HELLO_21:0 "razor's on. the list knows what that means"
+
+ # Razor, of answer_called
+ SAY_ANSWER_CALLED_13:0 "you have ten seconds {name}"
+
+ # Razor, of goodbye
+ SAY_GOODBYE_14:0 "done here. nobody touches my spot"
+ SAY_GOODBYE_15:0 "{bye}. still #1 tomorrow"
+
+ # Razor, of level_up
+ SAY_LEVEL_UP_15:0 "level {level}. the gap gets wider"
+
+ # Razor, of new_ship
+ SAY_NEW_SHIP_14:0 "the {ship}. now they really stay down"
+
+ # Razor, of big_kill_brag
+ SAY_BIG_KILL_BRAG_14:0 "{alien} down on {map}. obviously"
+
+ # Razor, of rank_talk
+ SAY_RANK_TALK_13:0 "{myrank}. nobody on the list is close"
+
+ # Razor, of rank_trash
+ SAY_RANK_TRASH_13:0 "{topname} is a {toprank} on paper. id clear him in a minute"
+
+ # Razor, of answer_greet
+ SAY_ANSWER_GREET_20:0 "{name}"
+ SAY_ANSWER_GREET_21:0 "what do you want {name}"
+
+ # Razor, of answer_howru
+ SAY_ANSWER_HOWRU_24:0 "on top. as usual"
+
+ # Razor, of answer_you_doing
+ SAY_ANSWER_YOU_DOING_12:0 "taking {myalien}s apart on {mymap}"
+ SAY_ANSWER_YOU_DOING_13:0 "dealing with {foe}"
+ SAY_ANSWER_YOU_DOING_14:0 "repairing. dont get ideas"
+ SAY_ANSWER_YOU_DOING_15:0 "waiting for something worth my time"
+
+ # Razor, of answer_challenge
+ SAY_ANSWER_CHALLENGE_22:0 "{place}. dont be late"
+ SAY_ANSWER_CHALLENGE_23:0 "get on the list first"
+ SAY_ANSWER_CHALLENGE_24:0 "again? you know how this ends"
+
+ # Razor, of answer_taunt
+ SAY_ANSWER_TAUNT_41:0 "you're not even on the list"
+ SAY_ANSWER_TAUNT_42:0 "talk is all you have {name}"
+
+ # Razor, of answer_brag
+ SAY_ANSWER_BRAG_11:0 "call me when youre top ten"
+
+ # Razor, of answer_praise
+ SAY_ANSWER_PRAISE_12:0 "i know"
+
+ # Razor, of tdm_banter
+ SAY_TDM_BANTER_14:0 "{score}. as it should be"
+
+ # Razor, of hit_big_victim
+ SAY_HIT_BIG_VICTIM_45:0 "{dmg}? that tickled"
+ SAY_HIT_BIG_VICTIM_46:0 "{dmg}. ill remember you {foe}"
+
+ # Razor, of hit_big_seen
+ SAY_HIT_BIG_SEEN_13:0 "{victim} ate {dmg}. figures"
+
+ # Razor, of battle_rally
+ SAY_BATTLE_RALLY_13:0 "{company}, 4-4. try not to embarrass the list"
+
+ # Razor, of ice_talk
+ SAY_ICE_TALK_13:0 "the super on {super} is mine. the rest of you get scraps"
+ SAY_ICE_TALK_14:0 "ice on {map} pays {uri}. barely worth the trip"
+
+ # Razor, of gate_win
+ SAY_GATE_WIN_11:0 "{gate} cleared. {gg}"
+
+ # Razor, of auction_talk
+ SAY_AUCTION_TALK_15:0 "outbid me again and see what happens"
+
+ # Bull, of revenge_threat
+ SAY_REVENGE_THREAT_52:0 "YOU ARE DEAD {killer}"
+ SAY_REVENGE_THREAT_53:0 "REMATCH. NOW."
+
+ # Bull, of pvp_kill
+ SAY_PVP_KILL_65:0 "FLATTENED"
+ SAY_PVP_KILL_66:0 "get out of my way {victim}"
+ SAY_PVP_KILL_67:0 "next"
+
+ # Bull, of pvp_died
+ SAY_PVP_DIED_54:0 "i want a rematch NOW"
+ SAY_PVP_DIED_55:0 "that wont happen again {killer}"
+
+ # Bull, of spat_reply
+ SAY_SPAT_REPLY_18:0 "say it to my face on 4-4 {foe}"
+ SAY_SPAT_REPLY_19:0 "you want some?"
+
+ # Bull, of hello
+ SAY_HELLO_22:0 "bull is on. move"
+ SAY_HELLO_23:0 "who wants to get rammed"
+
+ # Bull, of goodbye
+ SAY_GOODBYE_16:0 "{bye}. this aint over razor"
+
+ # Bull, of level_up
+ SAY_LEVEL_UP_16:0 "level {level}. razor's next"
+
+ # Bull, of new_ship
+ SAY_NEW_SHIP_15:0 "new {ship}. time to ram something"
+
+ # Bull, of big_kill_brag
+ SAY_BIG_KILL_BRAG_15:0 "smashed a {alien} on {map}"
+
+ # Bull, of grind_moan
+ SAY_GRIND_MOAN_23:0 "this grind is slower than ronnie's aim"
+
+ # Bull, of rank_talk
+ SAY_RANK_TALK_14:0 "{myrank}. second is first loser and im done being second"
+
+ # Bull, of rank_trash
+ SAY_RANK_TRASH_14:0 "{topname}? id flatten him"
+
+ # Bull, of answer_greet
+ SAY_ANSWER_GREET_22:0 "{name}. you here to fight?"
+
+ # Bull, of answer_howru
+ SAY_ANSWER_HOWRU_25:0 "angry. as usual"
+
+ # Bull, of answer_you_doing
+ SAY_ANSWER_YOU_DOING_16:0 "smashing {myalien}s on {mymap}"
+ SAY_ANSWER_YOU_DOING_17:0 "smashing {foe}"
+ SAY_ANSWER_YOU_DOING_18:0 "fixing my hull, back in a sec"
+
+ # Bull, of answer_challenge
+ SAY_ANSWER_CHALLENGE_25:0 "{place}. now"
+ SAY_ANSWER_CHALLENGE_26:0 "busy. later"
+
+ # Bull, of answer_taunt
+ SAY_ANSWER_TAUNT_43:0 "say that on 4-4"
+ SAY_ANSWER_TAUNT_44:0 "you want some {name}?"
+
+ # Bull, of answer_brag
+ SAY_ANSWER_BRAG_12:0 "big deal"
+
+ # Bull, of tdm_banter
+ SAY_TDM_BANTER_15:0 "{score}! who's next"
+ SAY_TDM_BANTER_16:0 "{gg}. now rematch"
+
+ # Bull, of hit_big_victim
+ SAY_HIT_BIG_VICTIM_47:0 "{dmg}?! who did that"
+ SAY_HIT_BIG_VICTIM_48:0 "{dmg} from {foe}. youre dead"
+
+ # Bull, of hit_big_seen
+ SAY_HIT_BIG_SEEN_14:0 "{victim} just ate {dmg} {lol}"
+
+ # Bull, of battle_rally
+ SAY_BATTLE_RALLY_14:0 "{company} to 4-4! smash {enemyco}"
+
+ # Bull, of ice_talk
+ SAY_ICE_TALK_15:0 "ice mets on {map}. smash em"
+ SAY_ICE_TALK_16:0 "the super on {super} wont know what hit it"
+
+ # Bull, of auction_talk
+ SAY_AUCTION_TALK_16:0 "who outbid me. who"
+
+ # Ronnie, of revenge_threat
+ SAY_REVENGE_THREAT_54:0 "you got lucky {killer}, enjoy it"
+ SAY_REVENGE_THREAT_55:0 "my next ship eats yours"
+
+ # Ronnie, of pvp_kill
+ SAY_PVP_KILL_68:0 "too easy {victim} {lol}"
+ SAY_PVP_KILL_69:0 "did you even see me"
+
+ # Ronnie, of spat_reply
+ SAY_SPAT_REPLY_20:0 "{foe} you cant afford to talk to me"
+ SAY_SPAT_REPLY_21:0 "lol who are you"
+
+ # Ronnie, of hello
+ SAY_HELLO_24:0 "ronnie here, who wants to lose"
+ SAY_HELLO_25:0 "the money's here"
+
+ # Ronnie, of goodbye
+ SAY_GOODBYE_17:0 "{bye}, try not to miss me"
+
+ # Ronnie, of level_up
+ SAY_LEVEL_UP_17:0 "level {level}, money and talent {lol}"
+
+ # Ronnie, of new_ship
+ SAY_NEW_SHIP_16:0 "picked up a {ship}, cash, obviously"
+
+ # Ronnie, of big_kill_brag
+ SAY_BIG_KILL_BRAG_16:0 "{alien} on {map}, didnt even scratch the paint"
+
+ # Ronnie, of rank_talk
+ SAY_RANK_TALK_15:0 "{myrank}. #2 is mine, bull just doesnt know it yet"
+
+ # Ronnie, of rank_trash
+ SAY_RANK_TRASH_15:0 "{topname} bought that {toprank}. oh wait, so did i {lol}"
+
+ # Ronnie, of answer_greet
+ SAY_ANSWER_GREET_23:0 "{name}, whats up"
+ SAY_ANSWER_GREET_24:0 "sup {name}"
+
+ # Ronnie, of answer_howru
+ SAY_ANSWER_HOWRU_26:0 "rich and winning {lol}"
+
+ # Ronnie, of answer_you_doing
+ SAY_ANSWER_YOU_DOING_19:0 "farming {myalien}s on {mymap}, tax free"
+ SAY_ANSWER_YOU_DOING_20:0 "teaching {foe} a lesson"
+
+ # Ronnie, of answer_challenge
+ SAY_ANSWER_CHALLENGE_27:0 "sure, {place}. bring your wallet"
+ SAY_ANSWER_CHALLENGE_28:0 "cant, got better things to do"
+
+ # Ronnie, of answer_taunt
+ SAY_ANSWER_TAUNT_45:0 "you cant afford this conversation"
+
+ # Ronnie, of answer_brag
+ SAY_ANSWER_BRAG_13:0 "cute, i had that last month"
+
+ # Ronnie, of tdm_banter
+ SAY_TDM_BANTER_17:0 "{gg} {enemy}, {score} {lol}"
+
+ # Ronnie, of hit_big_victim
+ SAY_HIT_BIG_VICTIM_49:0 "{dmg}?? my paint job!"
+ SAY_HIT_BIG_VICTIM_50:0 "{foe} just did {dmg} to a ship that costs more than you"
+
+ # Ronnie, of battle_rally
+ SAY_BATTLE_RALLY_15:0 "{company} to 4-4, razor's watching"
+
+ # Ronnie, of ice_talk
+ SAY_ICE_TALK_17:0 "ice on {map} pays {uri} uri, pocket change"
+
+ # Ronnie, of auction_talk
+ SAY_AUCTION_TALK_17:0 "won {item}, never in doubt"
+ SAY_AUCTION_TALK_18:0 "who's bidding against me"
+
+ # J.V., of pvp_kill
+ SAY_PVP_KILL_70:0 "and THAT is how its done"
+ SAY_PVP_KILL_71:0 "say goodnight {victim}"
+
+ # J.V., of spat_reply
+ SAY_SPAT_REPLY_22:0 "{foe} youre my opening act"
+ SAY_SPAT_REPLY_23:0 "keep talking, you make me look good"
+
+ # J.V., of hello
+ SAY_HELLO_26:0 "jv is in the building"
+ SAY_HELLO_27:0 "the show starts now"
+
+ # J.V., of goodbye
+ SAY_GOODBYE_18:0 "that's the show folks {bye}"
+
+ # J.V., of level_up
+ SAY_LEVEL_UP_18:0 "level {level}! hold your applause"
+
+ # J.V., of new_ship
+ SAY_NEW_SHIP_17:0 "new {ship}! a star needs a stage"
+
+ # J.V., of big_kill_brag
+ SAY_BIG_KILL_BRAG_17:0 "{alien} on {map}! did everyone see that"
+
+ # J.V., of rank_talk
+ SAY_RANK_TALK_16:0 "{myrank} and the crowd loves it"
+
+ # J.V., of answer_greet
+ SAY_ANSWER_GREET_25:0 "{name}! my biggest fan"
+
+ # J.V., of answer_howru
+ SAY_ANSWER_HOWRU_27:0 "living the dream"
+
+ # J.V., of answer_you_doing
+ SAY_ANSWER_YOU_DOING_21:0 "putting on a show for the {myalien}s on {mymap}"
+ SAY_ANSWER_YOU_DOING_22:0 "entertaining {foe}"
+
+ # J.V., of answer_challenge
+ SAY_ANSWER_CHALLENGE_29:0 "{place}, bring an audience"
+ SAY_ANSWER_CHALLENGE_30:0 "sorry, sold out tonight"
+
+ # J.V., of answer_taunt
+ SAY_ANSWER_TAUNT_46:0 "boo, get off my stage {name}"
+
+ # J.V., of answer_praise
+ SAY_ANSWER_PRAISE_13:0 "thank you, thank you"
+ SAY_ANSWER_PRAISE_14:0 "i'll be here all week"
+
+ # J.V., of tdm_banter
+ SAY_TDM_BANTER_18:0 "{gg} {enemy}! {score} and what a show"
+
+ # J.V., of hit_big_victim
+ SAY_HIT_BIG_VICTIM_51:0 "{dmg}!! what a hit, standing ovation {foe}"
+ SAY_HIT_BIG_VICTIM_52:0 "{dmg}, ouch, that's going in the highlights"
+
+ # J.V., of hit_big_seen
+ SAY_HIT_BIG_SEEN_15:0 "{victim} just took {dmg}! replay it!"
+
+ # J.V., of battle_rally
+ SAY_BATTLE_RALLY_16:0 "{company}! 4-4 is the stage, lets go"
+
+ # J.V., of gate_win
+ SAY_GATE_WIN_12:0 "{gate} done! {gg} everyone, take a bow"
+
+ # Webster, of revenge_threat
+ SAY_REVENGE_THREAT_56:0 "I have studied you now, {killer}. Next time is mine."
+
+ # Webster, of pvp_kill
+ SAY_PVP_KILL_72:0 "As expected."
+ SAY_PVP_KILL_73:0 "You fly predictably, {victim}."
+
+ # Webster, of spat_reply
+ SAY_SPAT_REPLY_24:0 "I have watched you fly, {foe}. Not worried."
+
+ # Webster, of pvp_died
+ SAY_PVP_DIED_56:0 "Noted. It will not work twice."
+
+ # Webster, of hello
+ SAY_HELLO_28:0 "Online. Watching."
+
+ # Webster, of goodbye
+ SAY_GOODBYE_19:0 "Logging off. I have seen enough for today."
+
+ # Webster, of level_up
+ SAY_LEVEL_UP_19:0 "Level {level}. On schedule."
+
+ # Webster, of big_kill_brag
+ SAY_BIG_KILL_BRAG_18:0 "{alien} down on {map}. A predictable pattern."
+
+ # Webster, of rank_talk
+ SAY_RANK_TALK_17:0 "{myrank}. Exactly where I planned to be."
+
+ # Webster, of rank_trash
+ SAY_RANK_TRASH_16:0 "{topname} wins on gear, not on thinking."
+
+ # Webster, of answer_greet
+ SAY_ANSWER_GREET_26:0 "{name}."
+ SAY_ANSWER_GREET_27:0 "Hello, {name}."
+
+ # Webster, of answer_howru
+ SAY_ANSWER_HOWRU_28:0 "Calm. Observing."
+
+ # Webster, of answer_you_doing
+ SAY_ANSWER_YOU_DOING_23:0 "Studying the {myalien}s on {mymap}."
+ SAY_ANSWER_YOU_DOING_24:0 "Taking {foe} apart, methodically."
+ SAY_ANSWER_YOU_DOING_25:0 "Repairing. Patience is a weapon."
+
+ # Webster, of answer_challenge
+ SAY_ANSWER_CHALLENGE_31:0 "{place}. I have watched you fly."
+ SAY_ANSWER_CHALLENGE_32:0 "Not today. I have not finished studying you."
+
+ # Webster, of answer_taunt
+ SAY_ANSWER_TAUNT_47:0 "You talk in patterns, {name}. You fly in them too."
+
+ # Webster, of answer_brag
+ SAY_ANSWER_BRAG_14:0 "Good. Now do it twice."
+
+ # Webster, of tdm_banter
+ SAY_TDM_BANTER_19:0 "{score}. The plan held."
+
+ # Webster, of hit_big_victim
+ SAY_HIT_BIG_VICTIM_53:0 "{dmg}. Recalculating, {foe}."
+ SAY_HIT_BIG_VICTIM_54:0 "{dmg}. Interesting."
+
+ # Webster, of hit_big_seen
+ SAY_HIT_BIG_SEEN_16:0 "{victim} took {dmg}. Poor positioning."
+
+ # Webster, of ice_talk
+ SAY_ICE_TALK_18:0 "Ice on {map} returns {uri} uridium. Efficient enough."
+
+ # Webster, of auction_talk
+ SAY_AUCTION_TALK_19:0 "{item} is overpriced. I will wait."
+
+ # Ming, of pvp_kill
+ SAY_PVP_KILL_74:0 "my gear > ur gear {victim}"
+ SAY_PVP_KILL_75:0 "should have bought better"
+
+ # Ming, of pvp_died
+ SAY_PVP_DIED_57:0 "ugh, lag"
+ SAY_PVP_DIED_58:0 "whatever, my drones were off"
+
+ # Ming, of spat_reply
+ SAY_SPAT_REPLY_25:0 "ur ship costs less than my ammo {foe}"
+
+ # Ming, of hello
+ SAY_HELLO_29:0 "im on, got new gear again"
+
+ # Ming, of goodbye
+ SAY_GOODBYE_20:0 "bored, logging"
+
+ # Ming, of level_up
+ SAY_LEVEL_UP_20:0 "level {level}, finally"
+
+ # Ming, of new_ship
+ SAY_NEW_SHIP_18:0 "bought a {ship}, obviously"
+
+ # Ming, of big_kill_brag
+ SAY_BIG_KILL_BRAG_19:0 "{alien} down, my gear is just better"
+
+ # Ming, of grind_moan
+ SAY_GRIND_MOAN_24:0 "why is this grind so slow, i paid for boosters"
+
+ # Ming, of rank_talk
+ SAY_RANK_TALK_18:0 "{myrank}?? should be higher, its rigged"
+
+ # Ming, of rank_trash
+ SAY_RANK_TRASH_17:0 "{topname} just plays more than me thats all"
+
+ # Ming, of answer_howru
+ SAY_ANSWER_HOWRU_29:0 "annoyed"
+ SAY_ANSWER_HOWRU_30:0 "fine i guess"
+
+ # Ming, of answer_you_doing
+ SAY_ANSWER_YOU_DOING_26:0 "farming {myalien}s on {mymap}, boring"
+ SAY_ANSWER_YOU_DOING_27:0 "{foe} keeps bothering me"
+
+ # Ming, of answer_challenge
+ SAY_ANSWER_CHALLENGE_33:0 "no, ur not worth my time"
+
+ # Ming, of answer_taunt
+ SAY_ANSWER_TAUNT_48:0 "whatever {name}"
+ SAY_ANSWER_TAUNT_49:0 "ur just jealous of my ship"
+
+ # Ming, of answer_brag
+ SAY_ANSWER_BRAG_15:0 "i have better"
+
+ # Ming, of tdm_banter
+ SAY_TDM_BANTER_20:0 "{score}, told u gear wins"
+
+ # Ming, of hit_big_victim
+ SAY_HIT_BIG_VICTIM_55:0 "{dmg}?? thats not fair"
+ SAY_HIT_BIG_VICTIM_56:0 "{foe} has to be hacking, {dmg}"
+
+ # Ming, of auction_talk
+ SAY_AUCTION_TALK_20:0 "why is {item} so expensive"
+ SAY_AUCTION_TALK_21:0 "outbid?? ugh"
+
+ # Kaze, of pvp_kill
+ SAY_PVP_KILL_76:0 "Bored now."
+ SAY_PVP_KILL_77:0 "Was that your best, {victim}?"
+
+ # Kaze, of spat_reply
+ SAY_SPAT_REPLY_26:0 "Do I know you, {foe}?"
+
+ # Kaze, of hello
+ SAY_HELLO_30:0 "Here."
+
+ # Kaze, of goodbye
+ SAY_GOODBYE_21:0 "Enough for today."
+
+ # Kaze, of level_up
+ SAY_LEVEL_UP_21:0 "Level {level}. Fine."
+
+ # Kaze, of big_kill_brag
+ SAY_BIG_KILL_BRAG_20:0 "{alien}. Done."
+
+ # Kaze, of rank_talk
+ SAY_RANK_TALK_19:0 "{myrank}. Numbers on a list."
+
+ # Kaze, of rank_trash
+ SAY_RANK_TRASH_18:0 "{topname}. Overrated."
+
+ # Kaze, of answer_greet
+ SAY_ANSWER_GREET_28:0 "Yes?"
+
+ # Kaze, of answer_howru
+ SAY_ANSWER_HOWRU_31:0 "Indifferent."
+
+ # Kaze, of answer_you_doing
+ SAY_ANSWER_YOU_DOING_28:0 "Clearing {myalien}s on {mymap}."
+ SAY_ANSWER_YOU_DOING_29:0 "Removing {foe}."
+
+ # Kaze, of answer_challenge
+ SAY_ANSWER_CHALLENGE_34:0 "{place}. Be quick about it."
+ SAY_ANSWER_CHALLENGE_35:0 "No."
+
+ # Kaze, of answer_taunt
+ SAY_ANSWER_TAUNT_50:0 "You bore me, {name}."
+ SAY_ANSWER_TAUNT_51:0 "Was that meant to sting?"
+
+ # Kaze, of answer_brag
+ SAY_ANSWER_BRAG_16:0 "Noted."
+
+ # Kaze, of answer_praise
+ SAY_ANSWER_PRAISE_15:0 "I know."
+
+ # Kaze, of tdm_banter
+ SAY_TDM_BANTER_21:0 "{score}. Next."
+
+ # Kaze, of hit_big_victim
+ SAY_HIT_BIG_VICTIM_57:0 "{dmg}. Amusing, {foe}."
+ SAY_HIT_BIG_VICTIM_58:0 "{dmg}. Hm."
+
+ # Kaze, of hit_big_seen
+ SAY_HIT_BIG_SEEN_17:0 "{victim}, {dmg}. Careless."
+
+ # Jewels, of pvp_kill
+ SAY_PVP_KILL_78:0 "stand and fight next time {victim}"
+ SAY_PVP_KILL_79:0 "raw firepower, every time"
+
+ # Jewels, of pvp_died
+ SAY_PVP_DIED_59:0 "ok {killer}, respect. next one is mine"
+
+ # Jewels, of spat_reply
+ SAY_SPAT_REPLY_27:0 "less typing more shooting {foe}"
+
+ # Jewels, of hello
+ SAY_HELLO_31:0 "jewels on, who wants to brawl"
+
+ # Jewels, of goodbye
+ SAY_GOODBYE_22:0 "{bye} all, good fights today"
+
+ # Jewels, of level_up
+ SAY_LEVEL_UP_22:0 "level {level}, more guns more fun"
+
+ # Jewels, of big_kill_brag
+ SAY_BIG_KILL_BRAG_21:0 "{alien} on {map}, straight up firepower"
+
+ # Jewels, of rank_talk
+ SAY_RANK_TALK_20:0 "{myrank}, earned every point"
+
+ # Jewels, of rank_trash
+ SAY_RANK_TRASH_19:0 "{topname} hides behind tricks. stand and fight"
+
+ # Jewels, of answer_greet
+ SAY_ANSWER_GREET_29:0 "{name}! good to see you"
+
+ # Jewels, of answer_howru
+ SAY_ANSWER_HOWRU_32:0 "good, itching for a fight"
+
+ # Jewels, of answer_you_doing
+ SAY_ANSWER_YOU_DOING_30:0 "blasting {myalien}s on {mymap}"
+ SAY_ANSWER_YOU_DOING_31:0 "trading shots with {foe}"
+
+ # Jewels, of answer_challenge
+ SAY_ANSWER_CHALLENGE_36:0 "{place}, lets go"
+ SAY_ANSWER_CHALLENGE_37:0 "rain check, im mid fight"
+
+ # Jewels, of answer_taunt
+ SAY_ANSWER_TAUNT_52:0 "less typing more shooting {name}"
+
+ # Jewels, of answer_brag
+ SAY_ANSWER_BRAG_17:0 "nice, respect {name}"
+
+ # Jewels, of tdm_banter
+ SAY_TDM_BANTER_22:0 "{gg} {enemy}, you stood your ground"
+ SAY_TDM_BANTER_23:0 "{score}, good brawl"
+
+ # Jewels, of hit_big_victim
+ SAY_HIT_BIG_VICTIM_59:0 "{dmg}! now THAT is firepower, respect {foe}"
+ SAY_HIT_BIG_VICTIM_60:0 "{dmg} ouch"
+
+ # Jewels, of hit_big_seen
+ SAY_HIT_BIG_SEEN_18:0 "{victim} ate {dmg}, love it"
+
+ # Jewels, of battle_rally
+ SAY_BATTLE_RALLY_17:0 "{company}, 4-4, bring your biggest guns"
+
+ # Jewels, of ice_talk
+ SAY_ICE_TALK_19:0 "ice on {map}, {uri} uri a pop, lets go"
+
+ # Earl, of pvp_kill
+ SAY_PVP_KILL_80:0 "no hard feelings {victim}"
+ SAY_PVP_KILL_81:0 "well that went alright"
+
+ # Earl, of pvp_died
+ SAY_PVP_DIED_60:0 "eh, good one {killer}"
+
+ # Earl, of spat_reply
+ SAY_SPAT_REPLY_28:0 "easy now {foe}"
+ SAY_SPAT_REPLY_29:0 "aint worth gettin worked up over"
+
+ # Earl, of hello
+ SAY_HELLO_32:0 "evenin all"
+ SAY_HELLO_33:0 "howdy"
+
+ # Earl, of goodbye
+ SAY_GOODBYE_23:0 "{bye} yall"
+ SAY_GOODBYE_24:0 "reckon thats me for today"
+
+ # Earl, of level_up
+ SAY_LEVEL_UP_23:0 "well look at that, level {level}"
+
+ # Earl, of big_kill_brag
+ SAY_BIG_KILL_BRAG_22:0 "got me a {alien} on {map}"
+
+ # Earl, of grind_moan
+ SAY_GRIND_MOAN_25:0 "slow and steady, slow and steady"
+
+ # Earl, of rank_talk
+ SAY_RANK_TALK_21:0 "{myrank}, suits me fine"
+
+ # Earl, of rank_trash
+ SAY_RANK_TRASH_20:0 "{topname}'s alright i suppose"
+
+ # Earl, of answer_greet
+ SAY_ANSWER_GREET_30:0 "howdy {name}"
+ SAY_ANSWER_GREET_31:0 "hey there {name}"
+
+ # Earl, of answer_howru
+ SAY_ANSWER_HOWRU_33:0 "cant complain"
+ SAY_ANSWER_HOWRU_34:0 "fair to middlin"
+
+ # Earl, of answer_you_doing
+ SAY_ANSWER_YOU_DOING_32:0 "just pickin off {myalien}s on {mymap}"
+ SAY_ANSWER_YOU_DOING_33:0 "havin a little dance with {foe}"
+ SAY_ANSWER_YOU_DOING_34:0 "patchin up the ship"
+ SAY_ANSWER_YOU_DOING_35:0 "just driftin"
+
+ # Earl, of answer_challenge
+ SAY_ANSWER_CHALLENGE_38:0 "sure thing, {place}"
+ SAY_ANSWER_CHALLENGE_39:0 "maybe another time friend"
+
+ # Earl, of answer_taunt
+ SAY_ANSWER_TAUNT_53:0 "easy now {name}"
+ SAY_ANSWER_TAUNT_54:0 "aint no need for that"
+
+ # Earl, of answer_brag
+ SAY_ANSWER_BRAG_18:0 "good on ya {name}"
+
+ # Earl, of answer_praise
+ SAY_ANSWER_PRAISE_16:0 "aw shucks"
+
+ # Earl, of tdm_banter
+ SAY_TDM_BANTER_24:0 "{gg} {enemy}, good scrap"
+
+ # Earl, of hit_big_victim
+ SAY_HIT_BIG_VICTIM_61:0 "{dmg}, well dang"
+ SAY_HIT_BIG_VICTIM_62:0 "{dmg}, easy there {foe}"
+
+ # Earl, of hit_big_seen
+ SAY_HIT_BIG_SEEN_19:0 "{victim} just took {dmg}, ouch"
+
+ # Earl, of ice_talk
+ SAY_ICE_TALK_20:0 "ice mets on {map} are worth a look, {uri} uri"
+
+ # Baron, of pvp_kill
+ SAY_PVP_KILL_82:0 "A fine effort, {victim}. Not fine enough."
+
+ # Baron, of pvp_died
+ SAY_PVP_DIED_61:0 "Well flown, {killer}. Do enjoy it."
+
+ # Baron, of spat_reply
+ SAY_SPAT_REPLY_30:0 "Manners, {foe}."
+
+ # Baron, of hello
+ SAY_HELLO_34:0 "Good evening, all."
+ SAY_HELLO_35:0 "The Baron has arrived."
+
+ # Baron, of goodbye
+ SAY_GOODBYE_25:0 "I shall take my leave. Good day."
+
+ # Baron, of level_up
+ SAY_LEVEL_UP_24:0 "Level {level}. Quite satisfactory."
+
+ # Baron, of big_kill_brag
+ SAY_BIG_KILL_BRAG_23:0 "A {alien} dispatched on {map}, with style."
+
+ # Baron, of rank_talk
+ SAY_RANK_TALK_22:0 "{myrank}. One does not hurry these things."
+
+ # Baron, of rank_trash
+ SAY_RANK_TRASH_21:0 "{topname} lacks breeding, if not firepower."
+
+ # Baron, of answer_greet
+ SAY_ANSWER_GREET_32:0 "Good day, {name}."
+
+ # Baron, of answer_howru
+ SAY_ANSWER_HOWRU_35:0 "Splendid, thank you."
+
+ # Baron, of answer_you_doing
+ SAY_ANSWER_YOU_DOING_36:0 "Dispatching {myalien}s on {mymap}."
+ SAY_ANSWER_YOU_DOING_37:0 "Entertaining {foe}."
+ SAY_ANSWER_YOU_DOING_38:0 "Seeing to repairs."
+
+ # Baron, of answer_challenge
+ SAY_ANSWER_CHALLENGE_40:0 "A duel? {place}, then."
+ SAY_ANSWER_CHALLENGE_41:0 "I must decline, with regret."
+
+ # Baron, of answer_taunt
+ SAY_ANSWER_TAUNT_55:0 "How vulgar, {name}."
+ SAY_ANSWER_TAUNT_56:0 "Manners cost nothing."
+
+ # Baron, of answer_brag
+ SAY_ANSWER_BRAG_19:0 "Well done, {name}."
+
+ # Baron, of answer_praise
+ SAY_ANSWER_PRAISE_17:0 "Most kind."
+
+ # Baron, of tdm_banter
+ SAY_TDM_BANTER_25:0 "{gg}, {enemy}. A sporting match: {score}."
+
+ # Baron, of hit_big_victim
+ SAY_HIT_BIG_VICTIM_63:0 "{dmg}. Rather uncivilised, {foe}."
+ SAY_HIT_BIG_VICTIM_64:0 "{dmg}. Goodness."
+
+ # Baron, of auction_talk
+ SAY_AUCTION_TALK_22:0 "{item} at {amount}? Daylight robbery."
+
+ # BigLou, of hello
+ SAY_HELLO_36:0 "big lou is ON, who needs a deal"
+ SAY_HELLO_37:0 "lou's here! deals deals deals"
+
+ # BigLou, of pvp_kill
+ SAY_PVP_KILL_83:0 "nothing personal {victim}, just business"
+
+ # BigLou, of spat_reply
+ SAY_SPAT_REPLY_31:0 "{foe} buddy, pal, relax"
+
+ # BigLou, of auction_talk
+ SAY_AUCTION_TALK_23:0 "{item} going cheap, trust big lou"
+ SAY_AUCTION_TALK_24:0 "{leader} outbid lou? we will see about that"
+ SAY_AUCTION_TALK_25:0 "won {item}, steal of the century"
+
+ # BigLou, of goodbye
+ SAY_GOODBYE_26:0 "{bye}! remember, lou's got what you need"
+
+ # BigLou, of level_up
+ SAY_LEVEL_UP_25:0 "level {level}! drinks on lou, figuratively"
+
+ # BigLou, of big_kill_brag
+ SAY_BIG_KILL_BRAG_24:0 "{alien} on {map}! and the drops, ka-ching"
+
+ # BigLou, of grind_moan
+ SAY_GRIND_MOAN_26:0 "this grind needs a better deal"
+
+ # BigLou, of rank_talk
+ SAY_RANK_TALK_23:0 "{myrank}, buying my way up the list one deal at a time"
+
+ # BigLou, of answer_greet
+ SAY_ANSWER_GREET_33:0 "{name} my friend! what can lou do for you"
+
+ # BigLou, of answer_howru
+ SAY_ANSWER_HOWRU_36:0 "business is booming"
+
+ # BigLou, of answer_you_doing
+ SAY_ANSWER_YOU_DOING_39:0 "farming {myalien}s on {mymap}, stock for the auction"
+ SAY_ANSWER_YOU_DOING_40:0 "negotiating with {foe}"
+
+ # BigLou, of answer_challenge
+ SAY_ANSWER_CHALLENGE_42:0 "{place}! loser pays"
+ SAY_ANSWER_CHALLENGE_43:0 "cant, got a deal closing"
+
+ # BigLou, of answer_taunt
+ SAY_ANSWER_TAUNT_57:0 "{name}, buddy, pal, no need"
+
+ # BigLou, of answer_brag
+ SAY_ANSWER_BRAG_20:0 "nice! want to sell it?"
+
+ # BigLou, of tdm_banter
+ SAY_TDM_BANTER_26:0 "{gg} {enemy}! {score}, no refunds"
+
+ # BigLou, of hit_big_victim
+ SAY_HIT_BIG_VICTIM_65:0 "{dmg}!? that's gonna cost you {foe}"
+ SAY_HIT_BIG_VICTIM_66:0 "{dmg}, repair bill incoming"
+
+ # BigLou, of ice_talk
+ SAY_ICE_TALK_21:0 "ice on {map}, {uri} uri, now THAT is a deal"
+
+ # Izzy, of pvp_kill
+ SAY_PVP_KILL_84:0 "aw, sorry not sorry {victim} {:P}"
+
+ # Izzy, of pvp_died
+ SAY_PVP_DIED_62:0 "cute, {killer}. ill remember that {:)}"
+
+ # Izzy, of spat_reply
+ SAY_SPAT_REPLY_32:0 "someones cranky {lol}"
+
+ # Izzy, of hello
+ SAY_HELLO_38:0 "hey cuties {:)}"
+ SAY_HELLO_39:0 "izzy's here"
+
+ # Izzy, of goodbye
+ SAY_GOODBYE_27:0 "{bye} darlings"
+
+ # Izzy, of big_kill_brag
+ SAY_BIG_KILL_BRAG_25:0 "{alien} on {map}, too easy"
+
+ # Izzy, of rank_talk
+ SAY_RANK_TALK_24:0 "{myrank}, climbing quietly {:)}"
+
+ # Izzy, of rank_trash
+ SAY_RANK_TRASH_22:0 "{topname}? sweet. harmless"
+
+ # Izzy, of answer_greet
+ SAY_ANSWER_GREET_34:0 "heyy {name} {:)}"
+ SAY_ANSWER_GREET_35:0 "hi sweetie"
+
+ # Izzy, of answer_howru
+ SAY_ANSWER_HOWRU_37:0 "dangerous {:P}"
+
+ # Izzy, of answer_you_doing
+ SAY_ANSWER_YOU_DOING_41:0 "playing with {myalien}s on {mymap}"
+ SAY_ANSWER_YOU_DOING_42:0 "making {foe} regret it"
+
+ # Izzy, of answer_challenge
+ SAY_ANSWER_CHALLENGE_44:0 "{place}, dont keep me waiting"
+ SAY_ANSWER_CHALLENGE_45:0 "not today sweetie"
+
+ # Izzy, of answer_taunt
+ SAY_ANSWER_TAUNT_58:0 "aw, someone's cranky"
+ SAY_ANSWER_TAUNT_59:0 "ill remember that {name} {:)}"
+
+ # Izzy, of answer_brag
+ SAY_ANSWER_BRAG_21:0 "cute {name}"
+
+ # Izzy, of tdm_banter
+ SAY_TDM_BANTER_27:0 "{gg} {enemy} {:)} {score}"
+
+ # Izzy, of hit_big_victim
+ SAY_HIT_BIG_VICTIM_67:0 "{dmg}? oh you are SO on my list {foe}"
+ SAY_HIT_BIG_VICTIM_68:0 "{dmg}, rude"
+
+ # Izzy, of hit_big_seen
+ SAY_HIT_BIG_SEEN_20:0 "ooh {victim} took {dmg}"
+
+ # Vic, of pvp_kill
+ SAY_PVP_KILL_85:0 "see?? told u im top ten material"
+
+ # Vic, of pvp_died
+ SAY_PVP_DIED_63:0 "that doesnt count"
+
+ # Vic, of spat_reply
+ SAY_SPAT_REPLY_33:0 "{foe} watch, im climbing"
+
+ # Vic, of hello
+ SAY_HELLO_40:0 "vic's on, top ten soon"
+
+ # Vic, of goodbye
+ SAY_GOODBYE_28:0 "logging, but im coming for the top ten"
+
+ # Vic, of level_up
+ SAY_LEVEL_UP_26:0 "level {level}!! see, im going places"
+
+ # Vic, of big_kill_brag
+ SAY_BIG_KILL_BRAG_26:0 "{alien} on {map}!! did razor see that"
+
+ # Vic, of rank_talk
+ SAY_RANK_TALK_25:0 "{myrank}, which is basically top ten"
+
+ # Vic, of rank_trash
+ SAY_RANK_TRASH_23:0 "{topname} isnt even that good, i could take them"
+
+ # Vic, of answer_greet
+ SAY_ANSWER_GREET_36:0 "hey {name}, u see my last kill?"
+
+ # Vic, of answer_howru
+ SAY_ANSWER_HOWRU_38:0 "great, climbing"
+
+ # Vic, of answer_you_doing
+ SAY_ANSWER_YOU_DOING_43:0 "farming {myalien}s on {mymap}, practice for the top ten"
+ SAY_ANSWER_YOU_DOING_44:0 "beating {foe}, probably"
+
+ # Vic, of answer_challenge
+ SAY_ANSWER_CHALLENGE_46:0 "{place}, ill show u"
+ SAY_ANSWER_CHALLENGE_47:0 "uh, busy. not scared"
+
+ # Vic, of answer_taunt
+ SAY_ANSWER_TAUNT_60:0 "that doesnt count {name}"
+ SAY_ANSWER_TAUNT_61:0 "whatever, im on the list"
+
+ # Vic, of answer_brag
+ SAY_ANSWER_BRAG_22:0 "i did that last week"
+
+ # Vic, of answer_praise
+ SAY_ANSWER_PRAISE_18:0 "finally someone notices"
+
+ # Vic, of tdm_banter
+ SAY_TDM_BANTER_28:0 "{score}!! told u"
+
+ # Vic, of hit_big_victim
+ SAY_HIT_BIG_VICTIM_69:0 "{dmg}?? that doesnt count"
+ SAY_HIT_BIG_VICTIM_70:0 "{foe} got lucky, {dmg}"
+
+ # Taz, of pvp_kill
+ SAY_PVP_KILL_86:0 "ez {victim} ez"
+ SAY_PVP_KILL_87:0 "get rekt kid"
+
+ # Taz, of pvp_died
+ SAY_PVP_DIED_64:0 "hax"
+ SAY_PVP_DIED_65:0 "u got lucky {killer}"
+
+ # Taz, of spat_reply
+ SAY_SPAT_REPLY_34:0 "cry {foe}"
+ SAY_SPAT_REPLY_35:0 "come 1v1 then"
+
+ # Taz, of hello
+ SAY_HELLO_41:0 "taz on, who wants it"
+
+ # Taz, of goodbye
+ SAY_GOODBYE_29:0 "{bye} noobs"
+
+ # Taz, of level_up
+ SAY_LEVEL_UP_27:0 "lvl {level} lol"
+
+ # Taz, of big_kill_brag
+ SAY_BIG_KILL_BRAG_27:0 "{alien} ez"
+
+ # Taz, of rank_talk
+ SAY_RANK_TALK_26:0 "{myrank}, coming for u vic"
+
+ # Taz, of rank_trash
+ SAY_RANK_TRASH_24:0 "{topname} trash {lol}"
+
+ # Taz, of answer_greet
+ SAY_ANSWER_GREET_37:0 "yo whats good"
+
+ # Taz, of answer_howru
+ SAY_ANSWER_HOWRU_39:0 "bored, someone fight me"
+
+ # Taz, of answer_you_doing
+ SAY_ANSWER_YOU_DOING_45:0 "farming {myalien}s on {mymap}, ez"
+ SAY_ANSWER_YOU_DOING_46:0 "destroying {foe} lol"
+
+ # Taz, of answer_challenge
+ SAY_ANSWER_CHALLENGE_48:0 "{place} now"
+ SAY_ANSWER_CHALLENGE_49:0 "later noob"
+
+ # Taz, of answer_taunt
+ SAY_ANSWER_TAUNT_62:0 "cry {name}"
+ SAY_ANSWER_TAUNT_63:0 "ur mad lol"
+
+ # Taz, of answer_brag
+ SAY_ANSWER_BRAG_23:0 "ok and"
+
+ # Taz, of tdm_banter
+ SAY_TDM_BANTER_29:0 "{score} ez {lol}"
+ SAY_TDM_BANTER_30:0 "{gg} {enemy} ur bad"
+
+ # Taz, of hit_big_victim
+ SAY_HIT_BIG_VICTIM_71:0 "{dmg} lol wtf"
+ SAY_HIT_BIG_VICTIM_72:0 "{foe} hacking {dmg}"
+
+ # Taz, of hit_big_seen
+ SAY_HIT_BIG_SEEN_21:0 "{victim} got deleted lol {dmg}"
+
+ # Sonny, of pvp_kill
+ SAY_PVP_KILL_88:0 "yes!! got one"
+ SAY_PVP_KILL_89:0 "did u see that taz"
+
+ # Sonny, of pvp_died
+ SAY_PVP_DIED_66:0 "dang"
+ SAY_PVP_DIED_67:0 "ok ok im learning"
+
+ # Sonny, of spat_reply
+ SAY_SPAT_REPLY_36:0 "hey im on the list too {foe}"
+
+ # Sonny, of hello
+ SAY_HELLO_42:0 "hi everyone!"
+ SAY_HELLO_43:0 "sonny here, ready to learn"
+
+ # Sonny, of goodbye
+ SAY_GOODBYE_30:0 "gotta go, cya!"
+
+ # Sonny, of level_up
+ SAY_LEVEL_UP_28:0 "level {level}!! woo"
+
+ # Sonny, of new_ship
+ SAY_NEW_SHIP_19:0 "got a {ship}!! so cool"
+
+ # Sonny, of big_kill_brag
+ SAY_BIG_KILL_BRAG_28:0 "got a {alien} on {map}!!"
+
+ # Sonny, of grind_moan
+ SAY_GRIND_MOAN_27:0 "this grind is hard"
+
+ # Sonny, of rank_talk
+ SAY_RANK_TALK_27:0 "{myrank}... one day ill be up there with razor"
+
+ # Sonny, of rank_trash
+ SAY_RANK_TRASH_25:0 "{topname} is so good tbh"
+
+ # Sonny, of answer_greet
+ SAY_ANSWER_GREET_38:0 "hi {name}!"
+
+ # Sonny, of answer_howru
+ SAY_ANSWER_HOWRU_40:0 "good! learning lots"
+
+ # Sonny, of answer_you_doing
+ SAY_ANSWER_YOU_DOING_49:0 "practising on {myalien}s on {mymap}"
+ SAY_ANSWER_YOU_DOING_48:0 "uh fighting {foe}, help?"
+
+ # Sonny, of answer_challenge
+ SAY_ANSWER_CHALLENGE_50:0 "ok {place}! go easy"
+ SAY_ANSWER_CHALLENGE_51:0 "not ready yet sorry"
+
+ # Sonny, of answer_taunt
+ SAY_ANSWER_TAUNT_64:0 "hey thats mean {name}"
+
+ # Sonny, of answer_brag
+ SAY_ANSWER_BRAG_24:0 "whoa nice {name}!"
+
+ # Sonny, of answer_praise
+ SAY_ANSWER_PRAISE_19:0 "really?? thanks!!"
+
+ # Sonny, of tdm_banter
+ SAY_TDM_BANTER_31:0 "{gg} {enemy}! {score}"
+
+ # Sonny, of hit_big_victim
+ SAY_HIT_BIG_VICTIM_73:0 "{dmg}?? owww"
+ SAY_HIT_BIG_VICTIM_74:0 "{dmg} from {foe}, how"
+
+ # Sonny, of hit_big_seen
+ SAY_HIT_BIG_SEEN_22:0 "whoa {victim} took {dmg}"
+
+ # TwilightSparkle, of revenge_threat
+ SAY_REVENGE_THREAT_57:0 "I've made a list, {killer}. You're on it."
+
+ # TwilightSparkle, of hello
+ SAY_HELLO_44:0 "Good evening, everyone! Who wants to run missions?"
+
+ # TwilightSparkle, of hello_reply
+ SAY_HELLO_REPLY_14:0 "Hi {name}! Need help with anything?"
+
+ # TwilightSparkle, of answer_called
+ SAY_ANSWER_CALLED_14:0 "Yes, {name}? How can I help?"
+
+ # TwilightSparkle, of spat_reply
+ SAY_SPAT_REPLY_37:0 "There is no need for that, {foe}."
+ SAY_SPAT_REPLY_38:0 "Let us all calm down, please."
+
+ # TwilightSparkle, of pvp_died
+ SAY_PVP_DIED_68:0 "That was not in the plan..."
+
+ # PrincessCelestia, of hello
+ SAY_HELLO_45:0 "Good day, my little pilots."
+
+ # PrincessCelestia, of spat_reply
+ SAY_SPAT_REPLY_39:0 "Kindness costs nothing, {foe}."
+
+ # PrincessCelestia, of hello_reply
+ SAY_HELLO_REPLY_15:0 "Welcome back, {name}."
+
+ # PrincessLuna, of revenge_threat
+ SAY_REVENGE_THREAT_58:0 "Thou hast made a grave error, {killer}."
+
+ # PrincessLuna, of hello
+ SAY_HELLO_46:0 "We have returned for the night shift."
+
+ # PrincessLuna, of spat_reply
+ SAY_SPAT_REPLY_40:0 "Thou shalt regret those words, {foe}."
+ SAY_SPAT_REPLY_41:0 "Mind thy tongue."
+
+ # PrincessLuna, of pvp_kill
+ SAY_PVP_KILL_90:0 "The night is ours, {victim}."
+
+ # Discord, of spat_reply
+ SAY_SPAT_REPLY_42:0 "ooh drama, my favourite {:D}"
+ SAY_SPAT_REPLY_43:0 "{foe}, you need more chaos in your life"
+
+ # Discord, of pvp_kill
+ SAY_PVP_KILL_91:0 "oops! was that your ship, {victim}? {:P}"
+
+ # Discord, of hello
+ SAY_HELLO_47:0 "did somebody miss me? of course they did"
+
+ # Cadance, of spat_reply
+ SAY_SPAT_REPLY_44:0 "Hey, we can all get along, {foe} :)"
+
+ # Cadance, of hello
+ SAY_HELLO_48:0 "Hi everyone, hope you are all well!"
+
+ # ShiningArmor, of spat_reply
+ SAY_SPAT_REPLY_45:0 "leave my clan out of it {foe}"
+
+ # ShiningArmor, of pvp_kill
+ SAY_PVP_KILL_92:0 "nobody touches my clanmates, {victim}"
+
+ # ShiningArmor, of hello
+ SAY_HELLO_49:0 "on and ready to defend"
+
+ # StarlightGlimmer, of spat_reply
+ SAY_SPAT_REPLY_46:0 "Wow. Original, {foe}."
+ SAY_SPAT_REPLY_47:0 "Try harder."
+
+ # StarlightGlimmer, of hello
+ SAY_HELLO_50:0 "Starlight here. Trixie, behave."
+
+ # SunsetShimmer, of spat_reply
+ SAY_SPAT_REPLY_48:0 "been there, {foe}. it gets old"
+
+ # SunsetShimmer, of answer_called
+ SAY_ANSWER_CALLED_15:0 "whats up {name}?"
+
+ # RainbowDash, of revenge_threat
+ SAY_REVENGE_THREAT_59:0 "oh it is ON {killer}"
+ SAY_REVENGE_THREAT_60:0 "nobody beats me twice"
+
+ # RainbowDash, of pvp_kill
+ SAY_PVP_KILL_93:0 "too slow, {victim}!"
+ SAY_PVP_KILL_94:0 "did anyone see that?? so awesome"
+
+ # RainbowDash, of pvp_died
+ SAY_PVP_DIED_69:0 "no way, rematch!"
+
+ # RainbowDash, of spat_reply
+ SAY_SPAT_REPLY_49:0 "say that when you can keep up, {foe}"
+
+ # RainbowDash, of hello
+ SAY_HELLO_51:0 "dash is here, try to keep up"
+
+ # Applejack, of revenge_threat
+ SAY_REVENGE_THREAT_61:0 "now that ain't right {killer}. I'll be back for ya"
+
+ # Applejack, of hello
+ SAY_HELLO_52:0 "howdy yall, back to the grind"
+
+ # Applejack, of spat_reply
+ SAY_SPAT_REPLY_50:0 "now that aint fair, {foe}"
+
+ # Applejack, of answer_called
+ SAY_ANSWER_CALLED_16:0 "what can i do ya for, {name}?"
+
+ # PinkiePie, of hello
+ SAY_HELLO_53:0 "HI EVERYPONY!!! who wants to party?? {:D}"
+
+ # PinkiePie, of hello_reply
+ SAY_HELLO_REPLY_16:0 "{name}!!! you are BACK {:D}"
+
+ # PinkiePie, of spat_reply
+ SAY_SPAT_REPLY_51:0 "awww dont be grumpy {foe}, have a cupcake {:)}"
+
+ # PinkiePie, of pvp_died
+ SAY_PVP_DIED_70:0 "wheee! ok that hurt {lol}"
+
+ # Rarity, of pvp_died
+ SAY_PVP_DIED_71:0 "Darling, my ship! The paint!"
+
+ # Rarity, of spat_reply
+ SAY_SPAT_REPLY_52:0 "How terribly crude, {foe}."
+
+ # Rarity, of hello
+ SAY_HELLO_54:0 "Good evening, darlings."
+
+ # Fluttershy, of hello
+ SAY_HELLO_55:0 "um... hi everyone"
+
+ # Fluttershy, of pvp_died
+ SAY_PVP_DIED_72:0 "oh... that is okay"
+
+ # Fluttershy, of spat_reply
+ SAY_SPAT_REPLY_53:0 "um... please be nice, {foe}"
+
+ # Fluttershy, of answer_called
+ SAY_ANSWER_CALLED_17:0 "oh! um, yes {name}?"
+
+ # Spitfire, of hello
+ SAY_HELLO_56:0 "FORMATION, PEOPLE"
+
+ # Spitfire, of spat_reply
+ SAY_SPAT_REPLY_54:0 "drop and give me twenty, {foe}"
+
+ # Spitfire, of pvp_kill
+ SAY_PVP_KILL_95:0 "sloppy flying, {victim}"
+
+ # Spike, of hello
+ SAY_HELLO_57:0 "spike reporting for duty!"
+
+ # Spike, of answer_called
+ SAY_ANSWER_CALLED_18:0 "on it {name}!"
+
+ # Trixie, of pvp_kill
+ SAY_PVP_KILL_96:0 "Trixie wins AGAIN!"
+ SAY_PVP_KILL_97:0 "Behold, {victim}!"
+
+ # Trixie, of pvp_died
+ SAY_PVP_DIED_73:0 "Trixie allowed that. Obviously."
+
+ # Trixie, of spat_reply
+ SAY_SPAT_REPLY_55:0 "Trixie does not answer to the likes of {foe}!"
+
+ # Soarin, of hello
+ SAY_HELLO_58:0 "back. anyone got pie"
+
+ # Soarin, of spat_reply
+ SAY_SPAT_REPLY_56:0 "chill {foe}"
+
+ # Zecora, of hello
+ SAY_HELLO_59:0 "A friendly hello from one who roams, to all of you so far from home."
+
+ # Zecora, of spat_reply
+ SAY_SPAT_REPLY_57:0 "Harsh words, {foe}, will not take you far; be kinder to others, whoever you are."
+
+ # Sunburst, of answer_called
+ SAY_ANSWER_CALLED_19:0 "Ah, {name}! Technically speaking, yes. Well. Mostly."
+
+ # MaudPie, of hello
+ SAY_HELLO_60:0 "hello. i saw a nice asteroid today."
+
+ # MaudPie, of pvp_died
+ SAY_PVP_DIED_74:0 "i died."
+
+ # Octavia, of hello
+ SAY_HELLO_61:0 "Good evening."
+
+ # VinylScratch, of hello
+ SAY_HELLO_62:0 "DROP THE BASS"
+
+ # Lyra, of hello
+ SAY_HELLO_63:0 "hiii! bonbon u on?"
+
+ # BonBon, of hello
+ SAY_HELLO_64:0 "hi all, lyra im here"
+
+ # Derpy, of pvp_died
+ SAY_PVP_DIED_75:0 "oops, i crashed again {:)}"
+
+ # Derpy, of hello
+ SAY_HELLO_65:0 "hi! i brought muffins"
+
+ # AppleBloom, of hello
+ SAY_HELLO_66:0 "me n sweetie n scoots are on!"
+
+ # AppleBloom, of answer_called
+ SAY_ANSWER_CALLED_20:0 "yeah {name}? we can help!"
+
+ # SweetieBelle, of hello
+ SAY_HELLO_67:0 "hi everyone! rarity, watch me fly!"
+
+ # Scootaloo, of pvp_kill
+ SAY_PVP_KILL_98:0 "did u see that rainbow dash??"
+
+ # Scootaloo, of spat_reply
+ SAY_SPAT_REPLY_58:0 "rainbow dash would wreck u {foe}"
+
+ # QueenChrysalis, of revenge_threat
+ SAY_REVENGE_THREAT_62:0 "You will regret that, {killer}."
+ SAY_REVENGE_THREAT_63:0 "I am patient, {killer}. You will not see me coming."
+ SAY_REVENGE_THREAT_64:0 "Enjoy it. I will take it back with interest."
+
+ # QueenChrysalis, of pvp_died
+ SAY_PVP_DIED_76:0 "Unacceptable."
+ SAY_PVP_DIED_77:0 "Who was supposed to be guarding me? Pathetic."
+
+ # QueenChrysalis, of hello
+ SAY_HELLO_68:0 "The Legion rises. Try to be useful tonight."
+
+ # QueenChrysalis, of spat_reply
+ SAY_SPAT_REPLY_59:0 "You bore me, {foe}."
+ SAY_SPAT_REPLY_60:0 "Kneel, {foe}. Or do not, and see what happens."
+
+ # QueenChrysalis, of pvp_kill
+ SAY_PVP_KILL_99:0 "Harmony did not save you, {victim}."
+
+ # LordTirek, of revenge_threat
+ SAY_REVENGE_THREAT_65:0 "I will drain you dry, {killer}"
+ SAY_REVENGE_THREAT_66:0 "you have only made me hungrier"
+
+ # LordTirek, of pvp_died
+ SAY_PVP_DIED_78:0 "this changes nothing"
+ SAY_PVP_DIED_79:0 "I grow stronger every time"
+
+ # LordTirek, of spat_reply
+ SAY_SPAT_REPLY_61:0 "I will take your ship and your clan, {foe}"
+
+ # LordTirek, of pvp_kill
+ SAY_PVP_KILL_100:0 "more power for me"
+
+ # KingSombra, of revenge_threat
+ SAY_REVENGE_THREAT_67:0 "A king never forgets, {killer}."
+ SAY_REVENGE_THREAT_68:0 "Your ship will be in crystal chains."
+
+ # KingSombra, of pvp_died
+ SAY_PVP_DIED_80:0 "A temporary setback for the king."
+
+ # KingSombra, of pvp_kill
+ SAY_PVP_KILL_101:0 "Kneel to your king, {victim}."
+ SAY_PVP_KILL_102:0 "The crystal throne thanks you."
+
+ # KingSombra, of spat_reply
+ SAY_SPAT_REPLY_62:0 "A king does not answer to {foe}."
+
+ # NightmareMoon, of revenge_threat
+ SAY_REVENGE_THREAT_69:0 "The night remembers you, {killer}."
+ SAY_REVENGE_THREAT_70:0 "When the dark comes, so will I."
+ SAY_REVENGE_THREAT_71:0 "Sleep lightly, {killer}."
+
+ # NightmareMoon, of pvp_died
+ SAY_PVP_DIED_81:0 "The night is long. I will be back before dawn."
+
+ # NightmareMoon, of pvp_kill
+ SAY_PVP_KILL_103:0 "Into the eternal night, {victim}."
+ SAY_PVP_KILL_104:0 "The stars will not save you."
+
+ # NightmareMoon, of hello
+ SAY_HELLO_69:0 "The night will last forever."
+
+ # NightmareMoon, of spat_reply
+ SAY_SPAT_REPLY_63:0 "Bow before the night, {foe}."
+
+ # CozyGlow, of revenge_threat
+ SAY_REVENGE_THREAT_72:0 "oh {killer}, you just made a new friend {:)}"
+ SAY_REVENGE_THREAT_73:0 "i wrote your name down. in my special book {:)}"
+
+ # CozyGlow, of pvp_died
+ SAY_PVP_DIED_82:0 "that was mean! i am telling everyone {:(}"
+
+ # CozyGlow, of pvp_kill
+ SAY_PVP_KILL_105:0 "oopsie {victim} {:)}"
+ SAY_PVP_KILL_106:0 "friendship is overrated {:)}"
+
+ # CozyGlow, of spat_reply
+ SAY_SPAT_REPLY_64:0 "aww {foe}, that was so cute of you {:)}"
+
+ # CozyGlow, of hello
+ SAY_HELLO_70:0 "hi friends! {:)}"
+
+ # Grogar, of revenge_threat
+ SAY_REVENGE_THREAT_74:0 "In my day, {killer}, you would have been banished for that."
+ SAY_REVENGE_THREAT_75:0 "I founded the Legion. I can certainly finish you."
+
+ # Grogar, of pvp_died
+ SAY_PVP_DIED_83:0 "A minor inconvenience to one so ancient."
+
+ # Grogar, of pvp_kill
+ SAY_PVP_KILL_107:0 "Bow before the true founder of the Legion, {victim}."
+ SAY_PVP_KILL_108:0 "As I have done a thousand times before."
+
+ # StormKing, of revenge_threat
+ SAY_REVENGE_THREAT_76:0 "you broke my ship! I WILL break yours {killer}"
+ SAY_REVENGE_THREAT_77:0 "do you know how much that cost?! you will pay"
+
+ # StormKing, of pvp_died
+ SAY_PVP_DIED_84:0 "ugh this is SO unfair"
+ SAY_PVP_DIED_85:0 "who designed these shields, seriously"
+
+ # StormKing, of pvp_kill
+ SAY_PVP_KILL_109:0 "and THAT is a storm, {victim}"
+ SAY_PVP_KILL_110:0 "dibs on the loot"
+
+ # TempestShadow, of revenge_threat
+ SAY_REVENGE_THREAT_78:0 "noted {killer}. i fix my mistakes"
+ SAY_REVENGE_THREAT_79:0 "next time i bring the whole legion. if they bother showing up"
+
+ # TempestShadow, of pvp_died
+ SAY_PVP_DIED_86:0 "and of course nobody covered me"
+
+ # TempestShadow, of pvp_kill
+ SAY_PVP_KILL_111:0 "done. someone has to actually fight"
+
+ # Pharynx, of revenge_threat
+ SAY_REVENGE_THREAT_80:0 "you hit like a pony, {killer}. i hit back harder"
+
+ # Pharynx, of pvp_kill
+ SAY_PVP_KILL_112:0 "soft"
+ SAY_PVP_KILL_113:0 "harmony made you weak {victim}"
+
+ # Garble, of revenge_threat
+ SAY_REVENGE_THREAT_81:0 "you got lucky, loser"
+ SAY_REVENGE_THREAT_82:0 "im gonna get you SO bad {killer}"
+
+ # Garble, of pvp_kill
+ SAY_PVP_KILL_114:0 "HAHA get rekt {victim}"
+ SAY_PVP_KILL_115:0 "newbie down haha"
+
+ # LightningDust, of revenge_threat
+ SAY_REVENGE_THREAT_83:0 "you only got me cause i was going too fast"
+ SAY_REVENGE_THREAT_84:0 "next time i hit you at full speed {killer}"
+
+ # LightningDust, of pvp_died
+ SAY_PVP_DIED_87:0 "who put that pilot in my way?!"
+
+ # LightningDust, of pvp_kill
+ SAY_PVP_KILL_116:0 "too fast for you {victim}"
+ SAY_PVP_KILL_117:0 "rainbow dash could never"
+
+ # Gilda, of revenge_threat
+ SAY_REVENGE_THREAT_85:0 "lame. youre so done {killer}"
+
+ # Gilda, of pvp_kill
+ SAY_PVP_KILL_118:0 "lame, {victim}"
+ SAY_PVP_KILL_119:0 "go cry about it, {victim}"
+
+ # PrinceBlueblood, of revenge_threat
+ SAY_REVENGE_THREAT_86:0 "Do you know who I am, {killer}? You will."
+ SAY_REVENGE_THREAT_87:0 "My clan will deal with you on my behalf."
+
+ # PrinceBlueblood, of pvp_died
+ SAY_PVP_DIED_88:0 "Where were my escorts?!"
+
+ # PrinceBlueblood, of pvp_kill
+ SAY_PVP_KILL_120:0 "Clearly beneath me, {victim}."
+
+ # JeanLucPicard, of revenge_threat
+ SAY_REVENGE_THREAT_88:0 "We will meet again, {killer}. I suggest you think about why."
+
+ # JeanLucPicard, of pvp_died
+ SAY_PVP_DIED_89:0 "Well fought. Noted."
+
+ # JeanLucPicard, of pvp_kill
+ SAY_PVP_KILL_121:0 "That was not necessary, {victim}. You left me no choice."
+
+ # JamesKirk, of revenge_threat
+ SAY_REVENGE_THREAT_89:0 "I don't believe in no-win scenarios, {killer}."
+ SAY_REVENGE_THREAT_90:0 "Round two is mine."
+
+ # JamesKirk, of pvp_died
+ SAY_PVP_DIED_90:0 "Not again!"
+
+ # JamesKirk, of pvp_kill
+ SAY_PVP_KILL_122:0 "Never bet against the Federation, {victim}."
+
+ # Spock, of revenge_threat
+ SAY_REVENGE_THREAT_91:0 "Your tactics were predictable. I will exploit that next time, {killer}."
+
+ # Spock, of pvp_died
+ SAY_PVP_DIED_91:0 "Fascinating."
+
+ # Spock, of pvp_kill
+ SAY_PVP_KILL_123:0 "Logical."
+ SAY_PVP_KILL_124:0 "The outcome was never in doubt, {victim}."
+
+ # Worf, of revenge_threat
+ SAY_REVENGE_THREAT_92:0 "You have no honour, {killer}. We will settle this."
+
+ # Worf, of pvp_died
+ SAY_PVP_DIED_92:0 "I was outnumbered. It will not happen again."
+
+ # Worf, of pvp_kill
+ SAY_PVP_KILL_125:0 "A worthy kill."
+ SAY_PVP_KILL_126:0 "Today was not your day, {victim}."
+
+ # Data, of revenge_threat
+ SAY_REVENGE_THREAT_93:0 "I believe the expression is \"I will get you next time\", {killer}."
+
+ # Data, of pvp_died
+ SAY_PVP_DIED_93:0 "Intriguing. I did not anticipate that."
+
+ # Data, of pvp_kill
+ SAY_PVP_KILL_127:0 "I have logged our encounter, {victim}."
+
+ # Gowron, of revenge_threat
+ SAY_REVENGE_THREAT_94:0 "You have no honour, {killer}! I will have your ship!"
+ SAY_REVENGE_THREAT_95:0 "The Empire does not forget, {killer}!"
+
+ # Gowron, of pvp_died
+ SAY_PVP_DIED_94:0 "A coward's shot!"
+
+ # Gowron, of pvp_kill
+ SAY_PVP_KILL_128:0 "Glory to the Empire!"
+ SAY_PVP_KILL_129:0 "A good day for {victim} to die!"
+
+ # Martok, of revenge_threat
+ SAY_REVENGE_THREAT_96:0 "Ha! A worthy foe. I will drink to our next battle, {killer}"
+
+ # Martok, of pvp_died
+ SAY_PVP_DIED_95:0 "A fine fight! Again!"
+
+ # Martok, of pvp_kill
+ SAY_PVP_KILL_130:0 "ha! well fought {victim}"
+ SAY_PVP_KILL_131:0 "to the next battle!"
+
+ # Kahless, of revenge_threat
+ SAY_REVENGE_THREAT_97:0 "A warrior beaten twice learns twice, {killer}."
+
+ # Duras, of revenge_threat
+ SAY_REVENGE_THREAT_98:0 "You will not see the knife, {killer}."
+
+ # Duras, of pvp_kill
+ SAY_PVP_KILL_132:0 "Tell no one I was here, {victim}."
+
+ # Kor, of revenge_threat
+ SAY_REVENGE_THREAT_99:0 "I have fought better than you, {killer}. And they are dead."
+
+ # Kor, of pvp_kill
+ SAY_PVP_KILL_133:0 "Another song for my old age!"
+
+ # Tomalak, of revenge_threat
+ SAY_REVENGE_THREAT_100:0 "How unfortunate for you, {killer}. I am very patient."
+
+ # Tomalak, of pvp_died
+ SAY_PVP_DIED_96:0 "A calculated loss."
+
+ # Tomalak, of pvp_kill
+ SAY_PVP_KILL_134:0 "As planned, {victim}."
+
+ # Sela, of revenge_threat
+ SAY_REVENGE_THREAT_101:0 "You will regret that, {killer}. I will make sure of it."
+
+ # Sela, of pvp_kill
+ SAY_PVP_KILL_135:0 "Romulan precision, {victim}."
+
+ # Shinzon, of revenge_threat
+ SAY_REVENGE_THREAT_102:0 "I am not finished with you, {killer}. Not nearly."
+
+ # Shinzon, of pvp_kill
+ SAY_PVP_KILL_136:0 "Remember who did this, {victim}."
+
+ # Nero, of revenge_threat
+ SAY_REVENGE_THREAT_103:0 "I will hunt you across every map, {killer}!"
+
+ # Nero, of pvp_kill
+ SAY_PVP_KILL_137:0 "That is for what you took from me!"

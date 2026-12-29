@@ -1,8 +1,8 @@
 # Translating the game
 
-English is the original. Every other language is made by players, and anybody can help. You need a text editor and nothing else.
+English (UK) is the original, and English (US) is made from it by a word list. Every other language is made by players, and anybody can help. You need a text editor and nothing else.
 
-The game's text is being moved into these files a part at a time. **1,390 texts are ready now:** the main menu, accounts, new profiles, the world settings, the server list, traits and ranks. Still to come: the game's own windows, items and messages, the Help wiki and the AI pilots' chat.
+All of the game's text is in these files: **22,413 texts**, the Help window's articles and the AI pilots' chat among them. You don't have to do them all, and a part that is done helps at once. [The files](#the-files) says where to begin.
 
 ## Start a language
 
@@ -41,7 +41,9 @@ Write yours between the quotes. Leave everything else as it is.
 - **`$NAME$` is a value** the game puts in, such as a number or a pilot's name. Keep it, spelled as it is. It can stand anywhere in your sentence.
 - **`**text**` is bold.** Put the stars around the same part.
 - **`\n` is a new line. `\"` is a quotation mark.**
-- **`<` and `>` cannot be used.** A text with one is shown in English.
+- **`[[topic:pet|the P.E.T.]]` is a link** to a page of the Help window. Translate what stands after the `|`, and leave the rest as it is.
+- **`<` cannot be used, nor codes such as `&amp;`.** Write the sign itself (`&`). A text with one is shown in English.
+- **A key that ends in `_SHORT`** stands in a very small place, such as a button's corner. Keep it to a few letters.
 - **The number after the colon** says which version of the English you translated. When the English changes, the text is marked. Look at yours again, then set the number it says.
 - **Save as UTF-8.** Every good text editor does.
 
@@ -52,6 +54,56 @@ Some texts change with a number: "1 day", "3 days". They have several lines, end
 ### Names
 
 Keep the names of ships, aliens, maps, companies, clans and items the way players of your language know them. If they use the English name, keep it.
+
+## The files
+
+Begin at the top. What is done shows in the game at once, and the rest stays in English.
+
+| File | What is in it | Texts |
+|---|---|---|
+| `main_menu` | The main menu | 277 |
+| `common` | Words that every page has | 30 |
+| `starting` | The loading screen, and the connection to a server | 110 |
+| `account` | Accounts: logging in, the account page | 179 |
+| `servers` | What the servers answer | 275 |
+| `game` | The small windows of the game, its log and its messages | 923 |
+| `settings` | The Settings window: its pages, its explanations, the keys, Cosmetics | 409 |
+| `pilots` | Ranks, companies, traits and attributes | 181 |
+| `pilot_windows` | The windows about pilots: Pilot Info, Pilot Sheet, Contacts, their moods and names | 650 |
+| `items` | Items, ammunition, gear, abilities, formations and jumpgates: their tooltips, the action bar | 1,320 |
+| `ships` | The shipyard, ship builds, Ship Warp, the P.E.T., the Skylab, refining and the Assembly | 1,030 |
+| `shop` | The shop and the auction | 171 |
+| `boxes` | Boxes: bonus, booty, cargo and event boxes, their keys and prizes, the Unboxing window | 236 |
+| `missions` | Missions: their names, what they ask for, their stories | 672 |
+| `clans` | Clans: their window, battle stations, relations | 776 |
+| `gates` | The Galaxy Gates and the other gates, and the maps with rules of their own | 463 |
+| `events` | Events: daily, weekly and monthly ones, the calendar, the daily login | 645 |
+| `achievements` | Achievements and titles: their names, what they ask for, their colours | 833 |
+| `world_settings` | A world's settings: New Profile, its Advanced page | 604 |
+| `help_articles` | Help: the window, and the articles about ships, aliens, items, maps and gates | 679 |
+| `help_systems` | Help: the articles about the game's systems, its events and the DLCs | 1,309 |
+| `help_pilots` | Help: the articles about the AI pilots | 679 |
+| `help_planner` | Help: the Build Planner | 361 |
+| `chat_words` | The AI pilots' own words, and what they understand | 226 |
+| `chat_parts` | What stands in a line of the chat: times, prices, reasons, and what the pilots tell each other of the game | 430 |
+| `chat_answers` | What the AI pilots answer a player in the chat | 1,991 |
+| `chat_life` | What the AI pilots say of everything else | 1,279 |
+| `chat_fights` | What the AI pilots say of fights, clans and battle stations | 1,819 |
+| `chat_groups` | What the AI pilots say in groups, on orders and at the gates | 1,577 |
+| `chat_events` | What the AI pilots say at events | 823 |
+| `chat_characters` | What the pilots with a character of their own say: each keeps their own way of talking | 608 |
+| `dashboard` | The server dashboard: its pages, its login, and what a server answers there | 848 |
+
+## The AI pilots' chat
+
+In a world whose settings say so, the AI pilots talk in your language and understand it. Their files are the ones that begin with `chat`. They count apart from the game's percentage.
+
+- **Write a line as a player would chat it:** short, in small letters, without a full stop. It does not have to say word for word what the English says.
+- **`{name}`, `{map}` and the like are filled in by the game.** Use those of the English line, in any order. You may leave one out if the line still says enough.
+- **`{:)}` is a smile** that some pilots add. `{hi}`, `{lol}` and `{gg}` are drawn from the words in `chat_words`.
+- **A line may stay empty.** The pilots then say the others you wrote for the same moment. If there are none, they say the English one.
+- **`chat_words` first.** A key with `HEAR_` lists what a player may write, as `your word:the English word`. The more of these you write, slang included, the better the pilots understand. The top of the file says how.
+- **`chat_parts` next.** These stand inside a line: "back in {when}" with "23 min".
 
 ## Try it in the game
 
@@ -74,4 +126,5 @@ Attach the folder, as a `.zip`, to your issue. If you know GitHub, a pull reques
 
 - Languages written from right to left, such as Arabic and Hebrew, are not laid out properly.
 - Chinese, Japanese and Korean use your PC's own font, not the game's.
-- The AI pilots chat in English. They will get languages of their own later.
+- The rules and terms, the installer and the launcher stay in English for now.
+- What a server writes into its log and console is English.

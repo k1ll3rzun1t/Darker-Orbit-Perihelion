@@ -1,5 +1,4 @@
 l_language:
-
  # chat-platforms.js
 
  # "its name on that platform"
@@ -131,6 +130,9 @@ l_language:
  PLATFORMS_ANSWERED_IN:0 ""
 
  # world-rules.js
+
+ # "$NAME$ ($PERCENT$% of the lines)"
+ WR_LANGUAGE_CHOICE:0 ""
 
  # "$NUMBERS$ set on $MAPS$"
  WR_SAY_MAPS:0 ""
@@ -371,20 +373,11 @@ l_language:
  # "Not added on $DAYS$."
  TABLES_NOT_ADDED_ON:0 ""
 
- # "Batteries"
- TABLES_BATTERIES:0 ""
-
  # "Laser ammunition"
  TABLES_LASER_AMMUNITION:0 ""
 
- # "Rockets and Mines"
- TABLES_ROCKETS_AND_MINES:0 ""
-
  # "Rockets and mines"
  TABLES_ROCKETS_AND_MINES_KIND:0 ""
-
- # "Weaponry"
- TABLES_WEAPONRY:0 ""
 
  # "Lasers and launchers"
  TABLES_LASERS_AND_LAUNCHERS:0 ""
@@ -395,14 +388,8 @@ l_language:
  # "Extras"
  TABLES_EXTRAS:0 ""
 
- # "Boosters"
- TABLES_BOOSTERS:0 ""
-
  # "Boosters, 10 hours"
  TABLES_BOOSTERS_10_HOURS:0 ""
-
- # "Special"
- TABLES_SPECIAL:0 ""
 
  # "Materials and more"
  TABLES_MATERIALS_AND_MORE:0 ""
@@ -412,9 +399,6 @@ l_language:
 
  # "Designs"
  TABLES_DESIGNS:0 ""
-
- # "Modules"
- TABLES_MODULES:0 ""
 
  # "Battle station modules"
  TABLES_BATTLE_STATION_MODULES:0 ""
@@ -478,6 +462,12 @@ l_language:
 
  # "$MOST$ lots at most: take one out first."
  TABLES_LOTS_AT_MOST_TAKE_ONE_OUT:0 ""
+
+ # "$NAME$ changed."
+ TABLES_LOT_CHANGED:0 ""
+
+ # "$NAME$ added."
+ TABLES_LOT_ADDED:0 ""
 
  # "Earnings"
  WR_GROUP_GAINS:0 ""
@@ -1331,6 +1321,12 @@ l_language:
  # "Off: the AI is told to keep it clean, and swearing is starred out for everyone."
  WR_CHAT_ROUGH_ABOUT:0 ""
 
+ # "The pilots' language"
+ WR_CHAT_LANGUAGE:0 ""
+
+ # "What the AI pilots talk in, and understand when you do. A line that has not been translated yet, they say in English."
+ WR_CHAT_LANGUAGE_ABOUT:0 ""
+
  # "Your word to the AI"
  WR_CHAT_VOICE:0 ""
 
@@ -1561,9 +1557,6 @@ l_language:
 
  # "The daily events on the days and at the times you say, every week, in place of the draw above."
  WR_TIMETABLE_ABOUT:0 ""
-
- # "Unboxing"
- WR_DLC_UNBOXING:0 ""
 
  # "Boxes go to a stash, to open in a window of their own."
  WR_DLC_UNBOXING_ABOUT:0 ""

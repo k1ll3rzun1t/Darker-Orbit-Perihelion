@@ -1,0 +1,365 @@
+l_language:
+ # index.html
+
+ # "LOADING"
+ LOAD_LOADING:0 ""
+
+ # "Preparing systems"
+ LOAD_PREPARING_SYSTEMS:0 ""
+
+ # "RADIATION ZONE"
+ LOAD_RADIATION_ZONE:0 ""
+
+ # "RETURN TO THE SECTOR"
+ LOAD_RETURN_TO_THE_SECTOR:0 ""
+
+ # connect-screen.js
+
+ # "Connection information"
+ CONNECT_CONNECTION_INFORMATION:0 ""
+
+ # "RECONNECT"
+ CONNECT_RECONNECT:0 ""
+
+ # "RETURN TO MENU"
+ CONNECT_RETURN_TO_MENU:0 ""
+
+ # "CANCEL"
+ CONNECT_CANCEL:0 ""
+
+ # error-reports.js
+
+ # "The game hit an error"
+ ERR_THE_GAME_HIT_AN_ERROR:0 ""
+
+ # "Details"
+ ERR_DETAILS:0 ""
+
+ # "Copy"
+ ERR_COPY:0 ""
+
+ # "Mute this error"
+ ERR_MUTE_THIS_ERROR:0 ""
+
+ # "Dismiss"
+ ERR_DISMISS:0 ""
+
+ # "$FILE$, line $LINE$, in $WHERE$"
+ ERR_PLACE_IN:0 ""
+
+ # "$FILE$, line $LINE$"
+ ERR_PLACE:0 ""
+
+ # "No place given"
+ ERR_NO_PLACE_GIVEN:0 ""
+
+ # "Once, last at $TIME$"
+ ERR_ONCE:0 ""
+
+ # "$COUNT$ times, last at $TIME$"
+ ERR_TIMES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ ERR_TIMES_one:0 ""   # leave it empty if your language has no form of its own for this
+ ERR_TIMES_two:0 ""   # leave it empty if your language has no form of its own for this
+ ERR_TIMES_few:0 ""   # leave it empty if your language has no form of its own for this
+ ERR_TIMES_many:0 ""   # leave it empty if your language has no form of its own for this
+ ERR_TIMES_other:0 ""   # every other number
+
+ # "$AT$ of $COUNT$"
+ ERR_N_OF:0 ""
+
+ # "Hide details"
+ ERR_HIDE_DETAILS:0 ""
+
+ # "The server cannot be reached: kept here until it can"
+ ERR_THE_SERVER_CANNOT_BE_REACHED_KEPT:0 ""
+
+ # "In the server's log"
+ ERR_IN_THE_SERVERS_LOG:0 ""
+
+ # "Copied"
+ ERR_COPIED:0 ""
+
+ # "Could not copy"
+ ERR_COULD_NOT_COPY:0 ""
+
+ # net-client-mode.js
+
+ # "This world's settings were changed. The page is loading again to play by them."
+ NET_THIS_WORLDS_SETTINGS_WERE_CHANGED_THE:0 ""
+
+ # net-client.js
+
+ # "Not connected to a server"
+ NET_NOT_CONNECTED_TO_A_SERVER:0 ""
+
+ # "Expected $DUE$, received $GOT$, lost $LOST$"
+ NET_EXPECTED_RECEIVED_LOST:0 ""
+
+ # "could not open"
+ NET_COULD_NOT_OPEN:0 ""
+
+ # "connection lost"
+ NET_CONNECTION_LOST:0 ""
+
+ # "the server does not answer"
+ NET_NO_ANSWER:0 ""
+
+ # "Ping"
+ NET_PING:0 ""
+
+ # "How long the server takes to answer."
+ NET_HOW_LONG_THE_SERVER_TAKES_TO:0 ""
+
+ # "On average: $MS$ ms"
+ NET_ON_AVERAGE_MS:0 ""
+
+ # "Traffic: $IN$ in, $OUT$ out"
+ NET_TRAFFIC_IN_OUT:0 ""
+
+ # "The server refused this game: $REASON$"
+ NET_THE_SERVER_REFUSED_THIS_GAME:0 ""
+
+ # "Not connected ($REASON$). Trying again."
+ NET_NOT_CONNECTED_TRYING_AGAIN:0 ""
+
+ # "no server"
+ NET_NO_SERVER:0 ""
+
+ # "Connecting..."
+ NET_CONNECTING:0 ""
+
+ # net-view.js
+
+ # "$PILOT$ drew your fire!"
+ NET_DREW_YOUR_FIRE:0 ""
+
+ # "A Citadel drew your fire!"
+ NET_A_CITADEL_DREW_YOUR_FIRE:0 ""
+
+ # report-player.js
+
+ # "Abusive chat"
+ REPORT_ABUSIVE_CHAT:0 ""
+
+ # "Harassment"
+ REPORT_HARASSMENT:0 ""
+
+ # "Inappropriate name"
+ REPORT_INAPPROPRIATE_NAME:0 ""
+
+ # "Cheating"
+ REPORT_CHEATING:0 ""
+
+ # "Playing with a bot"
+ REPORT_PLAYING_WITH_A_BOT:0 ""
+
+ # "Something else"
+ REPORT_SOMETHING_ELSE:0 ""
+
+ # "this player"
+ REPORT_THIS_PLAYER:0 ""
+
+ # "Report Player"
+ REPORT_REPORT_PLAYER:0 ""
+
+ # "What did $NAME$ do?"
+ REPORT_WHAT_DID_DO:0 ""
+
+ # "Reason"
+ REPORT_REASON:0 ""
+
+ # "What happened (optional)"
+ REPORT_WHAT_HAPPENED_OPTIONAL:0 ""
+
+ # "What happened"
+ REPORT_WHAT_HAPPENED:0 ""
+
+ # "Your report about $NAME$ was sent to this server's admins."
+ REPORT_YOUR_REPORT_ABOUT_WAS_SENT_TO:0 ""
+
+ # "Your report could not be sent. Please try again."
+ REPORT_YOUR_REPORT_COULD_NOT_BE_SENT:0 ""
+
+ # "Report another player with /report NAME, or lock their ship and write /report."
+ REPORT_HOW:0 ""
+
+ # "There is no other player called $NAME$ on this server."
+ REPORT_THERE_IS_NO_OTHER_PLAYER_CALLED:0 ""
+
+ # "The report could not be opened."
+ REPORT_THE_REPORT_COULD_NOT_BE_OPENED:0 ""
+
+ # server-notices.js
+
+ # "Announcement"
+ NOTICE_ANNOUNCEMENT:0 ""
+
+ # "Event"
+ NOTICE_EVENT:0 ""
+
+ # "Maintenance"
+ NOTICE_MAINTENANCE:0 ""
+
+ # "Warning"
+ NOTICE_WARNING:0 ""
+
+ # "Your progress is saved. You can join again in about a minute."
+ NOTICE_BACK_SOON:0 ""
+
+ # "Server restart"
+ NOTICE_RESTART:0 ""
+
+ # "Server closes"
+ NOTICE_CLOSES:0 ""
+
+ # "Your progress is saved."
+ NOTICE_CLOSES_TEXT:0 ""
+
+ # "New world"
+ NOTICE_NEW_WORLD:0 ""
+
+ # "This server begins a new world. Everybody starts again with a new pilot."
+ NOTICE_NEW_WORLD_TEXT:0 ""
+
+ # "Back to an earlier world"
+ NOTICE_EARLIER_WORLD:0 ""
+
+ # "This server goes back to an earlier state of its world. What you did since then is not in it."
+ NOTICE_EARLIER_WORLD_TEXT:0 ""
+
+ # "Now"
+ NOTICE_NOW:0 ""
+
+ # "$TEXT$ (in $N$ minutes)"
+ NOTICE_IN_MINUTES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ NOTICE_IN_MINUTES_one:0 ""   # leave it empty if your language has no form of its own for this
+ NOTICE_IN_MINUTES_two:0 ""   # leave it empty if your language has no form of its own for this
+ NOTICE_IN_MINUTES_few:0 ""   # leave it empty if your language has no form of its own for this
+ NOTICE_IN_MINUTES_many:0 ""   # leave it empty if your language has no form of its own for this
+ NOTICE_IN_MINUTES_other:0 ""   # every other number
+
+ # "$TEXT$ (in $N$ hours)"
+ NOTICE_IN_HOURS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ NOTICE_IN_HOURS_one:0 ""   # leave it empty if your language has no form of its own for this
+ NOTICE_IN_HOURS_two:0 ""   # leave it empty if your language has no form of its own for this
+ NOTICE_IN_HOURS_few:0 ""   # leave it empty if your language has no form of its own for this
+ NOTICE_IN_HOURS_many:0 ""   # leave it empty if your language has no form of its own for this
+ NOTICE_IN_HOURS_other:0 ""   # every other number
+
+ # server-page.js
+
+ # "Establishing connection ..."
+ SERVER_ESTABLISHING_CONNECTION:0 ""
+
+ # "Please wait ..."
+ SERVER_PLEASE_WAIT:0 ""
+
+ # "You have been logged out."
+ SERVER_YOU_HAVE_BEEN_LOGGED_OUT:0 ""
+
+ # "Logging out the other one ..."
+ SERVER_LOGGING_OUT_THE_OTHER_ONE:0 ""
+
+ # "You are already connected."
+ SERVER_YOU_ARE_ALREADY_CONNECTED:0 ""
+
+ # "It saves first."
+ SERVER_IT_SAVES_FIRST:0 ""
+
+ # "LOG OUT THE OTHER ONE"
+ SERVER_LOG_OUT_THE_OTHER_ONE:0 ""
+
+ # "The server runs another version of the game."
+ SERVER_THE_SERVER_RUNS_ANOTHER_VERSION_OF:0 ""
+
+ # "The server has closed the connection."
+ SERVER_THE_SERVER_HAS_CLOSED_THE_CONNECTION:0 ""
+
+ # "Reconnect loads it."
+ SERVER_RECONNECT_LOADS_IT:0 ""
+
+ # "You both need the same one."
+ SERVER_YOU_BOTH_NEED_THE_SAME_ONE:0 ""
+
+ # "Return to the menu and join it again."
+ SERVER_RETURN_TO_THE_MENU_AND_JOIN:0 ""
+
+ # "The world is starting ..."
+ SERVER_THE_WORLD_IS_STARTING:0 ""
+
+ # "The connection to the server was lost."
+ SERVER_THE_CONNECTION_TO_THE_SERVER_WAS:0 ""
+
+ # "The server could not be reached."
+ SERVER_THE_SERVER_COULD_NOT_BE_REACHED:0 ""
+
+ # "Trying again ..."
+ SERVER_TRYING_AGAIN:0 ""
+
+ # "Trying again in $SECONDS$ s."
+ SERVER_TRYING_AGAIN_IN_S:0 ""
+
+ # "It could not be logged out. Please try again."
+ SERVER_IT_COULD_NOT_BE_LOGGED_OUT:0 ""
+
+ # "The game's own server is not running, so the menu cannot open either."
+ SERVER_THE_GAMES_OWN_SERVER_IS_NOT:0 ""
+
+ # "$WHY$ Go back to the main menu and join again."
+ SERVER_GO_BACK_TO_THE_MAIN_MENU:0 ""
+
+ # "You no longer have a place on this server: it may have been started again, or somebody else has joined it from this computer. Go back to the main menu and join it again."
+ SERVER_YOU_NO_LONGER_HAVE_A_PLACE:0 ""
+
+ # "it is not open to players visiting another player's server yet."
+ GATE_NOT_FOR_VISITORS:0 ""
+
+ # "Server: $TEXT$"
+ SERVER_SAYS:0 ""
+
+ # loading-screen.js
+
+ # "ENTER"
+ LOAD_ENTER:0 ""
+
+ # "Boot failed during: $STAGE$"
+ LOAD_BOOT_FAILED_DURING:0 ""
+
+ # "MAIN MENU"
+ LOAD_MAIN_MENU:0 ""
+
+ # "Loading interface"
+ LOAD_LOADING_INTERFACE:0 ""
+
+ # "Retrieving pilot data"
+ LOAD_RETRIEVING_PILOT_DATA:0 ""
+
+ # "Bringing systems online"
+ LOAD_BRINGING_SYSTEMS_ONLINE:0 ""
+
+ # "Loading audio"
+ LOAD_LOADING_AUDIO:0 ""
+
+ # "Welcome to Darker Orbit: Perihelion"
+ LOAD_WELCOME_TO_DARKER_ORBIT_PERIHELION:0 ""
+
+ # "$COUNT$ / $ALL$ sprites"
+ LOAD_SPRITES:0 ""
+
+ # "$WHY$ — saving disabled, so boot stopped to protect the existing save."
+ LOAD_NOT_LOADED:0 ""
+
+ # "Universe database unreachable"
+ LOAD_NO_DATABASE:0 ""
+
+ # "this sector's aliens"
+ LOAD_THIS_SECTORS_ALIENS:0 ""
+
+ # "core effects"
+ LOAD_CORE_EFFECTS:0 ""
+
+ # "Ready"
+ LOAD_READY:0 ""
+
+ # "Click to enter the sector"
+ LOAD_CLICK_TO_ENTER_THE_SECTOR:0 ""

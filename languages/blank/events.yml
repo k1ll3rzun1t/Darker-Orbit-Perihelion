@@ -1,0 +1,2076 @@
+l_language:
+ # index.html
+
+ # "Battle Pass"
+ LOGIN_BATTLE_PASS:0 ""
+
+ # "No battle pass is running."
+ LOGIN_NO_BATTLE_PASS:0 ""
+
+ # "Server Events"
+ LOGIN_SERVER_EVENTS:0 ""
+
+ # "Daily Login Bonus"
+ LOGIN_BONUS:0 ""
+
+ # "Calendar resets in"
+ LOGIN_CALENDAR_RESETS_IN:0 ""
+
+ # "Today's Events"
+ LOGIN_TODAYS_EVENTS:0 ""
+
+ # "Event Calendar"
+ CALENDAR_EVENT_CALENDAR:0 ""
+
+ # "Today"
+ CALENDAR_TODAY:0 ""
+
+ # "ACTIVE NOW"
+ CALENDAR_ACTIVE_NOW:0 ""
+
+ # "COMING UP"
+ CALENDAR_COMING_UP:0 ""
+
+ # "DAILY EVENTS"
+ CALENDAR_DAILY_EVENTS:0 ""
+
+ # calendar-window.js
+
+ # "$TIME$ left"
+ CALENDAR_LEFT:0 ""
+
+ # "in $TIME$"
+ CALENDAR_IN:0 ""
+
+ # "all day"
+ CALENDAR_ALL_DAY:0 ""
+
+ # "vs"
+ CALENDAR_VS:0 ""
+
+ # "No events"
+ CALENDAR_NO_EVENTS:0 ""
+
+ # "Booster bought today: $HAD$ of $MOST$ h"
+ CALENDAR_BOOSTER_BOUGHT_TODAY:0 ""
+
+ # "Nothing running right now."
+ CALENDAR_NOTHING_RUNNING:0 ""
+
+ # "Nothing in the next week."
+ CALENDAR_NOTHING_NEXT_WEEK:0 ""
+
+ # "over"
+ CALENDAR_OVER:0 ""
+
+ # "Won by $COMPANY$: $PRIZE$ for $HOURS$ h"
+ EVENT_WON_BY:0 ""
+
+ # "No company won it"
+ EVENT_NO_COMPANY_WON:0 ""
+
+ # "Prize: +$PERCENT$% Credits, Uridium or EP for $HOURS$ h to the winning company"
+ EVENT_PRIZE:0 ""
+
+ # "No daily events today."
+ EVENT_NO_DAILY_TODAY:0 ""
+
+ # "TOMORROW"
+ CALENDAR_TOMORROW:0 ""
+
+ # "The week's and the month's events, and what is running now."
+ CALENDAR_NAV_TIP:0 ""
+
+ # "Previous month"
+ CALENDAR_PREVIOUS_MONTH:0 ""
+
+ # "Next month"
+ CALENDAR_NEXT_MONTH:0 ""
+
+ # "This month"
+ CALENDAR_THIS_MONTH:0 ""
+
+ # ctb-window.js
+
+ # "$COMPANY$'s beacon: carried on $MAP$"
+ CTB_CARRIED_ON:0 ""
+
+ # "$COMPANY$'s beacon: dropped on $MAP$"
+ CTB_DROPPED_ON:0 ""
+
+ # "$COMPANY$'s beacon: at home in $COMPANY2$'s zone"
+ CTB_AT_HOME_IN:0 ""
+
+ # "Round $ROUND$/$ALL$"
+ CTB_ROUND_SHORT:0 ""
+
+ # "Round $ROUND$ of $ALL$: $TIME$ left. Bring your company's beacon home from an enemy zone to score."
+ CTB_ROUND_TIP:0 ""
+
+ # sb-window.js
+
+ # "The ball rolls towards $COMPANY$'s goal at $SPEED$ a second."
+ SB_BALL_ROLLS:1 ""
+
+ # "The ball stands still."
+ SB_BALL_STILL:0 ""
+
+ # "Shoot the ball on $MAP$ towards your company's goal, its gate to your X-5: the more your company's damage, the faster it rolls. Each goal spills Spaceball Boxes for the scoring company's pilots."
+ SB_TIP:1 ""
+
+ # tdm-result.js
+
+ # "first to $POINTS$"
+ DEW_FIRST_TO:0 ""
+
+ # "the last side standing"
+ TDM_HOW_WIPE:0 ""
+
+ # "time up"
+ TDM_HOW_TIME:0 ""
+
+ # "a side left"
+ TDM_HOW_LEFT:0 ""
+
+ # "$N$ kills (x their streaks): $HONOUR$ honour, $URIDIUM$ U."
+ TDM_R_KILLS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_KILLS_one:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_KILLS_two:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_KILLS_few:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_KILLS_many:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_KILLS_other:0 ""   # every other number
+
+ # "$N$ assists: $HONOUR$ honour"
+ TDM_PAY_ASSISTS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_PAY_ASSISTS_one:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_PAY_ASSISTS_two:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_PAY_ASSISTS_few:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_PAY_ASSISTS_many:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_PAY_ASSISTS_other:0 ""   # every other number
+
+ # "No more kills than deaths: $HONOUR$ honour, $URIDIUM$ U."
+ TDM_R_SMALL:0 ""
+
+ # "The win: $HONOUR$ honour, $URIDIUM$ U."
+ TDM_R_WIN:0 ""
+
+ # "$PLACE$ of the winning team"
+ TDM_OF_THE_WINNING_TEAM:0 ""
+
+ # "A 1 v 1 v 1 won"
+ TDM_R_TRIO_WON:0 ""
+
+ # "So far -- paid at the end, or at your last life:"
+ TDM_R_SO_FAR:0 ""
+
+ # "$N$ kills (x streaks)"
+ TDM_R_KILLS_STREAKS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_KILLS_STREAKS_one:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_KILLS_STREAKS_two:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_KILLS_STREAKS_few:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_KILLS_STREAKS_many:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_KILLS_STREAKS_other:0 ""   # every other number
+
+ # "$N$ assists"
+ TDM_R_ASSISTS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_ASSISTS_one:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_ASSISTS_two:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_ASSISTS_few:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_ASSISTS_many:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_ASSISTS_other:0 ""   # every other number
+
+ # "No more kills than deaths"
+ TDM_R_NO_MORE_KILLS:0 ""
+
+ # "The win"
+ TDM_R_THE_WIN:0 ""
+
+ # "the match goes on: $PILOTS$ $COMPANY$ pilots"
+ TDM_R_GOES_ON:0 ""
+
+ # "$TIME$ played"
+ TDM_R_PLAYED:0 ""
+
+ # "you: $KILLS$, $DEATHS$, $ASSISTS$"
+ TDM_R_YOU_DID:0 ""
+
+ # "$N$ kills"
+ TDM_R_KILLS_ALONE_zero:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_KILLS_ALONE_one:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_KILLS_ALONE_two:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_KILLS_ALONE_few:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_KILLS_ALONE_many:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_KILLS_ALONE_other:0 ""   # every other number
+
+ # "$N$ deaths"
+ TDM_R_DEATHS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_DEATHS_one:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_DEATHS_two:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_DEATHS_few:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_DEATHS_many:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_R_DEATHS_other:0 ""   # every other number
+
+ # "Your team ($COMPANY$)"
+ TDM_R_YOUR_TEAM:0 ""
+
+ # "Opponents ($COMPANIES$)"
+ TDM_R_OPPONENTS:0 ""
+
+ # "Rewards"
+ TDM_R_REWARDS:0 ""
+
+ # "Kills"
+ TDM_R_H_KILLS:0 ""
+
+ # "Deaths"
+ TDM_R_H_DEATHS:0 ""
+
+ # "Assists"
+ TDM_R_H_ASSISTS:0 ""
+
+ # "K/D"
+ TDM_R_H_KD:0 ""
+
+ # "Dealt"
+ TDM_R_H_DEALT:0 ""
+
+ # "Taken"
+ TDM_R_H_TAKEN:0 ""
+
+ # "Best hit"
+ TDM_R_H_BEST_HIT:0 ""
+
+ # "Streak"
+ TDM_R_H_STREAK:0 ""
+
+ # "Your lives are gone: repair to go back to the lobby. The match goes on without you."
+ TDM_R_LIVES_GONE:0 ""
+
+ # "Back to the lobby in $SECONDS$ s."
+ TDM_R_BACK_IN:0 ""
+
+ # "The sheet stays in the TDM window's After-action report."
+ TDM_R_SHEET_STAYS:0 ""
+
+ # "Your rewards"
+ TDM_R_YOUR_REWARDS:0 ""
+
+ # "So far -- paid at the end, or at your last life."
+ TDM_R_SO_FAR_NOTE:0 ""
+
+ # tdm-status.js
+
+ # "Starts in"
+ TDM_STARTS_IN:0 ""
+
+ # "Match over"
+ TDM_MATCH_OVER:0 ""
+
+ # "The zone has closed"
+ TDM_THE_ZONE_HAS_CLOSED:0 ""
+
+ # "Zone shrinking $TIME$"
+ TDM_ZONE_SHRINKING:0 ""
+
+ # "Zone shrinks in $TIME$"
+ TDM_ZONE_SHRINKS_IN:0 ""
+
+ # "Event wins"
+ TDM_EVENT_WINS:0 ""
+
+ # tdm-window.js
+
+ # "Victory"
+ TDM_VICTORY:0 ""
+
+ # "Defeat"
+ TDM_DEFEAT:0 ""
+
+ # "Draw"
+ TDM_DRAW:0 ""
+
+ # "All Lives Lost"
+ TDM_ALL_LIVES_LOST:0 ""
+
+ # "Fighting"
+ TDM_FIGHTING:0 ""
+
+ # "Fly through the TDM gate on your X-1 ($MAP$) to reach the lobby."
+ TDM_FLY_TO_GATE:0 ""
+
+ # "Fly into a zone in your camp to queue: 1 v 1 to the west of the tower, 1 v 1 v 1 to the east."
+ TDM_FLY_INTO_ZONE:0 ""
+
+ # "**Queued for $KIND$**: $PLACE$ of $N$ $COMPANY$ pilots. Stay in the zone."
+ TDM_QUEUED_FOR_zero:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_QUEUED_FOR_one:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_QUEUED_FOR_two:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_QUEUED_FOR_few:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_QUEUED_FOR_many:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_QUEUED_FOR_other:0 ""   # every other number
+
+ # "Starts in $TIME$"
+ TDM_STARTS_IN_TIME:0 ""
+
+ # "$COMPANY$ wins"
+ DEW_WINS:0 ""
+
+ # "No winner"
+ TDM_NO_WINNER:0 ""
+
+ # "The zone has closed."
+ TDM_ZONE_HAS_CLOSED:0 ""
+
+ # "The zone is closing: $TIME$ (phase $PHASE$ of $ALL$)"
+ TDM_ZONE_IS_CLOSING:0 ""
+
+ # "The zone closes in $TIME$ (phase $PHASE$ of $ALL$)"
+ TDM_ZONE_CLOSES_IN:0 ""
+
+ # "Points"
+ TDM_POINTS:0 ""
+
+ # "to $POINTS$"
+ TDM_TO:0 ""
+
+ # "kills"
+ TDM_KILLS_ROW:0 ""
+
+ # "pilots in"
+ TDM_PILOTS_IN:0 ""
+
+ # "Lives $LIVES$ · kills $KILLS$ · deaths $DEATHS$"
+ DEW_LIVES_KILLS_DEATHS:0 ""
+
+ # "protected"
+ DEW_PROTECTED:0 ""
+
+ # "Team Deathmatch is not running."
+ TDM_NOT_RUNNING:0 ""
+
+ # "$EVENT$: $TIME$ left"
+ TDM_EVENT_LEFT:0 ""
+
+ # "Event"
+ EVENT_EVENT:0 ""
+
+ # "Queued"
+ TDM_QUEUED:0 ""
+
+ # "A match starts with at least $PILOTS$ a side, at most 8."
+ TDM_MATCH_STARTS_WITH:0 ""
+
+ # "Being fought now: $N$ matches of the queue's own."
+ TDM_BEING_FOUGHT_zero:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_BEING_FOUGHT_one:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_BEING_FOUGHT_two:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_BEING_FOUGHT_few:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_BEING_FOUGHT_many:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_BEING_FOUGHT_other:0 ""   # every other number
+
+ # "Now"
+ TDM_NOW:0 ""
+
+ # "K"
+ TDM_K:0 ""
+
+ # "D"
+ TDM_D:0 ""
+
+ # "A"
+ TDM_A:0 ""
+
+ # "This event's matches (cleared when it next opens)."
+ TDM_THIS_EVENTS_MATCHES:0 ""
+
+ # "No matches yet this event."
+ TDM_NO_MATCHES_YET:0 ""
+
+ # "the company that wins the most matches takes its prize for 24 hours"
+ TDM_MOST_MATCHES_TAKES:0 ""
+
+ # "Wins $COUNT$"
+ TDM_WINS:0 ""
+
+ # "$COUNT$ points"
+ TDM_COUNT_POINTS:0 ""
+
+ # "If $COMPANY$ wins:"
+ TDM_IF_WINS:0 ""
+
+ # "Points: 1 for each pilot a company has in a match, 10 for each match it wins. With them its prize moves from EP to Credits, then on to Uridium: no EP at 100 points, Credits and Uridium even at 200, Uridium 75% from 500."
+ TDM_POINTS_NOTE:0 ""
+
+ # ctb.js
+
+ # "Capture the Beacon, round $ROUND$ of $ALL$, begins: $MINUTES$ minutes. The beacons are back in their zones."
+ CTB_ROUND_BEGINS:0 ""
+
+ # "Capture the Beacon, round $ROUND$ of $ALL$, is on: $MINUTES$ minutes left."
+ CTB_ROUND_IS_ON:0 ""
+
+ # "the prize"
+ EVENT_THE_PRIZE:0 ""
+
+ # "Capture the Beacon, round $ROUND$ of $ALL$, is over: no company won it ($SCORE$)."
+ CTB_ROUND_OVER_NO_WINNER:0 ""
+
+ # "Capture the Beacon, round $ROUND$ of $ALL$, is over: $COMPANY$ wins ($SCORE$)! Its $PRIZE$ runs 24 hours longer for every $COMPANY$ pilot."
+ CTB_ROUND_OVER_LONGER:0 ""
+
+ # "Capture the Beacon, round $ROUND$ of $ALL$, is over: $COMPANY$ wins ($SCORE$)! Every $COMPANY$ pilot earns $PRIZE$ for 24 hours."
+ CTB_ROUND_OVER_WINS:0 ""
+
+ # "Jump failed: you cannot jump while carrying a beacon."
+ CTB_NO_JUMP:0 ""
+
+ # "You cannot stay cloaked while carrying a beacon."
+ CTB_NO_CLOAK:0 ""
+
+ # "Capture the Beacon is not running."
+ CTB_NOT_RUNNING:0 ""
+
+ # "Capture the Beacon is not open to players visiting another player's server yet."
+ CTB_NOT_FOR_VISITORS:0 ""
+
+ # "Level $LEVEL$ is needed to take part in Capture the Beacon."
+ CTB_LEVEL_NEEDED:0 ""
+
+ # "You are carrying a beacon already."
+ CTB_CARRYING_ALREADY:0 ""
+
+ # "Your company guards this beacon: it stays in your zone."
+ CTB_YOU_GUARD_IT:0 ""
+
+ # "This is $COMPANY$'s beacon: only $COMPANY$ pilots can take it."
+ CTB_ONLY_ITS_COMPANY:0 ""
+
+ # "Only $COMPANY$ or $COMPANY2$ pilots can touch $COMPANY$'s beacon."
+ CTB_ONLY_THESE_TWO:0 ""
+
+ # "That beacon is being carried."
+ CTB_BEING_CARRIED:0 ""
+
+ # "You returned $COMPANY$'s beacon to your zone on $MAP$."
+ CTB_YOU_RETURNED:0 ""
+
+ # "You have $COMPANY$'s beacon! Bring it home to your zone on $MAP$."
+ CTB_YOU_HAVE:0 ""
+
+ # "You dropped $COMPANY$'s beacon."
+ CTB_YOU_DROPPED:0 ""
+
+ # "You brought $COMPANY$'s beacon home: a point for $COMPANY$!"
+ CTB_YOU_BROUGHT_HOME:0 ""
+
+ # "Capture the Beacon: $COMPANY$ scores ($SCORE$)."
+ CTB_SCORES:0 ""
+
+ # "You received $HONOUR$ honour and $URIDIUM$ Uridium."
+ CTB_YOU_RECEIVED:0 ""
+
+ # "You helped bring a beacon home: your share of the pay."
+ CTB_YOU_HELPED:0 ""
+
+ # "Capture the Beacon: $NAME$ brings $COMPANY$'s beacon home -- $COMPANY$ scores ($SCORE$)."
+ CTB_BRINGS_HOME:0 ""
+
+ # "$COMPANY$'s beacon has returned to $COMPANY2$'s zone."
+ CTB_HAS_RETURNED:0 ""
+
+ # "Capture the Beacon is played in one round: each round's winning company earns the prize."
+ CTB_PLAYED_IN_ONE_ROUND:0 ""
+
+ # "Capture the Beacon is played in $ROUNDS$ rounds ($LIST$ and $LAST$ minutes): each round's winning company earns the prize."
+ CTB_PLAYED_IN_ROUNDS:0 ""
+
+ # daily-events.js
+
+ # "+$PERCENT$% $WHAT$"
+ EVENT_PRIZE_KIND:0 ""
+
+ # "The winning company earns +$PERCENT$% Credits, Uridium or EP for $HOURS$ hours."
+ EVENT_WINNING_COMPANY_EARNS:0 ""
+
+ # "$EVENT$ begins in $N$ minutes and runs until $TIME$."
+ EVENT_BEGINS_IN_zero:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_BEGINS_IN_one:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_BEGINS_IN_two:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_BEGINS_IN_few:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_BEGINS_IN_many:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_BEGINS_IN_other:0 ""   # every other number
+
+ # "$EVENT$ has begun! It runs until $TIME$."
+ EVENT_HAS_BEGUN_UNTIL:0 ""
+
+ # "$EVENT$ is on until $TIME$."
+ EVENT_IS_ON_UNTIL:0 ""
+
+ # "$EVENT$ is over."
+ EVENT_IS_OVER:0 ""
+
+ # "$EVENT$ is over: no company won it."
+ EVENT_IS_OVER_NO_WINNER:0 ""
+
+ # "$EVENT$ is over: $COMPANY$ wins! Its $PRIZE$ runs $HOURS$ hours longer for every $COMPANY$ pilot."
+ EVENT_IS_OVER_PRIZE_LONGER:0 ""
+
+ # "$EVENT$ is over: $COMPANY$ wins! Every $COMPANY$ pilot earns $PRIZE$ for $HOURS$ hours."
+ EVENT_IS_OVER_PRIZE:0 ""
+
+ # "There are no daily events today."
+ LOGIN_NO_EVENTS_TODAY:0 ""
+
+ # "No server event is running."
+ LOGIN_NO_SERVER_EVENTS:0 ""
+
+ # daily-login.js
+
+ # "$N$ days"
+ LOGIN_DAYS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_DAYS_one:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_DAYS_two:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_DAYS_few:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_DAYS_many:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_DAYS_other:0 ""   # every other number
+
+ # "$N$ hours"
+ LOGIN_HOURS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_HOURS_one:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_HOURS_two:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_HOURS_few:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_HOURS_many:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_HOURS_other:0 ""   # every other number
+
+ # "$AMOUNT$ d"
+ LOGIN_DAYS_SHORT:0 ""
+
+ # "$AMOUNT$ h"
+ LOGIN_HOURS_SHORT:0 ""
+
+ # "Daily Login Bonus: $ITEMS$ needs Premium status -- not received"
+ LOGIN_NEEDS_PREMIUM:0 ""
+
+ # "Received: Premium for $N$ days"
+ LOGIN_RECEIVED_PREMIUM_zero:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_PREMIUM_one:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_PREMIUM_two:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_PREMIUM_few:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_PREMIUM_many:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_PREMIUM_other:0 ""   # every other number
+
+ # "Received: Rebate for $N$ days"
+ LOGIN_RECEIVED_REBATE_zero:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_REBATE_one:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_REBATE_two:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_REBATE_few:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_REBATE_many:0 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_REBATE_other:0 ""   # every other number
+
+ # "Daily Login Bonus, day $DAY$ of $DAYS$: $ITEMS$"
+ LOGIN_DAY_OF:0 ""
+
+ # "Premium status only: received if Premium is running when it is claimed"
+ LOGIN_PREMIUM_ONLY:0 ""
+
+ # "Day $DAY$: $ITEM$"
+ LOGIN_DAY_ITEM:0 ""
+
+ # "PREMIUM"
+ LOGIN_PREMIUM:0 ""
+
+ # "Day $DAY$"
+ LOGIN_DAY:0 ""
+
+ # "Daily Login Bonus — $MONTH$"
+ LOGIN_BONUS_OF:0 ""
+
+ # "$CLAIMED$ / $DAYS$ claimed"
+ LOGIN_CLAIMED_OF:0 ""
+
+ # "Claimed"
+ LOGIN_CLAIMED:0 ""
+
+ # "Claimed when you enter"
+ LOGIN_CLAIMED_WHEN_YOU_ENTER:0 ""
+
+ # "$DAYS$d $HOURS$h $MINUTES$m"
+ LOGIN_RESET_IN:0 ""
+
+ # demaner-freighter.js
+
+ # "A Demaner Freighter (tier $TIER$) has appeared on $MAP$, with its escort!"
+ DF_HAS_APPEARED:0 ""
+
+ # "The Demaner Freighter has jumped to $MAP$."
+ DF_HAS_JUMPED_TO:0 ""
+
+ # "A Demaner Freighter has jumped onto this map, with its escort!"
+ DF_HAS_JUMPED_HERE:0 ""
+
+ # "The Demaner Freighter has been destroyed on $MAP$!"
+ DF_DESTROYED:0 ""
+
+ # "The Demaner Freighter has gone $LAPS$ times round and got away from $MAP$."
+ DF_GOT_AWAY:0 ""
+
+ # "The Demaner Freighter has gone all the way round and got away from $MAP$."
+ DF_GOT_AWAY_ONCE:0 ""
+
+ # "The Demaner Freighter has left $MAP$: the event is over."
+ DF_HAS_LEFT:0 ""
+
+ # "The first Demaner Freighter comes in $N$ minutes: it circles $MAPS$ gate to gate with its escort. Its top 10 damage dealers get its Booty Boxes."
+ DF_FIRST_COMES_IN_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DF_FIRST_COMES_IN_one:0 ""   # leave it empty if your language has no form of its own for this
+ DF_FIRST_COMES_IN_two:0 ""   # leave it empty if your language has no form of its own for this
+ DF_FIRST_COMES_IN_few:0 ""   # leave it empty if your language has no form of its own for this
+ DF_FIRST_COMES_IN_many:0 ""   # leave it empty if your language has no form of its own for this
+ DF_FIRST_COMES_IN_other:0 ""   # every other number
+
+ # event-schedule.js
+
+ # "$EVENT$: +$HOURS$ h of the +50% EP booster ($HAD$ of $MOST$ h today)."
+ EVENT_EP_BOOSTER_ADDED:0 ""
+
+ # "$EVENT$: +$HOURS$ h of the +50% Honour booster ($HAD$ of $MOST$ h today)."
+ EVENT_HONOUR_BOOSTER_ADDED:0 ""
+
+ # event-vouchers.js
+
+ # "$EVENT$: $COUNT$ of its $ALL$ Event Vouchers for now -- more as the event goes on."
+ EVENT_VOUCHERS_FOR_NOW:0 ""
+
+ # "$EVENT$: you have this event's $ALL$ Event Vouchers -- no more from it."
+ EVENT_VOUCHERS_NO_MORE:0 ""
+
+ # "You have earned today's $ALL$ Event Vouchers: no more until tomorrow."
+ EVENT_VOUCHERS_DAY_FULL:0 ""
+
+ # "You earned $COUNT$ Event Vouchers ($FROM$)."
+ EVENT_VOUCHERS_EARNED_zero:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_VOUCHERS_EARNED_one:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_VOUCHERS_EARNED_two:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_VOUCHERS_EARNED_few:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_VOUCHERS_EARNED_many:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_VOUCHERS_EARNED_other:0 ""   # every other number
+
+ # "Spaceball: you have this event's $ALL$ Event Vouchers for damage on the ball -- goals and kills still pay."
+ EVENT_BALL_DAMAGE_FULL:0 ""
+
+ # "$MINUTES$ min"
+ TIME_MIN:0 ""
+
+ # "Today's challenge: $WHAT$, tier $TIER$ of $TIERS$ -- $PAID$ Event Vouchers."
+ EVENT_CHALLENGE_TIER_PAID:0 ""
+
+ # "Today's challenge: $WHAT$, tier $TIER$ of $TIERS$."
+ EVENT_CHALLENGE_TIER:0 ""
+
+ # "$EVENT$ objective: $WHAT$, tier $TIER$ of $TIERS$ -- $PAID$ Event Vouchers."
+ EVENT_OBJECTIVE_TIER_PAID:0 ""
+
+ # "$EVENT$ objective: $WHAT$, tier $TIER$ of $TIERS$."
+ EVENT_OBJECTIVE_TIER:0 ""
+
+ # "$ITEM$ ($N$ hours)"
+ ITEM_FOR_HOURS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ ITEM_FOR_HOURS_one:0 ""   # leave it empty if your language has no form of its own for this
+ ITEM_FOR_HOURS_two:0 ""   # leave it empty if your language has no form of its own for this
+ ITEM_FOR_HOURS_few:0 ""   # leave it empty if your language has no form of its own for this
+ ITEM_FOR_HOURS_many:0 ""   # leave it empty if your language has no form of its own for this
+ ITEM_FOR_HOURS_other:0 ""   # every other number
+
+ # "Event track, $AT$ Event Vouchers today ($DONE$ of $ALL$): $PRIZE$."
+ EVENT_TRACK_REACHED:0 ""
+
+ # "$ITEM$ or $ITEM2$ ($HOURS$ hours), drawn"
+ EVENT_ONE_OF_TWO_HOURS:0 ""
+
+ # "$ITEM$ or $ITEM2$, drawn"
+ EVENT_ONE_OF_TWO:0 ""
+
+ # "Premium prize ($EVENT$): $PRIZE$."
+ EVENT_PREMIUM_PRIZE:0 ""
+
+ # "A 1 in 10,000 find: $EVENT$ gave you the $COLOUR$ title colour! Wear it from Settings > Cosmetics."
+ EVENT_VIBRANIUM_FOUND:0 ""
+
+ # "$EVENT$: the title $TITLE$ goes to $NAME$, $COUNT$ Event Vouchers earned."
+ EVENT_TITLE_GOES_TO:0 ""
+
+ # "Yesterday's daily events"
+ EVENT_YESTERDAYS_EVENTS:0 ""
+
+ # "$CARRY$ for each beacon you bring home, $HELP$ for fighting beside its carrier"
+ EVENT_PAY_CTB_CARRY:0 ""
+
+ # "$ROUND$ at a round's end for taking part in it, $WIN$ more when your company wins it -- in full from $MINUTES$ minutes in the round, a share before"
+ EVENT_PAY_CTB_ROUND:0 ""
+
+ # "$KILL$ a kill x your streak (up to x$STREAK$), $ASSIST$ an assist"
+ EVENT_PAY_TDM_KILL:0 ""
+
+ # "$PART$ for taking part in a match, $WIN$ to every pilot of the winning side"
+ EVENT_PAY_TDM_MATCH:0 ""
+
+ # "1 for every $POINTS$ points you score"
+ EVENT_PAY_INV_POINTS:0 ""
+
+ # "$PART$ for taking part in the run; at its close 1st to 6th of your instance $FIRST$ down to $LAST$ more"
+ EVENT_PAY_INV_RUN:0 ""
+
+ # "1 for every $DAMAGE$ damage on the ball at level $LEVEL$ and under, $DAMAGE2$ at $FROM$-$TO$, $DAMAGE3$ at $ABOVE$ and up -- at most $MOST$ an event"
+ EVENT_PAY_SB_DAMAGE:0 ""
+
+ # "$GOAL$ a goal your company scores, shared by damage on the ball since the last goal; $KILL$ a kill on the pitch x your streak (up to x$STREAK$)"
+ EVENT_PAY_SB_GOAL:0 ""
+
+ # "$PART$ for taking part (your first hit on the ball)"
+ EVENT_PAY_SB_PART:0 ""
+
+ # "$BODY$ x a Meteoroid's multiple, shared by damage; a Super $SUPER$"
+ EVENT_PAY_ICE:0 ""
+
+ # "$PART$ for taking part (your first hit on one)"
+ EVENT_PAY_ICE_PART:0 ""
+
+ # "1 for every $COUNT$ Protegits you destroy on the X-6 maps, at most $MOST$ an event"
+ EVENT_PAY_CC:0 ""
+
+ # "$PART$ for taking part (your first Protegit)"
+ EVENT_PAY_CC_PART:0 ""
+
+ # "$BODY$ shared by damage when it is destroyed, $MORE$ more for its top $TOP$"
+ EVENT_PAY_DF:0 ""
+
+ # "$ESCORT$ an escort; $PART$ for taking part (your first hit on it)"
+ EVENT_PAY_DF_PART:0 ""
+
+ # "$KILL$ a kill x your streak (up to x$STREAK$), $ASSIST$ an assist, $POINT$ a point you help capture"
+ EVENT_PAY_SC_KILL:0 ""
+
+ # "$PART$ for taking part in a match; the winners $WIN$ each and the tickets left shared among them"
+ EVENT_PAY_SC_MATCH:0 ""
+
+ # "Bonuses in a match: first blood, shutdowns, defending a point, stopping a capture, a full house, flawless, a comeback"
+ EVENT_PAY_SC_BONUSES:0 ""
+
+ # ice-meteoroids.js
+
+ # "A Super Ice Meteoroid has appeared on $MAP$!"
+ ICE_SUPER_APPEARED:0 ""
+
+ # "An Ice Meteoroid has appeared on this map!"
+ ICE_APPEARED_HERE:0 ""
+
+ # invasion.js
+
+ # "The Invasion Gate is not open."
+ INV_NOT_OPEN:0 ""
+
+ # "This gate is for its own company's pilots."
+ INV_OTHER_COMPANY:0 ""
+
+ # "Invasion $NUMBER$ is for pilots of level $LEVEL$ and up."
+ INV_FOR_LEVEL_AND_UP:0 ""
+
+ # "Invasion $NUMBER$ is for pilots of levels $LEVEL$-$LEVEL2$."
+ INV_FOR_LEVELS:0 ""
+
+ # "Yours is on your X-$BAND$."
+ INV_YOURS_IS_ON:0 ""
+
+ # "Invasion opens at level $LEVEL$."
+ INV_OPENS_AT:0 ""
+
+ # "You cannot enter while carrying a beacon."
+ EVENT_NO_ENTRY_WITH_BEACON:0 ""
+
+ # "The Invasion is over: you are sent back through the gate."
+ INV_OVER_SENT_BACK:0 ""
+
+ # "Invasion: wave 1 is coming in $SECONDS$ seconds!"
+ INV_WAVE_1_COMING:0 ""
+
+ # "Invasion: wave $WAVE$ is coming back in $SECONDS$ seconds!"
+ INV_WAVE_COMING_BACK:0 ""
+
+ # "Invasion: wave $WAVE$ of $ALL$ (round $ROUND$) - $HOSTILES$ hostiles inbound!"
+ INV_WAVE_ROUND_INBOUND:0 ""
+
+ # "Invasion: wave $WAVE$ of $ALL$ - $HOSTILES$ hostiles inbound!"
+ INV_WAVE_INBOUND:0 ""
+
+ # "Invasion: the event is over -- the free repair home is left."
+ INV_RESPAWN_LAPSED:0 ""
+
+ # "Invasion: you finished $PLACE$ of $ALL$ with $POINTS$ points, $TIER$ -- $PRIZE$."
+ INV_YOU_FINISHED_TIER:0 ""
+
+ # "Invasion: you finished $PLACE$ of $ALL$ with $POINTS$ points -- $PRIZE$."
+ INV_YOU_FINISHED:0 ""
+
+ # sc-entry.js
+
+ # "Sector Control: $WHAT$"
+ SC_SAYS:0 ""
+
+ # "Sector Control is not running."
+ SC_NOT_RUNNING:0 ""
+
+ # "Sector Control is not open to players visiting another player's server yet."
+ SC_NOT_FOR_VISITORS:0 ""
+
+ # "Level $LEVEL$ is needed for Sector Control."
+ SC_LEVEL_NEEDED:0 ""
+
+ # "You are in a match already."
+ SC_IN_A_MATCH:0 ""
+
+ # "You are destroyed."
+ SC_YOU_ARE_DESTROYED:0 ""
+
+ # "You cannot join while carrying a beacon."
+ SC_NOT_WITH_BEACON:0 ""
+
+ # "Fly to the Sector Control beacon on an X-1 to join."
+ SC_FLY_TO_BEACON:0 ""
+
+ # "Sector Control: you are on the standby ($LEVELS$). Go on with your play -- you will be warped in when a match forms."
+ SC_ON_STANDBY:0 ""
+
+ # "Sector Control: to leave, choose the free repair on the death screen."
+ SC_LEAVE_BY_REPAIR:0 ""
+
+ # "Sector Control: you left the match -- its win is no longer yours."
+ SC_YOU_LEFT_MATCH:0 ""
+
+ # "you left the standby."
+ SC_LEFT_STANDBY:0 ""
+
+ # "Sector Control is over: you are off the standby."
+ SC_OVER_OFF_STANDBY:0 ""
+
+ # "you went into $PLACE$ -- you are off the standby."
+ SC_WENT_INTO:0 ""
+
+ # "you are in a Team Deathmatch match -- you are off the standby."
+ SC_IN_TDM:0 ""
+
+ # "Sector Control ($LEVELS$): $SIDES$ -- $TICKETS$ tickets each, four points to hold. The fight in $SECONDS$ s."
+ SC_MATCH_FORMED:0 ""
+
+ # "Matches won:"
+ SC_MATCHES_WON:0 ""
+
+ # "$COUNT$ played"
+ SC_PLAYED:0 ""
+
+ # "In a match ($LEVELS$): its board is on the Matches page."
+ SC_IN_MATCH_OF:0 ""
+
+ # "In a match: its board is on the Matches page."
+ SC_IN_MATCH:0 ""
+
+ # "Leave the match"
+ SC_LEAVE_MATCH:0 ""
+
+ # "a match is ready, waiting up to $TIME$ for the third company"
+ SC_WAITING_FOR_THIRD:0 ""
+
+ # "On the standby ($LEVELS$) for $TIME$ · $COUNT$ waiting"
+ SC_ON_STANDBY_FOR:0 ""
+
+ # "Leave the standby"
+ SC_LEAVE_STANDBY:0 ""
+
+ # "At the beacon: join the standby ($LEVELS$)."
+ SC_AT_THE_BEACON:0 ""
+
+ # "Join"
+ SC_JOIN:0 ""
+
+ # "No match is being fought."
+ SC_NO_MATCH:0 ""
+
+ # "starting"
+ SC_STARTING:0 ""
+
+ # "$COMPANY$ won"
+ SC_WON:0 ""
+
+ # "a draw"
+ SC_IS_A_DRAW:0 ""
+
+ # "$TIME$ in"
+ SC_TIME_IN:0 ""
+
+ # "v"
+ SC_V:0 ""
+
+ # "tickets $COUNTS$"
+ SC_TICKETS:0 ""
+
+ # "yours"
+ SC_YOURS:0 ""
+
+ # "Fly to the Sector Control beacon on any X-1 to join the standby, then go on with your play: you are warped in when a match forms -- 5 pilots of two companies or more, 15 a company at most, levels 8-17 and 18 up apart. Hold more of the four points than the others and their tickets bleed faster; a kill costs a ticket. The last company with tickets wins. You may leave a match, but not with its win. Event Vouchers for kills, assists, captures and bonuses as they come; the win and the tickets left to the winners; the company with the most matches won takes the prize."
+ SC_RULES:0 ""
+
+ # "Running games"
+ SC_RUNNING_GAMES:0 ""
+
+ # "$COUNT$ now"
+ SC_COUNT_NOW:0 ""
+
+ # "The standby"
+ SC_THE_STANDBY:0 ""
+
+ # "$COUNT$ waiting"
+ SC_COUNT_WAITING:0 ""
+
+ # "starts in $TIME$"
+ DEW_STARTS_IN:0 ""
+
+ # "bleeding x5"
+ SC_BLEEDING:0 ""
+
+ # "out"
+ SC_OUT:0 ""
+
+ # "$COUNT$ held"
+ SC_HELD:0 ""
+
+ # "your team"
+ DEW_YOUR_TEAM:0 ""
+
+ # "Your bonuses this match"
+ SC_YOUR_BONUSES:0 ""
+
+ # "Kills $KILLS$ · deaths $DEATHS$ · assists $ASSISTS$"
+ SC_KILLS_DEATHS_ASSISTS:0 ""
+
+ # "On the standby ($LEVELS$)"
+ SC_MINI_STANDBY:0 ""
+
+ # "Its beacon is on every X-1"
+ SC_MINI_BEACON:0 ""
+
+ # "Wins"
+ DEW_WINS_HEAD:0 ""
+
+ # sc-pay.js
+
+ # "Sector Control: $BONUS$! +$PAID$ Event Vouchers."
+ SC_BONUS_PAID:0 ""
+
+ # "Sector Control: $BONUS$!"
+ SC_BONUS:0 ""
+
+ # "Sector Control: the match paid you $PAID$ Event Vouchers -- the win's and your share of the $TICKETS$ tickets left ($PILOTS$ winners) among them."
+ SC_MATCH_PAID_WON:0 ""
+
+ # "Sector Control: the match paid you $PAID$ Event Vouchers."
+ SC_MATCH_PAID:0 ""
+
+ # "$PAID$ x streak"
+ SC_TIMES_STREAK:0 ""
+
+ # "Event Vouchers this match: $COUNT$"
+ SC_VOUCHERS_THIS_MATCH:0 ""
+
+ # "today's pay x$TIMES$"
+ SC_TODAYS_PAY:0 ""
+
+ # sector-control.js
+
+ # "Sector Control: $COMPANY$ neutralised $COMPANY2$'s point $POINT$."
+ SC_NEUTRALISED:0 ""
+
+ # "Sector Control: $COMPANY$ took point $POINT$!"
+ SC_TOOK_POINT_OURS:0 ""
+
+ # "Sector Control: $COMPANY$ took point $POINT$."
+ SC_TOOK_POINT:0 ""
+
+ # "Sector Control: $COMPANY$ is out of tickets."
+ SC_OUT_OF_TICKETS:0 ""
+
+ # "The fight in $SECONDS$ s"
+ SC_FIGHT_IN:0 ""
+
+ # "A draw"
+ SC_A_DRAW:0 ""
+
+ # "Tickets bleeding x5"
+ SC_BLEEDING_5:0 ""
+
+ # spaceball.js
+
+ # "Spaceball: $COMPANY$ scores! ($SCORE$) $BOXES$ Spaceball Boxes spill about your goal, for $COMPANY$ pilots."
+ SB_SCORES_BOXES:0 ""
+
+ # "Spaceball: $COMPANY$ scores! ($SCORE$)"
+ SB_SCORES:0 ""
+
+ # "Spaceball has begun on $MAP$: shoot the ball towards your company's gate. The company with the most goals wins the prize."
+ SB_HAS_BEGUN:1 ""
+
+ # tdm-match.js
+
+ # "$SHIPS$ and up"
+ TDM_AND_UP:0 ""
+
+ # "Matched by ship: $SHIPS$."
+ TDM_MM_SHIP:0 ""
+
+ # "Matched by ship: $SHIPS$; by damage: $TIERS$ ($NEXT$ joins in $SECONDS$ s)."
+ TDM_MM_SHIP_DAMAGE_NEXT:0 ""
+
+ # "Matched by ship: $SHIPS$; by damage: $TIERS$."
+ TDM_MM_SHIP_DAMAGE:0 ""
+
+ # "Team Deathmatch: $SIDES$, $PILOTS$ a side -- $MODE$: $RULES$."
+ TDM_MATCH_FORMED:0 ""
+
+ # "$SHIPS$ to $SHIPS2$"
+ TDM_SHIPS_TO:0 ""
+
+ # "Team Deathmatch: matched by ship ($SHIPS$) and damage ($TIERS$)."
+ TDM_MATCHED_SHIP_DAMAGE:0 ""
+
+ # "Team Deathmatch: matched by ship ($SHIPS$)."
+ TDM_MATCHED_SHIP:0 ""
+
+ # "The match is over: its group breaks up"
+ TDM_GROUP_BREAKS_UP:0 ""
+
+ # "VS"
+ TDM_VS:0 ""
+
+ # "Sector Control: $NAME$ destroyed you."
+ SC_DESTROYED_YOU:0 ""
+
+ # "Team Deathmatch: $NAME$ destroyed you. Lives left: $LIVES$."
+ TDM_DESTROYED_YOU:0 ""
+
+ # "Respawn at your start."
+ SC_RESPAWN_AT_START:0 ""
+
+ # "Sector Control: the match is over -- the free repair is left."
+ SC_RESPAWN_LAPSED:0 ""
+
+ # "Respawn in your spawn zone."
+ TDM_RESPAWN_IN_ZONE:0 ""
+
+ # "Team Deathmatch: the match is over -- the free repair to the lobby is left."
+ TDM_RESPAWN_LAPSED:0 ""
+
+ # "The Closing Zone"
+ TDM_THE_CLOSING_ZONE:0 ""
+
+ # "Team Deathmatch: you are outside the zone -- get back in!"
+ TDM_OUTSIDE_ZONE:0 ""
+
+ # "a side emptied"
+ TDM_HOW_EMPTIED:0 ""
+
+ # "the last with tickets"
+ TDM_HOW_TICKETS:0 ""
+
+ # "$EVENT$: the match is over -- a side has left. No winner ($SCORE$)."
+ TDM_END_SIDE_LEFT:0 ""
+
+ # "$EVENT$: $COMPANY$ wins ($HOW$; $SCORE$)."
+ TDM_END_WINS:0 ""
+
+ # "$EVENT$: a draw ($HOW$; $SCORE$). No winner."
+ TDM_END_DRAW:0 ""
+
+ # "$N$ kills: $HONOUR$ honour and $URIDIUM$ U."
+ TDM_PAY_KILLS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_PAY_KILLS_one:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_PAY_KILLS_two:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_PAY_KILLS_few:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_PAY_KILLS_many:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_PAY_KILLS_other:0 ""   # every other number
+
+ # "no more kills than deaths: $HONOUR$ honour and $URIDIUM$ U."
+ TDM_PAY_SMALL:0 ""
+
+ # "Team Deathmatch: your pay -- $PAY$."
+ TDM_YOUR_PAY:0 ""
+
+ # "Team Deathmatch: the win -- $HONOUR$ honour and $URIDIUM$ U."
+ TDM_THE_WIN:0 ""
+
+ # "Team Deathmatch: $PLACE$ of the winning team -- $PRIZE$."
+ TDM_TOP_FIVE_PRIZE:0 ""
+
+ # "Team Deathmatch: a 1 v 1 v 1 won -- $PRIZE$."
+ TDM_TRIO_WON:0 ""
+
+ # "nothing"
+ TDM_NOTHING:0 ""
+
+ # "only Full Elite pilots may play -- you left the queue."
+ TDM_ONLY_FE_LEFT_QUEUE:0 ""
+
+ # "Team Deathmatch: not enough pilots of your ships and damage for a $KIND$ match yet ($PILOTS$ a side). Still queued: the damage groups widen every $SECONDS$ s."
+ TDM_NOT_ENOUGH_PILOTS:0 ""
+
+ # "$EVENT$: fight!"
+ TDM_FIGHT:0 ""
+
+ # "Map TDM Arena"
+ TDM_MAP_ARENA:0 ""
+
+ # tdm.js
+
+ # "Level $LEVEL$ is needed for Team Deathmatch."
+ TDM_LEVEL_NEEDED:0 ""
+
+ # "Team Deathmatch is for Full Elite pilots: every laser an LF-3 or better, every generator a B02 or a G3N-7900 or better, and eight Iris drones fitted the same."
+ TDM_FULL_ELITE_ONLY:0 ""
+
+ # "$WHY$ You cannot queue."
+ TDM_YOU_CANNOT_QUEUE:0 ""
+
+ # "Team Deathmatch: you are queued for $KIND$ ($COMPANIES$). Stay in the zone to keep your place."
+ TDM_YOU_ARE_QUEUED:0 ""
+
+ # "Team Deathmatch: $WHAT$"
+ TDM_SAYS:0 ""
+
+ # "you left the queue."
+ TDM_YOU_LEFT_QUEUE:0 ""
+
+ # "Sector Control: your match is gone -- you are sent back to your X-1."
+ SC_MATCH_GONE:0 ""
+
+ # "Team Deathmatch: your match is gone -- you are sent to the lobby."
+ TDM_MATCH_GONE:0 ""
+
+ # "Team Deathmatch is over: you are sent back to your X-1."
+ TDM_OVER_SENT_BACK:0 ""
+
+ # "Map TDM Lobby"
+ TDM_MAP_LOBBY:0 ""
+
+ # timed-events.js
+
+ # "$EVENT$ has begun!"
+ EVENT_HAS_BEGUN:0 ""
+
+ # "$EVENT$ has ended."
+ EVENT_HAS_ENDED:0 ""
+
+ # "Your $LEFT$ leftover $ITEM$ became $HONOUR$ honour."
+ EVENT_LEFTOVER_BECAME_HONOUR:0 ""
+
+ # "$ITEM$ is at its $LIMIT$ limit."
+ LOG_AT_ITS_LIMIT:0 ""
+
+ # "Only during $EVENT$"
+ EVENT_ONLY_DURING:0 ""
+
+ # "Only during its event"
+ EVENT_ONLY_DURING_ITS_EVENT:0 ""
+
+ # "Not on offer this run"
+ EVENT_NOT_ON_OFFER:0 ""
+
+ # "Once per event"
+ EVENT_ONCE:0 ""
+
+ # daily-events-window.js
+
+ # "Overview"
+ DEW_OVERVIEW:0 ""
+
+ # "Matches"
+ DEW_MATCHES:0 ""
+
+ # "Objectives"
+ DEW_OBJECTIVES:0 ""
+
+ # "Leaderboards"
+ DEW_LEADERBOARDS:0 ""
+
+ # "Shop"
+ DEW_SHOP:0 ""
+
+ # "back in $TIME$"
+ DEW_BACK_IN:0 ""
+
+ # "Done"
+ DEW_DONE:0 ""
+
+ # "Done · $COMPANY$ won $PRIZE$ for $HOURS$ h"
+ DEW_DONE_WON_PRIZE:0 ""
+
+ # "Done · $COMPANY$ won"
+ DEW_DONE_WON:0 ""
+
+ # "Running · $TIME$ left"
+ DEW_RUNNING_LEFT:0 ""
+
+ # "Next · in $TIME$"
+ DEW_NEXT_IN:0 ""
+
+ # "test"
+ DEW_TEST:0 ""
+
+ # "Map"
+ DEW_MAP_HEAD:0 ""
+
+ # "Body"
+ DEW_BODY_HEAD:0 ""
+
+ # "State"
+ DEW_STATE_HEAD:0 ""
+
+ # "not yet up"
+ DEW_NOT_YET_UP:0 ""
+
+ # "coming back"
+ DEW_COMING_BACK:0 ""
+
+ # "up"
+ DEW_UP:0 ""
+
+ # "Super Ice Meteoroid"
+ DEW_SUPER_ICE:0 ""
+
+ # "Ice Meteoroid x$TIMES$"
+ DEW_ICE:0 ""
+
+ # "One on every X-3 to X-8 map, back 2 minutes after it dies; a Super on 4-4 and 4-5, back after 10. Shared by damage; its top 4 an Ice Box each."
+ DEW_ICE_NOTE:0 ""
+
+ # "Tier $TIER$ · on $MAP$ (warping in) · next $NEXT$"
+ DEW_DF_WARPING_IN:0 ""
+
+ # "Tier $TIER$ · on $MAP$ · next $NEXT$"
+ DEW_DF_AT:0 ""
+
+ # "jump $JUMP$ of $OF$ (lap $LAP$ of $LAPS$)"
+ DEW_DF_JUMP_LAP:0 ""
+
+ # "jump $JUMP$ of $OF$"
+ DEW_DF_JUMP:0 ""
+
+ # "Hull"
+ DEW_HULL:0 ""
+
+ # "Shield"
+ DEW_SHIELD:0 ""
+
+ # "Its escort on $MAP$: $SHIPS$ of 8"
+ DEW_DF_ESCORT:0 ""
+
+ # "Your share $SHARE$ · $PLACE$ of $ALL$"
+ DEW_DF_YOUR_SHARE:0 ""
+
+ # "2 boxes (top 8)"
+ DEW_DF_2_BOXES:0 ""
+
+ # "a box (top 10)"
+ DEW_DF_A_BOX:0 ""
+
+ # "You have not hit it yet"
+ DEW_DF_NOT_HIT:0 ""
+
+ # "The next Freighter (tier $TIER$) in $TIME$"
+ DEW_DF_NEXT:0 ""
+
+ # "No more Freighters this event."
+ DEW_DF_NO_MORE:0 ""
+
+ # "So far: $KILLED$ destroyed, $AWAY$ got away"
+ DEW_DF_SO_FAR:0 ""
+
+ # "The first is tier 0, and each one destroyed brings the next a tier tougher, up to tier 4. It circles 1-3, 2-3, 2-4, 3-3, 3-4 and 1-4 gate to gate, three times round before it gets away, 8 escorts with it on each map, firing lasers and slowing orbs at pilots near it. Its pay is shared by damage among all who hit it: your damage counts until it dies, wherever you are then -- dying or leaving its map does not lose it. Its top 10 each get a Freighter Booty Box, and its top 8 a Freighter Cargo Box besides, holding 20,000 Uridium, 30 Log Disks, 100,000 RB-214 and 10,000 PLT-2021. RB-214 does x8 on it and its escort."
+ DEW_DF_NOTE:0 ""
+
+ # "$EVENT$ — in progress"
+ DEW_IN_PROGRESS:0 ""
+
+ # "a test"
+ DEW_A_TEST:0 ""
+
+ # "Round $ROUND$ of $ALL$, $TIME$ left."
+ DEW_ROUND_OF_LEFT:0 ""
+
+ # "Bring your company's beacon home from an enemy zone on an X-2 map to score. Each round's winner takes the prize."
+ DEW_CTB_NOTE:0 ""
+
+ # "Shoot the ball on $MAP$ towards your company's goal, its gate to your X-5: the more your company's damage, the faster it rolls. Each goal spills Spaceball Boxes for the scoring company."
+ DEW_SB_NOTE:1 ""
+
+ # "The Cubikons on $MAPS$ launch $WAVE$ Protegits every $SECONDS$ seconds while under fire, up to $MOST$ each. Kept deadly: go in a group."
+ DEW_CC_NOTE:0 ""
+
+ # "$EVENTS$ running"
+ DEW_RUNNING:0 ""
+
+ # "none running"
+ DEW_NONE_RUNNING:0 ""
+
+ # "Today's events"
+ DEW_TODAYS_EVENTS:0 ""
+
+ # "the day's draw"
+ DEW_THE_DAYS_DRAW:0 ""
+
+ # "No daily event is running now."
+ DEW_NOTHING_RUNNING:0 ""
+
+ # "no winner"
+ DEW_NO_WINNER:0 ""
+
+ # "Earlier this event"
+ DEW_EARLIER:0 ""
+
+ # "click a match for its sheet"
+ DEW_CLICK_FOR_SHEET:0 ""
+
+ # "Between rounds."
+ DEW_BETWEEN_ROUNDS_NOTE:0 ""
+
+ # "round $ROUND$ of $ALL$"
+ DEW_ROUND_OF:0 ""
+
+ # "The beacons away from home"
+ DEW_BEACONS_AWAY:0 ""
+
+ # "$OWNER$'s beacon from $ZONE$'s zone: carried on $MAP$"
+ DEW_BEACON_CARRIED:0 ""
+
+ # "$OWNER$'s beacon from $ZONE$'s zone: dropped on $MAP$"
+ DEW_BEACON_DROPPED:0 ""
+
+ # "Every beacon is at home in its zone."
+ DEW_BEACONS_HOME:0 ""
+
+ # "$EVENT$ has no matches of its own: its scores are on the Overview."
+ DEW_NO_MATCHES:0 ""
+
+ # "Event Vouchers are not available."
+ DEW_EV_NOT_AVAILABLE:0 ""
+
+ # "Event Vouchers"
+ DEW_EVENT_VOUCHERS:0 ""
+
+ # "$COUNT$ held"
+ DEW_HELD:0 ""
+
+ # "Today"
+ DEW_TODAY:0 ""
+
+ # "You have earned today's $ALL$: no more until tomorrow."
+ DEW_EARNED_TODAYS:0 ""
+
+ # "$MORE$ more can be earned today, of $ALL$."
+ DEW_MORE_TODAY:0 ""
+
+ # "The track"
+ DEW_TRACK:0 ""
+
+ # "$COUNT$ of $ALL$ today"
+ DEW_OF_TODAY:0 ""
+
+ # "Next at $AT$: $PRIZE$"
+ DEW_NEXT_AT:0 ""
+
+ # "Every milestone reached today"
+ DEW_EVERY_MILESTONE:0 ""
+
+ # "$EVENT$ objectives"
+ DEW_EVENT_OBJECTIVES:0 ""
+
+ # "this event"
+ DEW_THIS_EVENT:0 ""
+
+ # "Its title this time: $TITLE$"
+ DEW_ITS_TITLE:0 ""
+
+ # "you hold it"
+ DEW_YOU_HOLD_IT:0 ""
+
+ # "you are $PLACE$ of $ALL$"
+ DEW_YOU_ARE_OF:0 ""
+
+ # "you have not earned here yet"
+ DEW_NOT_EARNED_HERE:0 ""
+
+ # "Today's challenges"
+ DEW_TODAYS_CHALLENGES:0 ""
+
+ # "every event"
+ DEW_EVERY_EVENT:0 ""
+
+ # "$EVENT$ pays"
+ DEW_PAYS:0 ""
+
+ # "Today: up to $MOST$ from it (the day's $ALL$ over its $N$ events)"
+ DEW_SHARE_OF_DAY_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DEW_SHARE_OF_DAY_one:0 ""   # leave it empty if your language has no form of its own for this
+ DEW_SHARE_OF_DAY_two:0 ""   # leave it empty if your language has no form of its own for this
+ DEW_SHARE_OF_DAY_few:0 ""   # leave it empty if your language has no form of its own for this
+ DEW_SHARE_OF_DAY_many:0 ""   # leave it empty if your language has no form of its own for this
+ DEW_SHARE_OF_DAY_other:0 ""   # every other number
+
+ # "its pay x$TIMES$"
+ DEW_ITS_PAY_TIMES:0 ""
+
+ # "you have $COUNT$ of it"
+ DEW_YOU_HAVE_OF_IT:0 ""
+
+ # "at most $COUNT$ so far (more as the event goes on)"
+ DEW_AT_MOST_SO_FAR:0 ""
+
+ # "Each tier pays once: +$FIRST$ for the first up to +$LAST$ for the fifth, an event's objectives each time it runs, the challenges each day; every objective's tier counts towards today's \"Objectives completed\". The track's milestones pay as today's vouchers reach them. Each event pays at most its share of the day's most (the day's events share it), its own pay -- not the tiers' -- scaled so that a pilot at twice the usual pace for all of it reaches that. An event's title goes to the best placed of its top 5 earners who does not hold it; the day's (Ubiquitous Challenger) the same over every event. Premium pilots win a prize each time they finish a match, a round, a run or a Freighter. Event Vouchers are kept for good and spent in the Shop."
+ DEW_OBJECTIVES_NOTE:1 ""
+
+ # "$COUNT$ done"
+ DEW_IS_DONE:0 ""
+
+ # "Today's earners"
+ DEW_TODAYS_EARNERS:0 ""
+
+ # "The Invasion"
+ DEW_THE_INVASION:0 ""
+
+ # "The Freighter"
+ DEW_THE_FREIGHTER:0 ""
+
+ # "No Freighter on the ring: the next in $TIME$."
+ DEW_NO_FREIGHTER_NEXT_IN:0 ""
+
+ # "No Freighter on the ring."
+ DEW_NO_FREIGHTER:0 ""
+
+ # "tier $TIER$ on $MAP$"
+ DEW_TIER_ON:0 ""
+
+ # "hull $PERCENT$%"
+ DEW_HULL_PERCENT:0 ""
+
+ # "Damage"
+ DEW_DAMAGE:0 ""
+
+ # "Share"
+ DEW_SHARE:0 ""
+
+ # "Boxes"
+ DEW_BOXES:0 ""
+
+ # "Nobody has hit it yet."
+ DEW_NOBODY_HIT_IT:0 ""
+
+ # "Its top 10 get a Freighter Booty Box, its top 8 a Freighter Cargo Box besides. Your damage counts until it dies, wherever you are then."
+ DEW_DF_BOARD_NOTE:0 ""
+
+ # "$N$ pilots"
+ DEW_PILOTS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DEW_PILOTS_one:0 ""   # leave it empty if your language has no form of its own for this
+ DEW_PILOTS_two:0 ""   # leave it empty if your language has no form of its own for this
+ DEW_PILOTS_few:0 ""   # leave it empty if your language has no form of its own for this
+ DEW_PILOTS_many:0 ""   # leave it empty if your language has no form of its own for this
+ DEW_PILOTS_other:0 ""   # every other number
+
+ # "Vouchers"
+ DEW_VOUCHERS:0 ""
+
+ # "Nobody has earned any today yet."
+ DEW_NOBODY_EARNED:0 ""
+
+ # "Earned over every daily event today, up to $MOST$ a pilot. Each event's past days are on the Pilot Sheet's Ranking (Events)."
+ DEW_EARNERS_NOTE:0 ""
+
+ # "The Event Vouchers' shop is not available."
+ DEW_SHOP_NOT_AVAILABLE:0 ""
+
+ # "The shop is open while a daily event runs."
+ DEW_SHOP_OPEN_WHILE:0 ""
+
+ # "on your name and your P.E.T.'s"
+ DEW_ON_YOUR_NAME:0 ""
+
+ # "Soon"
+ DEW_SOON:0 ""
+
+ # "Sold out"
+ DEW_SOLD_OUT:0 ""
+
+ # "Owned"
+ DEW_OWNED:0 ""
+
+ # "Closed"
+ DEW_CLOSED:0 ""
+
+ # "Sure?"
+ DEW_SURE:0 ""
+
+ # "Buy"
+ DEW_BUY:0 ""
+
+ # "Prices in Event Vouchers. Limits count over the day's events, from nothing each day; the vouchers are kept for good."
+ DEW_SHOP_NOTE:0 ""
+
+ # "$COUNT$ of $ALL$ left today"
+ DEW_LEFT_TODAY:0 ""
+
+ # "Yours to keep"
+ DEW_YOURS_TO_KEEP:0 ""
+
+ # "$COUNT$ of $ALL$ bought"
+ DEW_BOUGHT_OF:0 ""
+
+ # "$HOURS$h $MINUTES$m"
+ DEW_HOURS_SHORT:0 ""
+
+ # "$MINUTES$m"
+ DEW_MINUTES_SHORT:0 ""
+
+ # "On your username and your P.E.T.'s name: $EFFECT$, in the colour each pilot sees your name in."
+ DEW_FX_ON_YOUR_NAME:0 ""
+
+ # "a name effect"
+ DEW_A_NAME_EFFECT:0 ""
+
+ # "Buy it $TIMES$ times to keep it for good: from $STEP$ rising by $STEP$ a buy to $LAST$ ($ALL$ in all)."
+ DEW_FX_KEEP:0 ""
+
+ # "Yours to keep -- worn from Settings > Cosmetics > Name."
+ DEW_FX_YOURS_WORN_FROM:0 ""
+
+ # "Bought $COUNT$ of $ALL$ times; the next costs $PRICE$ Event Vouchers."
+ DEW_FX_BOUGHT:0 ""
+
+ # "$PRICE$ Event Vouchers for $HOURS$ hours, worn at once; another buy adds $HOURS$ hours more."
+ DEW_FX_FOR_HOURS:0 ""
+
+ # "$TIME$ left on yours."
+ DEW_FX_LEFT_ON_YOURS:0 ""
+
+ # "Coming soon."
+ DEW_COMING_SOON:0 ""
+
+ # "Not enough Event Vouchers."
+ DEW_NOT_ENOUGH:0 ""
+
+ # "$PRICE$ Event Vouchers, at most $MOST$ a day ($LEFT$ left today)."
+ DEW_PRICE_LIMIT:0 ""
+
+ # "$PRICE$ Event Vouchers."
+ DEW_PRICE:0 ""
+
+ # "Today's limit reached."
+ DEW_LIMIT_REACHED:0 ""
+
+ # "The Event Vouchers' shop is open while a daily event runs."
+ DEW_NO_SHOP_CLOSED:0 ""
+
+ # "$ITEM$: today's limit reached."
+ DEW_NO_LIMIT:0 ""
+
+ # "$ITEM$: not enough Event Vouchers."
+ DEW_NO_VOUCHERS:0 ""
+
+ # "$ITEM$ comes soon."
+ DEW_NO_SOON:0 ""
+
+ # "$ITEM$: yours already."
+ DEW_NO_OWNED:0 ""
+
+ # "$ITEM$ cannot be bought now."
+ DEW_NO_NOT_NOW:0 ""
+
+ # "No daily event is running."
+ DEW_MINI_NOTHING:0 ""
+
+ # "Between rounds"
+ DEW_BETWEEN_ROUNDS:0 ""
+
+ # "Queued $PLACE$ of $ALL$"
+ DEW_QUEUED:0 ""
+
+ # "In the lobby: fly into a zone to queue"
+ DEW_TDM_IN_LOBBY:0 ""
+
+ # "The TDM gate is on your X-1"
+ DEW_TDM_GATE:0 ""
+
+ # "its gates on your X-1, X-3, X-5"
+ DEW_INV_MINI_GATES:0 ""
+
+ # "$COUNT$ of $ALL$ up"
+ DEW_ICE_UP:0 ""
+
+ # "On $MAP$: $STATE$"
+ DEW_ICE_HERE:0 ""
+
+ # "The X-6 Cubikons launch Protegits under fire"
+ DEW_CC_MINI:0 ""
+
+ # "The next in $TIME$"
+ DEW_THE_NEXT_IN:0 ""
+
+ # "None on the ring"
+ DEW_NONE_ON_RING:0 ""
+
+ # "Freighter · tier $TIER$ · on $MAP$"
+ DEW_DF_MINI:0 ""
+
+ # "$PERCENT$% hull · next $MAP$ · $SHIPS$ escorts"
+ DEW_DF_MINI_HULL:0 ""
+
+ # "You are visiting another player's server. Its events are not open to visitors yet."
+ DEW_VISITING:0 ""
+
+ # "Daily Events"
+ DEW_DAILY_EVENTS:0 ""
+
+ # "The events running now and their scores, the matches you are in, and the boards."
+ DEW_NAV_TIP:0 ""
+
+ # "Mini size"
+ DEW_MINI_SIZE:0 ""
+
+ # "Show only the current scores."
+ DEW_MINI_SIZE_TIP:0 ""
+
+ # "Full size"
+ DEW_FULL_SIZE:0 ""
+
+ # "Show the whole window: Overview, Matches, Objectives, Leaderboards and Shop."
+ DEW_FULL_SIZE_TIP:0 ""
+
+ # "Help"
+ DEW_HELP:0 ""
+
+ # "The running event in the wiki: how it works and what it pays."
+ DEW_HELP_TIP:0 ""
+
+ # "Double GG Rewards"
+ EVENT_NAME_DOUBLE_GG_REWARDS:0 ""
+
+ # "Red and Blue Box Days"
+ EVENT_NAME_RED_AND_BLUE_BOX_DAYS:0 ""
+
+ # "Obsidian Box Days"
+ EVENT_NAME_OBSIDIAN_BOX_DAYS:0 ""
+
+ # "Apocalypse Box Days"
+ EVENT_NAME_APOCALYPSE_BOX_DAYS:0 ""
+
+ # "Invasion"
+ EVENT_NAME_INVASION:0 ""
+
+ # "HON"
+ EVENT_TAG_HON_DAY:0 ""
+
+ # "UPG"
+ EVENT_TAG_UPGRADE_FRIDAY:0 ""
+
+ # "ZEUS"
+ EVENT_TAG_ZEUS_DAY:0 ""
+
+ # "LF-4"
+ EVENT_TAG_LF4_DAY:0 ""
+
+ # "KRO"
+ EVENT_TAG_KRONOS_DAY:0 ""
+
+ # "x2 GG"
+ EVENT_TAG_GG_WEEKEND:0 ""
+
+ # "CHR"
+ EVENT_TAG_CHROMIN_RUSH:0 ""
+
+ # "SBP"
+ EVENT_TAG_SUPER_BOOSTER:0 ""
+
+ # "CTB"
+ EVENT_TAG_CTB:0 ""
+
+ # "ICE"
+ EVENT_TAG_ICE_METEOROIDS:0 ""
+
+ # "BALL"
+ EVENT_TAG_SPACEBALL:0 ""
+
+ # "TDM"
+ EVENT_TAG_TDM:0 ""
+
+ # "INV"
+ EVENT_TAG_INVASION:0 ""
+
+ # "CUBE"
+ EVENT_TAG_CRAZY_CUBIKON:0 ""
+
+ # "DF"
+ EVENT_TAG_DEMANER_FREIGHTER:0 ""
+
+ # "SC"
+ EVENT_TAG_SECTOR_CONTROL:0 ""
+
+ # "R+B"
+ EVENT_TAG_BOX_RED_BLUE:0 ""
+
+ # "OBS"
+ EVENT_TAG_BOX_OBSIDIAN:0 ""
+
+ # "APOC"
+ EVENT_TAG_BOX_APOCALYPSE:0 ""
+
+ # "Uridium bought in the Premium shop today brings a +50% EP booster: a day of it for every 5,000 Uridium, up to a week."
+ EVENT_ABOUT_EP_DAY:0 ""
+
+ # "Uridium bought in the Premium shop today brings a +50% Honour booster: a day of it for every 5,000 Uridium, up to a week."
+ EVENT_ABOUT_HON_DAY:0 ""
+
+ # "From 17:00 to 21:00, Assembly upgrades cost half the Uridium and take half the time."
+ EVENT_ABOUT_UPGRADE_FRIDAY:0 ""
+
+ # "Green Booty Boxes turn gold: Zeus parts in place of Apis parts."
+ EVENT_ABOUT_ZEUS_DAY:0 ""
+
+ # "The Galaxy Gates from Alpha to Lambda pay their LF-4 twice as often, and those without one add an LF-4 to their rewards."
+ EVENT_ABOUT_LF4_DAY:0 ""
+
+ # "Galaxy Gates hand over twice the Kronos pieces."
+ EVENT_ABOUT_KRONOS_DAY:0 ""
+
+ # "Galaxy Gate rewards are doubled, Uridium excepted."
+ EVENT_ABOUT_GG_WEEKEND:0 ""
+
+ # "Gate aliens drop Chromin, and the Chromin recipes open in the Assembly -- with one ship and one Ullrin design to exchange for Chromin, a different pair each run. Leftover Chromin becomes honour at the end."
+ EVENT_ABOUT_CHROMIN_RUSH:0 ""
+
+ # "The Super Booster SBP-01 is in the Premium shop today: DMG-B02, SHD-B02 and HP-B02 for 10 hours each, for 0.15 J."
+ EVENT_ABOUT_SUPER_BOOSTER:0 ""
+
+ # "A call goes out and pilots of the companies named converge on 4-4 for a great battle. Anyone may join."
+ EVENT_ABOUT_BATTLE_44:0 ""
+
+ # "Each company guards two enemy beacons on its X-2. Take your own company's beacon from an enemy zone and bring it home to score."
+ EVENT_ABOUT_CTB:0 ""
+
+ # "An Ice Meteoroid on every X-3 to X-8 map, stronger and richer the higher the map, back 2 minutes after it dies; a Super Ice Meteoroid on each of 4-4 and 4-5, back every 10 minutes."
+ EVENT_ABOUT_ICE_METEOROIDS:0 ""
+
+ # "The Spaceball rolls on 4-4: push it into an enemy company's goal for boxes of prizes."
+ EVENT_ABOUT_SPACEBALL:0 ""
+
+ # "The companies fight team matches in an arena, up to eight a side, through the TDM gate on every X-1. The company that wins the most matches wins."
+ EVENT_ABOUT_TDM:0 ""
+
+ # "Twice a week: waves of aliens behind the Invasion gates on X-1, X-3 and X-5, each for its band of levels -- points for every kill, a podium of tiers and prizes in each. The company with the most points wins."
+ EVENT_ABOUT_INVASION:0 ""
+
+ # "Cubikons on the X-6 maps spill out far more Protegits than usual."
+ EVENT_ABOUT_CRAZY_CUBIKON:0 ""
+
+ # "A Demaner Freighter and its escort circle 1-3, 2-3, 2-4, 3-3, 3-4 and 1-4 gate to gate, one after another. Its pay is shared by damage, and its top 10 get its Booty Boxes."
+ EVENT_ABOUT_DEMANER_FREIGHTER:0 ""
+
+ # "Three companies fight over four control points in an arena, from the beacon on every X-1: levels 8-17 and 18 up, 15 a company at most. The company that wins the most matches wins."
+ EVENT_ABOUT_SECTOR_CONTROL:0 ""
+
+ # "Red and Blue Boxes on every map from X-2 to X-8 and 4-1 to 4-3: P.E.T. designs and supplies inside. A Red Box takes a Red Booty Key, a Blue Box a Blue Booty Key -- crafted in the Assembly or bought for Jackpot, these days only."
+ EVENT_ABOUT_BOX_RED_BLUE:1 ""
+
+ # "Obsidian Boxes on every map from X-2 to X-8 and 4-1 to 4-3: ship designs and supplies inside. Opened with Obsidian Keys -- crafted in the Assembly or bought for Jackpot, these days only."
+ EVENT_ABOUT_BOX_OBSIDIAN:1 ""
+
+ # "Apocalypse Boxes on every map from X-2 to X-8 and 4-1 to 4-3: drone designs and supplies inside. Opened with Apocalypse Keys -- crafted in the Assembly or bought for Jackpot, these days only."
+ EVENT_ABOUT_BOX_APOCALYPSE:1 ""
+
+ # "the Invasion"
+ EVENT_INSIDE_THE_INVASION:0 ""
+
+ # "the Demaner Freighter"
+ EVENT_INSIDE_THE_DEMANER_FREIGHTER:0 ""
+
+ # "Damage dealt"
+ EVENT_GOAL_DAMAGE_DEALT:0 ""
+
+ # "Damage taken"
+ EVENT_GOAL_DAMAGE_TAKEN:0 ""
+
+ # "Objectives completed"
+ EVENT_GOAL_OBJECTIVES_COMPLETED:0 ""
+
+ # "Time in events"
+ EVENT_GOAL_TIME_IN_EVENTS:0 ""
+
+ # "Beacons carried home"
+ EVENT_GOAL_BEACONS_CARRIED_HOME:0 ""
+
+ # "Enemy carriers destroyed"
+ EVENT_GOAL_ENEMY_CARRIERS_DESTROYED:0 ""
+
+ # "Your company's beacons brought back"
+ EVENT_GOAL_YOUR_COMPANYS_BEACONS_BROUGHT_BACK:0 ""
+
+ # "Minutes escorting a carrier"
+ EVENT_GOAL_MINUTES_ESCORTING_A_CARRIER:0 ""
+
+ # "Best streak"
+ EVENT_GOAL_BEST_STREAK:0 ""
+
+ # "A flawless match (3+ kills, no deaths)"
+ EVENT_GOAL_A_FLAWLESS_MATCH_3_KILLS_NO_DEATHS:0 ""
+
+ # "Waves cleared"
+ EVENT_GOAL_WAVES_CLEARED:0 ""
+
+ # "Podium tier"
+ EVENT_GOAL_PODIUM_TIER:0 ""
+
+ # "Bosses (a share)"
+ EVENT_GOAL_BOSSES_A_SHARE:0 ""
+
+ # "Kucurbiums (a share)"
+ EVENT_GOAL_KUCURBIUMS_A_SHARE:0 ""
+
+ # "Damage on the ball"
+ EVENT_GOAL_DAMAGE_ON_THE_BALL:0 ""
+
+ # "Goals your company scored while you pushed"
+ EVENT_GOAL_GOALS_YOUR_COMPANY_SCORED_WHILE_YOU_PUSHED:0 ""
+
+ # "Company boxes taken"
+ EVENT_GOAL_COMPANY_BOXES_TAKEN:0 ""
+
+ # "Enemy pushers destroyed"
+ EVENT_GOAL_ENEMY_PUSHERS_DESTROYED:0 ""
+
+ # "Damage taken on the pitch"
+ EVENT_GOAL_DAMAGE_TAKEN_ON_THE_PITCH:0 ""
+
+ # "Meteoroids (a share)"
+ EVENT_GOAL_METEOROIDS_A_SHARE:0 ""
+
+ # "A Super's top 4"
+ EVENT_GOAL_A_SUPERS_TOP_4:0 ""
+
+ # "Ice Boxes opened"
+ EVENT_GOAL_ICE_BOXES_OPENED:0 ""
+
+ # "Maps hunted (X-3 to X-8)"
+ EVENT_GOAL_MAPS_HUNTED_X_3_TO_X_8:0 ""
+
+ # "Protegits"
+ EVENT_GOAL_PROTEGITS:0 ""
+
+ # "Cubikons (a share)"
+ EVENT_GOAL_CUBIKONS_A_SHARE:0 ""
+
+ # "Damage on it"
+ EVENT_GOAL_DAMAGE_ON_IT:0 ""
+
+ # "Its top 10"
+ EVENT_GOAL_ITS_TOP_10:0 ""
+
+ # "Escorts destroyed"
+ EVENT_GOAL_ESCORTS_DESTROYED:0 ""
+
+ # "Freighters seen to the end (no death, never left its map)"
+ EVENT_GOAL_FREIGHTERS_SEEN_TO_THE_END_NO_DEATH_NEVER_LEFT_ITS_MAP:0 ""
+
+ # "Points captured"
+ EVENT_GOAL_POINTS_CAPTURED:0 ""
+
+ # "Shutdowns (a streak of 3+ ended)"
+ EVENT_GOAL_SHUTDOWNS_A_STREAK_OF_3_ENDED:0 ""
+
+ # "A comeback win (100+ tickets behind)"
+ EVENT_GOAL_A_COMEBACK_WIN_100_TICKETS_BEHIND:0 ""
+
+ # "Boosters and extras"
+ EVENT_SHOP_BOOSTERS_AND_EXTRAS:0 ""
+
+ # "220 damage a round. Three or more fitted in one set -- your ship's laser slots, your drones', your P.E.T.'s -- give that set a 9% chance of a critical hit against aliens, +3% each one more (at most 50%): +50% on all that set's lasers."
+ EVENT_SHOP_ABOUT_ODYSSEUS:0 ""
+
+ # "Its stats rolled when bought. It fits the ship you fly when you buy it, and one other ship drawn at random."
+ EVENT_SHOP_ABOUT_DMG_X1:0 ""
+
+ # "Fitted on a P.E.T. of level 15 or more. Two of the seven protocols are on sale each event."
+ EVENT_SHOP_ABOUT_P_CR:0 ""
+
+ # "Up to 225 damage a round; each one fitted adds 0.5% to the ship's hit points. One of the three LF-4 drills -- or none -- is on sale each event."
+ EVENT_SHOP_ABOUT_LF4_HP:0 ""
+
+ # "Up to 230 damage a round, and 5 more against other pilots. One of the three LF-4 drills -- or none -- is on sale each event."
+ EVENT_SHOP_ABOUT_LF4_MD:0 ""
+
+ # "Up to 230 damage a round, and 5 more against aliens. One of the three LF-4 drills -- or none -- is on sale each event."
+ EVENT_SHOP_ABOUT_LF4_PD:0 ""
+
+ # "The stronger the rarer: CC-A and CC-C 5% each, CC-D and CC-H 10%, CC-G 15%, CC-B and CC-E 17.5%, CC-F 20%."
+ EVENT_SHOP_ABOUT_CC:0 ""
+
+ # "Score"
+ TDM_MODE_SCORE:0 ""
+
+ # "Classic"
+ TDM_MODE_CLASSIC:0 ""
+
+ # "Closing zone"
+ TDM_MODE_ZONE:0 ""
+
+ # "Sector Control"
+ TDM_MODE_SC:0 ""
+
+ # "500 tickets each, four points to hold"
+ TDM_RULES_SC:0 ""
+
+ # "20 lives each, first to 100 points"
+ TDM_RULES_SCORE:0 ""
+
+ # "3 lives each, the last side standing"
+ TDM_RULES_CLASSIC:0 ""
+
+ # "5 lives each, the zone closing in, the last side standing"
+ TDM_RULES_ZONE:0 ""
+
+ # "two companies"
+ TDM_KIND_DUO:0 ""
+
+ # "all three companies"
+ TDM_KIND_TRIO:0 ""
+
+ # "Goliath class"
+ TDM_SHIPS_GOLIATH_CLASS:0 ""
+
+ # "weak"
+ TDM_TIER_WEAK:0 ""
+
+ # "mid"
+ TDM_TIER_MID:0 ""
+
+ # "high"
+ TDM_TIER_HIGH:0 ""
+
+ # "peak"
+ TDM_TIER_PEAK:0 ""
+
+ # "levels 8-17"
+ SC_BRACKET_LOW:0 ""
+
+ # "levels 18+"
+ SC_BRACKET_HIGH:0 ""
+
+ # "an instance"
+ SC_AT_INSTANCE:0 ""
+
+ # "a gate"
+ SC_AT_GATE:0 ""
+
+ # "the Invasion"
+ SC_AT_INVASION:0 ""
+
+ # "Team Deathmatch"
+ SC_AT_TDM:0 ""
+
+ # "an arena"
+ SC_AT_ARENA:0 ""
+
+ # "nowhere"
+ SC_AT_NOWHERE:0 ""
+
+ # "First blood"
+ SC_BONUS_NAME_FIRST_BLOOD:0 ""
+
+ # "Shutdown"
+ SC_BONUS_NAME_SHUTDOWN:0 ""
+
+ # "Defender"
+ SC_BONUS_NAME_DEFENDER:0 ""
+
+ # "Neutraliser"
+ SC_BONUS_NAME_NEUTRALISER:0 ""
+
+ # "Full house"
+ SC_BONUS_NAME_FULL_HOUSE:0 ""
+
+ # "Flawless"
+ SC_BONUS_NAME_FLAWLESS:0 ""
+
+ # "Comeback"
+ SC_BONUS_NAME_COMEBACK:0 ""
+
+ # "Galaxy Gate energy: one spin each"
+ LOGIN_KIND_ENERGY:0 ""
+
+ # "Galaxy Gate energy: one spin each"
+ LOGIN_KIND_ENERGY_MEGA:0 ""
+
+ # "Currency"
+ LOGIN_KIND_CREDITS:0 ""
+
+ # "Currency"
+ LOGIN_KIND_URIDIUM:0 ""
+
+ # "Premium status, added on to a running one (Silver if none)"
+ LOGIN_KIND_PREMIUM:0 ""
+
+ # "Rebate: 25% off Uridium purchases, added on to a running one"
+ LOGIN_KIND_REBATE:0 ""
+
+ # "DMG-B02, SHD-B02 and HP-B02, 10 hours each"
+ LOGIN_KIND_SBP_01:0 ""
+
+ # "Opens a booty box; an Assembly ingredient (PR-L, Caucasus)"
+ LOGIN_KIND_BK_100:0 ""
+
+ # "Research points on the Pilot Sheet; techs and the LF-4 variants"
+ LOGIN_KIND_LOG_DISK:0 ""
+
+ # "Black Light material: RSB-75, PR-L, SG3N-B03, cloaks"
+ LOGIN_KIND_RINUSK:0 ""
+
+ # "Refined ore: upgrades, techs and Assembly recipes"
+ LOGIN_KIND_SEPROM:0 ""
+
+ # "Assembly material for the LF-4 variants"
+ LOGIN_KIND_BIFENON:0 ""
+
+ # "Assembly material for the LF-4 variants"
+ LOGIN_KIND_KYHALON:0 ""
+
+ # "Assembly material for the LF-4 variants"
+ LOGIN_KIND_TETRATHRIN:0 ""
+
+ # "Black Light material: RSB-75, unstable modules, cloaks"
+ LOGIN_KIND_BLACK_LIGHT_TRACE:0 ""
+
+ # "Pays for restabilizing an unstable ship module"
+ LOGIN_KIND_UNSTABLE_SHARD:0 ""
+
+ # "Galaxy Gate crystal: builds the Spartan design"
+ LOGIN_KIND_SCHISM_CRYSTAL:0 ""
+
+ # "Upgrade material: every Assembly upgrade step"
+ LOGIN_KIND_AXION_BEAM_REGULATOR:0 ""
+
+ # "Upgrade material: upgrade levels 13 and up, and hull builds"
+ LOGIN_KIND_INDOCTRINE_OIL:0 ""
+
+ # "Upgrade material: upgrade levels 16 and up"
+ LOGIN_KIND_INDOCTRINE_ACCELERATOR:0 ""
+
+ # "Black Light material: crafts unstable ship modules"
+ LOGIN_KIND_BLACK_LIGHT_SHARD:0 ""
+
+ # "Map 5-4's coin: Silver Keys (25 each) and the Caucasus"
+ LOGIN_KIND_DARKSILVER_COIN:0 ""
+
+ # "Eternal Gate material: the Eternal CPU"
+ LOGIN_KIND_ETERNAL_FRAGMENT:0 ""

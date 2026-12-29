@@ -1,0 +1,740 @@
+l_language:
+ # accolades-boxes.js
+
+ # "Red Box"
+ BOX_NAME_RED_BOX:0 ""
+
+ # "Red Boxes"
+ BOXES_RED:0 ""
+
+ # "Blue Box"
+ BOX_NAME_BLUE_BOX:0 ""
+
+ # "Blue Boxes"
+ BOXES_BLUE:0 ""
+
+ # "Obsidian Box"
+ BOX_NAME_OBSIDIAN_BOX:0 ""
+
+ # "Obsidian Boxes"
+ BOXES_OBSIDIAN:0 ""
+
+ # "Apocalypse Box"
+ BOX_NAME_APOCALYPSE_BOX:0 ""
+
+ # "Apocalypse Boxes"
+ BOXES_APOCALYPSE:0 ""
+
+ # "Red Booty Key"
+ ITEM_RED_BOOTY_KEY:0 ""
+
+ # "a Red Booty Key"
+ KEY_A_RED:0 ""
+
+ # "Red Booty Keys"
+ KEYS_RED:0 ""
+
+ # "Blue Booty Key"
+ ITEM_BLUE_BOOTY_KEY:0 ""
+
+ # "a Blue Booty Key"
+ KEY_A_BLUE:0 ""
+
+ # "Blue Booty Keys"
+ KEYS_BLUE:0 ""
+
+ # "Apocalypse Key"
+ ITEM_APOCALYPSE_KEY:0 ""
+
+ # "an Apocalypse Key"
+ KEY_AN_APOCALYPSE:0 ""
+
+ # "Apocalypse Keys"
+ KEYS_APOCALYPSE:0 ""
+
+ # "Obsidian Key"
+ ITEM_OBSIDIAN_KEY:0 ""
+
+ # "an Obsidian Key"
+ KEY_AN_OBSIDIAN:0 ""
+
+ # "Obsidian Keys"
+ KEYS_OBSIDIAN:0 ""
+
+ # "$BOX$: the $ITEM$ again -- $URIDIUM$ Uridium in its place."
+ BOX_DUPLICATE:0 ""
+
+ # "Box"
+ BOX_WORD:0 ""
+
+ # "Opens a $BOX$, on its event's days (the event calendar). A booty key: it opens no other box."
+ KEY_OPENS_A_BOX:0 ""
+
+ # "Name: $NAME$"
+ MODULE_TIP_NAME:0 ""
+
+ # "Type: $TYPE$"
+ MODULE_TIP_TYPE:1 ""
+
+ # "Amount: $AMOUNT$"
+ TIP_AMOUNT:0 ""
+
+ # "The $ITEM$ is sold on $EVENT$ only - see the event calendar."
+ SHOP_SOLD_ON_EVENT:0 ""
+
+ # "You need $A_KEY$ to open this box!"
+ BOX_NEEDS_KEY:0 ""
+
+ # "The $BOX$'s days are over."
+ BOX_DAYS_OVER:0 ""
+
+ # "$EVENT$ have begun: the boxes are out on the maps."
+ BOX_DAYS_BEGUN:0 ""
+
+ # "$EVENT$ are over."
+ BOX_DAYS_ENDED:0 ""
+
+ # "standard"
+ UBX_WORD_STANDARD:0 ""
+
+ # "rare"
+ UBX_WORD_RARE:0 ""
+
+ # "legend"
+ UBX_WORD_LEGEND:0 ""
+
+ # "Ship design ($TIER$)"
+ UBX_SHIP_DESIGN:0 ""
+
+ # "Ship designs ($TIER$)"
+ UBX_SHIP_DESIGNS:0 ""
+
+ # "the $TIER$ ship design"
+ UBX_THE_SHIP_DESIGN:0 ""
+
+ # "P.E.T. design ($TIER$)"
+ UBX_PET_DESIGN:0 ""
+
+ # "P.E.T. designs ($TIER$)"
+ UBX_PET_DESIGNS:0 ""
+
+ # "the $TIER$ P.E.T. design"
+ UBX_THE_PET_DESIGN:0 ""
+
+ # "Drone design ($TIER$)"
+ UBX_DRONE_DESIGN:0 ""
+
+ # "Drone designs ($TIER$)"
+ UBX_DRONE_DESIGNS:0 ""
+
+ # "the $TIER$ drone design"
+ UBX_THE_DRONE_DESIGN:0 ""
+
+ # "one held more than 10 times comes a quarter as often"
+ UBX_DRONE_HELD_RULE:0 ""
+
+ # "10,000 Uridium if already owned"
+ UBX_OWNED_RULE:0 ""
+
+ # "Any ship"
+ UBX_ANY_SHIP:0 ""
+
+ # "in place of $THING$"
+ UBX_IN_PLACE_OF:0 ""
+
+ # "one of $COUNT$ ($DESIGNS$)"
+ UBX_ONE_OF_THESE:0 ""
+
+ # "Supplies"
+ UBX_SUPPLIES:0 ""
+
+ # "held $COUNT$ times: a quarter as often"
+ UBX_HELD_QUARTER:0 ""
+
+ # "held $N$ times"
+ UBX_HELD_zero:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_HELD_one:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_HELD_two:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_HELD_few:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_HELD_many:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_HELD_other:0 ""   # every other number
+
+ # "owned: $URIDIUM$ Uridium in its place"
+ UBX_OWNED_PLACE:0 ""
+
+ # "Drone designs keep coming: one held more than 10 times a quarter as often."
+ UBX_DRONES_KEEP_COMING:0 ""
+
+ # "A P.E.T. design you own pays $URIDIUM$ Uridium in its place."
+ UBX_PET_DESIGN_PAYS:0 ""
+
+ # "A ship design you own pays $URIDIUM$ Uridium in its place."
+ UBX_SHIP_DESIGN_PAYS:0 ""
+
+ # "One roll a box: one prize."
+ UBX_RULE_ONE:0 ""
+
+ # "the $DESIGN$ again"
+ UBX_AGAIN:0 ""
+
+ # unboxing-window.js
+
+ # "Unboxing"
+ WR_DLC_UNBOXING:0 ""
+
+ # "Stash"
+ UBX_STASH:0 ""
+
+ # "Open $COUNT$"
+ UBX_OPEN_COUNT:0 ""
+
+ # "Open all"
+ UBX_OPEN_ALL:0 ""
+
+ # "Play animation"
+ UBX_PLAY_ANIMATION:0 ""
+
+ # "Contents"
+ UBX_CONTENTS:0 ""
+
+ # "Results"
+ UBX_RESULTS:0 ""
+
+ # "$COUNT$ boxes stashed"
+ UBX_BOXES_STASHED_zero:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_BOXES_STASHED_one:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_BOXES_STASHED_two:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_BOXES_STASHED_few:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_BOXES_STASHED_many:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_BOXES_STASHED_other:0 ""   # every other number
+
+ # "Your stash of boxes"
+ UBX_YOUR_STASH:0 ""
+
+ # "$N$ lines"
+ UBX_LINES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_LINES_one:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_LINES_two:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_LINES_few:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_LINES_many:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_LINES_other:0 ""   # every other number
+
+ # "No key needed."
+ UBX_NO_KEY_NEEDED:0 ""
+
+ # "Opened with $A_KEY$ (or 1,500 Uridium)."
+ UBX_OPENED_WITH_OR_URIDIUM:0 ""
+
+ # "Opened with $A_KEY$."
+ UBX_OPENED_WITH:0 ""
+
+ # "What it holds:"
+ UBX_WHAT_IT_HOLDS:0 ""
+
+ # "Gold Booty Box (Zeus Friday)"
+ UBX_GOLD_BOX:0 ""
+
+ # "Locked"
+ UBX_LOCKED:0 ""
+
+ # "$COUNT$ stashed (up to $MOST$)"
+ UBX_STASHED_UP_TO:0 ""
+
+ # "$KEYS$: **$COUNT$**"
+ UBX_KEYS_HELD:0 ""
+
+ # "$COUNT$ stashed"
+ UBX_STASHED:0 ""
+
+ # "$COUNT$ stashed - $A_KEY$ each (or 1,500 Uridium)"
+ UBX_STASHED_KEY_OR_URIDIUM:0 ""
+
+ # "$COUNT$ stashed - $A_KEY$ each"
+ UBX_STASHED_KEY:0 ""
+
+ # "in every box"
+ UBX_IN_EVERY_BOX:0 ""
+
+ # "**Found on:** $MAPS$"
+ UBX_FOUND_ON:0 ""
+
+ # "($COUNT$ by P.E.T.)"
+ UBX_BY_PET:0 ""
+
+ # "and $COUNT$ more"
+ UBX_AND_MORE:0 ""
+
+ # "Opened $COUNT$: $TIERS$"
+ UBX_OPENED:0 ""
+
+ # "Best of $COUNT$"
+ UBX_BEST_OF:0 ""
+
+ # unboxing.js
+
+ # "Common"
+ UBX_TIER_COMMON:0 ""
+
+ # "Uncommon"
+ UBX_TIER_UNCOMMON:0 ""
+
+ # "Rare"
+ UBX_TIER_RARE:0 ""
+
+ # "Epic"
+ UBX_TIER_EPIC:0 ""
+
+ # "Legendary"
+ UBX_TIER_LEGENDARY:0 ""
+
+ # "Mythical"
+ UBX_TIER_MYTHICAL:0 ""
+
+ # "Bonus Boxes"
+ BOXES_BONUS:0 ""
+
+ # "Green Booty Box"
+ BOX_NAME_GREEN_BOOTY_BOX:0 ""
+
+ # "Green Booty Boxes"
+ BOXES_GREEN_BOOTY:0 ""
+
+ # "a Green Booty Key"
+ KEY_A_GREEN:0 ""
+
+ # "Green Booty Keys"
+ KEYS_GREEN:0 ""
+
+ # "Black Light Crypts"
+ BOXES_CRYPT:0 ""
+
+ # "a Black Light Decoder"
+ KEY_A_DECODER:0 ""
+
+ # "Black Light Decoders"
+ KEYS_DECODER:0 ""
+
+ # "Black Light Cache"
+ BOX_NAME_BLACK_LIGHT_CACHE:0 ""
+
+ # "Black Light Caches"
+ BOXES_CACHE:0 ""
+
+ # "a Black Light Cipher"
+ KEY_A_CIPHER:0 ""
+
+ # "Black Light Ciphers"
+ KEYS_CIPHER:0 ""
+
+ # "Freighter Booty Boxes"
+ BOXES_FREIGHTER_BOOTY:0 ""
+
+ # "Freighter Cargo Boxes"
+ BOXES_FREIGHTER_CARGO:0 ""
+
+ # "Unboxing needs the game server restarted to keep its stash: boxes open as usual until then."
+ UBX_NEEDS_RESTART:0 ""
+
+ # "$BOX$ stashed ($COUNT$)."
+ UBX_BOX_STASHED:0 ""
+
+ # "Unknown box."
+ UBX_UNKNOWN_BOX:0 ""
+
+ # "No $BOXES$ stashed."
+ UBX_NONE_STASHED:0 ""
+
+ # "Fortune: the box held a second prize!"
+ UBX_FORTUNE_SECOND:0 ""
+
+ # "$COLOUR$ title colour"
+ UBX_TITLE_COLOUR:0 ""
+
+ # "1 in $COUNT$"
+ UBX_ONE_IN:0 ""
+
+ # "Nothing"
+ UBX_NOTHING:0 ""
+
+ # "the X-1 share"
+ UBX_X1_SHARE:0 ""
+
+ # "Fortune"
+ UBX_FORTUNE:0 ""
+
+ # "A Centurion design"
+ UBX_A_CENTURION_DESIGN:0 ""
+
+ # "Uridium ($DESIGN$, owned)"
+ UBX_URIDIUM_OWNED:0 ""
+
+ # "Out of $KEYS$."
+ UBX_OUT_OF_KEYS:0 ""
+
+ # "Could not open it."
+ UBX_COULD_NOT_OPEN:0 ""
+
+ # "Opened $COUNT$ $BOXES$: $PRIZES$, and $MORE$ more."
+ UBX_SUMMARY_MORE:0 ""
+
+ # "Opened $COUNT$ $BOXES$: $PRIZES$."
+ UBX_SUMMARY:0 ""
+
+ # "Jackpot money"
+ UBX_JACKPOT_MONEY:0 ""
+
+ # "with your bonuses and Luck"
+ UBX_WITH_BONUSES_AND_LUCK:0 ""
+
+ # "with your bonuses"
+ UBX_WITH_BONUSES:0 ""
+
+ # "$DRONE$ drone"
+ UBX_DRONE:0 ""
+
+ # "the whole drone; 50,000 Uridium if owned or no free bay"
+ UBX_WHOLE_DRONE:0 ""
+
+ # "G-design ship"
+ UBX_G_DESIGN_SHIP:0 ""
+
+ # "Diminisher, Sentinel, Spectrum, Solace or Venom; 10,000 Uridium if owned"
+ UBX_G_DESIGN_SHIPS:0 ""
+
+ # "LF-4 or CL04K-XL-CPU"
+ UBX_LF4_OR_CLOAK_CPU:0 ""
+
+ # "the cloak with 50 uses"
+ UBX_CLOAK_WITH_USES:0 ""
+
+ # "Elite gear or booster"
+ UBX_ELITE:0 ""
+
+ # "LF-3, SG3N-B02, G3N-7900, or a 10h DMG / SHD / HP / REP-B01"
+ UBX_ELITE_WHAT:0 ""
+
+ # "$DRONE$ drone blueprint"
+ UBX_DRONE_BLUEPRINT:0 ""
+
+ # "Hardware part"
+ UBX_HARDWARE:0 ""
+
+ # "HF cable, nano case, prismatic socket, nano condenser, hybrid processor or micro transistors"
+ UBX_HARDWARE_WHAT:0 ""
+
+ # "Supply bundle"
+ UBX_BUNDLE:0 ""
+
+ # "4-5 items"
+ UBX_BUNDLE_ITEMS:0 ""
+
+ # "ammo, rockets, EMPs, mines, log disks, jump vouchers, Extra Energy, Xenomit"
+ UBX_BUNDLE_WHAT:0 ""
+
+ # "Zeus on a Zeus Friday"
+ UBX_ZEUS_FRIDAY:0 ""
+
+ # "level 4: fitted on a P.E.T. of level 15 or more"
+ UBX_LEVEL_4:0 ""
+
+ # "the top $TOP$'s, besides their Booty Box"
+ UBX_TOP_BESIDES:0 ""
+
+ # "owned: $URIDIUM$ Uridium instead"
+ UBX_OWNED_INSTEAD:0 ""
+
+ # "Unstable module X1"
+ UBX_MODULE_X1:0 ""
+
+ # "any class, its ship rolled towards the one you fly"
+ UBX_ANY_CLASS:1 ""
+
+ # "Unstable module X2"
+ UBX_MODULE_X2:0 ""
+
+ # "Bundle $LETTER$"
+ UBX_BUNDLE_LETTER:0 ""
+
+ # "all $COUNT$ together"
+ UBX_ALL_TOGETHER:0 ""
+
+ # "with its bundle"
+ UBX_WITH_ITS_BUNDLE:0 ""
+
+ # "Group $COUNT$"
+ UBX_GROUP:0 ""
+
+ # "$N$ rolls"
+ UBX_ROLLS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_ROLLS_one:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_ROLLS_two:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_ROLLS_few:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_ROLLS_many:0 ""   # leave it empty if your language has no form of its own for this
+ UBX_ROLLS_other:0 ""   # every other number
+
+ # "on its own chance"
+ UBX_OWN_CHANCE:0 ""
+
+ # "each line on its own chance"
+ UBX_EACH_OWN_CHANCE:0 ""
+
+ # "1 roll: one of $COUNT$, or nothing ($CHANCE$)"
+ UBX_ROLL_OR_NOTHING:0 ""
+
+ # "1 roll: one of $COUNT$"
+ UBX_ROLL_ONE_OF:0 ""
+
+ # "Ability series"
+ UBX_SERIES_ABILITY:0 ""
+
+ # "Damage series"
+ UBX_SERIES_DAMAGE:0 ""
+
+ # "HP series"
+ UBX_SERIES_HP:0 ""
+
+ # "Shield series"
+ UBX_SERIES_SHIELD:0 ""
+
+ # "Speed series"
+ UBX_SERIES_SPEED:0 ""
+
+ # "Tyrannos series"
+ UBX_SERIES_TYRANNOS:0 ""
+
+ # "one of $COUNT$"
+ UBX_ONE_OF:0 ""
+
+ # "One roll a box: one prize, then its small, middle or large amount."
+ UBX_RULE_AMOUNTS:0 ""
+
+ # "The Bonus Box Doubler is running: every amount doubled."
+ UBX_DOUBLER:0 ""
+
+ # "Fortune: a second prize, $CHANCE$ of the time."
+ UBX_FORTUNE_NOTE:0 ""
+
+ # "Besides: the $COLOUR$ title colour, 1 in $COUNT$ boxes."
+ UBX_COLOUR_NOTE:0 ""
+
+ # "10,000 Uridium if owned"
+ UBX_URIDIUM_IF_OWNED:0 ""
+
+ # "LF-4 or cloak"
+ UBX_LF4_OR_CLOAK:0 ""
+
+ # "the cloak, 50 uses"
+ UBX_CLOAK_USES:0 ""
+
+ # "10 hours"
+ UBX_10_HOURS:0 ""
+
+ # "4-5 of $COUNT$ lines"
+ UBX_BUNDLE_LINES:0 ""
+
+ # "one line of the bundle: the chance it is in the box"
+ UBX_BUNDLE_LINE:0 ""
+
+ # "Your Luck is in these odds."
+ UBX_LUCK_NOTE:0 ""
+
+ # "A Zeus Day: the Zeus drone and its blueprints in place of the Apis's."
+ UBX_ZEUS_NOTE:0 ""
+
+ # "Fortune: a Green Booty Key besides, $CHANCE$ of the time."
+ UBX_FORTUNE_KEY_NOTE:0 ""
+
+ # "Besides: the $COLOUR$ title colour, 1 in $COUNT$ boxes (on a Zeus Day; Green on other days)."
+ UBX_COLOUR_NOTE_ZEUS:0 ""
+
+ # "Besides: the $COLOUR$ title colour, 1 in $COUNT$ boxes (Orange on a Zeus Day)."
+ UBX_COLOUR_NOTE_DAY:0 ""
+
+ # "Every box: all of these."
+ UBX_RULE_ALL:0 ""
+
+ # "Every box: one roll in each of groups 1-3, and each of group 4's lines on its own chance."
+ UBX_RULE_GROUPS:0 ""
+
+ # "The Freighter's top $TOP$'s, besides their Booty Box."
+ UBX_FREIGHTER_TOP:0 ""
+
+ # "$NAME$ series"
+ UBX_SERIES:0 ""
+
+ # "One roll a box: one of the Centurion's designs."
+ UBX_RULE_CENTURION:0 ""
+
+ # "A design you own has half the odds, halved again with each duplicate, its share going to the others; a duplicate pays $URIDIUM$ Uridium instead."
+ UBX_CENTURION_NOTE:0 ""
+
+ # "Beam bonus boxes, booty boxes, Black Light boxes and the Demaner Freighter's boxes into a stash, then open them in the Unboxing window: their odds, keys and an unboxing animation. Off: boxes open as you beam them."
+ UBX_SETTING_TIP:0 ""
+
+ # "Unboxing: stash boxes to open in the Unboxing window"
+ UNBOX_STASH_BOXES_TO_OPEN:0 ""
+
+ # boss-boxes.js
+
+ # "$ALIEN$ destroyed: you were in its top $TOP$ damage dealers -- your $BOX$ dropped by its wreck."
+ BOSS_BOX_TOP:0 ""
+
+ # "$ALIEN$ destroyed: you were in its top $TOP$ damage dealers -- your $BOX$ dropped by its wreck on $MAP$."
+ BOSS_BOX_TOP_ON:0 ""
+
+ # "$ALIEN$ destroyed: you were in its top $TOP$ damage dealers -- a second $BOX$ dropped by its wreck."
+ BOSS_BOX_SECOND:0 ""
+
+ # "$ALIEN$ destroyed: you were in its top $TOP$ damage dealers -- a second $BOX$ dropped by its wreck on $MAP$."
+ BOSS_BOX_SECOND_ON:0 ""
+
+ # "$ALIEN$ destroyed: your $BOX$ dropped by its wreck."
+ BOSS_BOX_YOURS:0 ""
+
+ # "$ALIEN$ destroyed: your $BOX$ dropped by its wreck on $MAP$."
+ BOSS_BOX_YOURS_ON:0 ""
+
+ # "You opened your $BOX$."
+ BOSS_BOX_OPENED:0 ""
+
+ # mineral-spawn.js
+
+ # "$ITEM$ Discovered!"
+ BOX_DISCOVERED:0 ""
+
+ # "You received $AMOUNT$ UCB-100 (P.E.T. Salvage Protocol)."
+ BOX_UCB_SALVAGED:0 ""
+
+ # "You received $AMOUNT$ UCB-100."
+ BOX_UCB:0 ""
+
+ # "You received $AMOUNT$ $ITEM$"
+ BOX_RECEIVED:0 ""
+
+ # "You received $AMOUNT$ Uridium"
+ BOX_RECEIVED_URIDIUM:0 ""
+
+ # "You received $AMOUNT$ Credits"
+ BOX_RECEIVED_CREDITS:0 ""
+
+ # "You received x$AMOUNT$ Extra Galaxy Gate Energy"
+ BOX_RECEIVED_ENERGY:0 ""
+
+ # "You received $MONEY$ Jackpot Money"
+ BOX_RECEIVED_JACKPOT:0 ""
+
+ # "Fortune: the box held a second prize!"
+ BOX_FORTUNE_SECOND:0 ""
+
+ # collection-beam-script.js
+
+ # "You need a Green Booty Key or 1,500 Uridium to open this box!"
+ BOX_NEEDS_GREEN_KEY_OR_URIDIUM:0 ""
+
+ # "You need a Green Booty Key to open this box!"
+ BOX_NEEDS_GREEN_KEY:0 ""
+
+ # "Cargo Full"
+ CARGO_FULL:0 ""
+
+ # "Collected $ITEM$."
+ BOX_COLLECTED:0 ""
+
+ # "You took $WHO$'s cargo box: -$COST$ Honour"
+ CARGO_BOX_TAKEN_OF:1 ""
+
+ # "You took another pilot's cargo box: -$COST$ Honour"
+ CARGO_BOX_TAKEN:1 ""
+
+ # "Jump Vouchers"
+ ITEM_JUMP_VOUCHERS:0 ""
+
+ # "Fortune: you found a Green Booty Key in the box!"
+ BOX_FORTUNE_KEY:0 ""
+
+ # "A rare find: the $COLOUR$ title colour was in the box!"
+ BOX_COLOUR_FOUND:0 ""
+
+ # "Purchased 1x Booty Key for 1,500 Uridium."
+ BOX_KEY_BOUGHT:0 ""
+
+ # "Unboxing failed: Insufficient keys and uridium."
+ BOX_NO_KEY_NO_URIDIUM:0 ""
+
+ # "You already own the $DRONE$ drone. Received $URIDIUM$ Uridium!"
+ BOX_DRONE_OWNED:0 ""
+
+ # "$DRONE$ drone already owned"
+ UBX_DRONE_OWNED:0 ""
+
+ # "LEGENDARY JACKPOT! You found a complete $DRONE$ Drone!"
+ BOX_DRONE_FOUND:0 ""
+
+ # "$DRONE$ Drone"
+ UBX_GOT_DRONE:0 ""
+
+ # "No free drone bay for the $DRONE$ drone. Received $URIDIUM$ Uridium!"
+ BOX_NO_DRONE_BAY:0 ""
+
+ # "no free bay for the $DRONE$ drone"
+ UBX_NO_DRONE_BAY:0 ""
+
+ # "You already own the $SHIP$. Received 10,000 Uridium instead!"
+ BOX_SHIP_OWNED:0 ""
+
+ # "the $SHIP$ already owned"
+ UBX_SHIP_OWNED:0 ""
+
+ # "JACKPOT! You found the $SHIP$!"
+ BOX_SHIP_FOUND:0 ""
+
+ # "You already own this design. Received 10,000 Uridium instead!"
+ BOX_DESIGN_OWNED:0 ""
+
+ # "design already owned"
+ UBX_DESIGN_OWNED:0 ""
+
+ # "JACKPOT! You found the $DESIGN$ design!"
+ BOX_DESIGN_FOUND:0 ""
+
+ # "$DESIGN$ design"
+ UBX_GOT_DESIGN:0 ""
+
+ # "JACKPOT! You found 1x LF-4 Laser!"
+ BOX_LF4_FOUND:0 ""
+
+ # "JACKPOT! You found 1x CL04K-XL-CPU (50 Uses)!"
+ BOX_CLOAK_FOUND:0 ""
+
+ # "CL04K-XL-CPU (50 uses)"
+ UBX_GOT_CLOAK:0 ""
+
+ # "You found $COUNT$x $ITEM$!"
+ BOX_ITEM_FOUND:0 ""
+
+ # "You found a 10h $BOOSTER$ Booster!"
+ BOX_BOOSTER_FOUND:0 ""
+
+ # "$BOOSTER$ Booster (10h)"
+ UBX_GOT_BOOSTER:0 ""
+
+ # "You found 1x $DRONE$ Drone Blueprint!"
+ BOX_BLUEPRINT_FOUND:0 ""
+
+ # "$DRONE$ Drone Blueprint"
+ UBX_GOT_BLUEPRINT:0 ""
+
+ # "You have collected $COUNT$ $ORE$."
+ CARGO_COLLECTED:0 ""
+
+ # "P.E.T. Salvage Protocol extracted extra $ITEM$!"
+ BOX_SALVAGE_EXTRA:0 ""
+
+ # "P.E.T. collected $COUNT$ $ITEM$."
+ BOX_PET_COLLECTED:0 ""
+
+ # "You collected $COUNT$ $ITEM$."
+ BOX_YOU_COLLECTED:0 ""
+
+ # "You collected $COUNT$x $ITEM$."
+ BOX_COLLECTED_TIMES:0 ""

@@ -1,0 +1,2914 @@
+l_language:
+ # index.html
+
+ # "User"
+ USER_USER:0 ""
+
+ # "Group"
+ GROUP_GROUP:0 ""
+
+ # "Enter name here..."
+ GROUP_ENTER_NAME_HERE:0 ""
+
+ # "Minimap"
+ MINIMAP_MINIMAP:0 ""
+
+ # "Log"
+ LOG_LOG:0 ""
+
+ # "Boosters"
+ BOOSTERS_BOOSTERS:0 ""
+
+ # "Shop"
+ SHOP_SHOP:0 ""
+
+ # "Premium Shop"
+ SHOP_PREMIUM_SHOP:0 ""
+
+ # "Auction"
+ SHOP_AUCTION:0 ""
+
+ # "SHIPS"
+ SHOP_SHIPS:0 ""
+
+ # "DRONES"
+ SHOP_DRONES:0 ""
+
+ # "WEAPONS"
+ SHOP_WEAPONS:0 ""
+
+ # "AMMO"
+ SHOP_AMMO:0 ""
+
+ # "GENERATORS"
+ SHOP_GENERATORS:0 ""
+
+ # "EXTRAS"
+ SHOP_EXTRAS:0 ""
+
+ # "P.E.T./GEAR"
+ SHOP_P_E_T_GEAR:0 ""
+
+ # "AI PROTOCOLS"
+ SHOP_AI_PROTOCOLS:0 ""
+
+ # "BOOSTERS"
+ SHOP_BOOSTERS:0 ""
+
+ # "DESIGNS"
+ SHOP_DESIGNS:0 ""
+
+ # "CUSTOMISATION"
+ SHOP_CUSTOMIZATION:1 ""
+
+ # "Quantity"
+ SHOP_QUANTITY:0 ""
+
+ # "MAX"
+ SHOP_MAX:0 ""
+
+ # "Buy"
+ SHOP_BUY:0 ""
+
+ # "PREMIUM"
+ SHOP_PREMIUM:0 ""
+
+ # "STARTER PACKS"
+ SHOP_STARTER_PACKS:0 ""
+
+ # "EQ. PACKS"
+ SHOP_EQ_PACKS:0 ""
+
+ # "AUCTION HOUSE"
+ SHOP_AUCTION_HOUSE:0 ""
+
+ # "Filter"
+ SHOP_FILTER:0 ""
+
+ # "HOURLY"
+ SHOP_HOURLY:0 ""
+
+ # "DAILY"
+ SHOP_DAILY:0 ""
+
+ # "WEEKLY"
+ SHOP_WEEKLY:0 ""
+
+ # "AUCTION"
+ SHOP_AUCTION_CAPS:0 ""
+
+ # "MY BIDS"
+ SHOP_MY_BIDS:0 ""
+
+ # "HISTORY"
+ SHOP_HISTORY:0 ""
+
+ # "Auction ends in:"
+ SHOP_AUCTION_ENDS_IN:0 ""
+
+ # "Ico."
+ SHOP_ICO:0 ""
+
+ # "Item Name"
+ SHOP_ITEM_NAME:0 ""
+
+ # "Type"
+ SHOP_TYPE:0 ""
+
+ # "Highest Bidder"
+ SHOP_HIGHEST_BIDDER:0 ""
+
+ # "Current Bid"
+ SHOP_CURRENT_BID:0 ""
+
+ # "Your Bid"
+ SHOP_YOUR_BID:0 ""
+
+ # "Instant Buy"
+ SHOP_INSTANT_BUY:0 ""
+
+ # "BID"
+ SHOP_BID:0 ""
+
+ # "INSTANT BUY"
+ SHOP_INSTANT_BUY_CAPS:0 ""
+
+ # "Star System"
+ MAP_STAR_SYSTEM:0 ""
+
+ # "Current Map"
+ MAP_CURRENT_MAP:0 ""
+
+ # "Selected Jump Destination"
+ MAP_SELECTED_JUMP_DESTINATION:0 ""
+
+ # "Jump Credits: ???"
+ MAP_JUMP_CREDITS:0 ""
+
+ # "JUMP"
+ MAP_JUMP:0 ""
+
+ # "Missions"
+ MISSIONS_MISSIONS:0 ""
+
+ # "Description"
+ MISSIONS_DESCRIPTION:0 ""
+
+ # "Overview"
+ MISSIONS_OVERVIEW:0 ""
+
+ # "Reward"
+ MISSIONS_REWARD:0 ""
+
+ # "Mission Title"
+ MISSIONS_MISSION_TITLE:0 ""
+
+ # "Mission objectives"
+ MISSIONS_MISSION_OBJECTIVES:0 ""
+
+ # "Mission rewards"
+ MISSIONS_MISSION_REWARDS:0 ""
+
+ # "Abort Mission"
+ MISSIONS_ABORT_MISSION:0 ""
+
+ # "Chat"
+ CHAT_CHAT:0 ""
+
+ # "Global"
+ CHAT_GLOBAL:0 ""
+
+ # "Clan Search"
+ CHAT_CLAN_SEARCH:0 ""
+
+ # "Clan"
+ CHAT_CLAN:0 ""
+
+ # "Group"
+ CHAT_GROUP:0 ""
+
+ # "Group Cmds"
+ CHAT_GROUP_CMDS:0 ""
+
+ # "Lord of War"
+ LOW_LORD_OF_WAR:0 ""
+
+ # "RECORD"
+ LOW_RECORD:0 ""
+
+ # "PILOTS"
+ LOW_PILOTS:0 ""
+
+ # "THIS RUN"
+ LOW_THIS_RUN:0 ""
+
+ # "AI RUNS"
+ LOW_AI_RUNS:0 ""
+
+ # "Daily Events"
+ EVENTS_DAILY_EVENTS:0 ""
+
+ # "Invasion Gate: result"
+ INVASION_INVASION_GATE_RESULT:0 ""
+
+ # "Team Deathmatch: result"
+ TDM_TEAM_DEATHMATCH_RESULT:0 ""
+
+ # "Hades"
+ HADES_HADES:0 ""
+
+ # "RECORD"
+ HADES_RECORD:0 ""
+
+ # "GROUP"
+ HADES_GROUP:0 ""
+
+ # "THIS RUN"
+ HADES_THIS_RUN:0 ""
+
+ # "PILOTS"
+ HADES_PILOTS:0 ""
+
+ # "Performance"
+ PERF_PERFORMANCE:0 ""
+
+ # "SYSTEM TELEMETRY"
+ PERF_SYSTEM_TELEMETRY:0 ""
+
+ # "FPS"
+ PERF_FPS:0 ""
+
+ # "Frametime"
+ PERF_FRAMETIME:0 ""
+
+ # "Main Thread"
+ PERF_MAIN_THREAD:0 ""
+
+ # "Sim Load"
+ PERF_SIM_LOAD:0 ""
+
+ # "Render Load"
+ PERF_RENDER_LOAD:0 ""
+
+ # "Heap vs Limit"
+ PERF_HEAP_VS_LIMIT:0 ""
+
+ # "Heap Memory"
+ PERF_HEAP_MEMORY:0 ""
+
+ # "Network Ping"
+ PERF_NETWORK_PING:0 ""
+
+ # "Tick Rate"
+ PERF_TICK_RATE:0 ""
+
+ # "Performance History"
+ PERF_PERFORMANCE_HISTORY:0 ""
+
+ # "Network / Thread Diagnostics"
+ PERF_NETWORK_THREAD_DIAGNOSTICS:0 ""
+
+ # "DPS Meter"
+ DPS_DPS_METER:0 ""
+
+ # "Reset"
+ DPS_RESET:0 ""
+
+ # "THIS FIGHT"
+ DPS_THIS_FIGHT:0 ""
+
+ # "Current DPS"
+ DPS_CURRENT_DPS:0 ""
+
+ # "Peak DPS"
+ DPS_PEAK_DPS:0 ""
+
+ # "Average DPS"
+ DPS_AVERAGE_DPS:0 ""
+
+ # "Total Damage"
+ DPS_TOTAL_DAMAGE:0 ""
+
+ # "Fight Time"
+ DPS_FIGHT_TIME:0 ""
+
+ # "Hit Rate"
+ DPS_HIT_RATE:0 ""
+
+ # "Biggest Hit"
+ DPS_BIGGEST_HIT:0 ""
+
+ # "Kills"
+ DPS_KILLS:0 ""
+
+ # "Damage per second"
+ DPS_DAMAGE_PER_SECOND:0 ""
+
+ # "No damage recorded yet"
+ DPS_NO_DAMAGE_RECORDED_YET:0 ""
+
+ # "Damage by source"
+ DPS_DAMAGE_BY_SOURCE:0 ""
+
+ # "Laser damage per x1 shot"
+ DPS_LASER_DAMAGE_PER_X1_SHOT:0 ""
+
+ # "Galaxy Gates"
+ GG_GALAXY_GATES:0 ""
+
+ # "Alpha Gate"
+ GG_ALPHA_GATE:0 ""
+
+ # "Beta Gate"
+ GG_BETA_GATE:0 ""
+
+ # "Gamma Gate"
+ GG_GAMMA_GATE:0 ""
+
+ # "Delta Gate"
+ GG_DELTA_GATE:0 ""
+
+ # "Epsilon Gate"
+ GG_EPSILON_GATE:0 ""
+
+ # "Zeta Gate"
+ GG_ZETA_GATE:0 ""
+
+ # "Kappa Gate"
+ GG_KAPPA_GATE:0 ""
+
+ # "Lambda Gate"
+ GG_LAMBDA_GATE:0 ""
+
+ # "Kronos Gate"
+ GG_KRONOS_GATE:0 ""
+
+ # "Hades Gate"
+ GG_HADES_GATE:0 ""
+
+ # "Kuiper Gate"
+ GG_KUIPER_GATE:0 ""
+
+ # "Buy Lives"
+ GG_BUY_LIVES:0 ""
+
+ # "Activate"
+ GG_ACTIVATE:0 ""
+
+ # "Uridium"
+ GG_URIDIUM:0 ""
+
+ # "Extra Energy"
+ GG_EXTRA_ENERGY:0 ""
+
+ # "MULTIPLIER"
+ GG_MULTIPLIER:0 ""
+
+ # "Activate multiplier upon next roll"
+ GG_ACTIVATE_MULTIPLIER_UPON_NEXT_ROLL:0 ""
+
+ # "LOG"
+ GG_LOG:0 ""
+
+ # "Eternal Black Light"
+ ETERNAL_ETERNAL_BLACK_LIGHT:0 ""
+
+ # "Overview"
+ ETERNAL_OVERVIEW:0 ""
+
+ # "Boosters"
+ ETERNAL_BOOSTERS:0 ""
+
+ # "Current Wave:"
+ ETERNAL_CURRENT_WAVE:0 ""
+
+ # "Furthest Wave:"
+ ETERNAL_FURTHEST_WAVE:0 ""
+
+ # "Eternal CPUs:"
+ ETERNAL_ETERNAL_CPUS:0 ""
+
+ # "Enter the Eternal Black Light Gate from X-BL maps with Eternal CPUs. Try to survive for as long as possible as the waves get harder and harder. Certain rewards will be capped to a maximum limit as you progress through the waves."
+ ETERNAL_ENTER_THE_ETERNAL_BLACK_LIGHT_GATE_FROM:1 ""
+
+ # "Active Boosters:"
+ ETERNAL_ACTIVE_BOOSTERS:0 ""
+
+ # "Booster Points:"
+ ETERNAL_BOOSTER_POINTS:0 ""
+
+ # "Refresh:"
+ ETERNAL_REFRESH:0 ""
+
+ # "Laser Accuracy"
+ ETERNAL_LASER_ACCURACY:0 ""
+
+ # "Damage"
+ ETERNAL_DAMAGE:0 ""
+
+ # "Hitpoints"
+ ETERNAL_HITPOINTS:0 ""
+
+ # "Help"
+ HELP_HELP:0 ""
+
+ # "Galaxy Gate Info - ALPHA"
+ GG_INFO_GALAXY_GATE_INFO_ALPHA:0 ""
+
+ # "Galaxy Gate Tier:"
+ GG_INFO_GALAXY_GATE_TIER:0 ""
+
+ # "Galaxy Gate Stats:"
+ GG_INFO_GALAXY_GATE_STATS:0 ""
+
+ # "Gate Name:"
+ GG_INFO_GATE_NAME:0 ""
+
+ # "Completed:"
+ GG_INFO_COMPLETED:0 ""
+
+ # "Best Tier:"
+ GG_INFO_BEST_TIER:0 ""
+
+ # "Fastest Time:"
+ GG_INFO_FASTEST_TIME:0 ""
+
+ # "Gates Built:"
+ GG_INFO_GATES_BUILT:0 ""
+
+ # "Wave Data:"
+ GG_INFO_WAVE_DATA:0 ""
+
+ # "Wave"
+ GG_INFO_WAVE:0 ""
+
+ # "Ico"
+ GG_INFO_ICO:0 ""
+
+ # "Alien"
+ GG_INFO_ALIEN:0 ""
+
+ # "Amount"
+ GG_INFO_AMOUNT:0 ""
+
+ # "Info (TT)"
+ GG_INFO_INFO_TT:0 ""
+
+ # "Progress"
+ GG_INFO_PROGRESS:0 ""
+
+ # "Galaxy Gate Rewards:"
+ GG_INFO_GALAXY_GATE_REWARDS:0 ""
+
+ # "Warning! You are about to delete your ship's current configuration. Do you really wish to proceed?"
+ PROMPT_WARNING_YOU_ARE_ABOUT_TO_DELETE_YOUR:0 ""
+
+ # "OK"
+ PROMPT_OK:0 ""
+
+ # "Transfer"
+ PROMPT_TRANSFER:0 ""
+
+ # "Sell"
+ PROMPT_SELL:0 ""
+
+ # "AMMO BUY ASSISTANT"
+ AMMO_AMMO_BUY_ASSISTANT:0 ""
+
+ # "Select the ammo type you'd like to buy for restocking."
+ AMMO_SELECT_THE_AMMO_TYPE_YOUD_LIKE_TO:0 ""
+
+ # "Automatically buys [ X ]"
+ AMMO_AUTOMATICALLY_BUYS_X:0 ""
+
+ # "CONFIRM"
+ AMMO_CONFIRM:0 ""
+
+ # "CANCEL"
+ AMMO_CANCEL:0 ""
+
+ # "Probabilities"
+ AMMO_PROBABILITIES:0 ""
+
+ # "Xenomit"
+ AMMO_XENOMIT:0 ""
+
+ # "Repair Credit"
+ AMMO_REPAIR_CREDIT:0 ""
+
+ # "Gate Parts -> Multipliers"
+ AMMO_GATE_PARTS_MULTIPLIERS:0 ""
+
+ # "Nanohull"
+ AMMO_NANOHULL:0 ""
+
+ # "Log Disk"
+ AMMO_LOG_DISK:0 ""
+
+ # "OK"
+ AMMO_OK:0 ""
+
+ # "You have been destroyed!"
+ DEATH_YOU_HAVE_BEEN_DESTROYED:0 ""
+
+ # "Destroyer:"
+ DEATH_DESTROYER:0 ""
+
+ # "Repair your ship to continue playing!"
+ DEATH_REPAIR_YOUR_SHIP_TO_CONTINUE_PLAYING:0 ""
+
+ # "No Charge"
+ DEATH_NO_CHARGE:0 ""
+
+ # "This repair is free!"
+ DEATH_THIS_REPAIR_IS_FREE:0 ""
+
+ # "Caution! After logging out, the repair options \"next jumpgate\" and \"on the spot\" are no longer available!"
+ DEATH_CAUTION_AFTER_LOGGING_OUT_THE_REPAIR_OPTIONS:0 ""
+
+ # "Free repair"
+ DEATH_FREE_REPAIR:0 ""
+
+ # "Communication Window - Mission Control"
+ MISSIONS_COMMUNICATION_WINDOW_MISSION_CONTROL:0 ""
+
+ # "Normal Missions"
+ MISSIONS_NORMAL_MISSIONS:0 ""
+
+ # "Challenges"
+ MISSIONS_CHALLENGES:0 ""
+
+ # "Daily Missions"
+ MISSIONS_DAILY_MISSIONS:0 ""
+
+ # "Weekly Missions"
+ MISSIONS_WEEKLY_MISSIONS:0 ""
+
+ # "Event Missions"
+ MISSIONS_EVENT_MISSIONS:0 ""
+
+ # "OVERVIEW"
+ MISSIONS_OVERVIEW_CAPS:0 ""
+
+ # "REWARD"
+ MISSIONS_REWARD_CAPS:0 ""
+
+ # "Accept Mission"
+ MISSIONS_ACCEPT_MISSION:0 ""
+
+ # "Note"
+ PROMPT_NOTE:0 ""
+
+ # "Prometid"
+ PROMPT_PROMETID:0 ""
+
+ # "How much do you want to produce?"
+ PROMPT_HOW_MUCH_DO_YOU_WANT_TO_PRODUCE:0 ""
+
+ # "Refine"
+ PROMPT_REFINE:0 ""
+
+ # "Quantity"
+ PROMPT_QUANTITY:0 ""
+
+ # "Upgrade"
+ PROMPT_UPGRADE:0 ""
+
+ # "Buy Slot"
+ PROMPT_BUY_SLOT:0 ""
+
+ # "FPS"
+ BAR_FPS:0 ""
+
+ # "MEM"
+ BAR_MEM:0 ""
+
+ # "PING"
+ BAR_PING:0 ""
+
+ # "LOSS"
+ BAR_LOSS:0 ""
+
+ # "Search the wiki"
+ HELP_SEARCH_THE_WIKI:0 ""
+
+ # dps-meter.js
+
+ # "Other ($COUNT$)"
+ DPS_OTHER:0 ""
+
+ # "FIGHT $FIGHT$ OF $COUNT$ (LIVE)"
+ DPS_FIGHT_LIVE:0 ""
+
+ # "FIGHT $FIGHT$ OF $COUNT$"
+ DPS_FIGHT:0 ""
+
+ # "NO FIGHTS YET"
+ DPS_NO_FIGHTS_YET:0 ""
+
+ # "Damage: $DAMAGE$"
+ DPS_DAMAGE:0 ""
+
+ # "Hits: $HITS$ of $SHOTS$ ($PERCENT$%)"
+ DPS_HITS_OF:0 ""
+
+ # "Hits: $HITS$"
+ DPS_HITS:0 ""
+
+ # "Biggest hit: $DAMAGE$"
+ DPS_BIGGEST_HIT_WAS:0 ""
+
+ # "Other sources"
+ DPS_OTHER_SOURCES:0 ""
+
+ # "$COUNT$ × $LASER$ on the hull"
+ DPS_ON_HULL:0 ""
+
+ # "$COUNT$ lasers on the hull"
+ DPS_LASERS_ON_HULL:0 ""
+
+ # "$COUNT$ × $LASER$ on drones"
+ DPS_ON_DRONES:0 ""
+
+ # "$COUNT$ × lasers on drones"
+ DPS_LASERS_ON_DRONES:0 ""
+
+ # "Laser upgrades"
+ DPS_LASER_UPGRADES:0 ""
+
+ # "No laser upgrades"
+ DPS_NO_LASER_UPGRADES:0 ""
+
+ # "Boosters"
+ DPS_BOOSTERS:0 ""
+
+ # "Design"
+ DPS_DESIGN:0 ""
+
+ # "Hull"
+ DPS_HULL:0 ""
+
+ # "No damage boosters"
+ DPS_NO_DAMAGE_BOOSTERS:0 ""
+
+ # "Laser ore"
+ DPS_LASER_ORE:0 ""
+
+ # "No laser ore"
+ DPS_NO_LASER_ORE:0 ""
+
+ # "Battle stations"
+ DPS_BATTLE_STATIONS:0 ""
+
+ # "No battle station bonus"
+ DPS_NO_BATTLE_STATION_BONUS:0 ""
+
+ # "Alien Hunter"
+ DPS_ALIEN_HUNTER:0 ""
+
+ # "Alien Hunter not learned"
+ DPS_ALIEN_HUNTER_NOT_LEARNED:0 ""
+
+ # "$FORMATION$ formation"
+ DPS_FORMATION:0 ""
+
+ # "Max per x1 shot"
+ DPS_MAX_PER_X1_SHOT:0 ""
+
+ # "Each shot rolls $PERCENT$–100%"
+ DPS_EACH_SHOT_ROLLS_100:0 ""
+
+ # "Infected"
+ DPS_INFECTED:0 ""
+
+ # "per shot"
+ DPS_PER_SHOT:0 ""
+
+ # "not active"
+ DPS_NOT_ACTIVE:0 ""
+
+ # "shield only"
+ DPS_SHIELD_ONLY:0 ""
+
+ # "×8 vs Invoke, Mindfire"
+ DPS_VS_INVOKE:0 ""
+
+ # "×8 vs Demaner hulls"
+ DPS_VS_DEMANER:0 ""
+
+ # "+×1 shield drain"
+ DPS_SHIELD_DRAIN:0 ""
+
+ # "infects pilots"
+ DPS_INFECTS:0 ""
+
+ # "aliens (×$FACTOR$ on pilots)"
+ DPS_ON_PILOTS:0 ""
+
+ # "Ammo: $AMMO$"
+ DPS_AMMO:0 ""
+
+ # "No lasers fitted"
+ DPS_NO_LASERS_FITTED:0 ""
+
+ # "DPS Meter"
+ WINDOW_DPS_METER:0 ""
+
+ # "Damage over the last $SECONDS$ seconds, per second."
+ DPS_DAMAGE_OVER_THE_LAST_SECONDS_PER:0 ""
+
+ # "The fight's best $SECONDS$ seconds, per second."
+ DPS_THE_FIGHTS_BEST_SECONDS_PER_SECOND:0 ""
+
+ # "Total damage over the fight, first shot to last."
+ DPS_TOTAL_DAMAGE_OVER_THE_FIGHT_FIRST:0 ""
+
+ # "Everything that landed this fight, overkill included."
+ DPS_EVERYTHING_THAT_LANDED_THIS_FIGHT_OVERKILL:0 ""
+
+ # "First shot to last. A fight ends after $SECONDS$ seconds without one."
+ DPS_FIRST_SHOT_TO_LAST_A_FIGHT:0 ""
+
+ # "$HITS$ of $SHOTS$ shots landed"
+ DPS_OF_SHOTS_LANDED:0 ""
+
+ # "No shots yet"
+ DPS_NO_SHOTS_YET:0 ""
+
+ # "A shot turned away by an escort screen or a deflector counts as a miss."
+ DPS_A_SHOT_TURNED_AWAY_BY_AN:0 ""
+
+ # "Biggest Hit"
+ DPS_BIGGEST_HIT_2:0 ""
+
+ # "$DAMAGE$ from $SOURCE$"
+ DPS_BIGGEST_FROM:0 ""
+
+ # "No hits yet"
+ DPS_NO_HITS_YET:0 ""
+
+ # "Targets destroyed by your own hit."
+ DPS_TARGETS_DESTROYED_BY_YOUR_OWN_HIT:0 ""
+
+ # "The last 30 seconds of the current fight."
+ DPS_THE_LAST_30_SECONDS_OF_THE:0 ""
+
+ # "Expand"
+ DPS_EXPAND:0 ""
+
+ # "Show the full breakdown."
+ DPS_SHOW_THE_FULL_BREAKDOWN:0 ""
+
+ # "Compact"
+ DPS_COMPACT:0 ""
+
+ # "Show just the headline numbers."
+ DPS_SHOW_JUST_THE_HEADLINE_NUMBERS:0 ""
+
+ # "Previous fight"
+ DPS_PREVIOUS_FIGHT:0 ""
+
+ # "Next fight"
+ DPS_NEXT_FIGHT:0 ""
+
+ # "Clear every recorded fight."
+ DPS_CLEAR_EVERY_RECORDED_FIGHT:0 ""
+
+ # hud-layout.js
+
+ # "Drag to move"
+ HUD_DRAG_TO_MOVE:0 ""
+
+ # "Change layout"
+ HUD_CHANGE_LAYOUT:0 ""
+
+ # "Config Interface"
+ HUD_CONFIG_INTERFACE:0 ""
+
+ # "Drag the bars to move them; change their layout with the arrows."
+ HUD_DRAG_THE_BARS_TO_MOVE_THEM:0 ""
+
+ # "Reset"
+ HUD_RESET:0 ""
+
+ # map-name-banner.js
+
+ # "Map $MAP$"
+ BANNER_MAP:0 ""
+
+ # minimap.js
+
+ # "Autopilot Cancelled"
+ MAP_AUTOPILOT_CANCELLED:0 ""
+
+ # "Arrived at Destination"
+ MAP_AUTOPILOT_ARRIVED:0 ""
+
+ # performance-monitor.js
+
+ # "RAM HEAP (MB)"
+ PERF_RAM_HEAP_MB:0 ""
+
+ # "WORST FRAME EACH SECOND (MS)"
+ PERF_WORST_FRAME_EACH_SECOND_MS:0 ""
+
+ # "MAIN THREAD A FRAME (MS)"
+ PERF_MAIN_THREAD_A_FRAME_MS:0 ""
+
+ # "ENGINE A FRAME (MS)"
+ PERF_ENGINE_A_FRAME_MS:0 ""
+
+ # "SIMULATION A FRAME (MS)"
+ PERF_SIMULATION_A_FRAME_MS:0 ""
+
+ # "GPU DRAW CALLS / SEC"
+ PERF_GPU_DRAW_CALLS_SEC:0 ""
+
+ # "OBJECTS SIMULATED (ALIENS ON EVERY MAP, AI PILOTS)"
+ PERF_OBJECTS_SIMULATED_ALIENS_ON_EVERY_MAP:0 ""
+
+ # "Frames drawn in the last second"
+ PERF_FRAMES_DRAWN_IN_THE_LAST_SECOND:0 ""
+
+ # "The last second's average frame"
+ PERF_THE_LAST_SECONDS_AVERAGE_FRAME:0 ""
+
+ # "The graph shows each second's worst"
+ PERF_THE_GRAPH_SHOWS_EACH_SECONDS_WORST:0 ""
+
+ # "Script, style, layout and paint in a frame, averaged over the last second:"
+ PERF_SCRIPT_STYLE_LAYOUT_AND_PAINT_IN:0 ""
+
+ # "how busy each frame is, whatever the refresh rate"
+ PERF_HOW_BUSY:0 ""
+
+ # "The engine's simulation in a frame, every phase but drawing, as a share of a 60 fps frame"
+ PERF_THE_ENGINES_SIMULATION_IN_A_FRAME:0 ""
+
+ # "Click for its systems"
+ PERF_CLICK_FOR_ITS_SYSTEMS:0 ""
+
+ # "The engine's drawing in a frame, as a share of a 60 fps frame"
+ PERF_THE_ENGINES_DRAWING_IN_A_FRAME:0 ""
+
+ # "The JS heap against the browser's ceiling"
+ PERF_THE_JS_HEAP_AGAINST_THE_BROWSERS:0 ""
+
+ # "Click for memory and what is being simulated"
+ PERF_CLICK_FOR_MEMORY_AND_WHAT_IS:0 ""
+
+ # "Memory & what is simulated"
+ PERF_MEMORY_WHAT_IS_SIMULATED:0 ""
+
+ # "Aliens on this map"
+ PERF_ALIENS_ON_THIS_MAP:0 ""
+
+ # "Aliens on other maps"
+ PERF_ALIENS_ON_OTHER_MAPS:0 ""
+
+ # "AI pilots on this map"
+ PERF_AI_PILOTS_ON_THIS_MAP:0 ""
+
+ # "AI pilots online"
+ PERF_AI_PILOTS_ONLINE:0 ""
+
+ # "Maps fighting unseen"
+ PERF_MAPS_FIGHTING_UNSEEN:0 ""
+
+ # "Live DOM nodes"
+ PERF_LIVE_DOM_NODES:0 ""
+
+ # "Assets fetched"
+ PERF_ASSETS_FETCHED:0 ""
+
+ # "Heap limit"
+ PERF_HEAP_LIMIT:0 ""
+
+ # "unavailable"
+ PERF_UNAVAILABLE:0 ""
+
+ # "Engine systems"
+ PERF_ENGINE_SYSTEMS:0 ""
+
+ # "Timing the engine: the first second is on its way..."
+ PERF_TIMING_THE_ENGINE_THE_FIRST_SECOND:0 ""
+
+ # "Drawing · ms a frame"
+ PERF_DRAWING_MS_A_FRAME:0 ""
+
+ # "Draw phase $MS$"
+ PERF_DRAW_PHASE:0 ""
+
+ # "$COUNT$ draw calls/s"
+ PERF_DRAW_CALLS:0 ""
+
+ # "sprites $READY$/$ALL$"
+ PERF_SPRITES:0 ""
+
+ # "$N$ canvases"
+ PERF_CANVASES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ PERF_CANVASES_one:0 ""   # leave it empty if your language has no form of its own for this
+ PERF_CANVASES_two:0 ""   # leave it empty if your language has no form of its own for this
+ PERF_CANVASES_few:0 ""   # leave it empty if your language has no form of its own for this
+ PERF_CANVASES_many:0 ""   # leave it empty if your language has no form of its own for this
+ PERF_CANVASES_other:0 ""   # every other number
+
+ # "Simulation · ms a frame"
+ PERF_SIMULATION_MS_A_FRAME:0 ""
+
+ # "Simulation $MS$, of it background $BACK$ · $CORES$ logical cores"
+ PERF_SIMULATION_OF_IT:0 ""
+
+ # "Engine systems · ms a frame"
+ PERF_ENGINE_SYSTEMS_MS_A_FRAME:0 ""
+
+ # "Engine $MS$ a frame: simulation $SIM$, drawing $DRAW$"
+ PERF_ENGINE_A_FRAME:0 ""
+
+ # "Back to every engine system and all four graphs"
+ PERF_BACK_TO_EVERY_ENGINE_SYSTEM_AND:0 ""
+
+ # "All systems"
+ PERF_ALL_SYSTEMS:0 ""
+
+ # prize-grid.js
+
+ # "No prizes yet."
+ PRIZE_NONE_YET:0 ""
+
+ # status-bar.js
+
+ # "Frozen"
+ BAR_FROZEN:0 ""
+
+ # "Your ship cannot move. It can still turn and fire."
+ BAR_YOUR_SHIP_CANNOT_MOVE_IT_CAN:0 ""
+
+ # "An EMP-01 breaks the ice."
+ BAR_AN_EMP_01_BREAKS_THE_ICE:0 ""
+
+ # "Slowed"
+ BAR_SLOWED:0 ""
+
+ # "Speed -$PCT$."
+ BAR_SPEED_LESS:0 ""
+
+ # "An EMP-01 ends it."
+ BAR_AN_EMP_01_ENDS_IT:0 ""
+
+ # "Infected"
+ BAR_INFECTED:0 ""
+
+ # "Maximum hull -$HULL$, speed -$SPEED$."
+ BAR_INFECTED_HULL_SPEED:0 ""
+
+ # "Maximum hull -$HULL$."
+ BAR_INFECTED_HULL:0 ""
+
+ # "Your lasers do 10% more damage."
+ BAR_YOUR_LASERS_DO_10_MORE_DAMAGE:0 ""
+
+ # "A Serum CPU cures it."
+ BAR_A_SERUM_CPU_CURES_IT:0 ""
+
+ # "Aim jammed"
+ BAR_AIM_JAMMED:0 ""
+
+ # "Your chance to hit is cut by $PCT$."
+ BAR_YOUR_CHANCE_TO_HIT_IS_CUT:0 ""
+
+ # "Controls reversed"
+ BAR_CONTROLS_REVERSED:0 ""
+
+ # "Your ship flies the opposite way to where you send it."
+ BAR_YOUR_SHIP_FLIES_THE_OPPOSITE_WAY:0 ""
+
+ # "Shields weakened"
+ BAR_SHIELDS_WEAKENED:0 ""
+
+ # "Your shield takes $PCT$ more damage from the lasers of the pilot who cast it."
+ BAR_YOUR_SHIELD_TAKES_MORE_DAMAGE_FROM:0 ""
+
+ # "Marked"
+ BAR_MARKED:0 ""
+
+ # "Every $COMPANY$ pilot does $PCT$ more damage to you."
+ BAR_MARKED_COMPANY:0 ""
+
+ # "Every pilot does $PCT$ more damage to you."
+ BAR_MARKED_ALL:0 ""
+
+ # "Singularity"
+ BAR_SINGULARITY:0 ""
+
+ # "Damage straight to your hull each second, a little more every time."
+ BAR_DAMAGE_STRAIGHT_TO_YOUR_HULL_EACH:0 ""
+
+ # "Fire drawn"
+ BAR_FIRE_DRAWN:0 ""
+
+ # "A Citadel holds your lock on itself."
+ BAR_A_CITADEL_HOLDS_YOUR_LOCK_ON:0 ""
+
+ # "Carrying a beacon"
+ BAR_CARRYING_A_BEACON:0 ""
+
+ # "Speed -$PCT$ until you deliver it or lose it."
+ BAR_SPEED_UNTIL_YOU_DELIVER_IT_OR:0 ""
+
+ # "Disguised"
+ BAR_DISGUISED:0 ""
+
+ # "A WIZ-X makes your ship look like something else."
+ BAR_A_WIZ_X_MAKES_YOUR_SHIP:0 ""
+
+ # "Invulnerable"
+ BAR_INVULNERABLE:0 ""
+
+ # "Nothing can damage your ship."
+ BAR_NOTHING_CAN_DAMAGE_YOUR_SHIP:0 ""
+
+ # "EMP protection"
+ BAR_EMP_PROTECTION:0 ""
+
+ # "Nobody can lock on to your ship."
+ BAR_NOBODY_CAN_LOCK_ON_TO_YOUR:0 ""
+
+ # "Cloaked"
+ BAR_CLOAKED:0 ""
+
+ # "Aliens and other pilots cannot see you."
+ BAR_ALIENS_AND_OTHER_PILOTS_CANNOT_SEE:0 ""
+
+ # "Attacking ends it."
+ BAR_ATTACKING_ENDS_IT:0 ""
+
+ # "Ultimate Cloaking"
+ BAR_ULTIMATE_CLOAKING:0 ""
+
+ # "Nobody can see you, on their minimap either, and an EMP does not end it."
+ BAR_NOBODY_CAN_SEE_YOU_ON_THEIR:0 ""
+
+ # "Attacking, collecting or jumping does."
+ BAR_ATTACKING_COLLECTING_OR_JUMPING_DOES:0 ""
+
+ # "The Fortress"
+ BAR_THE_FORTRESS:0 ""
+
+ # "Your shield takes $PCT$ less damage."
+ BAR_YOUR_SHIELD_TAKES_LESS_DAMAGE:0 ""
+
+ # "Prismatic Shielding"
+ BAR_PRISMATIC_SHIELDING:0 ""
+
+ # "Lasers do $PCT$ less damage to you."
+ BAR_LASERS_DO_LESS_DAMAGE_TO_YOU:0 ""
+
+ # "Your own do $PCT$ less."
+ BAR_YOUR_OWN_DO_LESS:0 ""
+
+ # "Fortify"
+ BAR_FORTIFY:0 ""
+
+ # "You take $PCT$ less damage."
+ BAR_YOU_TAKE_LESS_DAMAGE:0 ""
+
+ # "Your ship cannot move or jump."
+ BAR_YOUR_SHIP_CANNOT_MOVE_OR_JUMP:0 ""
+
+ # "Protection"
+ BAR_PROTECTION:0 ""
+
+ # "You take $PCT$ of the damage done to allied pilots within $RADIUS$."
+ BAR_YOU_TAKE_OF_THE_DAMAGE_DONE:0 ""
+
+ # "Travel"
+ BAR_TRAVEL:0 ""
+
+ # "Speed +$PCT$."
+ BAR_SPEED_MORE:0 ""
+
+ # "Speed Buff"
+ BAR_SPEED_BUFF:0 ""
+
+ # "Scramble"
+ BAR_SCRAMBLE:0 ""
+
+ # "Evasion +$EVASION$, laser damage +$LASER$, speed +$SPEED$."
+ BAR_SCRAMBLE_GIVES:0 ""
+
+ # "It costs $PCT$ of your maximum shield each second, and ends when the shield is gone."
+ BAR_IT_COSTS_OF_YOUR_MAXIMUM_SHIELD:0 ""
+
+ # "Recon"
+ BAR_RECON:0 ""
+
+ # "Your minimap shows twice as far."
+ BAR_RECON_TWICE:0 ""
+
+ # "Your minimap shows $N$ times as far."
+ BAR_RECON_TIMES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ BAR_RECON_TIMES_one:0 ""   # leave it empty if your language has no form of its own for this
+ BAR_RECON_TIMES_two:0 ""   # leave it empty if your language has no form of its own for this
+ BAR_RECON_TIMES_few:0 ""   # leave it empty if your language has no form of its own for this
+ BAR_RECON_TIMES_many:0 ""   # leave it empty if your language has no form of its own for this
+ BAR_RECON_TIMES_other:0 ""   # every other number
+
+ # "HP Repair"
+ BAR_HP_REPAIR:0 ""
+
+ # "$VN$ hull a second."
+ BAR_HULL_A_SECOND:0 ""
+
+ # "Shield Repair"
+ BAR_SHIELD_REPAIR:0 ""
+
+ # "$VN$ shield a second."
+ BAR_SHIELD_A_SECOND:0 ""
+
+ # "Repair Pod"
+ BAR_REPAIR_POD:0 ""
+
+ # "$VN$ hull a second while you are near the pod."
+ BAR_HULL_A_SECOND_WHILE_YOU_ARE:0 ""
+
+ # "Battle Repair Robot"
+ BAR_BATTLE_REPAIR_ROBOT:0 ""
+
+ # "$PER_SECOND$ hull a second, in a fight too."
+ BAR_HULL_A_SECOND_IN_A_FIGHT:0 ""
+
+ # "Energy Leech"
+ BAR_ENERGY_LEECH:0 ""
+
+ # "$PCT$ of your laser damage comes back as hull."
+ BAR_OF_YOUR_LASER_DAMAGE_COMES_BACK:0 ""
+
+ # "Not with $AMMO$."
+ BAR_LEECH_NOT_WITH:0 ""
+
+ # "Precision Targeter"
+ BAR_PRECISION_TARGETER:0 ""
+
+ # "Every rocket you fire hits."
+ BAR_EVERY_ROCKET_YOU_FIRE_HITS:0 ""
+
+ # "Harmless"
+ BAR_HARMLESS:0 ""
+
+ # "Debuff"
+ BAR_DEBUFF:0 ""
+
+ # "Buff"
+ BAR_BUFF:0 ""
+
+ # "Over"
+ BAR_OVER:0 ""
+
+ # "Time left: $LEFT$"
+ BAR_TIME_LEFT:0 ""
+
+ # "No time limit"
+ BAR_NO_TIME_LIMIT:0 ""
+
+ # "$N$ more"
+ BAR_MORE_zero:0 ""   # leave it empty if your language has no form of its own for this
+ BAR_MORE_one:0 ""   # leave it empty if your language has no form of its own for this
+ BAR_MORE_two:0 ""   # leave it empty if your language has no form of its own for this
+ BAR_MORE_few:0 ""   # leave it empty if your language has no form of its own for this
+ BAR_MORE_many:0 ""   # leave it empty if your language has no form of its own for this
+ BAR_MORE_other:0 ""   # every other number
+
+ # "Darker Orbit: Perihelion"
+ BAR_THE_GAMES_NAME:0 ""
+
+ # "$STAGE$ version $NUMBER$, “$NAME$”"
+ BAR_VERSION:0 ""
+
+ # "Installed and on."
+ BAR_INSTALLED_AND_ON:0 ""
+
+ # "Adds $PARTS$."
+ BAR_DLC_ADDS:0 ""
+
+ # "Frames a second"
+ BAR_FRAMES_A_SECOND:0 ""
+
+ # "How often the picture is drawn anew. Your screen's own rate is the most it can be."
+ BAR_HOW_OFTEN_THE_PICTURE_IS_DRAWN:0 ""
+
+ # "Slowest frame of the last second: $PERF_FRAME_WORST$ ms"
+ BAR_SLOWEST_FRAME_OF_THE_LAST_SECOND:0 ""
+
+ # "Memory"
+ BAR_MEMORY:0 ""
+
+ # "What the game holds in memory on this computer, its pictures and sounds aside."
+ BAR_WHAT_THE_GAME_HOLDS_IN_MEMORY:0 ""
+
+ # "Now: $VALUE$ MB"
+ BAR_NOW_MB:0 ""
+
+ # "This browser does not say."
+ BAR_THIS_BROWSER_DOES_NOT_SAY:0 ""
+
+ # "Packet loss"
+ BAR_PACKET_LOSS:0 ""
+
+ # "Of the updates expected from the server in the last 30 seconds, the share that did not arrive in time."
+ BAR_OF_THE_UPDATES_EXPECTED_FROM_THE:0 ""
+
+ # idb-ammo.js
+
+ # "Climbing battery: x1, then +1.25 with each hit to x6; back to x1 after 3 seconds without a hit."
+ ITEM_ABOUT_IDB_125:0 ""
+
+ # "x$FROM$ to x$MOST$, climbing"
+ HELP_IDB_CLIMBING:0 ""
+
+ # "Laser Battery: x1, +1.25 with each hit to x6"
+ IDB_TIP_BATTERY:0 ""
+
+ # "Back to x1 after 3 seconds without a hit"
+ IDB_TIP_BACK:0 ""
+
+ # "Name: $NAME$"
+ TIP_NAME:0 ""
+
+ # "Type: $TYPE$"
+ TIP_TYPE:0 ""
+
+ # prc-boosters.js
+
+ # "The Special Probability Booster increases the amount of Hybrid Alloy and Indoctrine Oil you receive by 20% for 10 h."
+ ITEM_ABOUT_PRC_B01:0 ""
+
+ # "The shared Special Probability Booster increases the amount of Hybrid Alloy and Indoctrine Oil you receive by 10% and gives 5% to every other member of your group for 10 h. Made in the Assembly."
+ ITEM_ABOUT_PRC_B02:0 ""
+
+ # aliens.js
+
+ # "Battlerays have been sighted in this sector."
+ LOG_BATTLERAYS_HERE:0 ""
+
+ # combat-mechanics.js
+
+ # "WARNING: Infected by PIB-100 spores!"
+ STATUS_INFECTED_PIB:0 ""
+
+ # "$CREDITS$ repair credits, or $URIDIUM$ Uridium: doubled by each repair today, back to normal at midnight."
+ REPAIR_PRICE_DOUBLED:0 ""
+
+ # "Repair at the next jumpgate is available again in $TIME$."
+ REPAIR_GATE_WAIT:0 ""
+
+ # "Repair on the spot is available again in $TIME$."
+ REPAIR_SPOT_WAIT:0 ""
+
+ # "Free"
+ REPAIR_FREE:0 ""
+
+ # "Free for Premium members!"
+ REPAIR_FREE_PREMIUM:0 ""
+
+ # "1 Repair Credit"
+ REPAIR_ONE_CREDIT:0 ""
+
+ # "$URIDIUM$ Uridium: you have no repair credits."
+ REPAIR_URIDIUM:0 ""
+
+ # "Respawn in your spawn zone, at full strength."
+ REPAIR_TDM:0 ""
+
+ # "Respawn inside the Invasion, at its entry, at full strength. Your points are kept."
+ REPAIR_INVASION:0 ""
+
+ # "Respawn inside the Quarantine Zone, at its gate."
+ REPAIR_QZ:0 ""
+
+ # "Respawn inside the Hades gate. One of the gate's lives has already been spent."
+ REPAIR_HADES:0 ""
+
+ # "That repair is available again in $TIME$."
+ REPAIR_WAIT:0 ""
+
+ # "Repair failed: needs $N$ repair credits or $URIDIUM$ Uridium."
+ REPAIR_FAILED_zero:0 ""   # leave it empty if your language has no form of its own for this
+ REPAIR_FAILED_one:0 ""   # leave it empty if your language has no form of its own for this
+ REPAIR_FAILED_two:0 ""   # leave it empty if your language has no form of its own for this
+ REPAIR_FAILED_few:0 ""   # leave it empty if your language has no form of its own for this
+ REPAIR_FAILED_many:0 ""   # leave it empty if your language has no form of its own for this
+ REPAIR_FAILED_other:0 ""   # every other number
+
+ # "Emergency tow: repaired clear of the radiation zone."
+ REPAIR_TOW:0 ""
+
+ # "Ship repaired. Option used: $OPTION$"
+ REPAIR_DONE:0 ""
+
+ # "FREE"
+ REPAIR_USED_FREE:0 ""
+
+ # "PORT"
+ REPAIR_USED_PORT:0 ""
+
+ # "ONSPOT"
+ REPAIR_USED_ON_SPOT:0 ""
+
+ # "1 life"
+ REPAIR_ONE_LIFE:0 ""
+
+ # "Hades: the respawn inside the gate has lapsed - the free repair home is left."
+ REPAIR_HADES_LAPSED:0 ""
+
+ # "WAIT $SECONDS$S"
+ REPAIR_BUTTON_WAIT:0 ""
+
+ # "Rocket mineral boost depleted!"
+ FIGHT_ROCKET_ORE_GONE:0 ""
+
+ # "Cloaking is jammed inside a Galaxy Gate."
+ CLOAK_NOT_IN_GATE:0 ""
+
+ # "Only the Ultimate Cloak works in ???."
+ CLOAK_ONLY_ULTIMATE:0 ""
+
+ # "You cannot cloak while carrying a beacon."
+ CLOAK_NOT_WITH_BEACON:0 ""
+
+ # "The palladium seam is jamming your cloaking device."
+ CLOAK_PALLADIUM:0 ""
+
+ # "Ultimate Cloak ended: cloaking mechanism engaged."
+ CLOAK_ULTIMATE_ENDED:0 ""
+
+ # "Cloaking mechanism engaged."
+ CLOAK_ON:0 ""
+
+ # "Cloaking deactivated!"
+ CLOAK_OFF:0 ""
+
+ # "P.E.T. out of laser ammunition!"
+ PET_NO_AMMO:0 ""
+
+ # combat-ai.js
+
+ # "$ALIEN$ compromised ship mobility!"
+ FIGHT_SLOWED:0 ""
+
+ # combat-core.js
+
+ # "Target out of range."
+ FIGHT_OUT_OF_RANGE:0 ""
+
+ # "Resuming attack."
+ FIGHT_RESUMING:0 ""
+
+ # "Laser mineral boost depleted!"
+ FIGHT_LASER_BOOST_GONE:0 ""
+
+ # "Ammunition Depleted: $ITEM$"
+ FIGHT_AMMO_GONE:0 ""
+
+ # "Out of ammunition: $ITEM$"
+ LOG_OUT_OF_AMMO:0 ""
+
+ # "Out of $ITEM$: switched to $NEXT$."
+ FIGHT_AMMO_SWITCHED:0 ""
+
+ # "$ITEM$ is recharging ($SECONDS$s)."
+ FIGHT_ROCKET_RECHARGING:0 ""
+
+ # combat-damage.js
+
+ # "$ALIEN$ destroyed: your group took it -- your share of its credits and uridium."
+ BOSS_PAY_GROUP:0 ""
+
+ # "$ALIEN$ destroyed: you were in its top $COUNT$ damage dealers -- full rewards."
+ BOSS_PAY_TOP:0 ""
+
+ # "$ALIEN$ destroyed: you were not in its top $COUNT$ damage dealers."
+ BOSS_PAY_NOT_TOP:0 ""
+
+ # "$ALIEN$ destroyed: your share of the rewards is $SHARE$ ($DAMAGE$ of its damage)."
+ BOSS_PAY_SHARE:0 ""
+
+ # "$ALIEN$ destroyed: under $PERCENT$% of its damage -- no share of the rewards."
+ BOSS_PAY_NONE:0 ""
+
+ # "Unknown Hazard"
+ DEATH_UNKNOWN_HAZARD:0 ""
+
+ # combat-utils.js
+
+ # "You received $N$ Silver Keys."
+ LOG_SILVER_KEYS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ LOG_SILVER_KEYS_one:0 ""   # leave it empty if your language has no form of its own for this
+ LOG_SILVER_KEYS_two:0 ""   # leave it empty if your language has no form of its own for this
+ LOG_SILVER_KEYS_few:0 ""   # leave it empty if your language has no form of its own for this
+ LOG_SILVER_KEYS_many:0 ""   # leave it empty if your language has no form of its own for this
+ LOG_SILVER_KEYS_other:0 ""   # every other number
+
+ # "You received $AMOUNT$ $ITEM$."
+ LOG_YOU_RECEIVED:0 ""
+
+ # "WARNING: You dropped $AMOUNT$ cargo upon destruction!"
+ LOG_CARGO_DROPPED:0 ""
+
+ # pvp-rewards.js
+
+ # "Pushing: $NAME$ destroyed $COUNT$ times in 24 hours: -$HONOUR$ Honour"
+ PVP_PUSHING_COST:1 ""
+
+ # "$NAME$ destroyed $COUNT$ times in 24 hours: 1/$SHARE$ of the Honour. The next one costs you Honour"
+ PVP_PUSHING_LAST:1 ""
+
+ # "$NAME$ destroyed $COUNT$ times in 24 hours: 1/$SHARE$ of the Honour"
+ PVP_PUSHING_SHARE:1 ""
+
+ # "That pilot"
+ PVP_THAT_PILOT:0 ""
+
+ # "Friendly fire: -$HONOUR$ Honour"
+ PVP_FRIENDLY_FIRE:1 ""
+
+ # "A pilot under level $LEVEL$: -$HONOUR$ Honour"
+ PVP_UNDER_LEVEL:1 ""
+
+ # "A pilot under level $LEVEL$, but $REASON$: no honour lost"
+ PVP_UNDER_LEVEL_WAIVED:0 ""
+
+ # "your clans are at war"
+ PVP_WAIVED_WAR:0 ""
+
+ # "in your company's space (territorial defence)"
+ PVP_WAIVED_TERRITORY:0 ""
+
+ # "on 4-4"
+ PVP_WAIVED_BATTLE:0 ""
+
+ # "it was attacking your clan's battle station"
+ PVP_WAIVED_STATION:0 ""
+
+ # "in a match"
+ PVP_WAIVED_ARENA:0 ""
+
+ # emperor-abilities.js
+
+ # "HP-Buff"
+ EMPEROR_HP_BUFF:0 ""
+
+ # "SHD-Buff"
+ EMPEROR_SHD_BUFF:0 ""
+
+ # "DMG-Buff"
+ EMPEROR_DMG_BUFF:0 ""
+
+ # "Emperor Kristallon throws a sticky bomb at you!"
+ EMPEROR_THROWS_BOMB:0 ""
+
+ # "Your Insta-Shield stopped the sticky bomb!"
+ EMPEROR_BOMB_STOPPED:0 ""
+
+ # "Sticky bomb on you: $DAMAGE$ each, split $COUNT$ ways."
+ EMPEROR_BOMB_SPLIT_YOU:0 ""
+
+ # "Sticky bomb on $NAME$: $DAMAGE$ each, split $COUNT$ ways."
+ EMPEROR_BOMB_SPLIT:0 ""
+
+ # "Sticky bomb: the full $DAMAGE$ on you."
+ EMPEROR_BOMB_WHOLE:0 ""
+
+ # "A sticky bomb latched onto you - ISH as the ring turns red (the last $SECONDS$ s), or stack up with your group to share the blast!"
+ EMPEROR_BOMB_LATCHED:0 ""
+
+ # "Emperor Kristallon's shock wave charged your ship $CHARGE$! Keep $DISTANCE$ px clear of $OTHER_CHARGE$ ships for $SECONDS$ s."
+ EMPEROR_CHARGED:0 ""
+
+ # "Emperor Sibelon speeds off for a buff capsule!"
+ EMPEROR_CAPSULE_GOES:0 ""
+
+ # "it deals $PERCENT$% more and takes $PERCENT$% less until its next capsule"
+ EMPEROR_BUFF_DAMAGE:0 ""
+
+ # "+$AMOUNT$ hull"
+ EMPEROR_BUFF_HULL:0 ""
+
+ # "its hull was already full"
+ EMPEROR_BUFF_HULL_FULL:0 ""
+
+ # "+$AMOUNT$ shield"
+ EMPEROR_BUFF_SHIELD:0 ""
+
+ # "its shield was already full"
+ EMPEROR_BUFF_SHIELD_FULL:0 ""
+
+ # "Emperor Sibelon picked up a buff capsule - $BUFF$: $EFFECT$. It laid $N$ mines!"
+ EMPEROR_CAPSULE_TAKEN_zero:0 ""   # leave it empty if your language has no form of its own for this
+ EMPEROR_CAPSULE_TAKEN_one:0 ""   # leave it empty if your language has no form of its own for this
+ EMPEROR_CAPSULE_TAKEN_two:0 ""   # leave it empty if your language has no form of its own for this
+ EMPEROR_CAPSULE_TAKEN_few:0 ""   # leave it empty if your language has no form of its own for this
+ EMPEROR_CAPSULE_TAKEN_many:0 ""   # leave it empty if your language has no form of its own for this
+ EMPEROR_CAPSULE_TAKEN_other:0 ""   # every other number
+
+ # "Emperor Lordakium is jumping away!"
+ EMPEROR_LORD_JUMPS:0 ""
+
+ # "Emperor Lordakium is hiding among decoys - shoot to find the real one!"
+ EMPEROR_LORD_HIDES:0 ""
+
+ # "You found the real Emperor Lordakium!"
+ EMPEROR_LORD_FOUND_BY_YOU:0 ""
+
+ # "$NAME$ found the real Emperor Lordakium!"
+ EMPEROR_LORD_FOUND_BY:0 ""
+
+ # "A decoy! It blew up harmlessly."
+ EMPEROR_DECOY:0 ""
+
+ # "ISH!"
+ EMPEROR_ISH_NOW:0 ""
+
+ # mine-mechanics.js
+
+ # "Mine launcher is cooling down."
+ MINE_COOLING:0 ""
+
+ # "Module is cooling down."
+ MINE_MODULE_COOLING:0 ""
+
+ # "Mines cannot be deployed inside a Galaxy Gate."
+ MINE_NOT_IN_GATE:0 ""
+
+ # "Mines cannot be deployed in this sector."
+ MINE_NOT_HERE:0 ""
+
+ # "Mines cannot be deployed at a jumpgate."
+ MINE_NOT_AT_GATE:0 ""
+
+ # "Mines cannot be deployed at a base."
+ MINE_NOT_AT_BASE:0 ""
+
+ # "$ITEM$ armed and live."
+ MINE_ARMED:0 ""
+
+ # "EMP detonated! Sensors jammed."
+ MINE_EMP_HIT:0 ""
+
+ # "WARNING: Mobility compromised by SL-M01!"
+ STATUS_SLOWED_SLM:0 ""
+
+ # "WARNING: Infected by IM-01 Spores!"
+ STATUS_INFECTED_IM:0 ""
+
+ # "$ITEM$ Mine"
+ DEATH_BY_MINE:0 ""
+
+ # "Your EMP broke the Singularity II on your ship."
+ MINE_EMP_BROKE_SINGULARITY:0 ""
+
+ # "EMP deployed! Sensor stealth active for 4 seconds."
+ MINE_EMP_USED:0 ""
+
+ # "Smart Bomb is recharging."
+ SMART_BOMB_RECHARGING:0 ""
+
+ # "Smart Bomb failed: Requires 10 ACM-1 Mines."
+ SMART_BOMB_NO_MINES:0 ""
+
+ # "Smart Bomb failed: Requires 100 Xenomit."
+ SMART_BOMB_NO_XENOMIT:0 ""
+
+ # "Smart Bomb detonated!"
+ SMART_BOMB_USED:0 ""
+
+ # "Insta-Shield is recharging."
+ INSTA_SHIELD_RECHARGING:0 ""
+
+ # "Insta-Shield failed: Requires 10 ACM-1 Mines."
+ INSTA_SHIELD_NO_MINES:0 ""
+
+ # "Insta-Shield failed: Requires 100 Xenomit."
+ INSTA_SHIELD_NO_XENOMIT:0 ""
+
+ # "Insta-Shield Activated! Invulnerable for 3 seconds."
+ INSTA_SHIELD_USED:0 ""
+
+ # pet-engine.js
+
+ # "P.E.T. out of fuel! Deactivating."
+ PET_OUT_OF_FUEL:1 ""
+
+ # "P.E.T. Repair Complete."
+ PET_REPAIR_DONE:0 ""
+
+ # "P.E.T. Repairer deactivated: Out of fuel!"
+ PET_REPAIRER_NO_FUEL:0 ""
+
+ # "Combo Repair activated! Healing for $SECONDS$ seconds."
+ PET_COMBO_REPAIR_ON:0 ""
+
+ # "Combo Repair aborted: Out of fuel!"
+ PET_COMBO_REPAIR_NO_FUEL:0 ""
+
+ # "Combo Repair complete."
+ PET_COMBO_REPAIR_DONE:0 ""
+
+ # "Combo Guard activated! Mitigation active."
+ PET_COMBO_GUARD_ON:0 ""
+
+ # "Combo Guard aborted: Out of fuel!"
+ PET_COMBO_GUARD_NO_FUEL:0 ""
+
+ # "Combo Guard completed. Switching to standard Guard Mode."
+ PET_COMBO_GUARD_DONE:0 ""
+
+ # "Your P.E.T. reached Level $LEVEL$!"
+ PET_REACHED_LEVEL:0 ""
+
+ # "FB-X-CPU Auto-Buy: Purchased 10,000 P.E.T. Fuel for 2,500 Uridium."
+ PET_AUTO_BOUGHT:0 ""
+
+ # "FB-X-CPU Failed: Insufficient Uridium for auto-buy. CPU Deactivated."
+ PET_AUTO_BUY_FAILED:0 ""
+
+ # "Your P.E.T. has been destroyed."
+ PET_WAS_DESTROYED:0 ""
+
+ # status-effects.js
+
+ # "Sensor stealth dissipated. Ship is targetable."
+ EFFECT_STEALTH_GONE:0 ""
+
+ # "The ice breaks: mobility restored."
+ EFFECT_ICE_BROKE:0 ""
+
+ # "Mobility restored. Slow effect dissipated."
+ EFFECT_SLOW_GONE:0 ""
+
+ # "Infection cured."
+ EFFECT_CURED:0 ""
+
+ # wiz-x.js
+
+ # "WIZ-X: you look like a $FORM$ for $SECONDS$ seconds."
+ WIZ_X_LOOKS_LIKE:0 ""
+
+ # language.js
+
+ # "$PLACE$st"
+ PLACE_ST:0 ""
+
+ # "$PLACE$nd"
+ PLACE_ND:0 ""
+
+ # "$PLACE$rd"
+ PLACE_RD:0 ""
+
+ # "$PLACE$th"
+ PLACE_TH:0 ""
+
+ # "$DAYS$ d $HOURS$ h"
+ LEFT_DAYS:0 ""
+
+ # "$SECONDS$ s"
+ TIME_S:0 ""
+
+ # chat-commands.js
+
+ # "All"
+ CHAT_CMD_ALL:0 ""
+
+ # "How the group flies about you under Follow me, Defend me, Attack aliens and Regroup. It applies at once."
+ CHAT_CMD_SHAPE_ABOUT:0 ""
+
+ # "Formation"
+ CHAT_CMD_SHAPE:0 ""
+
+ # "Order"
+ CHAT_CMD_ORDER:0 ""
+
+ # "Give the chosen order to every AI pilot in the group. They drop what they are doing and obey."
+ CHAT_CMD_ORDER_ALL_ABOUT:0 ""
+
+ # "Missions"
+ CHAT_CMD_MISSIONS:0 ""
+
+ # "Ask the group what missions they are on: each answers with its missions as blocks."
+ CHAT_CMD_MISSIONS_ABOUT:0 ""
+
+ # "Goals"
+ CHAT_CMD_GOALS:0 ""
+
+ # "Ask the group for their goals: each answers with its day, week and month goals as blocks."
+ CHAT_CMD_GOALS_ABOUT:0 ""
+
+ # "Give this pilot the chosen order."
+ CHAT_CMD_ORDER_ONE_ABOUT:0 ""
+
+ # "M"
+ CHAT_CMD_M:0 ""
+
+ # "Ask for its missions."
+ CHAT_CMD_M_ABOUT:0 ""
+
+ # "G"
+ CHAT_CMD_G:0 ""
+
+ # "Ask for its goals."
+ CHAT_CMD_G_ABOUT:0 ""
+
+ # "offline"
+ CHAT_CMD_OFFLINE:0 ""
+
+ # "destroyed"
+ CHAT_CMD_DESTROYED:0 ""
+
+ # "Own business"
+ CHAT_CMD_OWN_BUSINESS:0 ""
+
+ # "No AI pilots in the group to command."
+ CHAT_CMD_NOBODY:0 ""
+
+ # "Level $LEVEL$, $SHIP$."
+ CHAT_CMD_LEVEL_SHIP:0 ""
+
+ # "Level $LEVEL$."
+ CHAT_CMD_LEVEL:0 ""
+
+ # "Lock a target first: an alien, or a pilot of another company."
+ CHAT_CMD_LOCK_FIRST:0 ""
+
+ # "Tag my target is for aliens: lock one first."
+ CHAT_CMD_TAG_ALIENS:0 ""
+
+ # "No base to defend: your clan holds no battle station, and this map has no base."
+ CHAT_CMD_NO_BASE:0 ""
+
+ # "$ORDER$: that event is not running now."
+ CHAT_CMD_EVENT_OVER:0 ""
+
+ # "Day goal"
+ CHAT_GOAL_DAY:0 ""
+
+ # "Week goal"
+ CHAT_GOAL_WEEK:0 ""
+
+ # "Month goal"
+ CHAT_GOAL_MONTH:0 ""
+
+ # "Long-term goal"
+ CHAT_GOAL_LONG:0 ""
+
+ # "Goal"
+ CHAT_GOAL:0 ""
+
+ # "Easy"
+ CHAT_GOAL_EASY:0 ""
+
+ # "Medium"
+ CHAT_GOAL_MEDIUM:0 ""
+
+ # "Hard"
+ CHAT_GOAL_HARD:0 ""
+
+ # "Time left:"
+ CHAT_GOAL_TIME_LEFT:0 ""
+
+ # "$NAME$'s"
+ CHAT_GOAL_OF:0 ""
+
+ # chat-window.js
+
+ # "$NAME$ whispered to you:"
+ CHAT_WHISPERED_TO_YOU:0 ""
+
+ # "You whispered to $NAME$:"
+ CHAT_YOU_WHISPERED:0 ""
+
+ # "written by $MODEL$"
+ CHAT_WRITTEN_BY:0 ""
+
+ # "written by the AI chat"
+ CHAT_WRITTEN_BY_AI:0 ""
+
+ # "Player"
+ CHAT_A_PLAYER:0 ""
+
+ # "AI pilot: a premade line"
+ CHAT_PREMADE:0 ""
+
+ # "AI pilot: background chat, $BY$"
+ CHAT_BACKGROUND:0 ""
+
+ # "AI pilot: in conversation with you, $BY$"
+ CHAT_TALKS_TO_YOU:0 ""
+
+ # "AI pilot: in conversation, $BY$"
+ CHAT_TALKS:0 ""
+
+ # "There is no one to hear that here."
+ CHAT_NOBODY_HERE:0 ""
+
+ # "name"
+ CHAT_HOW_NAME:0 ""
+
+ # "message"
+ CHAT_HOW_MESSAGE:0 ""
+
+ # "Unknown command /$COMMAND$. Whisper with $HOW$."
+ CHAT_UNKNOWN_COMMAND:0 ""
+
+ # "Whisper with $HOW$."
+ CHAT_WHISPER_WITH:0 ""
+
+ # "$NAME$ is another player: whispers between players are not possible yet."
+ CHAT_NO_WHISPERS_YET:0 ""
+
+ # "There is no pilot called $NAME$."
+ CHAT_NO_SUCH_PILOT:0 ""
+
+ # "You cannot whisper to yourself."
+ CHAT_NOT_YOURSELF:0 ""
+
+ # "$NAME$ is not online."
+ CHAT_NOT_ONLINE:0 ""
+
+ # "Type a message after $NAME$'s name."
+ CHAT_TYPE_A_MESSAGE:0 ""
+
+ # "Enter or Tab to pick  ·  Esc to close"
+ CHAT_HINT_PICK:0 ""
+
+ # "Tab to tag  ·  Esc to close"
+ CHAT_HINT_TAB:0 ""
+
+ # "Enter or Tab to tag  ·  Esc to close"
+ CHAT_HINT_TAG:0 ""
+
+ # group-boosters.js
+
+ # "You"
+ GBOOST_YOU:0 ""
+
+ # group-window.js
+
+ # "their clan"
+ GROUP_THEIR_CLAN:0 ""
+
+ # "You have no clan to draw them"
+ GROUP_YOU_HAVE_NO_CLAN_TO_DRAW:0 ""
+
+ # "Your clan's pull$BAR$$HAVE$ / $MARK$ today"
+ GROUP_PULL_TODAY:0 ""
+
+ # "Your clan's pull$BAR$$HAVE$ / $MARK$"
+ GROUP_PULL:0 ""
+
+ # "Today $HAVE$ / $MARK$"
+ GROUP_TODAY:0 ""
+
+ # "No clan"
+ GROUP_NO_CLAN:0 ""
+
+ # "Loyalty to $CLAN$$BAR$$LOYALTY$ (resting)"
+ GROUP_LOYALTY_RESTING:0 ""
+
+ # "Loyalty to $CLAN$$BAR$$LOYALTY$"
+ GROUP_LOYALTY:0 ""
+
+ # "Leads their clan: will not switch"
+ GROUP_LEADS_THEIR_CLAN_WILL_NOT_SWITCH:0 ""
+
+ # "Closed roster: will not switch"
+ GROUP_CLOSED_ROSTER_WILL_NOT_SWITCH:0 ""
+
+ # "Settling in: $N$ days before they would switch"
+ GROUP_SETTLING_IN_DAYS_BEFORE_THEY_WOULD_zero:0 ""   # leave it empty if your language has no form of its own for this
+ GROUP_SETTLING_IN_DAYS_BEFORE_THEY_WOULD_one:0 ""   # leave it empty if your language has no form of its own for this
+ GROUP_SETTLING_IN_DAYS_BEFORE_THEY_WOULD_two:0 ""   # leave it empty if your language has no form of its own for this
+ GROUP_SETTLING_IN_DAYS_BEFORE_THEY_WOULD_few:0 ""   # leave it empty if your language has no form of its own for this
+ GROUP_SETTLING_IN_DAYS_BEFORE_THEY_WOULD_many:0 ""   # leave it empty if your language has no form of its own for this
+ GROUP_SETTLING_IN_DAYS_BEFORE_THEY_WOULD_other:0 ""   # every other number
+
+ # "Unknown ship"
+ GROUP_UNKNOWN_SHIP:0 ""
+
+ # "Credits"
+ GROUP_CREDITS:0 ""
+
+ # "Uridium"
+ GROUP_URIDIUM:0 ""
+
+ # "Experience"
+ GROUP_EXPERIENCE:0 ""
+
+ # "Honour"
+ GROUP_HONOUR:0 ""
+
+ # "Even"
+ GROUP_EVEN:0 ""
+
+ # "Poorest"
+ GROUP_POOREST:0 ""
+
+ # "Early"
+ GROUP_EARLY:0 ""
+
+ # "Rich"
+ GROUP_RICH:0 ""
+
+ # "$NAME$ joined the group"
+ GROUP_JOINED_THE_GROUP:0 ""
+
+ # "$NAME$ is another player: groups between players are not possible yet"
+ GROUP_IS_ANOTHER_PLAYER_GROUPS_BETWEEN_PLAYERS:0 ""
+
+ # "Player \"$NAME$\" does not exist"
+ GROUP_PLAYER_DOES_NOT_EXIST:0 ""
+
+ # "$NAME$ is not in your company"
+ GROUP_IS_NOT_IN_YOUR_COMPANY:0 ""
+
+ # "Only the group leader can invite"
+ GROUP_ONLY_THE_GROUP_LEADER_CAN_INVITE:0 ""
+
+ # "$NAME$ is already in your group"
+ GROUP_IS_ALREADY_IN_YOUR_GROUP:0 ""
+
+ # "$NAME$ is already in a group"
+ GROUP_IS_ALREADY_IN_A_GROUP:0 ""
+
+ # "$NAME$ already has your invitation"
+ GROUP_ALREADY_HAS_YOUR_INVITATION:0 ""
+
+ # "Too many invitations are out"
+ GROUP_TOO_MANY_INVITATIONS_ARE_OUT:0 ""
+
+ # "The group is full"
+ GROUP_THE_GROUP_IS_FULL:0 ""
+
+ # "Invitation sent to $NAME$"
+ GROUP_INVITATION_SENT_TO:0 ""
+
+ # "$NAME$ declined your invitation"
+ GROUP_DECLINED_YOUR_INVITATION:0 ""
+
+ # "No group can be made: every group id is in use"
+ GROUP_NO_GROUP_CAN_BE_MADE_EVERY:0 ""
+
+ # "$NAME$ could not join: the group is full"
+ GROUP_COULD_NOT_JOIN_THE_GROUP_IS:0 ""
+
+ # "Invitation to $NAME$ withdrawn"
+ GROUP_INVITATION_TO_WITHDRAWN:0 ""
+
+ # "$NAME$ invites you to a group"
+ GROUP_INVITES_YOU_TO_A_GROUP:0 ""
+
+ # "$NAME$'s group is full"
+ GROUP_S_GROUP_IS_FULL:0 ""
+
+ # "You joined $NAME$'s group"
+ GROUP_YOU_JOINED_S_GROUP:0 ""
+
+ # "$NAME$ lets everyone in the group invite"
+ GROUP_LETS_EVERYONE_IN_THE_GROUP_INVITE:0 ""
+
+ # "You declined $NAME$'s invitation"
+ GROUP_YOU_DECLINED_S_INVITATION:0 ""
+
+ # "$NAME$ was removed from the group"
+ GROUP_WAS_REMOVED_FROM_THE_GROUP:0 ""
+
+ # "$NAME$ logged off"
+ GROUP_LOGGED_OFF:0 ""
+
+ # "You have left the group"
+ GROUP_YOU_HAVE_LEFT_THE_GROUP:0 ""
+
+ # "$NAME$ left the group"
+ GROUP_LEFT_THE_GROUP:0 ""
+
+ # "The group goes on without you"
+ GROUP_THE_GROUP_GOES_ON_WITHOUT_YOU:0 ""
+
+ # "$NAME$ leads the group now"
+ GROUP_LEADS_THE_GROUP_NOW:0 ""
+
+ # "Leaving the group is locked while you are in the gate (Settings > Gameplay)"
+ GROUP_LEAVING_THE_GROUP_IS_LOCKED_WHILE:0 ""
+
+ # "$NAME$ is the group leader now"
+ GROUP_IS_THE_GROUP_LEADER_NOW:0 ""
+
+ # "$NAME$ made you the group leader"
+ GROUP_MADE_YOU_THE_GROUP_LEADER:0 ""
+
+ # "$NAME$ invited $OTHER$ to the group"
+ GROUP_INVITED_TO_THE_GROUP:0 ""
+
+ # "$NAME$ declined the invitation"
+ GROUP_DECLINED_THE_INVITATION:0 ""
+
+ # "Everyone in the group may invite"
+ GROUP_EVERYONE_IN_THE_GROUP_MAY_INVITE:0 ""
+
+ # "Only the group leader may invite"
+ GROUP_ONLY_THE_GROUP_LEADER_MAY_INVITE:0 ""
+
+ # "Even: everyone gets the same."
+ GROUP_ABOUT_EVEN:0 ""
+
+ # "Custom: the leader takes the slider share of each; the members split the rest."
+ GROUP_ABOUT_CUSTOM:0 ""
+
+ # "Poorest: the leader keeps 10%; the rest leans to whoever has least of it."
+ GROUP_ABOUT_POOREST:0 ""
+
+ # "Early game: experience and credits go to members under 1b experience; honour and uridium even."
+ GROUP_ABOUT_EARLY:0 ""
+
+ # "Rich: honour and uridium lean to the leader (50%); experience and credits even."
+ GROUP_ABOUT_RICH:0 ""
+
+ # "Level $LEVEL$: $PCT$% of the way to $NEXT$"
+ GROUP_LEVEL_OF_THE_WAY_TO:0 ""
+
+ # "$AMOUNT$ experience to go"
+ GROUP_EXPERIENCE_TO_GO:0 ""
+
+ # "Nano-hull $NANO$ / $MOST$"
+ GROUP_NANO_HULL:0 ""
+
+ # "$NAME$ is not on your map"
+ GROUP_IS_NOT_ON_YOUR_MAP:0 ""
+
+ # "$NAME$ is out of visual range"
+ GROUP_IS_OUT_OF_VISUAL_RANGE:0 ""
+
+ # "Group rewards"
+ GROUP_GROUP_REWARDS:0 ""
+
+ # "How a kill is split while you lead"
+ GROUP_HOW_A_KILL_IS_SPLIT_WHILE:0 ""
+
+ # "Now: $PRESET$"
+ GROUP_NOW:0 ""
+
+ # "Leaning by the leader's settings ($PRESET$)"
+ GROUP_LEANING_BY_THE_LEADERS_SETTINGS:0 ""
+
+ # "Split evenly"
+ GROUP_SPLIT_EVENLY:0 ""
+
+ # "Invitations"
+ GROUP_INVITATIONS:0 ""
+
+ # "Only the leader may invite"
+ GROUP_ONLY_THE_LEADER_MAY_INVITE:0 ""
+
+ # "Click to switch"
+ GROUP_CLICK_TO_SWITCH:0 ""
+
+ # "Leave the group"
+ GROUP_LEAVE_THE_GROUP:0 ""
+
+ # "Locked while you are in the gate (Settings > Gameplay)"
+ GROUP_LOCKED_WHILE_YOU_ARE_IN_THE:0 ""
+
+ # "Leaving the group here sends you out of the gate"
+ GROUP_LEAVING_THE_GROUP_HERE_SENDS_YOU:0 ""
+
+ # "The others go on without you"
+ GROUP_THE_OTHERS_GO_ON_WITHOUT_YOU:0 ""
+
+ # "Remove a member"
+ GROUP_REMOVE_A_MEMBER:0 ""
+
+ # "Then click their row"
+ GROUP_THEN_CLICK_THEIR_ROW:0 ""
+
+ # "Hand over the lead"
+ GROUP_HAND_OVER_THE_LEAD:0 ""
+
+ # "Ping"
+ GROUP_PING:0 ""
+
+ # "Then click a member's row, or the minimap"
+ GROUP_THEN_CLICK_A_MEMBERS_ROW_OR:0 ""
+
+ # "Fly to a member"
+ GROUP_FLY_TO_A_MEMBER:0 ""
+
+ # "Then click their row (same map)"
+ GROUP_THEN_CLICK_THEIR_ROW_SAME_MAP:0 ""
+
+ # "Invitations blocked"
+ GROUP_INVITATIONS_BLOCKED:0 ""
+
+ # "Invitations allowed"
+ GROUP_INVITATIONS_ALLOWED:0 ""
+
+ # "Send the invitation"
+ GROUP_SEND_THE_INVITATION:0 ""
+
+ # "Click $NAME$'s row again to hand the lead to them"
+ GROUP_CLICK_S_ROW_AGAIN_TO_HAND:0 ""
+
+ # "$NAME$ is not in \"$MAP$\""
+ GROUP_IS_NOT_IN:0 ""
+
+ # "$NAME$ did not answer"
+ GROUP_DID_NOT_ANSWER:0 ""
+
+ # "$NAME$'s invitation lapsed"
+ GROUP_S_INVITATION_LAPSED:0 ""
+
+ # "Group rewards (as leader)"
+ GROUP_GROUP_REWARDS_AS_LEADER:0 ""
+
+ # "Early game"
+ GROUP_EARLY_GAME:0 ""
+
+ # "Reset"
+ GROUP_RESET:0 ""
+
+ # "Keeps these as your settings"
+ GROUP_KEEPS_THESE_AS_YOUR_SETTINGS:0 ""
+
+ # "Back to even"
+ GROUP_BACK_TO_EVEN:0 ""
+
+ # "Drops unsaved changes"
+ GROUP_DROPS_UNSAVED_CHANGES:0 ""
+
+ # "The leader's share; the members split the rest"
+ GROUP_THE_LEADERS_SHARE_THE_MEMBERS_SPLIT:0 ""
+
+ # "Group reward settings saved"
+ GROUP_GROUP_REWARD_SETTINGS_SAVED:0 ""
+
+ # "Moving a slider makes it custom."
+ GROUP_SLIDER_MAKES_CUSTOM:0 ""
+
+ # "Cloaked"
+ GROUP_CLOAKED:0 ""
+
+ # "Under attack"
+ GROUP_UNDER_ATTACK:0 ""
+
+ # "On your map"
+ GROUP_ON_YOUR_MAP:0 ""
+
+ # "Elsewhere"
+ GROUP_ELSEWHERE:0 ""
+
+ # "Shield"
+ GROUP_SHIELD:0 ""
+
+ # "Hull"
+ GROUP_HULL:0 ""
+
+ # "Nano-hull"
+ STAT_NANO_HULL:0 ""
+
+ # "No target"
+ GROUP_NO_TARGET:0 ""
+
+ # "Click to target it (same map, in visual range)"
+ GROUP_CLICK_TO_TARGET_IT_SAME_MAP:0 ""
+
+ # "Target's shield"
+ GROUP_TARGETS_SHIELD:0 ""
+
+ # "Target's hull"
+ GROUP_TARGETS_HULL:0 ""
+
+ # "Target's nano-hull"
+ GROUP_TARGETS_NANO_HULL:0 ""
+
+ # "Target's experience"
+ GROUP_TARGETS_EXPERIENCE:0 ""
+
+ # "Invites you to a group"
+ GROUP_INVITES_YOU_TO_A_GROUP_2:0 ""
+
+ # "Invited"
+ GROUP_INVITED:0 ""
+
+ # "Waiting for an answer"
+ GROUP_WAITING_FOR_AN_ANSWER:0 ""
+
+ # "Accept"
+ GROUP_ACCEPT:0 ""
+
+ # "Decline"
+ GROUP_DECLINE:0 ""
+
+ # "Withdraw the invitation"
+ GROUP_WITHDRAW_THE_INVITATION:0 ""
+
+ # log-off.js
+
+ # "You cannot log off while your ship is destroyed."
+ LOGOFF_YOU_CANNOT_LOG_OFF_WHILE_YOUR:0 ""
+
+ # "Your ship was destroyed: no longer logging off."
+ LOGOFF_YOUR_SHIP_WAS_DESTROYED_NO_LONGER:0 ""
+
+ # "Stop your ship before logging off."
+ LOGOFF_STOP_YOUR_SHIP_BEFORE_LOGGING_OFF:0 ""
+
+ # "You moved: no longer logging off."
+ LOGOFF_YOU_MOVED_NO_LONGER_LOGGING_OFF:0 ""
+
+ # "You cannot log off in combat."
+ LOGOFF_YOU_CANNOT_LOG_OFF_IN_COMBAT:0 ""
+
+ # "You are in combat: no longer logging off."
+ LOGOFF_YOU_ARE_IN_COMBAT_NO_LONGER:0 ""
+
+ # "You changed maps: no longer logging off."
+ LOGOFF_YOU_CHANGED_MAPS_NO_LONGER_LOGGING:0 ""
+
+ # "Your progress could not be saved: the server is not answering. You are still in the game."
+ LOGOFF_YOUR_PROGRESS_COULD_NOT_BE_SAVED:0 ""
+
+ # "No longer logging off."
+ LOGOFF_NO_LONGER_LOGGING_OFF:0 ""
+
+ # "Logging off in"
+ LOGOFF_LOGGING_OFF_IN:0 ""
+
+ # "Please do not move or engage in combat"
+ LOGOFF_PLEASE_DO_NOT_MOVE_OR_ENGAGE:0 ""
+
+ # map-ao-groups.js
+
+ # "two companies"
+ TDM_ZONE_TWO:0 ""
+
+ # "all three"
+ TDM_ZONE_THREE:0 ""
+
+ # ai-abilities.js
+
+ # "An EMP knocked your cloak out!"
+ FIGHT_EMP_DECLOAKED:0 ""
+
+ # ai-combat.js
+
+ # "You cannot fire on your own company from a safe zone."
+ ABILITY_OWN_COMPANY_SAFE:0 ""
+
+ # "You cannot attack a member of your group."
+ FIGHT_NOT_YOUR_GROUP:0 ""
+
+ # "You cannot attack your own company on its home maps."
+ FIGHT_NOT_YOUR_COMPANY:0 ""
+
+ # "On another company's X-1 you may only fire on a pilot who attacked you."
+ FIGHT_ON_THEIR_X1:0 ""
+
+ # "Nobody fights in the TDM lobby."
+ FIGHT_TDM_LOBBY:0 ""
+
+ # "The match has not begun: wait for the fight."
+ FIGHT_TDM_WAIT:0 ""
+
+ # "You cannot attack your own side."
+ FIGHT_TDM_OWN_SIDE:0 ""
+
+ # "That pilot is under spawn protection."
+ FIGHT_TDM_PROTECTED:0 ""
+
+ # "The match is over."
+ FIGHT_TDM_OVER:0 ""
+
+ # "That pilot is not in your match."
+ FIGHT_TDM_NOT_IN:0 ""
+
+ # "Target is protected by an EMP."
+ ABILITY_TARGET_EMP:0 ""
+
+ # "Target is protected by a safe zone."
+ ABILITY_TARGET_SAFE:0 ""
+
+ # "You destroyed $NAME$'s P.E.T."
+ FIGHT_PET_DESTROYED:0 ""
+
+ # "Friendly fire: you destroyed $NAME$, a pilot of your own company."
+ FIGHT_OWN_DESTROYED:0 ""
+
+ # "You destroyed $NAME$'s $SHIP$."
+ FIGHT_DESTROYED:0 ""
+
+ # ai-pvp-battle.js
+
+ # "A 4-4 Battle begins in $N$ minutes: $SIDES$."
+ BATTLE_44_SOON_zero:0 ""   # leave it empty if your language has no form of its own for this
+ BATTLE_44_SOON_one:0 ""   # leave it empty if your language has no form of its own for this
+ BATTLE_44_SOON_two:0 ""   # leave it empty if your language has no form of its own for this
+ BATTLE_44_SOON_few:0 ""   # leave it empty if your language has no form of its own for this
+ BATTLE_44_SOON_many:0 ""   # leave it empty if your language has no form of its own for this
+ BATTLE_44_SOON_other:0 ""   # every other number
+
+ # "The 4-4 Battle ($SIDES$) is over."
+ BATTLE_44_OVER:0 ""
+
+ # "The 4-4 Battle has begun: $SIDES$. Anyone may join on 4-4."
+ BATTLE_44_BEGUN:0 ""
+
+ # manage-player-info.js
+
+ # "Welcome to INTEX Systems"
+ LOG_WELCOME:0 ""
+
+ # "Level $LEVEL$ reached!"
+ LOG_LEVEL_REACHED:0 ""
+
+ # "Rank $NUMBER$"
+ RANK_NUMBERED:0 ""
+
+ # "Promoted to $TITLE$"
+ RANK_PROMOTED:0 ""
+
+ # "Demoted to $TITLE$"
+ RANK_DEMOTED:0 ""
+
+ # player-ship-movement.js
+
+ # "Collection aborted."
+ LOG_COLLECTION_ABORTED:0 ""
+
+ # "Autopilot Ended / Cancelled"
+ LOG_AUTOPILOT_ENDED:0 ""
+
+ # "Your ship was stuck in a barrier and has been moved clear of it."
+ LOG_MOVED_CLEAR:0 ""
+
+ # rank-standings.js
+
+ # "Rank $RANK$"
+ STANDING_RANK:0 ""
+
+ # "Promoted to $TITLE$"
+ STANDING_PROMOTED_TO:0 ""
+
+ # "Demoted to $TITLE$"
+ STANDING_DEMOTED_TO:0 ""
+
+ # username.js
+
+ # "Type a name first."
+ NAME_TYPE_FIRST:0 ""
+
+ # "$LEAST$ to $MOST$ characters."
+ NAME_LENGTH:0 ""
+
+ # "Letters, numbers and _ . - only (a name style adds the rest: Settings > Cosmetics)."
+ NAME_LETTERS:0 ""
+
+ # "That name is not allowed."
+ NAME_NOT_ALLOWED:0 ""
+
+ # "That is your name already."
+ NAME_YOURS_ALREADY:0 ""
+
+ # "Another pilot has that name."
+ NAME_TAKEN:0 ""
+
+ # "On another player's server your name is your account's."
+ NAME_OF_YOUR_ACCOUNT:0 ""
+
+ # "in $N$ days"
+ NAME_IN_DAYS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ NAME_IN_DAYS_one:0 ""   # leave it empty if your language has no form of its own for this
+ NAME_IN_DAYS_two:0 ""   # leave it empty if your language has no form of its own for this
+ NAME_IN_DAYS_few:0 ""   # leave it empty if your language has no form of its own for this
+ NAME_IN_DAYS_many:0 ""   # leave it empty if your language has no form of its own for this
+ NAME_IN_DAYS_other:0 ""   # every other number
+
+ # "in $N$ hours"
+ NAME_IN_HOURS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ NAME_IN_HOURS_one:0 ""   # leave it empty if your language has no form of its own for this
+ NAME_IN_HOURS_two:0 ""   # leave it empty if your language has no form of its own for this
+ NAME_IN_HOURS_few:0 ""   # leave it empty if your language has no form of its own for this
+ NAME_IN_HOURS_many:0 ""   # leave it empty if your language has no form of its own for this
+ NAME_IN_HOURS_other:0 ""   # every other number
+
+ # "Pilot name changed to $NAME$. You can change it again in 30 days."
+ NAME_CHANGED:0 ""
+
+ # "$OTHER$ is now known as $NAME$."
+ NAME_NOW_KNOWN_AS:0 ""
+
+ # load-mechanic.js
+
+ # "You are not on this server any more."
+ LOAD_NOT_ON_SERVER:0 ""
+
+ # "The server cannot be reached."
+ LOAD_SERVER_GONE:0 ""
+
+ # "Go back to the main menu and join it again."
+ LOAD_JOIN_AGAIN:0 ""
+
+ # "It may be off. Go back to the main menu, or reload this page to try again."
+ LOAD_MAY_BE_OFF:0 ""
+
+ # "Profile load failed with HTTP $STATUS$"
+ LOAD_PROFILE_FAILED:0 ""
+
+ # "Your ship is still in space"
+ LOAD_STILL_IN_SPACE:0 ""
+
+ # "It was left there without logging off. Loading in $N$ seconds"
+ LOAD_WAIT_zero:0 ""   # leave it empty if your language has no form of its own for this
+ LOAD_WAIT_one:0 ""   # leave it empty if your language has no form of its own for this
+ LOAD_WAIT_two:0 ""   # leave it empty if your language has no form of its own for this
+ LOAD_WAIT_few:0 ""   # leave it empty if your language has no form of its own for this
+ LOAD_WAIT_many:0 ""   # leave it empty if your language has no form of its own for this
+ LOAD_WAIT_other:0 ""   # every other number
+
+ # "Pilot load failed with HTTP $STATUS$"
+ LOAD_PILOT_FAILED:0 ""
+
+ # save-actions.js
+
+ # "The connection was lost before the server had that: try it again."
+ SAVE_LOST_ON_THE_WAY:0 ""
+
+ # "skill tree"
+ SAVE_SKILL_TREE:0 ""
+
+ # "box stash"
+ SAVE_BOX_STASH:0 ""
+
+ # "The server has your $WHAT$ otherwise: put back as it has it."
+ SAVE_PUT_BACK_WHAT:0 ""
+
+ # "Not connected to the server: try that again in a moment."
+ SAVE_NOT_CONNECTED:0 ""
+
+ # "The server did not accept that ($WHAT$): put back as it has it."
+ SAVE_REFUSED:0 ""
+
+ # save-mechanic.js
+
+ # "Connection to the server lost: progress is not being saved. Retrying..."
+ SAVE_CONNECTION_LOST:0 ""
+
+ # "Connection restored. Progress saved."
+ SAVE_CONNECTION_BACK:0 ""
+
+ # drone-damage.js
+
+ # "Your drone repair CPU is used up."
+ DRONES_CPU_USED_UP:0 ""
+
+ # "Drone repair CPU: $N$ drones repaired at 100% damage ($CHARGES$ left)."
+ DRONES_REPAIRED_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DRONES_REPAIRED_one:0 ""   # leave it empty if your language has no form of its own for this
+ DRONES_REPAIRED_two:0 ""   # leave it empty if your language has no form of its own for this
+ DRONES_REPAIRED_few:0 ""   # leave it empty if your language has no form of its own for this
+ DRONES_REPAIRED_many:0 ""   # leave it empty if your language has no form of its own for this
+ DRONES_REPAIRED_other:0 ""   # every other number
+
+ # "$N$ charges"
+ DRONES_CHARGES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DRONES_CHARGES_one:0 ""   # leave it empty if your language has no form of its own for this
+ DRONES_CHARGES_two:0 ""   # leave it empty if your language has no form of its own for this
+ DRONES_CHARGES_few:0 ""   # leave it empty if your language has no form of its own for this
+ DRONES_CHARGES_many:0 ""   # leave it empty if your language has no form of its own for this
+ DRONES_CHARGES_other:0 ""   # every other number
+
+ # "Drone"
+ DRONES_A_DRONE:0 ""
+
+ # "Drones destroyed at 100% damage: $DRONES$. Their equipment is back in your inventory."
+ DRONES_DESTROYED:0 ""
+
+ # "Drone destroyed at 100% damage: $DRONE$. Its equipment is back in your inventory."
+ DRONE_DESTROYED:0 ""
+
+ # "Emperor Sibelon"
+ ALIEN_NAME_EMPEROR_SIBELON:0 ""
+
+ # "Emperor Lordakium"
+ ALIEN_NAME_EMPEROR_LORDAKIUM:0 ""
+
+ # "Emperor Kristallon"
+ ALIEN_NAME_EMPEROR_KRISTALLON:0 ""
+
+ # "Blighted Gygerthrall"
+ ALIEN_NAME_BLIGHTED_GYGERTHRALL:0 ""
+
+ # "Viral Kristallon"
+ ALIEN_NAME_VIRAL_KRISTALLON:0 ""
+
+ # "Viral Gygerthrall"
+ ALIEN_NAME_VIRAL_GYGERTHRALL:0 ""
+
+ # "Gygerim Overlord"
+ ALIEN_NAME_GYGERIM_OVERLORD:0 ""
+
+ # "Plague Rocket"
+ ALIEN_NAME_PLAGUE_ROCKET:0 ""
+
+ # "Protegit"
+ ALIEN_NAME_PROTEGIT:0 ""
+
+ # "Streuner Soldier"
+ ALIEN_NAME_STREUNER_SOLDIER:0 ""
+
+ # "Streuner Specialist"
+ ALIEN_NAME_STREUNER_SPECIALIST:0 ""
+
+ # "Streuner Rocketeer"
+ ALIEN_NAME_STREUNER_ROCKETEER:0 ""
+
+ # "Seeker Rocket"
+ ALIEN_NAME_SEEKER_ROCKET:0 ""
+
+ # "Streuner Turret"
+ ALIEN_NAME_STREUNER_TURRET:0 ""
+
+ # "Emperor Streuner"
+ ALIEN_NAME_EMPEROR_STREUNER:0 ""
+
+ # "demaNeR"
+ ALIEN_NAME_DEMANER:0 ""
+
+ # "Abide I"
+ ALIEN_NAME_ABIDE_I:0 ""
+
+ # "Steadfast III"
+ ALIEN_NAME_STEADFAST_III:0 ""
+
+ # "Strokelight Barrage"
+ ALIEN_NAME_STROKELIGHT_BARRAGE:0 ""
+
+ # "Vagrant"
+ ALIEN_NAME_VAGRANT:0 ""
+
+ # "Marauder"
+ ALIEN_NAME_MARAUDER:0 ""
+
+ # "Outcast"
+ ALIEN_NAME_OUTCAST:0 ""
+
+ # "Corsair"
+ ALIEN_NAME_CORSAIR:0 ""
+
+ # "Hooligan"
+ ALIEN_NAME_HOOLIGAN:0 ""
+
+ # "Ravager"
+ ALIEN_NAME_RAVAGER:0 ""
+
+ # "Convict"
+ ALIEN_NAME_CONVICT:0 ""
+
+ # "Century Falcon"
+ ALIEN_NAME_CENTURY_FALCON:0 ""
+
+ # "Infernal"
+ ALIEN_NAME_INFERNAL:0 ""
+
+ # "Scorcher"
+ ALIEN_NAME_SCORCHER:0 ""
+
+ # "Melter"
+ ALIEN_NAME_MELTER:0 ""
+
+ # "Devourer"
+ ALIEN_NAME_DEVOURER:0 ""
+
+ # "Icy"
+ ALIEN_NAME_ICY:0 ""
+
+ # "Ice Meteoroid"
+ ALIEN_NAME_ICE_METEOROID:0 ""
+
+ # "Demaner Escort"
+ ALIEN_NAME_DEMANER_ESCORT:0 ""
+
+ # "Kucurbium"
+ ALIEN_NAME_KUCURBIUM:0 ""
+
+ # "Boss Kucurbium"
+ ALIEN_NAME_BOSS_KUCURBIUM:0 ""
+
+ # "Saturn Phoenix"
+ ALIEN_NAME_SATURN_PHOENIX:0 ""
+
+ # "Saturn Yamato"
+ ALIEN_NAME_SATURN_YAMATO:0 ""
+
+ # "Saturn Liberator"
+ ALIEN_NAME_SATURN_LIBERATOR:0 ""
+
+ # "Saturn Defcom"
+ ALIEN_NAME_SATURN_DEFCOM:0 ""
+
+ # "Saturn Piranha"
+ ALIEN_NAME_SATURN_PIRANHA:0 ""
+
+ # "Saturn Nostromo"
+ ALIEN_NAME_SATURN_NOSTROMO:0 ""
+
+ # "Saturn BigBoy"
+ ALIEN_NAME_SATURN_BIGBOY:0 ""
+
+ # "Saturn Vengeance"
+ ALIEN_NAME_SATURN_VENGEANCE:0 ""
+
+ # "Saturn Goliath"
+ ALIEN_NAME_SATURN_GOLIATH:0 ""
+
+ # "Saturn Leonov"
+ ALIEN_NAME_SATURN_LEONOV:0 ""
+
+ # "Saturn Venom"
+ ALIEN_NAME_SATURN_VENOM:0 ""
+
+ # "Saturn Spectrum"
+ ALIEN_NAME_SATURN_SPECTRUM:0 ""
+
+ # "Saturn Sentinel"
+ ALIEN_NAME_SATURN_SENTINEL:0 ""
+
+ # "Saturn Diminisher"
+ ALIEN_NAME_SATURN_DIMINISHER:0 ""
+
+ # "Saturn Solace"
+ ALIEN_NAME_SATURN_SOLACE:0 ""
+
+ # "Saturn Revenge"
+ ALIEN_NAME_SATURN_REVENGE:0 ""
+
+ # "Saturn Enforcer"
+ ALIEN_NAME_SATURN_ENFORCER:0 ""
+
+ # "Saturn Lightning"
+ ALIEN_NAME_SATURN_LIGHTNING:0 ""
+
+ # "Saturn Avenger"
+ ALIEN_NAME_SATURN_AVENGER:0 ""
+
+ # "Saturn Bastion"
+ ALIEN_NAME_SATURN_BASTION:0 ""
+
+ # "Saturn Citadel"
+ ALIEN_NAME_SATURN_CITADEL:0 ""
+
+ # "Saturn Aegis"
+ ALIEN_NAME_SATURN_AEGIS:0 ""
+
+ # "Saturn Spearhead"
+ ALIEN_NAME_SATURN_SPEARHEAD:0 ""
+
+ # "Saturn Crimson"
+ ALIEN_NAME_SATURN_CRIMSON:0 ""
+
+ # "Saturn Jade"
+ ALIEN_NAME_SATURN_JADE:0 ""
+
+ # "Saturn Sapphire"
+ ALIEN_NAME_SATURN_SAPPHIRE:0 ""
+
+ # "Evil Iris"
+ ALIEN_NAME_EVIL_IRIS:0 ""
+
+ # "Uber Saimon"
+ ALIEN_NAME_UBER_SAIMON:0 ""
+
+ # "Uber-Devolarium"
+ ALIEN_NAME_UBER_DEVOLARIUM:0 ""
+
+ # "Black Light Spoils"
+ BOX_NAME_BLACK_LIGHT_SPOILS:0 ""
+
+ # "I-Oil Box"
+ BOX_NAME_I_OIL_BOX:0 ""
+
+ # "Reward Box"
+ BOX_NAME_REWARD_BOX:0 ""
+
+ # "Sun Box"
+ BOX_NAME_SUN_BOX:0 ""
+
+ # "Ice Box"
+ BOX_NAME_ICE_BOX:0 ""
+
+ # "Spaceball Box"
+ BOX_NAME_SPACEBALL_BOX:0 ""
+
+ # "Freighter Booty Box"
+ BOX_NAME_FREIGHTER_BOOTY_BOX:0 ""
+
+ # "Freighter Cargo Box"
+ BOX_NAME_FREIGHTER_CARGO_BOX:0 ""
+
+ # "Black Light box"
+ BOX_NAME_BLACK_LIGHT_BOX:0 ""
+
+ # "Cargo Box"
+ BOX_NAME_CARGO_BOX:0 ""
+
+ # "P.E.T. lasers"
+ DPS_SOURCE_PET_LASERS:0 ""
+
+ # "P.E.T. Kamikaze"
+ DPS_SOURCE_PET_KAMIKAZE:0 ""
+
+ # "P.E.T. Heat Release"
+ DPS_SOURCE_PET_HEAT_RELEASE:0 ""
+
+ # "Follow me"
+ ORDER_FOLLOW:0 ""
+
+ # "Defend me"
+ ORDER_DEFEND:0 ""
+
+ # "Attack aliens"
+ ORDER_ALIENS:0 ""
+
+ # "Attack my target"
+ ORDER_ATTACK:0 ""
+
+ # "Tag my target"
+ ORDER_TAG:0 ""
+
+ # "Regroup on me"
+ ORDER_REGROUP:0 ""
+
+ # "Hold position"
+ ORDER_HOLD:0 ""
+
+ # "Defend base"
+ ORDER_BASE:0 ""
+
+ # "Retreat to base"
+ ORDER_RETREAT:0 ""
+
+ # "Race the Freighter"
+ ORDER_EV_DF:0 ""
+
+ # "Hunt Ice Meteoroids"
+ ORDER_EV_ICE:0 ""
+
+ # "Play Team Deathmatch"
+ ORDER_EV_TDM:0 ""
+
+ # "Play Spaceball"
+ ORDER_EV_SB:0 ""
+
+ # "Join the Invasion"
+ ORDER_EV_INV:0 ""
+
+ # "Farm Crazy Cubikon"
+ ORDER_EV_CC:0 ""
+
+ # "As you were"
+ ORDER_FREE:0 ""
+
+ # "Free"
+ ORDER_SHAPE_FREE:0 ""
+
+ # "Line"
+ ORDER_SHAPE_LINE:0 ""
+
+ # "Column"
+ ORDER_SHAPE_COLUMN:0 ""
+
+ # "Wedge"
+ ORDER_SHAPE_WEDGE:0 ""
+
+ # "Ring"
+ ORDER_SHAPE_RING:0 ""
+
+ # "Turtle"
+ FORMATION_NAME_TURTLE:0 ""
+
+ # "Arrow"
+ FORMATION_NAME_ARROW:0 ""
+
+ # "Moth"
+ FORMATION_NAME_MOTH:0 ""
+
+ # "Heart"
+ FORMATION_NAME_HEART:0 ""
+
+ # "Double Arrow"
+ FORMATION_NAME_DOUBLE_ARROW:0 ""
+
+ # "Star"
+ FORMATION_NAME_STAR:0 ""
+
+ # "Barrage"
+ FORMATION_NAME_BARRAGE:0 ""
+
+ # "Crab"
+ FORMATION_NAME_CRAB:0 ""
+
+ # "Chevron"
+ FORMATION_NAME_CHEVRON:0 ""
+
+ # "Pincer"
+ FORMATION_NAME_PINCER:0 ""
+
+ # "Bat"
+ FORMATION_NAME_BAT:0 ""
+
+ # "Lance"
+ FORMATION_NAME_LANCE:0 ""
+
+ # "Dome"
+ FORMATION_NAME_DOME:0 ""
+
+ # "Drill"
+ FORMATION_NAME_DRILL:0 ""
+
+ # "Wheel"
+ FORMATION_NAME_WHEEL:0 ""
+
+ # "Goliath (Crimson)"
+ WIZ_FORM_GOLIATH_CRIMSON:0 ""
+
+ # "Goliath (Amber)"
+ WIZ_FORM_GOLIATH_AMBER:0 ""
+
+ # "Albania"
+ COUNTRY_ALBANIA:0 ""
+
+ # "Austria"
+ COUNTRY_AUSTRIA:0 ""
+
+ # "Belgium"
+ COUNTRY_BELGIUM:0 ""
+
+ # "Croatia"
+ COUNTRY_CROATIA:0 ""
+
+ # "Czech Republic"
+ COUNTRY_CZECH_REPUBLIC:0 ""
+
+ # "England"
+ COUNTRY_ENGLAND:0 ""
+
+ # "France"
+ COUNTRY_FRANCE:0 ""
+
+ # "Germany"
+ COUNTRY_GERMANY:0 ""
+
+ # "Hungary"
+ COUNTRY_HUNGARY:0 ""
+
+ # "Iceland"
+ COUNTRY_ICELAND:0 ""
+
+ # "Italy"
+ COUNTRY_ITALY:0 ""
+
+ # "Northern Ireland"
+ COUNTRY_NORTHERN_IRELAND:0 ""
+
+ # "Poland"
+ COUNTRY_POLAND:0 ""
+
+ # "Portugal"
+ COUNTRY_PORTUGAL:0 ""
+
+ # "Republic of Ireland"
+ COUNTRY_REPUBLIC_OF_IRELAND:0 ""
+
+ # "Romania"
+ COUNTRY_ROMANIA:0 ""
+
+ # "Russia"
+ COUNTRY_RUSSIA:0 ""
+
+ # "Slovakia"
+ COUNTRY_SLOVAKIA:0 ""
+
+ # "Spain"
+ COUNTRY_SPAIN:0 ""
+
+ # "Sweden"
+ COUNTRY_SWEDEN:0 ""
+
+ # "Switzerland"
+ COUNTRY_SWITZERLAND:0 ""
+
+ # "Turkey"
+ COUNTRY_TURKEY:0 ""
+
+ # "Ukraine"
+ COUNTRY_UKRAINE:0 ""
+
+ # "Wales"
+ COUNTRY_WALES:0 ""

@@ -1,0 +1,2032 @@
+l_language:
+ # mission-window.js
+
+ # "No active missions."
+ MISSION_NONE_ACTIVE:0 ""
+
+ # chat-missions.js
+
+ # "Mission"
+ CHAT_KIND_MISSION:0 ""
+
+ # "Challenge"
+ CHAT_KIND_CHALLENGE:0 ""
+
+ # "Daily"
+ CHAT_KIND_DAILY:0 ""
+
+ # "Weekly"
+ CHAT_KIND_WEEKLY:0 ""
+
+ # "Event"
+ CHAT_KIND_EVENT:0 ""
+
+ # "$TASK$ on $MAPS$"
+ CHAT_ROW_ON_MAP:0 ""
+
+ # "+$NUMBER$ more"
+ CHAT_MORE_ROWS:0 ""
+
+ # "$NAME$'s progress"
+ CHAT_THEIR_PROGRESS:0 ""
+
+ # "$NAME$ has not taken it"
+ CHAT_NOT_TAKEN:0 ""
+
+ # "No objectives"
+ CHAT_NO_OBJECTIVES:0 ""
+
+ # "Rewards:"
+ CHAT_REWARDS:0 ""
+
+ # "No room left in the line for that mission."
+ CHAT_NO_ROOM_MISSION:0 ""
+
+ # mission-window-main.js
+
+ # "Mission Control posts a new easy bounty every day at midnight: destroy today's marked aliens and collect the Tetrathrin on their heads."
+ MISSION_STORY_2013:0 ""
+
+ # "Today's medium bounty puts tougher aliens on the list for a bigger share of Tetrathrin, and a new target is posted at midnight."
+ MISSION_STORY_2014:0 ""
+
+ # "Only the deadliest aliens make the hard bounty list; clear today's before midnight, when the next is posted, for the richest Tetrathrin purse."
+ MISSION_STORY_2015:0 ""
+
+ # "Mission Control posts a new easy gate bounty every Monday: clear this week's Galaxy Gate for a share of Kyhalon."
+ MISSION_STORY_2016:0 ""
+
+ # "This week's medium bounty sends you through a tougher Galaxy Gate for a bigger share of Kyhalon, and a new one is posted every Monday."
+ MISSION_STORY_2017:0 ""
+
+ # "The hard bounty wants the most dangerous Galaxy Gates cleared twice over before Monday brings the next, for the richest Kyhalon purse."
+ MISSION_STORY_2018:0 ""
+
+ # "Thanks to a change in company policy, you're being upgraded to Level 5 and being issued a Piranha class ship! Lucky dog. You're also getting a few practical items, as our newest Hornet. Not that this is a reason to get comfy sittin' on your rear - check Mission Control for your next assignment!"
+ MISSION_STORY_MMO_1:0 ""
+
+ # "Well, your smuggling days are behind you. Your recent dogfight with that transport's escort secured you an audition here at MMO HQ. Prove your worth and you'll be offered a spot in the Hornets. It's our new elite force - guerrilla raids deep into alien territory by solo ships they can't catch. You in?"
+ MISSION_STORY_MMO_2:0 ""
+
+ # "Let's put you up against the next worst thing to aliens: Streuners. Goo-lovin' species traitors defected to the Sibelon no-shots-fired - like the Pacific Disaster never happened! Go on, fire at 'em - press 1 to use your lasers, and 2 for rockets. Collect salvage by clicking on it!"
+ MISSION_STORY_MMO_3:0 ""
+
+ # "Don't waste your pity on the Streuners: they may look like us, but their 'human' status was officially revoked when they willingly became Sibelon dogs, without putting up any kind of a fight. All three corps declared 'em legal to shoot on sight!"
+ MISSION_STORY_MMO_4:0 ""
+
+ # "You're lucky; we take care of our people at MMO. ...Those VRU freaks probably think a reward involves replacing one of your major organs with a valve. The XP you earn'll get you promoted; we value good pilots, and you'll rise through the ranks. Keep it up, you could make Major one day!"
+ MISSION_STORY_MMO_5:0 ""
+
+ # "Get some ore together, and you can use it to boost your weapons; test them out on these Streuner stragglers. The Hornets need fast ships that can get in, do some damage, and get out, without depending on constant MMO support and supervision."
+ MISSION_STORY_MMO_6:0 ""
+
+ # "Since we drove off the Sibelon, a lot of valuable cargo boxes and resources are floating around in old battlefields. Help yourself, and don't forget to check Bonus Boxes for a chance of better munitions. Con: most resource-heavy areas are infested with hostile non-humans. Pro: you get to kill 'em."
+ MISSION_STORY_MMO_7:0 ""
+
+ # "Red alert, newbie! We've got Lordakia trying to jump through a Gate near HQ. They're all on a sort of mission to learn everything they can... But they tend to confuse \"learn about\" with \"dissect\". Get moving! I'll explain how to prep for battle on the way, and show you a few tricks from my pirating days!"
+ MISSION_STORY_MMO_8:0 ""
+
+ # "Lordakia use Streuners as scouts - and their weird connection with each other applies to the Streuners, too. Only way to screw up their coordination is to take out their lead ships; I've marked them on your map. Do this right, and your pay might even cover a new ship!"
+ MISSION_STORY_MMO_9:0 ""
+
+ # "Cuper's ashes, X-3 is infested with Sibelon cannon fodder! A lot of the aliens you hear about are their attack dogs, only let off the leash to kill. Avoid the Devolarium for now: even full Hornets have trouble stingin' those to death. Start with the Saimon - they're lizardy bounty hunters; obsessed with gadgets and bodymodding. You'll need to be fast to catch them! Succeed here and I'll see if I can find you a more powerful weapon of some sort."
+ MISSION_STORY_MMO_10:0 ""
+
+ # "Got another type of ex-human for you to practise your skills on: Mordons. They used to be miners on Titan... But they were left alone for a little too long during the Company Wars, and went, well, funny. Kind of devolved. Now they attack us, so we attack 'em back. They're tough, though: look out."
+ MISSION_STORY_MMO_11:1 ""
+
+ # "Your purpose as a Hornet is, in future, to take the fight to the alien scum's home systems, before they can attack us the way they are now: our outer defences have been compromised! Use the Galaxy Gate we've prepped to jump in, raise some hell, and jump back out. We saw traces of a damaged Devolarium's signature emissions; it'll be slow, so you'll want to dart around it as you fight, but mean, so stay sharp!"
+ MISSION_STORY_MMO_12:0 ""
+
+ # "Dry hells, what is it now? Damn Streuners - can't an old pirate water his plants in peace without something new coming up? I know I promised you a little rest, but something about these Streuners is different from what we've seen before. And that makes me antsy!"
+ MISSION_STORY_MMO_13:0 ""
+
+ # "What? Streuners behaving un-Streunerly? Bah! I'm going to need you to look into containing this problem while we continue the search for Rogue. My gut tells me that we're only just scraping the surface, here, so I want my best people on it. That means you!"
+ MISSION_STORY_MMO_4001:0 ""
+
+ # "TBA"
+ MISSION_TBA:0 ""
+
+ # "Orders from on high! Due to a company policy change, you're being upgraded to Level 5 and being issued a Piranha class ship. And as a welcome basket to our newest Scorpion, you also get a few other small, practical things. This all is no excuse for laziness, though: get to Mission Control and look for your next task!"
+ MISSION_STORY_EIC_1:0 ""
+
+ # "Your recent dogfight showed real style, recruit; style and technical talent. I'm going to give you the opportunity to try out for the Scorpions. They're a top-secret EIC initiative - bringing guerrilla tactics to the struggle against non-humans. That's right: the ship you were fighting when we found you was an alien vessel."
+ MISSION_STORY_EIC_2:0 ""
+
+ # "We'll start you off against the next worst thing to an alien: a species traitor. Streuners chose their path: they surrendered to the Sibelon without a fight. Fire at will! Pressing 1 will fire your lasers; 2, your rockets. Anything you can salvage from them can be collected by clicking on it!"
+ MISSION_STORY_EIC_3:0 ""
+
+ # "Don't waste your sympathies on the Streuners - for their appalling betrayal of all of humanity, all three Companies legally revoked their status as humans, and agreed that they are never to be hired and should be shot on sight. If they're so ready to be Sibelon cannon fodder, we'll accommodate them."
+ MISSION_STORY_EIC_4:0 ""
+
+ # "Completing missions earns you XP, which brings the attention of our superiors, and promotions. You may not have an ancient bloodline, but show leadership and you could make Major one day! You'll never have to grub like a peasant the way MMO employees do, in the name of the supposed superiority of hard work."
+ MISSION_STORY_EIC_5:0 ""
+
+ # "You can boost your weapons using various ores - the Scorpions, like their namesakes, need to be deadly enough to do some serious damage, even when there's only one of them. Test out your improved munitions on some Streuner stragglers!"
+ MISSION_STORY_EIC_6:0 ""
+
+ # "Since we drove off the Sibelon, a lot of valuable cargo boxes and resources are floating around in old battlefields. As a Scorpion, you'll need to get used to collecting and processing your own resources and raw materials, often in hostile territory. Oh, and for a chance at better munitions, always check Bonus Boxes."
+ MISSION_STORY_EIC_7:0 ""
+
+ # "Emergency alert, code 5-L2: we have a force of Lordakia trying to jump into a nearby Gate! Revolting things; they're supposedly all exploring the universe to learn about it, but they mostly just tend to blow things up. I'll prep you on the way: I've got some tricks to share from my military experience, if you like."
+ MISSION_STORY_EIC_8:0 ""
+
+ # "The Lordakia use some sort of hive communication, which they can even extend to the Streuner when they use them as scouts - as they are now. The only way to disrupt it is to destroy their leaders' ships; they're on your display. I'll see to it that your compensation for this is enough for a new ship."
+ MISSION_STORY_EIC_9:0 ""
+
+ # "X-3 is infested with Sibelon cannon fodder! Humanity often encounters their attack dogs: only let off the leash to kill. Avoid the Devolarium for now. Start with the Saimon - you'll need to be fast! They're lizard-esque creatures. Bounty hunters, mostly. Obsessed with cybernetically enhancing themselves. Nasty things. Succeed here and I'll see if I can find you a more powerful weapon of some sort."
+ MISSION_STORY_EIC_10:0 ""
+
+ # "Your skills could use work, and I have Mordons here for you to train them up on. They were human, once, but were left alone for too long and sort of... devolved. They're convinced we want to destroy them, as though we could be bothered - but they attack us, so they're acceptable targets. They're tough, though: look out."
+ MISSION_STORY_EIC_11:0 ""
+
+ # "The best defence is a good offence, and right now, we need both! As a Scorpion, your job is to take the fight to the alien scum's home systems, which is where they're attacking us from now. I've prepped a Galaxy Gate, but look out, as we've detected the emissions of a damaged Devolarium in that sector. Keep moving as you engage it; they're cruel, but slow. Best of luck."
+ MISSION_STORY_EIC_12:1 ""
+
+ # "The memo I'm holding says that due to a change in company policy, your whole class of new Cobra members not only get promoted to Level 5, but also are being issued a goodie bag of practical items and a brand-new Piranha class starship! VRU takes care of its own! This is truth. Now - report to Mission Control!"
+ MISSION_STORY_VRU_1:0 ""
+
+ # "Your skills as a pilot caught someone's attention during your recent xeno-encounter: you're being done the honour of being offered one of the coveted spots on our new team. The Cobras will reinvent anti-alien guerrilla warfare as humanity knows it! Constant improvement: that's the Venusian way."
+ MISSION_STORY_VRU_2:1 ""
+
+ # "Your first opponent is distasteful, but less deadly than full aliens. You know that Streuners are species traitors, but you might not know why: they defected to the Sibelon, you see. As though the Pacific Disaster had never happened! Press 1 to give them a taste of your lasers, and 2 for rockets. Click on any salvage; it's yours!"
+ MISSION_STORY_VRU_3:0 ""
+
+ # "No, every Company has revoked their 'human' status and authorised a shoot-on-sight policy - so, you see, you needn't waste any sympathy on Streuners! They were very prepared to become Sibelon lapdogs; in return, we'll ensure they join the many races of Sibelon cannon fodder."
+ MISSION_STORY_VRU_4:1 ""
+
+ # "XP earns you promotions, and you earn XP with every mission you complete! It's very sensible. VRU rewards talent: you could make Major one day! We also take care of our own - and unlike EIC, your parentage won't limit your ambition. Case in point: I never even met my bio-parents, and look at where I am!"
+ MISSION_STORY_VRU_5:0 ""
+
+ # "Our scientists developed a process for long-range ships such as yours, so that you can upgrade on the fly! Use ores to boost your weapons, and test them out on those Streuner stragglers. Cobras, like their namesake, need to be deadly even when flying solo!"
+ MISSION_STORY_VRU_6:0 ""
+
+ # "As a Cobra, you'll need to be comfortable with collecting resources in hostile, xeno-held territory, and processing and using your own raw materials as you go. In sectors where we drove off the Sibelon, you'll find a lot of cargo boxes floating around. Oh, and always check Bonus Boxes for a chance at better munitions!"
+ MISSION_STORY_VRU_7:0 ""
+
+ # "Priority alert - we've got Lordakia incoming! I'll show you how to prep on the way. It's fascinating: they travel for centuries accumulating knowledge for their race. If their favourite way of learning about something weren't to set it on fire, we might get along - wait, we don't have time for this now! Get moving!"
+ MISSION_STORY_VRU_8:1 ""
+
+ # "The Lordakia's non-wave communication is fascinating, especially as they can extend it to humans. Well, Streuners scouting for them, so human-ish. Point being, if you destroy their leaders' ships, it stops working - and if you do that, I'll see to it your pay's enough to cover a new ship!"
+ MISSION_STORY_VRU_9:0 ""
+
+ # "Oh my - X-3 is full of Sibelon subservients! Avoid the big ones, for now: Devolarium are a gristly mouthful to chew. If you're fast enough, you can take on the Saimon. They're fascinating: lesser intelligence xenos, obsessed with cybernetic enhancements as status symbols. Look a bit like big Earth lizards. There was the stick, here's the carrot: succeed here and I'll see if I can find you a more powerful weapon of some sort."
+ MISSION_STORY_VRU_10:0 ""
+
+ # "I really like your flying, but your technique's a bit sloppy. Let's get you practising your skills against some Mordons, shall we? They were left alone too long on Titan during the Company Wars, and went ...strange. I have a theory about oxygen deprivation, myself. Now they're more xeno than human. They're tough, though: look out."
+ MISSION_STORY_VRU_11:1 ""
+
+ # "A surgical strike is the Cobra hallmark. We have a Gate prepared for your first raid on a xeno home system, where an invasion force is gathering momentum! We've picked up traces of a Devolarium ship's signature emissions, though, so be careful. It will be dangerous, but slow, too: it's damaged. Don't dawdle during combat, and you'll be fine. Good luck!"
+ MISSION_STORY_VRU_12:0 ""
+
+ # "In Progress"
+ MISSION_IN_PROGRESS:0 ""
+
+ # "Level $LEVEL$"
+ MISSION_LEVEL:0 ""
+
+ # "No Missions Found"
+ MISSION_NO_MISSIONS_FOUND:0 ""
+
+ # "Adjust your filters to see more missions."
+ MISSION_ADJUST_YOUR_FILTERS_TO_SEE_MORE:0 ""
+
+ # "Accept Mission"
+ MISSION_ACCEPT_MISSION:0 ""
+
+ # "$N$ Mission Slots Remaining"
+ MISSION_SLOTS_REMAINING_zero:0 ""   # leave it empty if your language has no form of its own for this
+ MISSION_SLOTS_REMAINING_one:0 ""   # leave it empty if your language has no form of its own for this
+ MISSION_SLOTS_REMAINING_two:0 ""   # leave it empty if your language has no form of its own for this
+ MISSION_SLOTS_REMAINING_few:0 ""   # leave it empty if your language has no form of its own for this
+ MISSION_SLOTS_REMAINING_many:0 ""   # leave it empty if your language has no form of its own for this
+ MISSION_SLOTS_REMAINING_other:0 ""   # every other number
+
+ # "Abort Mission"
+ MISSION_ABORT_MISSION:0 ""
+
+ # "Completed"
+ MISSION_COMPLETED:0 ""
+
+ # "No normal mission slots remaining!"
+ MISSION_NO_NORMAL_SLOTS:1 ""
+
+ # "No challenge mission slots remaining!"
+ MISSION_NO_CHALLENGE_SLOTS:1 ""
+
+ # "No daily mission slots remaining!"
+ MISSION_NO_DAILY_SLOTS:1 ""
+
+ # "No weekly mission slots remaining!"
+ MISSION_NO_WEEKLY_SLOTS:1 ""
+
+ # "No event mission slots remaining!"
+ MISSION_NO_EVENT_SLOTS:1 ""
+
+ # "Requires level $LEVEL$: $MISSION$"
+ MISSION_LOG_NEEDS_LEVEL:0 ""
+
+ # "Mission Accepted: $MISSION$"
+ MISSION_LOG_ACCEPTED:0 ""
+
+ # "Mission Failed: $MISSION$"
+ MISSION_LOG_FAILED:0 ""
+
+ # "Mission Aborted: $MISSION$"
+ MISSION_LOG_ABORTED:0 ""
+
+ # "Objective complete: $OBJECTIVE$"
+ MISSION_LOG_OBJECTIVE:0 ""
+
+ # "Received: $AMOUNT$ $ITEM$"
+ LOG_RECEIVED:0 ""
+
+ # "$N$ station modules from missions delivered to your clan."
+ MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_zero:0 ""   # leave it empty if your language has no form of its own for this
+ MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_one:0 ""   # leave it empty if your language has no form of its own for this
+ MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_two:0 ""   # leave it empty if your language has no form of its own for this
+ MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_few:0 ""   # leave it empty if your language has no form of its own for this
+ MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_many:0 ""   # leave it empty if your language has no form of its own for this
+ MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_other:0 ""   # every other number
+
+ # "No room for another drone: Flax and Iris are limited to eight."
+ MISSION_NO_ROOM_FOR_ANOTHER_DRONE_FLAX:0 ""
+
+ # "Drone bay is full!"
+ MISSION_DRONE_BAY_IS_FULL:0 ""
+
+ # "$ITEM$ will go to your clan once the battle stations have loaded."
+ MISSION_MODULE_ON_ITS_WAY:0 ""
+
+ # "$ITEM$ is kept for you until you found a clan."
+ MISSION_MODULE_KEPT:0 ""
+
+ # "Could not deliver $ITEM$ - unknown reward type \"$CATEGORY$\"."
+ MISSION_COULD_NOT_DELIVER_UNKNOWN_REWARD_TYPE:0 ""
+
+ # "Mission Completed: $MISSION$"
+ MISSION_LOG_COMPLETED:0 ""
+
+ # "A new day: the daily missions and bounties are on offer again."
+ MISSION_LOG_NEW_DAY:0 ""
+
+ # "A new week: the weekly missions and bounties are on offer again."
+ MISSION_LOG_NEW_WEEK:0 ""
+
+ # "Destroy $ALIEN$"
+ MISSION_DO_DESTROY:0 ""
+
+ # "Destroy $COMPANY$ Pilots"
+ MISSION_DO_DESTROY_COMPANY:0 ""
+
+ # "Destroy Enemy $SHIP$"
+ MISSION_DO_DESTROY_SHIP:0 ""
+
+ # "Deal damage to $ALIEN$"
+ MISSION_DO_DAMAGE_TO:0 ""
+
+ # "Damage $ALIEN$"
+ MISSION_DO_DAMAGE:0 ""
+
+ # "Collect $ITEM$"
+ MISSION_DO_COLLECT:0 ""
+
+ # "Sell $ITEM$"
+ MISSION_DO_SELL:0 ""
+
+ # "Craft $ITEM$ from Assembly"
+ MISSION_DO_CRAFT:0 ""
+
+ # "Craft $ITEM$ ammunition from Assembly"
+ MISSION_DO_CRAFT_AMMO:0 ""
+
+ # "Equip $ITEM$ to Standard Bar"
+ MISSION_DO_EQUIP:0 ""
+
+ # "Travel to map $MAPS$"
+ MISSION_DO_TRAVEL:1 ""
+
+ # "Navigate to $PLACE$"
+ MISSION_DO_NAVIGATE:0 ""
+
+ # "Fly to the following location: $PLACE$"
+ MISSION_DO_FLY_TO:0 ""
+
+ # "In map $MAPS$"
+ MISSION_DO_IN_MAP:1 ""
+
+ # "In maps $MAP$"
+ MISSION_DO_IN_MAPS:0 ""
+
+ # "In $MAP$ maps"
+ MISSION_DO_IN_THE_MAPS:0 ""
+
+ # "In enemy $MAP$ map"
+ MISSION_DO_IN_ENEMY_MAP:0 ""
+
+ # "In enemy $MAP$ maps"
+ MISSION_DO_IN_ENEMY_MAPS:0 ""
+
+ # "$MAP$ or $MAP2$"
+ MISSION_DO_OR:0 ""
+
+ # "Complete within $TIME$"
+ MISSION_DO_WITHIN:0 ""
+
+ # "Complete within $TIME$!"
+ MISSION_DO_WITHIN_NOW:0 ""
+
+ # "Hang in there for at least $TIME$"
+ MISSION_DO_HANG_IN:0 ""
+
+ # "$MINUTES$ minutes $SECONDS$ seconds"
+ MISSION_DO_MINUTES_SECONDS:0 ""
+
+ # "$HOURS$ hour $MINUTES$ minutes"
+ MISSION_DO_HOUR_MINUTES:0 ""
+
+ # "$HOURS$ hours"
+ MISSION_DO_HOURS:0 ""
+
+ # "$DAYS$ days"
+ MISSION_DO_DAYS:0 ""
+
+ # "1 hour"
+ MISSION_DO_ONE_HOUR:0 ""
+
+ # "Complete Galaxy Gate: $GATE$"
+ MISSION_DO_GATE:0 ""
+
+ # "Complete $GATE$ Galaxy Gate"
+ MISSION_DO_THE_GATE:0 ""
+
+ # "Upgrade Lasers with $ITEM$"
+ MISSION_DO_UPGRADE_LASERS:0 ""
+
+ # "Upgrade Rockets with $ITEM$"
+ MISSION_DO_UPGRADE_ROCKETS:0 ""
+
+ # "Upgrade Shields with $ITEM$"
+ MISSION_DO_UPGRADE_SHIELDS:0 ""
+
+ # "Upgrade $WHAT$ to Lvl $LEVEL$"
+ MISSION_DO_UPGRADE_TO:0 ""
+
+ # "Use $AMOUNT$ rounds of laser ammo"
+ MISSION_DO_USE_ROUNDS:0 ""
+
+ # "Use $AMOUNT$ mines"
+ MISSION_DO_USE_MINES:0 ""
+
+ # "Complete $AMOUNT$ of the following:"
+ MISSION_DO_SOME:0 ""
+
+ # "Complete $AMOUNT$ of the following tasks"
+ MISSION_DO_SOME_TASKS:0 ""
+
+ # "Destroy Enemy Player"
+ MISSION_DO_DESTROY_ENEMY_PLAYER:0 ""
+
+ # "Destroy Enemy Players"
+ MISSION_DO_DESTROY_ENEMY_PLAYERS:0 ""
+
+ # "Deal damage to enemy players"
+ MISSION_DO_DEAL_DAMAGE_TO_ENEMY_PLAYERS:0 ""
+
+ # "Deal damage to aliens"
+ MISSION_DO_DEAL_DAMAGE_TO_ALIENS:0 ""
+
+ # "Deal damage to any alien"
+ MISSION_DO_DEAL_DAMAGE_TO_ANY_ALIEN:0 ""
+
+ # "In enemy maps"
+ MISSION_DO_IN_ENEMY_MAPS_2:0 ""
+
+ # "Repair Station"
+ MISSION_DO_REPAIR_STATION:0 ""
+
+ # "Complete in order:"
+ MISSION_DO_COMPLETE_IN_ORDER:0 ""
+
+ # "Fight off the Devolarium Attack"
+ MISSION_DO_FIGHT_OFF_THE_DEVOLARIUM_ATTACK:0 ""
+
+ # "Join a Clan"
+ MISSION_DO_JOIN_A_CLAN:0 ""
+
+ # "Travel the travel distance"
+ MISSION_DO_TRAVEL_THE_TRAVEL_DISTANCE:0 ""
+
+ # "Let enemies damage your ship"
+ MISSION_DO_LET_ENEMIES_DAMAGE_YOUR_SHIP:0 ""
+
+ # "Travel the target distance"
+ MISSION_DO_TRAVEL_THE_TARGET_DISTANCE:0 ""
+
+ # "In the Radiation Zone"
+ MISSION_DO_IN_THE_RADIATION_ZONE:0 ""
+
+ # "Watch your tail: don't get killed!"
+ MISSION_DO_WATCH_YOUR_TAIL_DONT_GET_KILLED:0 ""
+
+ # "Fly back to Mission Control"
+ MISSION_DO_FLY_BACK_TO_MISSION_CONTROL:0 ""
+
+ # "Let your ship be destroyed"
+ MISSION_DO_LET_YOUR_SHIP_BE_DESTROYED:0 ""
+
+ # "Let aliens damage your ship"
+ MISSION_DO_LET_ALIENS_DAMAGE_YOUR_SHIP:0 ""
+
+ # "Let players damage your ship"
+ MISSION_DO_LET_PLAYERS_DAMAGE_YOUR_SHIP:0 ""
+
+ # "New Company Policy"
+ MISSION_NAME_NEW_COMPANY_POLICY:0 ""
+
+ # "Elite Force Audition"
+ MISSION_NAME_ELITE_FORCE_AUDITION:0 ""
+
+ # "The Price of Betrayal"
+ MISSION_NAME_THE_PRICE_OF_BETRAYAL:0 ""
+
+ # "Ex-Humans"
+ MISSION_NAME_EX_HUMANS:0 ""
+
+ # "Perquisites"
+ MISSION_NAME_PERQUISITES:0 ""
+
+ # "Better Living Through Weaponry"
+ MISSION_NAME_BETTER_LIVING_THROUGH_WEAPONRY:0 ""
+
+ # "Keeping Yourself Supplied"
+ MISSION_NAME_KEEPING_YOURSELF_SUPPLIED:0 ""
+
+ # "Incoming!"
+ MISSION_NAME_INCOMING:0 ""
+
+ # "Proven Pilot"
+ MISSION_NAME_PROVEN_PILOT:0 ""
+
+ # "Cannon Fodder"
+ MISSION_NAME_CANNON_FODDER:0 ""
+
+ # "Target Practice"
+ MISSION_NAME_TARGET_PRACTICE:0 ""
+
+ # "Pre-emptive Strike Force"
+ MISSION_NAME_PRE_EMPTIVE_STRIKE_FORCE:0 ""
+
+ # "Good Advice"
+ MISSION_NAME_GOOD_ADVICE:0 ""
+
+ # "Lordakia Infestation"
+ MISSION_NAME_LORDAKIA_INFESTATION:0 ""
+
+ # "Duranium Scavenger"
+ MISSION_NAME_DURANIUM_SCAVENGER:0 ""
+
+ # "Signal Anomalies"
+ MISSION_NAME_SIGNAL_ANOMALIES:0 ""
+
+ # "Irradiant Selection"
+ MISSION_NAME_IRRADIANT_SELECTION:0 ""
+
+ # "Oblivion"
+ MISSION_NAME_OBLIVION:0 ""
+
+ # "Silencing Saimon"
+ MISSION_NAME_SILENCING_SAIMON:0 ""
+
+ # "A Symbiotic Relationship"
+ MISSION_NAME_A_SYMBIOTIC_RELATIONSHIP:0 ""
+
+ # "Turncoat in our Midst"
+ MISSION_NAME_TURNCOAT_IN_OUR_MIDST:0 ""
+
+ # "Crimson Chaos"
+ MISSION_NAME_CRIMSON_CHAOS:0 ""
+
+ # "Edge of the Orbit"
+ MISSION_NAME_EDGE_OF_THE_ORBIT:0 ""
+
+ # "The Art of War"
+ MISSION_NAME_THE_ART_OF_WAR:0 ""
+
+ # "Let’s Make a Deal"
+ MISSION_NAME_LETS_MAKE_A_DEAL:0 ""
+
+ # "Daily Bounty: Easy"
+ MISSION_NAME_DAILY_BOUNTY_EASY:0 ""
+
+ # "Daily Bounty: Medium"
+ MISSION_NAME_DAILY_BOUNTY_MEDIUM:0 ""
+
+ # "Daily Bounty: Hard"
+ MISSION_NAME_DAILY_BOUNTY_HARD:0 ""
+
+ # "Weekly Bounty: Easy"
+ MISSION_NAME_WEEKLY_BOUNTY_EASY:0 ""
+
+ # "Weekly Bounty: Medium"
+ MISSION_NAME_WEEKLY_BOUNTY_MEDIUM:0 ""
+
+ # "Weekly Bounty: Hard"
+ MISSION_NAME_WEEKLY_BOUNTY_HARD:0 ""
+
+ # "A Wild Streuner Appears!"
+ MISSION_NAME_A_WILD_STREUNER_APPEARS:0 ""
+
+ # "Streuner Metamorphosis"
+ MISSION_NAME_STREUNER_METAMORPHOSIS:0 ""
+
+ # "Ancient Alien Artifact"
+ MISSION_NAME_ANCIENT_ALIEN_ARTIFACT:0 ""
+
+ # "Intrepid Expedition"
+ MISSION_NAME_INTREPID_EXPEDITION:0 ""
+
+ # "Gathering Intel"
+ MISSION_NAME_GATHERING_INTEL:0 ""
+
+ # "Trial and Error"
+ MISSION_NAME_TRIAL_AND_ERROR:0 ""
+
+ # "Saimon Blockade"
+ MISSION_NAME_SAIMON_BLOCKADE:0 ""
+
+ # "Unexpected Support"
+ MISSION_NAME_UNEXPECTED_SUPPORT:0 ""
+
+ # "Break the Supply Chain"
+ MISSION_NAME_BREAK_THE_SUPPLY_CHAIN:0 ""
+
+ # "Expedition Escort"
+ MISSION_NAME_EXPEDITION_ESCORT:0 ""
+
+ # "Playing with Fire"
+ MISSION_NAME_PLAYING_WITH_FIRE:0 ""
+
+ # "A Daring Rescue"
+ MISSION_NAME_A_DARING_RESCUE:0 ""
+
+ # "Crystal Shield"
+ MISSION_NAME_CRYSTAL_SHIELD:0 ""
+
+ # "Kristallon Query"
+ MISSION_NAME_KRISTALLON_QUERY:0 ""
+
+ # "Ancient and Forgotten"
+ MISSION_NAME_ANCIENT_AND_FORGOTTEN:0 ""
+
+ # "The Lost Colony"
+ MISSION_NAME_THE_LOST_COLONY:0 ""
+
+ # "Slave Traders"
+ MISSION_NAME_SLAVE_TRADERS:0 ""
+
+ # "Patronage"
+ MISSION_NAME_PATRONAGE:0 ""
+
+ # "Propaganda! Propaganda!"
+ MISSION_NAME_PROPAGANDA_PROPAGANDA:0 ""
+
+ # "Nasty Surprise"
+ MISSION_NAME_NASTY_SURPRISE:0 ""
+
+ # "Ore Bottleneck"
+ MISSION_NAME_ORE_BOTTLENECK:0 ""
+
+ # "Endurium Reserves"
+ MISSION_NAME_ENDURIUM_RESERVES:0 ""
+
+ # "Prometid Bribery"
+ MISSION_NAME_PROMETID_BRIBERY:0 ""
+
+ # "Terbium Core"
+ MISSION_NAME_TERBIUM_CORE:0 ""
+
+ # "Power Vacuum"
+ MISSION_NAME_POWER_VACUUM:0 ""
+
+ # "Spam"
+ MISSION_NAME_SPAM:0 ""
+
+ # "Missed Connections?"
+ MISSION_NAME_MISSED_CONNECTIONS:0 ""
+
+ # "Dead Ends"
+ MISSION_NAME_DEAD_ENDS:0 ""
+
+ # "More Juice!"
+ MISSION_NAME_MORE_JUICE:0 ""
+
+ # "Brutal Attacks"
+ MISSION_NAME_BRUTAL_ATTACKS:0 ""
+
+ # "Stimulus Package"
+ MISSION_NAME_STIMULUS_PACKAGE:0 ""
+
+ # "Stand Your Ground"
+ MISSION_NAME_STAND_YOUR_GROUND:0 ""
+
+ # "Human Emotion"
+ MISSION_NAME_HUMAN_EMOTION:0 ""
+
+ # "Civil Unrest"
+ MISSION_NAME_CIVIL_UNREST:0 ""
+
+ # "Traitor in the Ranks"
+ MISSION_NAME_TRAITOR_IN_THE_RANKS:0 ""
+
+ # "Common Enemy"
+ MISSION_NAME_COMMON_ENEMY:0 ""
+
+ # "Alien Alliance"
+ MISSION_NAME_ALIEN_ALLIANCE:0 ""
+
+ # "Tech Addicts"
+ MISSION_NAME_TECH_ADDICTS:0 ""
+
+ # "No Dealer, No Deal"
+ MISSION_NAME_NO_DEALER_NO_DEAL:0 ""
+
+ # "Dropped Call"
+ MISSION_NAME_DROPPED_CALL:0 ""
+
+ # "Data Acquisition"
+ MISSION_NAME_DATA_ACQUISITION:0 ""
+
+ # "Sitting Duck"
+ MISSION_NAME_SITTING_DUCK:0 ""
+
+ # "War Machine"
+ MISSION_NAME_WAR_MACHINE:0 ""
+
+ # "Strange Behaviour"
+ MISSION_NAME_STRANGE_BEHAVIOUR:0 ""
+
+ # "Ship Wrecks"
+ MISSION_NAME_SHIP_WRECKS:0 ""
+
+ # "Breakthrough"
+ MISSION_NAME_BREAKTHROUGH:0 ""
+
+ # "School of Lordakia"
+ MISSION_NAME_SCHOOL_OF_LORDAKIA:0 ""
+
+ # "Puppeteer"
+ MISSION_NAME_PUPPETEER:0 ""
+
+ # "The Scout"
+ MISSION_NAME_THE_SCOUT:0 ""
+
+ # "No Reception"
+ MISSION_NAME_NO_RECEPTION:0 ""
+
+ # "Prepare for Trouble"
+ MISSION_NAME_PREPARE_FOR_TROUBLE:0 ""
+
+ # "Diversion"
+ MISSION_NAME_DIVERSION:0 ""
+
+ # "Mysterious Cube"
+ MISSION_NAME_MYSTERIOUS_CUBE:0 ""
+
+ # "Hold Position!"
+ MISSION_NAME_HOLD_POSITION:0 ""
+
+ # "Cube Destroyed"
+ MISSION_NAME_CUBE_DESTROYED:0 ""
+
+ # "Operation Alcatraz"
+ MISSION_NAME_OPERATION_ALCATRAZ:0 ""
+
+ # "Pest Control"
+ MISSION_NAME_PEST_CONTROL:0 ""
+
+ # "Modern Art"
+ MISSION_NAME_MODERN_ART:0 ""
+
+ # "Studio Attack"
+ MISSION_NAME_STUDIO_ATTACK:0 ""
+
+ # "Salvage Commando"
+ MISSION_NAME_SALVAGE_COMMANDO:0 ""
+
+ # "Art Thieves"
+ MISSION_NAME_ART_THIEVES:0 ""
+
+ # "Fair Game"
+ MISSION_NAME_FAIR_GAME:0 ""
+
+ # "Neuro-warfare"
+ MISSION_NAME_NEURO_WARFARE:0 ""
+
+ # "Revenge"
+ MISSION_NAME_REVENGE:0 ""
+
+ # "Art Black Market"
+ MISSION_NAME_ART_BLACK_MARKET:0 ""
+
+ # "Smuggler Hunt"
+ MISSION_NAME_SMUGGLER_HUNT:0 ""
+
+ # "Grand Theft Relic"
+ MISSION_NAME_GRAND_THEFT_RELIC:0 ""
+
+ # "Finder’s Fee"
+ MISSION_NAME_FINDERS_FEE:0 ""
+
+ # "Sabre-rattling"
+ MISSION_NAME_SABRE_RATTLING:0 ""
+
+ # "Negotiator"
+ MISSION_NAME_NEGOTIATOR:0 ""
+
+ # "It's a Trap!"
+ MISSION_NAME_ITS_A_TRAP:0 ""
+
+ # "Miner Difficulties"
+ MISSION_NAME_MINER_DIFFICULTIES:0 ""
+
+ # "Those Who Help Themselves"
+ MISSION_NAME_THOSE_WHO_HELP_THEMSELVES:0 ""
+
+ # "Frequency Disruption"
+ MISSION_NAME_FREQUENCY_DISRUPTION:0 ""
+
+ # "The Grumpy Ore"
+ MISSION_NAME_THE_GRUMPY_ORE:0 ""
+
+ # "Race to a Rescue"
+ MISSION_NAME_RACE_TO_A_RESCUE:0 ""
+
+ # "Our Oldest Enemies"
+ MISSION_NAME_OUR_OLDEST_ENEMIES:0 ""
+
+ # "Our Oldest Friend"
+ MISSION_NAME_OUR_OLDEST_FRIEND:0 ""
+
+ # "Unbranded Humans"
+ MISSION_NAME_UNBRANDED_HUMANS:0 ""
+
+ # "Patience and Distraction"
+ MISSION_NAME_PATIENCE_AND_DISTRACTION:0 ""
+
+ # "Plans and Provocation"
+ MISSION_NAME_PLANS_AND_PROVOCATION:0 ""
+
+ # "Clear Purpose"
+ MISSION_NAME_CLEAR_PURPOSE:0 ""
+
+ # "Security Breach"
+ MISSION_NAME_SECURITY_BREACH:0 ""
+
+ # "Exogorth"
+ MISSION_NAME_EXOGORTH:0 ""
+
+ # "The Ultimate Sacrifice"
+ MISSION_NAME_THE_ULTIMATE_SACRIFICE:0 ""
+
+ # "Destination: Known"
+ MISSION_NAME_DESTINATION_KNOWN:0 ""
+
+ # "Raging Nebula"
+ MISSION_NAME_RAGING_NEBULA:0 ""
+
+ # "Smoke and Mirrors"
+ MISSION_NAME_SMOKE_AND_MIRRORS:0 ""
+
+ # "Burning Titans"
+ MISSION_NAME_BURNING_TITANS:0 ""
+
+ # "Sinking Feeling"
+ MISSION_NAME_SINKING_FEELING:0 ""
+
+ # "Adrift in the Rift"
+ MISSION_NAME_ADRIFT_IN_THE_RIFT:0 ""
+
+ # "Quarantine"
+ MISSION_NAME_QUARANTINE:0 ""
+
+ # "Honour Guard"
+ MISSION_NAME_HONOUR_GUARD:0 ""
+
+ # "Litterbugs"
+ MISSION_NAME_LITTERBUGS:0 ""
+
+ # "Future Expansion"
+ MISSION_NAME_FUTURE_EXPANSION:0 ""
+
+ # "Clean Sweep"
+ MISSION_NAME_CLEAN_SWEEP:0 ""
+
+ # "Falsely Accused"
+ MISSION_NAME_FALSELY_ACCUSED:0 ""
+
+ # "Chosen Minions"
+ MISSION_NAME_CHOSEN_MINIONS:0 ""
+
+ # "Traitors At Large"
+ MISSION_NAME_TRAITORS_AT_LARGE:0 ""
+
+ # "Biological Warfare"
+ MISSION_NAME_BIOLOGICAL_WARFARE:0 ""
+
+ # "Attack of Opportunity"
+ MISSION_NAME_ATTACK_OF_OPPORTUNITY:0 ""
+
+ # "Can't Stop the Signal"
+ MISSION_NAME_CANT_STOP_THE_SIGNAL:0 ""
+
+ # "Front Lines"
+ MISSION_NAME_FRONT_LINES:0 ""
+
+ # "Minor Miner Obfuscation"
+ MISSION_NAME_MINOR_MINER_OBFUSCATION:0 ""
+
+ # "Earthling Inner Conflicts"
+ MISSION_NAME_EARTHLING_INNER_CONFLICTS:0 ""
+
+ # "Vandals Remain Undercover"
+ MISSION_NAME_VANDALS_REMAIN_UNDERCOVER:0 ""
+
+ # "The Usual Suspects"
+ MISSION_NAME_THE_USUAL_SUSPECTS:0 ""
+
+ # "Blood Ties"
+ MISSION_NAME_BLOOD_TIES:0 ""
+
+ # "About-Face"
+ MISSION_NAME_ABOUT_FACE:0 ""
+
+ # "Stronghold"
+ MISSION_NAME_STRONGHOLD:0 ""
+
+ # "Stealth Observation"
+ MISSION_NAME_STEALTH_OBSERVATION:0 ""
+
+ # "Sabotage Suppliers"
+ MISSION_NAME_SABOTAGE_SUPPLIERS:0 ""
+
+ # "Target Unclear"
+ MISSION_NAME_TARGET_UNCLEAR:0 ""
+
+ # "New Lead"
+ MISSION_NAME_NEW_LEAD:0 ""
+
+ # "Duke in the Spotlight"
+ MISSION_NAME_DUKE_IN_THE_SPOTLIGHT:0 ""
+
+ # "Rival Motivations"
+ MISSION_NAME_RIVAL_MOTIVATIONS:0 ""
+
+ # "Pilot Proficiency"
+ MISSION_NAME_PILOT_PROFICIENCY:0 ""
+
+ # "Treacherous Beacon"
+ MISSION_NAME_TREACHEROUS_BEACON:0 ""
+
+ # "The Mad Duke"
+ MISSION_NAME_THE_MAD_DUKE:0 ""
+
+ # "The Duke's Lair"
+ MISSION_NAME_THE_DUKES_LAIR:0 ""
+
+ # "Recruitment Drive"
+ MISSION_NAME_RECRUITMENT_DRIVE:0 ""
+
+ # "The Other Side of the Coin"
+ MISSION_NAME_THE_OTHER_SIDE_OF_THE_COIN:0 ""
+
+ # "Summary Execution"
+ MISSION_NAME_SUMMARY_EXECUTION:0 ""
+
+ # "Artificial Intelligence"
+ MISSION_NAME_ARTIFICIAL_INTELLIGENCE:0 ""
+
+ # "Inexplicably Dangerous"
+ MISSION_NAME_INEXPLICABLY_DANGEROUS:0 ""
+
+ # "Threat Level Upgraded"
+ MISSION_NAME_THREAT_LEVEL_UPGRADED:0 ""
+
+ # "Free To Lose"
+ MISSION_NAME_FREE_TO_LOSE:0 ""
+
+ # "EMP Side Effect"
+ MISSION_NAME_EMP_SIDE_EFFECT:0 ""
+
+ # "Threat Level: Uber"
+ MISSION_NAME_THREAT_LEVEL_UBER:0 ""
+
+ # "Look Sharp"
+ MISSION_NAME_LOOK_SHARP:0 ""
+
+ # "Diplomatic Suicide"
+ MISSION_NAME_DIPLOMATIC_SUICIDE:0 ""
+
+ # "Mr. Hyde"
+ MISSION_NAME_MR_HYDE:0 ""
+
+ # "Turbulence"
+ MISSION_NAME_TURBULENCE:0 ""
+
+ # "Camouflage"
+ MISSION_NAME_CAMOUFLAGE:0 ""
+
+ # "Witch Hunt"
+ MISSION_NAME_WITCH_HUNT:0 ""
+
+ # "Toothless Hounds"
+ MISSION_NAME_TOOTHLESS_HOUNDS:0 ""
+
+ # "Deep Space Vagabonds"
+ MISSION_NAME_DEEP_SPACE_VAGABONDS:0 ""
+
+ # "Border Patrol"
+ MISSION_NAME_BORDER_PATROL:0 ""
+
+ # "Titanic Battle"
+ MISSION_NAME_TITANIC_BATTLE:0 ""
+
+ # "Uber Hatchery"
+ MISSION_NAME_UBER_HATCHERY:0 ""
+
+ # "Colonies in the Crossfire"
+ MISSION_NAME_COLONIES_IN_THE_CROSSFIRE:0 ""
+
+ # "Cubikon Ahoy!"
+ MISSION_NAME_CUBIKON_AHOY:0 ""
+
+ # "Civil Disobedience"
+ MISSION_NAME_CIVIL_DISOBEDIENCE:0 ""
+
+ # "Shoot First, Ask Questions Later"
+ MISSION_NAME_SHOOT_FIRST_ASK_QUESTIONS_LATER:0 ""
+
+ # "Project Ubermensch"
+ MISSION_NAME_PROJECT_UBERMENSCH:0 ""
+
+ # "Cruising for a Bruising"
+ MISSION_NAME_CRUISING_FOR_A_BRUISING:0 ""
+
+ # "Underhanded Aliens"
+ MISSION_NAME_UNDERHANDED_ALIENS:0 ""
+
+ # "Invasion!"
+ MISSION_NAME_INVASION:0 ""
+
+ # "Declaration of War!"
+ MISSION_NAME_DECLARATION_OF_WAR:0 ""
+
+ # "Prehistoric Jump Gate"
+ MISSION_NAME_PREHISTORIC_JUMP_GATE:0 ""
+
+ # "UFOs"
+ MISSION_NAME_UFOS:0 ""
+
+ # "Competition Incoming"
+ MISSION_NAME_COMPETITION_INCOMING:0 ""
+
+ # "Unreliable Report"
+ MISSION_NAME_UNRELIABLE_REPORT:0 ""
+
+ # "Drones Gone Wild"
+ MISSION_NAME_DRONES_GONE_WILD:0 ""
+
+ # "Race to Disassembly"
+ MISSION_NAME_RACE_TO_DISASSEMBLY:0 ""
+
+ # "Protegit Shield"
+ MISSION_NAME_PROTEGIT_SHIELD:0 ""
+
+ # "Tracker Jacked In"
+ MISSION_NAME_TRACKER_JACKED_IN:0 ""
+
+ # "Mechanical Disorientation"
+ MISSION_NAME_MECHANICAL_DISORIENTATION:0 ""
+
+ # "Out of Left Field"
+ MISSION_NAME_OUT_OF_LEFT_FIELD:0 ""
+
+ # "Marauders"
+ MISSION_NAME_MARAUDERS:0 ""
+
+ # "Pride Comes Before the Fall"
+ MISSION_NAME_PRIDE_COMES_BEFORE_THE_FALL:0 ""
+
+ # "Victory Across the Board"
+ MISSION_NAME_VICTORY_ACROSS_THE_BOARD:0 ""
+
+ # "Scrap Merchants"
+ MISSION_NAME_SCRAP_MERCHANTS:0 ""
+
+ # "Pirate Nest"
+ MISSION_NAME_PIRATE_NEST:0 ""
+
+ # "Jolly Rogers"
+ MISSION_NAME_JOLLY_ROGERS:0 ""
+
+ # "Pike in the Koi Pond"
+ MISSION_NAME_PIKE_IN_THE_KOI_POND:0 ""
+
+ # "Poked the Wasp’s Nest"
+ MISSION_NAME_POKED_THE_WASPS_NEST:0 ""
+
+ # "Sinking Morale"
+ MISSION_NAME_SINKING_MORALE:0 ""
+
+ # "Creatively Waging War"
+ MISSION_NAME_CREATIVELY_WAGING_WAR:0 ""
+
+ # "Thaw"
+ MISSION_NAME_THAW:0 ""
+
+ # "Timesink"
+ MISSION_NAME_TIMESINK:0 ""
+
+ # "A Daring Raid"
+ MISSION_NAME_A_DARING_RAID:0 ""
+
+ # "Know Thine Enemy"
+ MISSION_NAME_KNOW_THINE_ENEMY:0 ""
+
+ # "A Mentor’s Rage"
+ MISSION_NAME_A_MENTORS_RAGE:0 ""
+
+ # "The MMO Dispute"
+ MISSION_NAME_THE_MMO_DISPUTE:0 ""
+
+ # "The EIC Dispute"
+ MISSION_NAME_THE_EIC_DISPUTE:0 ""
+
+ # "The VRU Dispute"
+ MISSION_NAME_THE_VRU_DISPUTE:0 ""
+
+ # "Down with MMO"
+ MISSION_NAME_DOWN_WITH_MMO:0 ""
+
+ # "Down with EIC"
+ MISSION_NAME_DOWN_WITH_EIC:0 ""
+
+ # "Down with VRU"
+ MISSION_NAME_DOWN_WITH_VRU:0 ""
+
+ # "Resumption of Hostilities"
+ MISSION_NAME_RESUMPTION_OF_HOSTILITIES:0 ""
+
+ # "Fuel for the War Machine"
+ MISSION_NAME_FUEL_FOR_THE_WAR_MACHINE:0 ""
+
+ # "Threatened Convoy"
+ MISSION_NAME_THREATENED_CONVOY:0 ""
+
+ # "Privateer Tactics"
+ MISSION_NAME_PRIVATEER_TACTICS:0 ""
+
+ # "Making an Example"
+ MISSION_NAME_MAKING_AN_EXAMPLE:0 ""
+
+ # "Total War"
+ MISSION_NAME_TOTAL_WAR:0 ""
+
+ # "Flying Blind"
+ MISSION_NAME_FLYING_BLIND:0 ""
+
+ # "Sold Out"
+ MISSION_NAME_SOLD_OUT:0 ""
+
+ # "Pirate Radio"
+ MISSION_NAME_PIRATE_RADIO:0 ""
+
+ # "Suspiciously Cunning"
+ MISSION_NAME_SUSPICIOUSLY_CUNNING:0 ""
+
+ # "Tailed by Protegits"
+ MISSION_NAME_TAILED_BY_PROTEGITS:0 ""
+
+ # "Counterintelligence"
+ MISSION_NAME_COUNTERINTELLIGENCE:0 ""
+
+ # "Lightning Strike"
+ MISSION_NAME_LIGHTNING_STRIKE:0 ""
+
+ # "A Matter of Pride"
+ MISSION_NAME_A_MATTER_OF_PRIDE:0 ""
+
+ # "A Matter of Survival"
+ MISSION_NAME_A_MATTER_OF_SURVIVAL:0 ""
+
+ # "Opportunity Makes a Hunter"
+ MISSION_NAME_OPPORTUNITY_MAKES_A_HUNTER:0 ""
+
+ # "Steadfast Soldiers"
+ MISSION_NAME_STEADFAST_SOLDIERS:0 ""
+
+ # "A Real Coup"
+ MISSION_NAME_A_REAL_COUP:0 ""
+
+ # "Last Gasp"
+ MISSION_NAME_LAST_GASP:0 ""
+
+ # "Cryosleep"
+ MISSION_NAME_CRYOSLEEP:0 ""
+
+ # "Under Pressure"
+ MISSION_NAME_UNDER_PRESSURE:0 ""
+
+ # "Many Times Removed"
+ MISSION_NAME_MANY_TIMES_REMOVED:0 ""
+
+ # "Enemy at the Gates"
+ MISSION_NAME_ENEMY_AT_THE_GATES:0 ""
+
+ # "Clumsy Spies"
+ MISSION_NAME_CLUMSY_SPIES:0 ""
+
+ # "Diversionary Tactics"
+ MISSION_NAME_DIVERSIONARY_TACTICS:0 ""
+
+ # "MMO Strikes Back"
+ MISSION_NAME_MMO_STRIKES_BACK:0 ""
+
+ # "Sweet Vengeance"
+ MISSION_NAME_SWEET_VENGEANCE:0 ""
+
+ # "Law of the Jungle"
+ MISSION_NAME_LAW_OF_THE_JUNGLE:0 ""
+
+ # "Beneath the Martian Flag"
+ MISSION_NAME_BENEATH_THE_MARTIAN_FLAG:0 ""
+
+ # "Gate Ploy"
+ MISSION_NAME_GATE_PLOY:0 ""
+
+ # "Alien Ore"
+ MISSION_NAME_ALIEN_ORE:0 ""
+
+ # "Abandoned Voices"
+ MISSION_NAME_ABANDONED_VOICES:0 ""
+
+ # "Life Expectancy"
+ MISSION_NAME_LIFE_EXPECTANCY:0 ""
+
+ # "Prophet"
+ MISSION_NAME_PROPHET:0 ""
+
+ # "Then They Ran"
+ MISSION_NAME_THEN_THEY_RAN:0 ""
+
+ # "Human Heritage"
+ MISSION_NAME_HUMAN_HERITAGE:0 ""
+
+ # "All Apart"
+ MISSION_NAME_ALL_APART:0 ""
+
+ # "Earth Unbound"
+ MISSION_NAME_EARTH_UNBOUND:0 ""
+
+ # "Well Red"
+ MISSION_NAME_WELL_RED:0 ""
+
+ # "Many Forms"
+ MISSION_NAME_MANY_FORMS:0 ""
+
+ # "Underestimated"
+ MISSION_NAME_UNDERESTIMATED:0 ""
+
+ # "Elysian Gift"
+ MISSION_NAME_ELYSIAN_GIFT:0 ""
+
+ # "Through the Gates"
+ MISSION_NAME_THROUGH_THE_GATES:0 ""
+
+ # "Call to Nowhere"
+ MISSION_NAME_CALL_TO_NOWHERE:0 ""
+
+ # "Constantly Lost"
+ MISSION_NAME_CONSTANTLY_LOST:0 ""
+
+ # "Within the Limits"
+ MISSION_NAME_WITHIN_THE_LIMITS:0 ""
+
+ # "From the Mouth of Prometheus"
+ MISSION_NAME_FROM_THE_MOUTH_OF_PROMETHEUS:0 ""
+
+ # "Lashing them Down"
+ MISSION_NAME_LASHING_THEM_DOWN:0 ""
+
+ # "Gathering of Fools"
+ MISSION_NAME_GATHERING_OF_FOOLS:0 ""
+
+ # "Death is Fleeting"
+ MISSION_NAME_DEATH_IS_FLEETING:0 ""
+
+ # "Things We Think"
+ MISSION_NAME_THINGS_WE_THINK:0 ""
+
+ # "Razorblade!"
+ MISSION_NAME_RAZORBLADE:0 ""
+
+ # "Tangible Odds"
+ MISSION_NAME_TANGIBLE_ODDS:0 ""
+
+ # "Temporary Thoughts"
+ MISSION_NAME_TEMPORARY_THOUGHTS:0 ""
+
+ # "Under The Surface"
+ MISSION_NAME_UNDER_THE_SURFACE:0 ""
+
+ # "Drill Bit"
+ MISSION_NAME_DRILL_BIT:0 ""
+
+ # "A Mess of Technology"
+ MISSION_NAME_A_MESS_OF_TECHNOLOGY:0 ""
+
+ # "Thirst of Knowledge"
+ MISSION_NAME_THIRST_OF_KNOWLEDGE:0 ""
+
+ # "When we Run"
+ MISSION_NAME_WHEN_WE_RUN:0 ""
+
+ # "Erratic Solutions"
+ MISSION_NAME_ERRATIC_SOLUTIONS:0 ""
+
+ # "Inside Out"
+ MISSION_NAME_INSIDE_OUT:0 ""
+
+ # "Virtue is a Lie"
+ MISSION_NAME_VIRTUE_IS_A_LIE:0 ""
+
+ # "Organising Chaos"
+ MISSION_NAME_ORGANISING_CHAOS:0 ""
+
+ # "Reap the Weak"
+ MISSION_NAME_REAP_THE_WEAK:0 ""
+
+ # "Public Appearance"
+ MISSION_NAME_PUBLIC_APPEARANCE:0 ""
+
+ # "Miracle Touch"
+ MISSION_NAME_MIRACLE_TOUCH:0 ""
+
+ # "Tinkering with Heaven"
+ MISSION_NAME_TINKERING_WITH_HEAVEN:0 ""
+
+ # "A Single Plot"
+ MISSION_NAME_A_SINGLE_PLOT:0 ""
+
+ # "Cold Eyes, Frozen Heart"
+ MISSION_NAME_COLD_EYES_FROZEN_HEART:0 ""
+
+ # "Sensitive Strike"
+ MISSION_NAME_SENSITIVE_STRIKE:0 ""
+
+ # "Just Breathe"
+ MISSION_NAME_JUST_BREATHE:0 ""
+
+ # "Hidden Talents"
+ MISSION_NAME_HIDDEN_TALENTS:0 ""
+
+ # "Workhorse"
+ MISSION_NAME_WORKHORSE:0 ""
+
+ # "Clearance"
+ MISSION_NAME_CLEARANCE:0 ""
+
+ # "The Restoration"
+ MISSION_NAME_THE_RESTORATION:0 ""
+
+ # "Protect and Obey"
+ MISSION_NAME_PROTECT_AND_OBEY:0 ""
+
+ # "Dark Hearted Killer"
+ MISSION_NAME_DARK_HEARTED_KILLER:0 ""
+
+ # "Swatting the Fly"
+ MISSION_NAME_SWATTING_THE_FLY:0 ""
+
+ # "Motivation Direction"
+ MISSION_NAME_MOTIVATION_DIRECTION:0 ""
+
+ # "Enemy Retaliation"
+ MISSION_NAME_ENEMY_RETALIATION:0 ""
+
+ # "Distant Vortex"
+ MISSION_NAME_DISTANT_VORTEX:0 ""
+
+ # "Galactic Politics"
+ MISSION_NAME_GALACTIC_POLITICS:0 ""
+
+ # "The Exiled"
+ MISSION_NAME_THE_EXILED:0 ""
+
+ # "Revelations"
+ MISSION_NAME_REVELATIONS:0 ""
+
+ # "Marauder Slights"
+ MISSION_NAME_MARAUDER_SLIGHTS:0 ""
+
+ # "Fresh Meat"
+ MISSION_NAME_FRESH_MEAT:0 ""
+
+ # "Earth’s Endless Infantry"
+ MISSION_NAME_EARTHS_ENDLESS_INFANTRY:0 ""
+
+ # "The Tide Turns"
+ MISSION_NAME_THE_TIDE_TURNS:0 ""
+
+ # "Cradle of Civilisation"
+ MISSION_NAME_CRADLE_OF_CIVILISATION:0 ""
+
+ # "Sailing Against the Wind"
+ MISSION_NAME_SAILING_AGAINST_THE_WIND:0 ""
+
+ # "Promising Development"
+ MISSION_NAME_PROMISING_DEVELOPMENT:0 ""
+
+ # "Combat Elsewhere"
+ MISSION_NAME_COMBAT_ELSEWHERE:0 ""
+
+ # "Fool Me Twice"
+ MISSION_NAME_FOOL_ME_TWICE:0 ""
+
+ # "Patrol and Protect"
+ MISSION_NAME_PATROL_AND_PROTECT:0 ""
+
+ # "Crystal Conflict"
+ MISSION_NAME_CRYSTAL_CONFLICT:0 ""
+
+ # "Dogfights"
+ MISSION_NAME_DOGFIGHTS:0 ""
+
+ # "A Hit Where It Hurts"
+ MISSION_NAME_A_HIT_WHERE_IT_HURTS:0 ""
+
+ # "City in Ruins"
+ MISSION_NAME_CITY_IN_RUINS:0 ""
+
+ # "Long-Held Grudges"
+ MISSION_NAME_LONG_HELD_GRUDGES:0 ""
+
+ # "Neutral Ground"
+ MISSION_NAME_NEUTRAL_GROUND:0 ""
+
+ # "Hinterland Headquarters"
+ MISSION_NAME_HINTERLAND_HEADQUARTERS:0 ""
+
+ # "Civilian Evacuation"
+ MISSION_NAME_CIVILIAN_EVACUATION:0 ""
+
+ # "Not In My Backyard"
+ MISSION_NAME_NOT_IN_MY_BACKYARD:0 ""
+
+ # "Pressure Cooker"
+ MISSION_NAME_PRESSURE_COOKER:0 ""
+
+ # "Gate Gambit"
+ MISSION_NAME_GATE_GAMBIT:0 ""
+
+ # "Epsilon Expedition"
+ MISSION_NAME_EPSILON_EXPEDITION:0 ""
+
+ # "Gated Community"
+ MISSION_NAME_GATED_COMMUNITY:0 ""
+
+ # "Beneath the Terran Flag"
+ MISSION_NAME_BENEATH_THE_TERRAN_FLAG:0 ""
+
+ # "Don’t Tread On Me"
+ MISSION_NAME_DONT_TREAD_ON_ME:0 ""
+
+ # "Suddenly, Sibelons"
+ MISSION_NAME_SUDDENLY_SIBELONS:0 ""
+
+ # "Failed Retribution"
+ MISSION_NAME_FAILED_RETRIBUTION:0 ""
+
+ # "Vermin in the Walls"
+ MISSION_NAME_VERMIN_IN_THE_WALLS:0 ""
+
+ # "Hot Wings"
+ MISSION_NAME_HOT_WINGS:0 ""
+
+ # "Terrorism, Foreign and Domestic"
+ MISSION_NAME_TERRORISM_FOREIGN_AND_DOMESTIC:0 ""
+
+ # "Inconceivable Alliance"
+ MISSION_NAME_INCONCEIVABLE_ALLIANCE:0 ""
+
+ # "Sharp Retort"
+ MISSION_NAME_SHARP_RETORT:0 ""
+
+ # "Janus Affront"
+ MISSION_NAME_JANUS_AFFRONT:0 ""
+
+ # "Carpe Diem"
+ MISSION_NAME_CARPE_DIEM:0 ""
+
+ # "Scorched Earth"
+ MISSION_NAME_SCORCHED_EARTH:0 ""
+
+ # "Scavenger Hunt"
+ MISSION_NAME_SCAVENGER_HUNT:0 ""
+
+ # "Cry Havoc!"
+ MISSION_NAME_CRY_HAVOC:0 ""
+
+ # "Monomania"
+ MISSION_NAME_MONOMANIA:0 ""
+
+ # "Flying Fortresses"
+ MISSION_NAME_FLYING_FORTRESSES:0 ""
+
+ # "Breakneck Speed"
+ MISSION_NAME_BREAKNECK_SPEED:0 ""
+
+ # "Frame Job"
+ MISSION_NAME_FRAME_JOB:0 ""
+
+ # "Dal Segno"
+ MISSION_NAME_DAL_SEGNO:0 ""
+
+ # "One-Trick Ponies"
+ MISSION_NAME_ONE_TRICK_PONIES:0 ""
+
+ # "Rearguard"
+ MISSION_NAME_REARGUARD:0 ""
+
+ # "A Thin Red Line"
+ MISSION_NAME_A_THIN_RED_LINE:0 ""
+
+ # "A Wager Lost"
+ MISSION_NAME_A_WAGER_LOST:0 ""
+
+ # "Level Playing Field"
+ MISSION_NAME_LEVEL_PLAYING_FIELD:0 ""
+
+ # "Chapter Closed"
+ MISSION_NAME_CHAPTER_CLOSED:0 ""
+
+ # "Keeping Up Appearances"
+ MISSION_NAME_KEEPING_UP_APPEARANCES:0 ""
+
+ # "Intensive Study"
+ MISSION_NAME_INTENSIVE_STUDY:0 ""
+
+ # "Saimon Says ‘Fire!’"
+ MISSION_NAME_SAIMON_SAYS_FIRE:0 ""
+
+ # "Misdirection"
+ MISSION_NAME_MISDIRECTION:0 ""
+
+ # "Misidentification"
+ MISSION_NAME_MISIDENTIFICATION:0 ""
+
+ # "Euthanasia"
+ MISSION_NAME_EUTHANASIA:0 ""
+
+ # "Rejected Overtures"
+ MISSION_NAME_REJECTED_OVERTURES:0 ""
+
+ # "Unlikely Threat"
+ MISSION_NAME_UNLIKELY_THREAT:0 ""
+
+ # "All Sound and Fury"
+ MISSION_NAME_ALL_SOUND_AND_FURY:0 ""
+
+ # "Death of Data"
+ MISSION_NAME_DEATH_OF_DATA:0 ""
+
+ # "ImpostoRs"
+ MISSION_NAME_IMPOSTORS:0 ""
+
+ # "Crystal Camouflage"
+ MISSION_NAME_CRYSTAL_CAMOUFLAGE:0 ""
+
+ # "Human Frauds"
+ MISSION_NAME_HUMAN_FRAUDS:0 ""
+
+ # "Reminders of Failure"
+ MISSION_NAME_REMINDERS_OF_FAILURE:0 ""
+
+ # "In the Crosshairs"
+ MISSION_NAME_IN_THE_CROSSHAIRS:0 ""
+
+ # "Grudging Capitulation"
+ MISSION_NAME_GRUDGING_CAPITULATION:0 ""
+
+ # "Vindicated"
+ MISSION_NAME_VINDICATED:0 ""
+
+ # "Player 4, Press Start"
+ MISSION_NAME_PLAYER_4_PRESS_START:0 ""
+
+ # "They’re In The Walls"
+ MISSION_NAME_THEYRE_IN_THE_WALLS:0 ""
+
+ # "Gnawing at the Roots"
+ MISSION_NAME_GNAWING_AT_THE_ROOTS:0 ""
+
+ # "Dulce et Decorum Est"
+ MISSION_NAME_DULCE_ET_DECORUM_EST:0 ""
+
+ # "Stabbed in the Back"
+ MISSION_NAME_STABBED_IN_THE_BACK:0 ""
+
+ # "Martial Law"
+ MISSION_NAME_MARTIAL_LAW:0 ""
+
+ # "Audacity"
+ MISSION_NAME_AUDACITY:0 ""
+
+ # "Incorruptible"
+ MISSION_NAME_INCORRUPTIBLE:0 ""
+
+ # "Defamation"
+ MISSION_NAME_DEFAMATION:0 ""
+
+ # "Lynch Mob"
+ MISSION_NAME_LYNCH_MOB:0 ""
+
+ # "Merc Army"
+ MISSION_NAME_MERC_ARMY:0 ""
+
+ # "No Guts, No Glory"
+ MISSION_NAME_NO_GUTS_NO_GLORY:0 ""
+
+ # "Duplicity"
+ MISSION_NAME_DUPLICITY:0 ""
+
+ # "Final Purge"
+ MISSION_NAME_FINAL_PURGE:0 ""
+
+ # "Justifiable Xen-icide"
+ MISSION_NAME_JUSTIFIABLE_XEN_ICIDE:0 ""
+
+ # "Aggressive Treatment"
+ MISSION_NAME_AGGRESSIVE_TREATMENT:0 ""
+
+ # "The Helix Speaks"
+ MISSION_NAME_THE_HELIX_SPEAKS:0 ""
+
+ # "Past Brethren"
+ MISSION_NAME_PAST_BRETHREN:0 ""
+
+ # "Hunting License"
+ MISSION_NAME_HUNTING_LICENSE:0 ""
+
+ # "Set Your House in Order"
+ MISSION_NAME_SET_YOUR_HOUSE_IN_ORDER:0 ""
+
+ # "Emetic"
+ MISSION_NAME_EMETIC:0 ""
+
+ # "Troublemakers"
+ MISSION_NAME_TROUBLEMAKERS:0 ""
+
+ # "Bounty Bumblers"
+ MISSION_NAME_BOUNTY_BUMBLERS:0 ""
+
+ # "Blacklist"
+ MISSION_NAME_BLACKLIST:0 ""
+
+ # "Collateral Damage"
+ MISSION_NAME_COLLATERAL_DAMAGE:0 ""
+
+ # "Life For An Eye"
+ MISSION_NAME_LIFE_FOR_AN_EYE:0 ""
+
+ # "Personal Vendetta"
+ MISSION_NAME_PERSONAL_VENDETTA:0 ""
+
+ # "MESSAGE BEGINS"
+ MISSION_NAME_MESSAGE_BEGINS:0 ""
+
+ # "Taken for Questioning"
+ MISSION_NAME_TAKEN_FOR_QUESTIONING:0 ""
+
+ # "Approved Targets"
+ MISSION_NAME_APPROVED_TARGETS:0 ""
+
+ # "It’s Not What You Know…"
+ MISSION_NAME_ITS_NOT_WHAT_YOU_KNOW:0 ""
+
+ # "Contact Request"
+ MISSION_NAME_CONTACT_REQUEST:0 ""
+
+ # "Anonymous Benefactor"
+ MISSION_NAME_ANONYMOUS_BENEFACTOR:0 ""
+
+ # "And Carry On"
+ MISSION_NAME_AND_CARRY_ON:0 ""
+
+ # "Deus Ex Management"
+ MISSION_NAME_DEUS_EX_MANAGEMENT:0 ""
+
+ # "Eradication"
+ MISSION_NAME_ERADICATION:0 ""
+
+ # "Gleaning the Cube"
+ MISSION_NAME_GLEANING_THE_CUBE:0 ""
+
+ # "Purge the Protegit"
+ MISSION_NAME_PURGE_THE_PROTEGIT:0 ""
+
+ # "Interceptor Irritant"
+ MISSION_NAME_INTERCEPTOR_IRRITANT:0 ""
+
+ # "Annihilation Anthem"
+ MISSION_NAME_ANNIHILATION_ANTHEM:0 ""
+
+ # "Silent Sabotage"
+ MISSION_NAME_SILENT_SABOTAGE:0 ""
+
+ # "Unlimited Uber"
+ MISSION_NAME_UNLIMITED_UBER:0 ""
+
+ # "Trust is Expected"
+ MISSION_NAME_TRUST_IS_EXPECTED:0 ""
+
+ # "Shatter Zone"
+ MISSION_NAME_SHATTER_ZONE:0 ""
+
+ # "Wolf at the Door"
+ MISSION_NAME_WOLF_AT_THE_DOOR:0 ""
+
+ # "Blighted Times"
+ MISSION_NAME_BLIGHTED_TIMES:0 ""
+
+ # "Conversion Theory"
+ MISSION_NAME_CONVERSION_THEORY:0 ""
+
+ # "Influence!"
+ MISSION_NAME_INFLUENCE:0 ""
+
+ # "The Mind was Loose"
+ MISSION_NAME_THE_MIND_WAS_LOOSE:0 ""
+
+ # "Dead Direction"
+ MISSION_NAME_DEAD_DIRECTION:0 ""
+
+ # "Under our Palm"
+ MISSION_NAME_UNDER_OUR_PALM:0 ""
+
+ # "Ways Forward"
+ MISSION_NAME_WAYS_FORWARD:0 ""
+
+ # "T-88 Days"
+ MISSION_NAME_T_88_DAYS:0 ""
+
+ # "Temptation!"
+ MISSION_NAME_TEMPTATION:0 ""
+
+ # "Moving Day"
+ MISSION_NAME_MOVING_DAY:0 ""
+
+ # "Heart of Humanity"
+ MISSION_NAME_HEART_OF_HUMANITY:0 ""
+
+ # "End of the Rim"
+ MISSION_NAME_END_OF_THE_RIM:0 ""
+
+ # "Evacuation"
+ MISSION_NAME_EVACUATION:0 ""
+
+ # "Odds and Ends"
+ MISSION_NAME_ODDS_AND_ENDS:0 ""
+
+ # "Authority is Nothing"
+ MISSION_NAME_AUTHORITY_IS_NOTHING:0 ""
+
+ # "Signs of Strain"
+ MISSION_NAME_SIGNS_OF_STRAIN:0 ""
+
+ # "Warborn"
+ MISSION_NAME_WARBORN:0 ""
+
+ # "Falcon Flight"
+ MISSION_NAME_FALCON_FLIGHT:0 ""
+
+ # "Returning Glory"
+ MISSION_NAME_RETURNING_GLORY:0 ""
+
+ # "Rogue Elements"
+ MISSION_NAME_ROGUE_ELEMENTS:0 ""
+
+ # "Nightmares Unbound"
+ MISSION_NAME_NIGHTMARES_UNBOUND:0 ""
+
+ # "The Old Ways"
+ MISSION_NAME_THE_OLD_WAYS:0 ""
+
+ # "New Path"
+ MISSION_NAME_NEW_PATH:0 ""
+
+ # "Heard it Before"
+ MISSION_NAME_HEARD_IT_BEFORE:0 ""
+
+ # "Getting Out There"
+ MISSION_NAME_GETTING_OUT_THERE:0 ""
+
+ # "Silent Majority"
+ MISSION_NAME_SILENT_MAJORITY:0 ""
+
+ # "The Bigger Question"
+ MISSION_NAME_THE_BIGGER_QUESTION:0 ""
+
+ # "Hiding in Plain Sight"
+ MISSION_NAME_HIDING_IN_PLAIN_SIGHT:0 ""
+
+ # "Sensor Sweep"
+ MISSION_NAME_SENSOR_SWEEP:0 ""
+
+ # "Fruitless Search"
+ MISSION_NAME_FRUITLESS_SEARCH:0 ""
+
+ # "Lock and Key"
+ MISSION_NAME_LOCK_AND_KEY:0 ""
+
+ # "Hidden Hand"
+ MISSION_NAME_HIDDEN_HAND:0 ""
+
+ # "Bolt Hole"
+ MISSION_NAME_BOLT_HOLE:0 ""
+
+ # "Stepping Out"
+ MISSION_NAME_STEPPING_OUT:0 ""
+
+ # "Delta Force"
+ MISSION_NAME_DELTA_FORCE:0 ""
+
+ # "Persecution Prologue"
+ MISSION_NAME_PERSECUTION_PROLOGUE:0 ""
+
+ # "Strike When It’s Hot!"
+ MISSION_NAME_STRIKE_WHEN_ITS_HOT:0 ""
+
+ # "Words of Authority"
+ MISSION_NAME_WORDS_OF_AUTHORITY:0 ""
+
+ # "Lords of War"
+ MISSION_NAME_LORDS_OF_WAR:0 ""
+
+ # "No Mistakes"
+ MISSION_NAME_NO_MISTAKES:0 ""
+
+ # "The Pan is Mightier"
+ MISSION_NAME_THE_PAN_IS_MIGHTIER:0 ""
+
+ # "What’s more, What’s Less!"
+ MISSION_NAME_WHATS_MORE_WHATS_LESS:0 ""
+
+ # "In Life We Trust"
+ MISSION_NAME_IN_LIFE_WE_TRUST:0 ""
+
+ # "Forgetting the Non-Essential"
+ MISSION_NAME_FORGETTING_THE_NON_ESSENTIAL:0 ""
+
+ # "The Enemy Within"
+ MISSION_NAME_THE_ENEMY_WITHIN:0 ""
+
+ # "A Cross to Bear"
+ MISSION_NAME_A_CROSS_TO_BEAR:0 ""
+
+ # "Associated Matters"
+ MISSION_NAME_ASSOCIATED_MATTERS:0 ""
+
+ # "Loyal Citizen"
+ MISSION_NAME_LOYAL_CITIZEN:0 ""
+
+ # "Test of Freedom"
+ MISSION_NAME_TEST_OF_FREEDOM:0 ""
+
+ # "Wise Word Never Caused Harm"
+ MISSION_NAME_WISE_WORD_NEVER_CAUSED_HARM:0 ""
+
+ # "Ready or Not"
+ MISSION_NAME_READY_OR_NOT:0 ""
+
+ # "Loyalty is Key"
+ MISSION_NAME_LOYALTY_IS_KEY:0 ""
+
+ # "Test of Strength"
+ MISSION_NAME_TEST_OF_STRENGTH:0 ""
+
+ # "Order to Conform"
+ MISSION_NAME_ORDER_TO_CONFORM:0 ""
+
+ # "Finding Facts"
+ MISSION_NAME_FINDING_FACTS:0 ""
+
+ # "Penultimate Operations"
+ MISSION_NAME_PENULTIMATE_OPERATIONS:0 ""
+
+ # "Emergency Redirection"
+ MISSION_NAME_EMERGENCY_REDIRECTION:0 ""
+
+ # "The End of Sense"
+ MISSION_NAME_THE_END_OF_SENSE:0 ""
+
+ # "Snow Globe"
+ MISSION_NAME_SNOW_GLOBE:0 ""
+
+ # "Flakes of the Truth"
+ MISSION_NAME_FLAKES_OF_THE_TRUTH:0 ""
+
+ # "War for Salvation"
+ MISSION_NAME_WAR_FOR_SALVATION:0 ""
+
+ # "Repeated Terror"
+ MISSION_NAME_REPEATED_TERROR:0 ""
+
+ # "Clarity of Purpose"
+ MISSION_NAME_CLARITY_OF_PURPOSE:0 ""
+
+ # "A Howling Voice"
+ MISSION_NAME_A_HOWLING_VOICE:0 ""
+
+ # "The Heart of Destruction"
+ MISSION_NAME_THE_HEART_OF_DESTRUCTION:0 ""
+
+ # "Repeating the Past"
+ MISSION_NAME_REPEATING_THE_PAST:0 ""
+
+ # "Reality Bites"
+ MISSION_NAME_REALITY_BITES:0 ""
+
+ # "T-28 Days"
+ MISSION_NAME_T_28_DAYS:0 ""
+
+ # "Administering History"
+ MISSION_NAME_ADMINISTERING_HISTORY:0 ""
+
+ # "Dangerous Distraction"
+ MISSION_NAME_DANGEROUS_DISTRACTION:0 ""
+
+ # "Project Rebirth"
+ MISSION_NAME_PROJECT_REBIRTH:0 ""
+
+ # "Seeded"
+ MISSION_NAME_SEEDED:0 ""
+
+ # "Hard Target"
+ MISSION_NAME_HARD_TARGET:0 ""
+
+ # "Fake News"
+ MISSION_NAME_FAKE_NEWS:0 ""
+
+ # "Worse Still"
+ MISSION_NAME_WORSE_STILL:0 ""
+
+ # "Political Insurgents"
+ MISSION_NAME_POLITICAL_INSURGENTS:0 ""
+
+ # "Mind Palace"
+ MISSION_NAME_MIND_PALACE:0 ""
+
+ # "Cold Call"
+ MISSION_NAME_COLD_CALL:0 ""
+
+ # "Out of the Dark"
+ MISSION_NAME_OUT_OF_THE_DARK:0 ""
+
+ # "Blood Feud"
+ MISSION_NAME_BLOOD_FEUD:0 ""
+
+ # "On the Brain"
+ MISSION_NAME_ON_THE_BRAIN:0 ""
+
+ # "Making Sense"
+ MISSION_NAME_MAKING_SENSE:0 ""
+
+ # "Night of Pain"
+ MISSION_NAME_NIGHT_OF_PAIN:0 ""
+
+ # "Clever Acts"
+ MISSION_NAME_CLEVER_ACTS:0 ""
+
+ # "Scorned"
+ MISSION_NAME_SCORNED:0 ""
+
+ # "Death Comes Past"
+ MISSION_NAME_DEATH_COMES_PAST:0 ""
+
+ # "Regroup"
+ MISSION_NAME_REGROUP:0 ""
+
+ # "T-8 Days"
+ MISSION_NAME_T_8_DAYS:0 ""
+
+ # "Escapades on a Wire"
+ MISSION_NAME_ESCAPADES_ON_A_WIRE:0 ""
+
+ # "Token Action"
+ MISSION_NAME_TOKEN_ACTION:0 ""
+
+ # "All Your Systems"
+ MISSION_NAME_ALL_YOUR_SYSTEMS:0 ""
+
+ # "Like All Humanity"
+ MISSION_NAME_LIKE_ALL_HUMANITY:0 ""
+
+ # "Back in the Bosom"
+ MISSION_NAME_BACK_IN_THE_BOSOM:0 ""
+
+ # "What Will it Be?"
+ MISSION_NAME_WHAT_WILL_IT_BE:0 ""
+
+ # "Last Resort"
+ MISSION_NAME_LAST_RESORT:0 ""
+
+ # "We Live in Your Nightmares"
+ MISSION_NAME_WE_LIVE_IN_YOUR_NIGHTMARES:0 ""
+
+ # "Compromising Invasion"
+ MISSION_NAME_COMPROMISING_INVASION:0 ""
+
+ # "Too Little, Too Late"
+ MISSION_NAME_TOO_LITTLE_TOO_LATE:0 ""
+
+ # "The Letter of the Law"
+ MISSION_NAME_THE_LETTER_OF_THE_LAW:0 ""
+
+ # "Not so Dead!"
+ MISSION_NAME_NOT_SO_DEAD:0 ""
+
+ # "Rags and Bones"
+ MISSION_NAME_RAGS_AND_BONES:0 ""
+
+ # "Rash"
+ MISSION_NAME_RASH:0 ""
+
+ # "Human Nature"
+ MISSION_NAME_HUMAN_NATURE:0 ""
+
+ # "Sharpening Stones"
+ MISSION_NAME_SHARPENING_STONES:0 ""
+
+ # "Monkey See, Monkey Do"
+ MISSION_NAME_MONKEY_SEE_MONKEY_DO:0 ""
+
+ # "White Noise"
+ MISSION_NAME_WHITE_NOISE:0 ""
+
+ # "Largess"
+ MISSION_NAME_LARGESS:0 ""
+
+ # "Stay on the Line"
+ MISSION_NAME_STAY_ON_THE_LINE:0 ""
+
+ # "The Walls we Build"
+ MISSION_NAME_THE_WALLS_WE_BUILD:0 ""
+
+ # "Invasion Incoming"
+ MISSION_NAME_INVASION_INCOMING:0 ""
+
+ # "The Resistance"
+ MISSION_NAME_THE_RESISTANCE:0 ""
+
+ # "Send and Receive"
+ MISSION_NAME_SEND_AND_RECEIVE:0 ""
+
+ # "Times a Ticking"
+ MISSION_NAME_TIMES_A_TICKING:0 ""
+
+ # "From an Empty Palm"
+ MISSION_NAME_FROM_AN_EMPTY_PALM:0 ""
+
+ # "Words are Tools"
+ MISSION_NAME_WORDS_ARE_TOOLS:0 ""
+
+ # "Once We Ruled"
+ MISSION_NAME_ONCE_WE_RULED:0 ""
+
+ # "Fundamental Failings"
+ MISSION_NAME_FUNDAMENTAL_FAILINGS:0 ""
+
+ # "Edges of Reality"
+ MISSION_NAME_EDGES_OF_REALITY:0 ""
+
+ # "Clocking On"
+ MISSION_NAME_CLOCKING_ON:0 ""
+
+ # "Final Blow"
+ MISSION_NAME_FINAL_BLOW:0 ""
+
+ # "Gladiator"
+ MISSION_NAME_GLADIATOR:0 ""
+
+ # "Childlike"
+ MISSION_NAME_CHILDLIKE:0 ""
+
+ # "Indoctrinating Infection"
+ MISSION_NAME_INDOCTRINATING_INFECTION:0 ""
+
+ # "Don’t Take Prisoners"
+ MISSION_NAME_DONT_TAKE_PRISONERS:0 ""
+
+ # "Make Some Noise"
+ MISSION_NAME_MAKE_SOME_NOISE:0 ""

@@ -89,10 +89,10 @@ Log in with `ssh you@192.168.0.50`. The dashboard has a button for nearly all of
 | Read its last 100 lines | `sudo journalctl -u dorr -n 100 --no-pager` |
 | Stop it (it saves its world first) | `sudo systemctl stop dorr` |
 | Start it | `sudo systemctl start dorr` |
-| Restart it | `sudo systemctl restart dorr`, or on the page under **Overview**, where players can be warned first |
+| Restart it | `sudo systemctl restart dorr`, or on the page under **Overview**, where players can be given 1 to 60 minutes' notice, with a countdown on their screens |
 | Not start it with the machine, or do so again | `sudo systemctl disable dorr`, `sudo systemctl enable dorr` |
 | See which version runs | `curl -s http://localhost:3300/api/ping` |
-| Tell the players something | `curl -s -X POST -H "Authorization: Bearer $(cat ~/dorr-data/dashboard-token)" -H 'Content-Type: application/json' -d '{"text":"Restart in five minutes"}' http://localhost:3300/api/admin/say` |
+| Tell the players something (on the page under **Overview**, **Say to everyone**, it can also be an announcement that stays, or one with a countdown) | `curl -s -X POST -H "Authorization: Bearer $(cat ~/dorr-data/dashboard-token)" -H 'Content-Type: application/json' -d '{"text":"Restart in five minutes"}' http://localhost:3300/api/admin/say` |
 | Forgot the dashboard's login | `rm ~/dorr-data/dashboard-login.json`, then open the page: it asks for a new one |
 | See the room its data takes | `du -sh ~/dorr-data` |
 
@@ -154,6 +154,8 @@ bash dorr-server/install.sh
 ```
 
 - **Worlds, accounts and settings** are in `~/dorr-data`, apart from the program. An update does not touch them. Keep a copy on another machine now and then.
+- **`~/dorr-data/compiled`** is no data: the game's code as Node compiled it (17 MB), so that starts and joining take less. The server makes it by itself and makes it again after an update. It may be
+  deleted while the server is stopped, and needs no copy.
 - **Never start an older version on newer data.** Go back by putting back a copy.
 
 **Start over with a new world:** on the dashboard, **Backups and reset**, **Reset the world**. Or here: `bash new-world.sh` in `dorr-server`. Then create it as in step 3. The old one is kept in `~/dorr-data/before-new-world`, and the page can go back to it. Accounts and settings stay.

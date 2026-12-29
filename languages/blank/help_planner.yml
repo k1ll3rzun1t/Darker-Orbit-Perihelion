@@ -1,0 +1,1105 @@
+l_language:
+ # help-planner.js
+
+ # "Flax"
+ HELP_FLAX:0 ""
+
+ # "Iris"
+ HELP_IRIS:0 ""
+
+ # "Apis"
+ HELP_APIS:0 ""
+
+ # "Zeus"
+ HELP_ZEUS:0 ""
+
+ # "Generators"
+ HELP_GENERATORS:0 ""
+
+ # "HEAT slots"
+ HELP_HEAT_SLOTS:0 ""
+
+ # "Protocols"
+ HELP_PROTOCOLS:0 ""
+
+ # "Gears"
+ HELP_GEARS:0 ""
+
+ # "P.E.T. laser slots"
+ HELP_PET_LASER_SLOTS:0 ""
+
+ # "P.E.T. generator slots"
+ HELP_PET_GENERATOR_SLOTS:0 ""
+
+ # "P.E.T. HEAT slots"
+ HELP_PET_HEAT_SLOTS:0 ""
+
+ # "P.E.T. protocol slots"
+ HELP_PET_PROTOCOL_SLOTS:0 ""
+
+ # "P.E.T. gear slots"
+ HELP_PET_GEAR_SLOTS:0 ""
+
+ # "Rockets"
+ HELP_ROCKETS:0 ""
+
+ # "Shields"
+ HELP_SHIELDS:0 ""
+
+ # "Engines (speed)"
+ HELP_ENGINES_SPEED:0 ""
+
+ # "Shield regeneration"
+ HELP_SHIELD_REGENERATION:0 ""
+
+ # "Repair"
+ HELP_REPAIR:0 ""
+
+ # "Cooldowns"
+ HELP_COOLDOWNS:0 ""
+
+ # "Resources"
+ HELP_RESOURCES:0 ""
+
+ # "Bonus boxes"
+ HELP_BONUS_BOXES:0 ""
+
+ # "Quests"
+ HELP_QUESTS:0 ""
+
+ # "Special drops"
+ HELP_SPECIAL_DROPS:0 ""
+
+ # "From the shop"
+ HELP_FROM_THE_SHOP:0 ""
+
+ # "From the Assembly"
+ HELP_FROM_THE_ASSEMBLY:0 ""
+
+ # "From the Galaxy Gates"
+ HELP_FROM_THE_GALAXY_GATES:0 ""
+
+ # "From events"
+ HELP_FROM_EVENTS:0 ""
+
+ # "New build"
+ HELP_NEW_BUILD:0 ""
+
+ # "My ship"
+ HELP_MY_SHIP:0 ""
+
+ # "P.E.T. level"
+ HELP_P_E_T_LEVEL:0 ""
+
+ # "P.E.T. hull upgrades"
+ HELP_P_E_T_HULL_UPGRADES:0 ""
+
+ # "$NAME$ (your roll)"
+ HELP_NAME_YOUR_ROLL:0 ""
+
+ # "$NAME$ (not running)"
+ HELP_NAME_NOT_RUNNING:0 ""
+
+ # "Skill points"
+ HELP_SKILL_POINTS:0 ""
+
+ # "$NAME$ trait"
+ HELP_THE_TRAIT:0 ""
+
+ # "$ORE$ ($SLOT$)"
+ HELP_ORE_FOR_A_SLOT:0 ""
+
+ # "$NAME$ formation"
+ HELP_THE_FORMATION:0 ""
+
+ # "Saved builds"
+ HELP_SAVED_BUILDS:0 ""
+
+ # "$COUNT$ at most: save over one, or delete one"
+ HELP_AT_MOST_SAVE_OVER_ONE_OR:0 ""
+
+ # "Keep the build you are on, under the name in the box"
+ HELP_KEEP_THE_BUILD_YOU_ARE_ON:0 ""
+
+ # "Save as new"
+ HELP_SAVE_AS_NEW:0 ""
+
+ # "No saved builds yet."
+ HELP_NO_SAVED_BUILDS_YET:0 ""
+
+ # "Load"
+ HELP_LOAD:0 ""
+
+ # "Work on this build, in place of the one you are on"
+ HELP_WORK_ON_THIS_BUILD_IN_PLACE:0 ""
+
+ # "Comparing"
+ HELP_COMPARING:0 ""
+
+ # "Compare"
+ HELP_COMPARE:0 ""
+
+ # "Set the stats against your ship again"
+ HELP_SET_THE_STATS_AGAINST_YOUR_SHIP:0 ""
+
+ # "Set the stats on the right against this build"
+ HELP_SET_THE_STATS_ON_THE_RIGHT:0 ""
+
+ # "Save over"
+ HELP_SAVE_OVER:0 ""
+
+ # "Save the build you are on over this one"
+ HELP_SAVE_THE_BUILD_YOU_ARE_ON:0 ""
+
+ # "Rename"
+ HELP_RENAME:0 ""
+
+ # "Give it the name in the box above"
+ HELP_GIVE_IT_THE_NAME_IN_THE:0 ""
+
+ # "Delete this saved build"
+ HELP_DELETE_THIS_SAVED_BUILD:0 ""
+
+ # "Up to $COUNT$ builds, kept with your pilot. Load one to work on it; Compare sets the stats on the right against it in place of your ship (so does the list over them). The build you are on is kept as you leave it, saved or not."
+ HELP_UP_TO_BUILDS_KEPT_WITH_YOUR:0 ""
+
+ # "Wiki"
+ HELP_WIKI:0 ""
+
+ # "Planner"
+ HELP_PLANNER:0 ""
+
+ # "Build Planner: plan a ship and see its stats"
+ HELP_BUILD_PLANNER_PLAN_A_SHIP_AND:0 ""
+
+ # "Save over a build"
+ HELP_SAVE_OVER_A_BUILD:0 ""
+
+ # "Save the build you are on over \"$OTHER$\", as \"$NAME$\"? The one saved there is lost."
+ HELP_SAVE_THE_BUILD_OVER:0 ""
+
+ # "Load a build"
+ HELP_LOAD_A_BUILD:0 ""
+
+ # "Work on \"$NAME$\"? It takes the place of the build you are on; save that first if you want to keep it."
+ HELP_WORK_ON_THE_BUILD:0 ""
+
+ # "Delete a build"
+ HELP_DELETE_A_BUILD:0 ""
+
+ # "Delete \"$NAME$\"? This cannot be undone."
+ HELP_DELETE_THE_BUILD:0 ""
+
+ # "At its most"
+ HELP_AT_ITS_MOST:0 ""
+
+ # "All $COUNT$ research points are spent"
+ HELP_ALL_RESEARCH_POINTS_ARE_SPENT:0 ""
+
+ # "Its prerequisites are not met"
+ HELP_ITS_PREREQUISITES_ARE_NOT_MET:0 ""
+
+ # "Unknown"
+ HELP_UNKNOWN:0 ""
+
+ # "Unlocked by play: $TEXT$ You will set these with a token, later."
+ HELP_UNLOCKED_BY_PLAY_YOU_WILL_SET:0 ""
+
+ # "Three at most: take one off first"
+ HELP_THREE_AT_MOST_TAKE_ONE_OFF:0 ""
+
+ # "Never beside $NAME$"
+ HELP_NEVER_BESIDE:0 ""
+
+ # "From my ship"
+ HELP_FROM_MY_SHIP:0 ""
+
+ # "Blank"
+ HELP_BLANK:0 ""
+
+ # "How the planner works (the wiki)"
+ HELP_HOW_THE_PLANNER_WORKS:0 ""
+
+ # "Saved builds ($COUNT$/$MOST$)"
+ HELP_SAVED_BUILDS_2:0 ""
+
+ # "Ship and design"
+ HELP_SHIP_AND_DESIGN:0 ""
+
+ # "Configuration 1"
+ HELP_CONFIGURATION_1:0 ""
+
+ # "Configuration 2"
+ HELP_CONFIGURATION_2:0 ""
+
+ # "Drones ($COUNT$)"
+ HELP_DRONES_2:0 ""
+
+ # "Formation: $FORMATION$"
+ HELP_FORMATION_IS:0 ""
+
+ # "P.E.T. (level $LEVEL$)"
+ HELP_P_E_T_LEVEL_2:0 ""
+
+ # "P.E.T.: none"
+ HELP_P_E_T_NONE:0 ""
+
+ # "Modules ($COUNT$/4)"
+ HELP_MODULES_4:0 ""
+
+ # "Boosters ($COUNT$)"
+ HELP_BOOSTERS:0 ""
+
+ # "Skills ($COUNT$/$MOST$)"
+ HELP_SKILLS:0 ""
+
+ # "Traits ($COUNT$)"
+ HELP_TRAITS_2:0 ""
+
+ # "Ore ($COUNT$/4)"
+ HELP_ORE_4:0 ""
+
+ # "Situation (changed)"
+ HELP_SITUATION_CHANGED:0 ""
+
+ # "Situation: as now"
+ HELP_SITUATION_AS_NOW:0 ""
+
+ # "Not owned ($COUNT$)"
+ HELP_NOT_OWNED:0 ""
+
+ # "and $COUNT$ more"
+ HELP_AND_MORE:0 ""
+
+ # "You own everything in this build."
+ HELP_YOU_OWN_EVERYTHING_IN_THIS_BUILD:0 ""
+
+ # "Where to get it (the wiki)"
+ HELP_WHERE_TO_GET_IT_THE_WIKI:0 ""
+
+ # "$NAME$ (not owned)"
+ HELP_NAME_NOT_OWNED:0 ""
+
+ # "$NAME$ (level $LEVEL$ of $MOST$)"
+ HELP_NAME_AT_LEVEL:0 ""
+
+ # "$NAME$ -- not owned"
+ HELP_NAME_IS_NOT_OWNED:0 ""
+
+ # "Empty: click to fit"
+ HELP_EMPTY_CLICK_TO_FIT:0 ""
+
+ # "Lv 1"
+ HELP_LV_1:0 ""
+
+ # "Lv 16"
+ HELP_LV_16:0 ""
+
+ # "Lv 20"
+ HELP_LV_20:0 ""
+
+ # "Rocket launcher"
+ HELP_ROCKET_LAUNCHER:0 ""
+
+ # "Click a slot to fit it; right-click to empty it. Hull $SHIP$: $LASERS$ lasers, $GENERATORS$ generators, $EXTRAS$ extras, $COUNT$ with its slot extender."
+ HELP_HULL_SLOTS_WITH_EXTENDER:0 ""
+
+ # "Click a slot to fit it; right-click to empty it. Hull $SHIP$: $LASERS$ lasers, $GENERATORS$ generators, $EXTRAS$ extras (a slot extender, SLO1-CPU to SLO4-CPU, opens more)."
+ HELP_HULL_SLOTS:0 ""
+
+ # "Havoc"
+ HELP_HAVOC:0 ""
+
+ # "Hercules"
+ HELP_HERCULES:0 ""
+
+ # "Spartan"
+ HELP_SPARTAN:0 ""
+
+ # "Configuration"
+ HELP_CONFIGURATION:0 ""
+
+ # "Copy this configuration's drone designs and fittings to the other"
+ HELP_COPY_THIS_CONFIGURATIONS_DRONE_DESIGNS_AND_FITTINGS_TO:0 ""
+
+ # "Copy to $NUMBER$"
+ HELP_COPY_TO:0 ""
+
+ # "Drone bay"
+ HELP_DRONE_BAY:0 ""
+
+ # "Eight Iris, an Apis and a Zeus, level 6, upgrade 16"
+ HELP_EIGHT_IRIS_AN_APIS_AND_A_ZEUS_LEVEL:0 ""
+
+ # "8 Iris + Apis + Zeus"
+ HELP_8_IRIS_APIS_ZEUS:0 ""
+
+ # "Empty"
+ HELP_EMPTY:0 ""
+
+ # "All level 6"
+ HELP_ALL_LEVEL_6:0 ""
+
+ # "All upgrade 16"
+ HELP_ALL_UPGRADE_16:0 ""
+
+ # "Designs on every drone:"
+ HELP_DESIGNS_ON_EVERY_DRONE:0 ""
+
+ # "Empty: a laser or a shield generator"
+ HELP_EMPTY_A_LASER_OR_A_SHIELD:0 ""
+
+ # "Level (1-6)"
+ HELP_LEVEL_1_6:0 ""
+
+ # "Lv"
+ HELP_LV:0 ""
+
+ # "Upgrade level (the Assembly)"
+ HELP_UPGRADE_LEVEL_THE_ASSEMBLY:0 ""
+
+ # "Up"
+ HELP_UP:0 ""
+
+ # "No design: click to choose one"
+ HELP_NO_DESIGN_CLICK_TO_CHOOSE:0 ""
+
+ # "Take this drone out of the bay"
+ HELP_TAKE_THIS_DRONE_OUT_OF_THE_BAY:0 ""
+
+ # "No drones. Add them above, or start from the full bay."
+ HELP_NO_DRONES_ADD_THEM_ABOVE_OR:0 ""
+
+ # "The bay is the same in both configurations; each configuration has its own designs and fittings. A full Havoc set (every drone in the bay) adds 10% damage to them all; a full Hercules set +20% hit points; Spartans +1% hit points each and, as a full set, +10% damage, +10% shield and +15% hit points."
+ HELP_THE_BAY_IS_THE_SAME_IN:0 ""
+
+ # "$AMOUNT$ $STAT$"
+ TRAIT_EFFECT:0 ""
+
+ # "shield"
+ HELP_WORD_SHIELD:0 ""
+
+ # "laser damage on aliens"
+ HELP_WORD_LASER_DAMAGE_ON_ALIENS:0 ""
+
+ # "laser damage on pilots"
+ HELP_WORD_LASER_DAMAGE_ON_PILOTS:0 ""
+
+ # "damage on aliens"
+ HELP_WORD_DAMAGE_ON_ALIENS:0 ""
+
+ # "mine damage"
+ HELP_WORD_MINE_DAMAGE:0 ""
+
+ # "no $STAT$"
+ HELP_NONE_OF_IT:0 ""
+
+ # "rocket cooldown $PERCENT$"
+ HELP_ROCKET_COOLDOWN:0 ""
+
+ # "$PERCENT$ shield penetration (more in a gate)"
+ HELP_SHIELD_PENETRATION_MORE_IN_A_GATE:0 ""
+
+ # "shield absorption"
+ HELP_WORD_SHIELD_ABSORPTION:0 ""
+
+ # "evasion"
+ HELP_WORD_EVASION:0 ""
+
+ # "loses $PERCENT$% of its shield a second"
+ HELP_LOSES_OF_ITS_SHIELD_A_SECOND:0 ""
+
+ # "regains $PERCENT$% of its shield a second"
+ HELP_REGAINS_OF_ITS_SHIELD_A_SECOND:0 ""
+
+ # "no effect"
+ HELP_NO_EFFECT:0 ""
+
+ # "Formations"
+ HELP_FORMATIONS:0 ""
+
+ # "$NAME$: $TEXT$"
+ HELP_NAME_AND_TEXT:0 ""
+
+ # "The formation is the same in both configurations. Hover one for its effects."
+ HELP_THE_FORMATION_IS_THE_SAME_IN:0 ""
+
+ # "no stats"
+ HELP_NO_STATS:0 ""
+
+ # "The modules are not loaded."
+ HELP_THE_MODULES_ARE_NOT_LOADED:0 ""
+
+ # "Modules on the $SHIP$"
+ HELP_MODULES_ON_THE:0 ""
+
+ # "The modules your $SHIP$ carries"
+ HELP_THE_MODULES_YOUR_SHIP_CARRIES:0 ""
+
+ # "(no effect above level $LEVEL$)"
+ HELP_NO_EFFECT_ABOVE_LEVEL:0 ""
+
+ # "Empty: click to choose"
+ HELP_EMPTY_CLICK_TO_CHOOSE:0 ""
+
+ # "$NAME$ -- a roll of your own making"
+ HELP_NAME_IS_A_ROLL_OF_YOUR_OWN:0 ""
+
+ # "Empty: click the slot to choose one"
+ HELP_EMPTY_CLICK_THE_SLOT_TO_CHOOSE:0 ""
+
+ # "The four together"
+ HELP_THE_FOUR_TOGETHER:0 ""
+
+ # "Nothing."
+ HELP_NOTHING_2:0 ""
+
+ # "Four slots on the ship, one of each class, the same in both configurations. A stable module fits the ships it names; an unstable one only the ship it rolled. A roll of your own making shows what a roll could give: its main stat from its class, within its series' range, and up to three more from minus half their most to their most, in whole per cent. Every stat shows on the right: hit chance with the lasers and rockets, experience and honour under Earning."
+ HELP_FOUR_SLOTS_ON_THE_SHIP_ONE:0 ""
+
+ # "Series"
+ HELP_SERIES:0 ""
+
+ # "Every stat at its most"
+ HELP_EVERY_STAT_AT_ITS_MOST:0 ""
+
+ # "Best"
+ HELP_BEST:0 ""
+
+ # "Main"
+ HELP_MAIN:0 ""
+
+ # "Take this stat off"
+ HELP_TAKE_THIS_STAT_OFF:0 ""
+
+ # "+ Another stat"
+ HELP_ANOTHER_STAT:0 ""
+
+ # "up to four in all"
+ HELP_UP_TO_FOUR_IN_ALL:0 ""
+
+ # "$CLASS$ module, the $SHIP$"
+ HELP_CLASS_MODULE_FOR_THE_SHIP:0 ""
+
+ # "No module in this slot"
+ HELP_NO_MODULE_IN_THIS_SLOT:0 ""
+
+ # "Your rolls for this ship"
+ HELP_YOUR_ROLLS_FOR_THIS_SHIP:0 ""
+
+ # "on the $SHIP$"
+ HELP_ON_THE_SHIP:0 ""
+
+ # "yours"
+ HELP_WORD_YOURS:0 ""
+
+ # "Stable modules that fit"
+ HELP_STABLE_MODULES_THAT_FIT:0 ""
+
+ # "$SOURCE$; no effect above level $LEVEL$."
+ HELP_ITS_SOURCE_AND_NO_EFFECT_ABOVE:0 ""
+
+ # "not owned"
+ HELP_NOT_OWNED_2:0 ""
+
+ # "None fits this ship."
+ HELP_NONE_FITS_THIS_SHIP:0 ""
+
+ # "A roll of your own making"
+ HELP_A_ROLL_OF_YOUR_OWN_MAKING:0 ""
+
+ # "its stats set by you"
+ HELP_ITS_STATS_SET_BY_YOU:0 ""
+
+ # "Rolled for the $SHIP$: choose its main stat and up to three more, within the $SERIES$ ranges"
+ HELP_ROLLED_FOR_THE_CHOOSE_ITS_MAIN:0 ""
+
+ # "Boosters"
+ ITEM_TYPE_BOOSTERS_SMALL:0 ""
+
+ # "Every damage, shield, hit point and shield regeneration booster"
+ HELP_EVERY_DAMAGE_SHIELD_HIT_POINT_AND_SHIELD_REGENERATION:0 ""
+
+ # "For the figures"
+ HELP_FOR_THE_FIGURES:0 ""
+
+ # "The boosters running on your ship now"
+ HELP_THE_BOOSTERS_RUNNING_ON_YOUR_SHIP_NOW:0 ""
+
+ # "$NAME$: $TEXT$ (running on your ship)"
+ HELP_BOOSTER_RUNNING_ON_YOUR_SHIP:0 ""
+
+ # "$NAME$: $TEXT$ (not running on your ship)"
+ HELP_BOOSTER_NOT_RUNNING_ON_YOUR_SHIP:0 ""
+
+ # "$NAME$ (running on your ship)"
+ HELP_NAME_RUNNING_ON_YOUR_SHIP:0 ""
+
+ # "$NAME$ (not running on your ship)"
+ HELP_NAME_NOT_RUNNING_ON_YOUR_SHIP:0 ""
+
+ # "Boosters of a kind add up (a B01 and a B02 together), and your ship's design and hull add their own bonuses, as in the game. The damage, shield and hit point boosters move the figures on the right; the rest change what you earn, repair and recharge."
+ HELP_BOOSTERS_OF_A_KIND_ADD_UP:0 ""
+
+ # "The skill tree is not loaded."
+ HELP_THE_SKILL_TREE_IS_NOT_LOADED:0 ""
+
+ # "Skill tree"
+ HELP_SKILL_TREE:0 ""
+
+ # "$COUNT$/$MOST$ research points"
+ HELP_RESEARCH_POINTS:0 ""
+
+ # "a Pilot Bio Reset ($PRICE$ uridium), as it takes points off yours"
+ HELP_A_PILOT_BIO_RESET_URIDIUM_AS:0 ""
+
+ # "$N$ more research points ($COUNT$ log disks)"
+ HELP_SO_MANY_MORE_RESEARCH_POINTS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_MORE_RESEARCH_POINTS_one:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_MORE_RESEARCH_POINTS_two:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_MORE_RESEARCH_POINTS_few:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_MORE_RESEARCH_POINTS_many:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_MORE_RESEARCH_POINTS_other:0 ""   # every other number
+
+ # "$NUMBER$ credits"
+ HELP_SO_MANY_CREDITS:0 ""
+
+ # "$NUMBER$ Seprom"
+ HELP_SO_MUCH_SEPROM:0 ""
+
+ # "From yours: $LIST$."
+ HELP_FROM_YOURS:0 ""
+
+ # "The same as yours."
+ HELP_THE_SAME_AS_YOURS:0 ""
+
+ # "Tier $TIER$"
+ HELP_TIER_2:0 ""
+
+ # "No points on it"
+ HELP_NO_POINTS_ON_IT:0 ""
+
+ # "$NAME$ needs it"
+ HELP_NEEDS_IT:0 ""
+
+ # "One point off"
+ HELP_ONE_POINT_OFF:0 ""
+
+ # "One point on"
+ HELP_ONE_POINT_ON:0 ""
+
+ # "yours $COUNT$"
+ HELP_WORD_YOURS_SO_MANY:0 ""
+
+ # "The Pilot Sheet's tree: $COUNT$ research points at most, bought with log disks; each point also costs credits, and Seprom from tier 2. A skill opens once the skills before it hold enough points; a point comes off only while every skill above keeps what it needs. What a skill moves shows on the right -- hit points, shield, absorption, evasion, damage, hit chance, rockets, repair, cargo and the earnings; mines, blast radius, bonus boxes and alien cargo are in its words alone."
+ HELP_THE_PILOT_SHEETS_TREE_RESEARCH_POINTS:0 ""
+
+ # "Unlocked by play"
+ HELP_UNLOCKED_BY_PLAY:0 ""
+
+ # "Up to three basic traits, never two opposites (Reckless and Coward); the others are unlocked by play and will be set with a token, later. An effect that holds only somewhere or sometimes (in a group, at night) counts only then: the figures on the right carry the ones that always hold, and those on aliens or on pilots."
+ HELP_UP_TO_THREE_BASIC_TRAITS_NEVER:0 ""
+
+ # "Refinery ore"
+ HELP_REFINERY_ORE:0 ""
+
+ # "The best ore in every slot"
+ HELP_THE_BEST_ORE_IN_EVERY_SLOT:0 ""
+
+ # "The ore running on your ship now"
+ HELP_THE_ORE_RUNNING_ON_YOUR_SHIP_NOW:0 ""
+
+ # "Running on your ship."
+ HELP_RUNNING_ON_YOUR_SHIP:0 ""
+
+ # "$NUMBER$ in your hold."
+ HELP_SO_MUCH_IN_YOUR_HOLD:0 ""
+
+ # "None in your hold."
+ HELP_NONE_IN_YOUR_HOLD:0 ""
+
+ # "The refinery loads ore from your hold: each one runs 10 minutes on shields and engines and 10 rounds on lasers and rockets, and the figures here count it as running. Rocket ore raises the rockets' and the Hellstorm's damage on the right."
+ HELP_THE_REFINERY_LOADS_ORE_FROM_YOUR:0 ""
+
+ # "cargo"
+ HELP_WORD_CARGO:0 ""
+
+ # "The $SHIP$ there: $LIST$."
+ HELP_THE_THERE:0 ""
+
+ # "Every rocket hits, for $TIME$."
+ HELP_EVERY_ROCKET_HITS_FOR:0 ""
+
+ # "$PERCENT$ of a laser hit comes back as hull, any round but $LIST$, for $TIME$."
+ HELP_OF_A_LASER_HIT_COMES_BACK:0 ""
+
+ # "+$NUMBER$ hull a second for $SECONDS$ s, in combat too."
+ HELP_HULL_A_SECOND_FOR_S_IN:0 ""
+
+ # "$NUMBER$ shield at once (not counted in the figures)."
+ HELP_SHIELD_AT_ONCE_NOT_COUNTED_IN:0 ""
+
+ # "$DAMAGE$ to each of the $COUNT$ nearest within $DISTANCE$ px, once (not counted in the figures)."
+ HELP_TO_EACH_OF_THE_NEAREST_WITHIN:0 ""
+
+ # "Laser hits on it x$TIMES$; its own lasers x$TIMES2$ (in the figures)."
+ HELP_LASER_HITS_ON_IT_X_ITS:0 ""
+
+ # "+$PERCENT$ evasion, +$PERCENT2$ laser damage, speed x$TIMES$ (in the figures); it spends $PERCENT3$ of its shield a second."
+ HELP_EVASION_LASER_DAMAGE_SPEED_X_IN:0 ""
+
+ # "Speed x$TIMES$ (in the figures)."
+ HELP_SPEED_X_IN_THE_FIGURES:0 ""
+
+ # "Held still (speed 0, in the figures); the damage it takes x$TIMES$."
+ HELP_HELD_STILL_SPEED_0_IN_THE:0 ""
+
+ # "The damage to its shield x$TIMES$."
+ HELP_THE_DAMAGE_TO_ITS_SHIELD_X:0 ""
+
+ # "Its lasers x$TIMES$ on the weakened shield; it gives up $PERCENT$ of its own."
+ HELP_ITS_LASERS_X_ON_THE_WEAKENED:0 ""
+
+ # "Mends $PERCENT$ of its hit points and $PERCENT2$ of each group mate's."
+ HELP_MENDS_OF_ITS_HIT_POINTS_AND:0 ""
+
+ # "Mends $AMOUNT$ hit points on an ally, $AMOUNT2$ on itself."
+ HELP_MENDS_HIT_POINTS_ON_AN_ALLY:0 ""
+
+ # "Mends $AMOUNT$ shield on an ally, $AMOUNT2$ on itself."
+ HELP_MENDS_SHIELD_ON_AN_ALLY:0 ""
+
+ # "Mends $NUMBER$ on each ally within $DISTANCE$ px."
+ HELP_MENDS_ON_EACH_ALLY_WITHIN_PX:0 ""
+
+ # "Strikes its target $COUNT$ times, from $DAMAGE$ up to $DAMAGE2$."
+ HELP_STRIKES_ITS_TARGET_TIMES_FROM_UP:0 ""
+
+ # "+$PERCENT$ damage on the marked pilot."
+ HELP_DAMAGE_ON_THE_MARKED_PILOT:0 ""
+
+ # "Its effect is on others, not in these figures."
+ HELP_ITS_EFFECT_IS_ON_OTHERS_NOT:0 ""
+
+ # "The situation"
+ HELP_THE_SITUATION:0 ""
+
+ # "As now"
+ HELP_AS_NOW:0 ""
+
+ # "Where and as you are now, nothing else on"
+ HELP_WHERE_AND_AS_YOU_ARE_NOW:0 ""
+
+ # "What only lasts a while, over the kit. It counts the same for the planned build and for yours, so the difference between them is still the kit alone."
+ HELP_WHAT_ONLY_LASTS_A_WHILE_OVER:0 ""
+
+ # "An Eternal Gate run puts both in its sector."
+ HELP_AN_ETERNAL_GATE_RUN_PUTS_BOTH:0 ""
+
+ # "Where you are ($MAP$)"
+ HELP_WHERE_YOU_ARE:0 ""
+
+ # "Premium"
+ HELP_PREMIUM:0 ""
+
+ # "As yours (on)"
+ HELP_AS_YOURS_ON:0 ""
+
+ # "As yours (off)"
+ HELP_AS_YOURS_OFF:0 ""
+
+ # "Premium: +500 cargo, and the repair bot mends twice as fast."
+ HELP_PREMIUM_500_CARGO_AND_THE_REPAIR:0 ""
+
+ # "Clan stations"
+ HELP_CLAN_STATIONS:0 ""
+
+ # "Your clan's stations now: +$PERCENT$ damage, +$PERCENT2$ experience, +$PERCENT3$ honour."
+ HELP_YOUR_CLANS_STATIONS_NOW_DAMAGE_EXPERIENCE:0 ""
+
+ # "You are in no clan."
+ HELP_YOU_ARE_IN_NO_CLAN:0 ""
+
+ # "Group B02s"
+ HELP_GROUP_B02S:0 ""
+
+ # "mates of $COUNT$ sharing theirs"
+ HELP_MATES_OF_SHARING_THEIRS:0 ""
+
+ # "Each mate's B02 of a kind adds: $LIST$."
+ HELP_EACH_MATES_B02_OF_A_KIND:0 ""
+
+ # "Infected"
+ HELP_INFECTED:0 ""
+
+ # "-$PERCENT$ hit points, -$PERCENT2$ speed, +10% laser damage."
+ HELP_HIT_POINTS_SPEED_10_LASER_DAMAGE:0 ""
+
+ # "Techs"
+ HELP_TECHS:0 ""
+
+ # "The $SHIP$'s abilities"
+ HELP_THE_S_ABILITIES:0 ""
+
+ # "It has none."
+ HELP_IT_HAS_NONE:0 ""
+
+ # "An Eternal Gate run"
+ HELP_AN_ETERNAL_GATE_RUN:0 ""
+
+ # "In one"
+ HELP_IN_ONE:0 ""
+
+ # "a card $PERCENT$, at most $MOST$"
+ HELP_A_CARD_AT_MOST:0 ""
+
+ # "a card $PERCENT$"
+ HELP_A_CARD:0 ""
+
+ # "The run's boosters, a blue card a step. Damage, hit points, shield, evasion and rocket damage are in the figures; cooldown and fire rate are not."
+ HELP_THE_RUNS_BOOSTERS_A_BLUE_CARD:0 ""
+
+ # "No HEAT bonuses."
+ HELP_NO_HEAT_BONUSES:0 ""
+
+ # "damage on pilots"
+ HELP_WORD_DAMAGE_ON_PILOTS:0 ""
+
+ # "laser accuracy"
+ HELP_WORD_LASER_ACCURACY:0 ""
+
+ # "$LIST$; the HEAT slots work."
+ HELP_HEAT_BONUSES_AND_SLOTS:0 ""
+
+ # "This build has no P.E.T."
+ HELP_THIS_BUILD_HAS_NO_P_E:0 ""
+
+ # "Add a P.E.T."
+ HELP_ADD_A_P_E_T:0 ""
+
+ # "Level 20, 20 hull upgrades, HEAT 5"
+ HELP_LEVEL_20_20_HULL_UPGRADES_HEAT_5:0 ""
+
+ # "All at most"
+ HELP_ALL_AT_MOST:0 ""
+
+ # "of $NUMBER$"
+ HELP_OF_SO_MANY:0 ""
+
+ # "Hull upgrades"
+ HELP_HULL_UPGRADES:0 ""
+
+ # "$NUMBER$ hit points"
+ HELP_SO_MANY_HIT_POINTS:0 ""
+
+ # "HEAT"
+ HELP_HEAT:0 ""
+
+ # "Copy this configuration's P.E.T. fittings to the other"
+ HELP_COPY_THIS_CONFIGURATIONS_P_E_T_FITTINGS_TO:0 ""
+
+ # "$TEXT$ (a slot you have not bought)"
+ HELP_A_SLOT_NOT_BOUGHT:0 ""
+
+ # "$COUNT$, work from HEAT 4"
+ HELP_WORK_FROM_HEAT_4:0 ""
+
+ # "Slots with a dashed outline are ones you have not bought yet (laser slots $LASERS$, generator slots $GENERATORS$, HEAT slots $HEAT$, protocol slots $PROTOCOLS$, gear slots $GEARS$). Gears change what the P.E.T. does, not its figures."
+ HELP_SLOTS_WITH_A_DASHED_OUTLINE_ARE:0 ""
+
+ # "Extra"
+ HELP_EXTRA:0 ""
+
+ # "Drone slot"
+ HELP_DRONE_SLOT:0 ""
+
+ # "Drone design"
+ HELP_DRONE_DESIGN:0 ""
+
+ # "P.E.T. laser"
+ HELP_P_E_T_LASER:0 ""
+
+ # "P.E.T. generator"
+ HELP_P_E_T_GENERATOR:0 ""
+
+ # "HEAT slot"
+ HELP_HEAT_SLOT:0 ""
+
+ # "Gear"
+ HELP_GEAR:0 ""
+
+ # "$WHAT$, configuration $NUMBER$, drone $DRONE$, slot $SLOT$"
+ HELP_PICK_FOR_A_DRONES_SLOT:0 ""
+
+ # "$WHAT$, configuration $NUMBER$, drone $DRONE$"
+ HELP_PICK_FOR_A_DRONE:0 ""
+
+ # "$WHAT$, configuration $NUMBER$, slot $SLOT$"
+ HELP_PICK_FOR_A_SLOT:0 ""
+
+ # "laser slot"
+ HELP_LASER_SLOT:0 ""
+
+ # "generator slot"
+ HELP_GENERATOR_SLOT:0 ""
+
+ # "extra slot"
+ HELP_EXTRA_SLOT:0 ""
+
+ # "drone slot"
+ HELP_WORD_DRONE_SLOT:0 ""
+
+ # "P.E.T. laser slot"
+ HELP_PET_LASER_SLOT:0 ""
+
+ # "P.E.T. generator slot"
+ HELP_PET_GENERATOR_SLOT:0 ""
+
+ # "protocol slot"
+ HELP_PROTOCOL_SLOT:0 ""
+
+ # "A protocol is level 1 to 4: pick it, then set its level above."
+ HELP_A_PROTOCOL_IS_LEVEL_1_2:1 ""
+
+ # "No design"
+ HELP_NO_DESIGN:0 ""
+
+ # "Fit it in every empty $SLOT$"
+ HELP_FIT_IT_IN_EVERY_EMPTY_SLOT:0 ""
+
+ # "Fill empty"
+ HELP_FILL_EMPTY:0 ""
+
+ # "Fit it in every $SLOT$"
+ HELP_FIT_IT_IN_EVERY_SLOT:0 ""
+
+ # "Fill all"
+ HELP_FILL_ALL:0 ""
+
+ # "Put it on every drone of this configuration"
+ HELP_PUT_IT_ON_EVERY_DRONE_OF_THIS_CONFIGURATION:0 ""
+
+ # "On every drone"
+ HELP_ON_EVERY_DRONE:0 ""
+
+ # "The stats are not ready yet."
+ HELP_THE_STATS_ARE_NOT_READY_YET:0 ""
+
+ # "$NAME$ (drains shield)"
+ HELP_NAME_DRAINS_SHIELD:0 ""
+
+ # "Absorption"
+ HELP_ABSORPTION:0 ""
+
+ # "Evasion"
+ HELP_EVASION:0 ""
+
+ # "Shield/s"
+ HELP_SHIELD_A_SECOND_SHORT:0 ""
+
+ # "Repair/s"
+ HELP_REPAIR_A_SECOND_SHORT:0 ""
+
+ # "With $LIST$ a volley"
+ HELP_WITH_IT_A_VOLLEY:0 ""
+
+ # "Lasers firing"
+ HELP_LASERS_FIRING:0 ""
+
+ # "Damage, aliens"
+ HELP_DAMAGE_ALIENS:0 ""
+
+ # "Damage, pilots"
+ HELP_DAMAGE_PILOTS:0 ""
+
+ # "Hit chance"
+ HELP_HIT_CHANCE:0 ""
+
+ # "Shield pen."
+ HELP_SHIELD_PEN:0 ""
+
+ # "Crit, ship lasers"
+ HELP_CRIT_SHIP_LASERS:0 ""
+
+ # "Crit, drone lasers"
+ HELP_CRIT_DRONE_LASERS:0 ""
+
+ # "Hull back"
+ HELP_HULL_BACK:0 ""
+
+ # "$LIST$ a rocket"
+ HELP_IT_A_ROCKET:0 ""
+
+ # "Rocket, aliens"
+ HELP_ROCKET_ALIENS:0 ""
+
+ # "Rocket, pilots"
+ HELP_ROCKET_PILOTS:0 ""
+
+ # "Hellstorm"
+ HELP_HELLSTORM:0 ""
+
+ # "$LIST$ a load"
+ HELP_IT_A_LOAD:0 ""
+
+ # "Rockets a load"
+ HELP_ROCKETS_A_LOAD:0 ""
+
+ # "Load, aliens"
+ HELP_LOAD_ALIENS:0 ""
+
+ # "Load, pilots"
+ HELP_LOAD_PILOTS:0 ""
+
+ # "Earning"
+ HELP_EARNING:0 ""
+
+ # "Ore, boxes"
+ HELP_ORE_BOXES:0 ""
+
+ # "Against"
+ HELP_AGAINST:0 ""
+
+ # "your ship"
+ HELP_WORD_YOUR_SHIP:0 ""
+
+ # "Configuration $NUMBER$"
+ HELP_CONFIGURATION_NUMBER:0 ""
+
+ # "$FORMATION$, $COUNT$ drones"
+ HELP_FORMATION_AND_DRONES:0 ""
+
+ # "The situation: change it on its page"
+ HELP_THE_SITUATION_CHANGE_IT_ON_ITS_PAGE:0 ""
+
+ # "Planned"
+ HELP_PLANNED:0 ""
+
+ # "No Hellstorm launcher fitted."
+ HELP_NO_HELLSTORM_LAUNCHER_FITTED:0 ""
+
+ # "Set against your saved build \"$NAME$\" ($SHIP$), configuration $NUMBER$, worked out the same way and in the same situation."
+ HELP_SET_AGAINST_YOUR_SAVED_BUILD:0 ""
+
+ # "\"Yours\" is your $SHIP$ as you fly it now, configuration $NUMBER$, worked out the same way and in the same situation."
+ HELP_YOURS_IS_YOUR_SHIP_AS_YOU_FLY_IT:0 ""
+
+ # "Damage is one hit's lowest and highest. Experience and honour carry your clan's stations; ore is what an alien's box gives."
+ HELP_DAMAGE_IS_ONE_HITS_LOWEST_AND_HIGHEST:0 ""
+
+ # "on $MAP$"
+ HELP_WORD_ON_A_MAP:0 ""
+
+ # "no Premium"
+ HELP_WORD_NO_PREMIUM:0 ""
+
+ # "no clan stations"
+ HELP_NO_CLAN_STATIONS:0 ""
+
+ # "$N$ B02 mates"
+ HELP_SO_MANY_B02_MATES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_B02_MATES_one:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_B02_MATES_two:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_B02_MATES_few:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_B02_MATES_many:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_B02_MATES_other:0 ""   # every other number
+
+ # "infected"
+ HELP_WORD_INFECTED:0 ""
+
+ # "$N$ techs"
+ HELP_SO_MANY_TECHS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_TECHS_one:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_TECHS_two:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_TECHS_few:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_TECHS_many:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_TECHS_other:0 ""   # every other number
+
+ # "$N$ abilities"
+ HELP_SO_MANY_ABILITIES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_ABILITIES_one:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_ABILITIES_two:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_ABILITIES_few:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_ABILITIES_many:0 ""   # leave it empty if your language has no form of its own for this
+ HELP_SO_MANY_ABILITIES_other:0 ""   # every other number
+
+ # "in an Eternal run"
+ HELP_IN_AN_ETERNAL_RUN:0 ""
+
+ # "Situation: $LIST$"
+ HELP_SITUATION_IS:0 ""
+
+ # "Accuracy"
+ HELP_ACCURACY:0 ""
+
+ # "Crit, aliens"
+ HELP_CRIT_ALIENS:0 ""
+
+ # "The Build Planner"
+ HELP_THE_BUILD_PLANNER:0 ""
+
+ # "A tab of this window where you plan a ship and see its figures beside your own, before you buy a thing."
+ HELP_A_TAB_OF_THIS_WINDOW_WHERE:0 ""
+
+ # "The Planner tab, top of this window"
+ HELP_THE_PLANNER_TAB_TOP_OF_THIS:0 ""
+
+ # "up to $COUNT$"
+ HELP_UP_TO_SO_MANY:0 ""
+
+ # "Saved"
+ HELP_SAVED:0 ""
+
+ # "The **Planner** tab at the top of this window plans a ship: any hull and design, every slot, the drones, the P.E.T., modules, boosters, skills, traits and refinery ore -- owned or not -- and shows its figures beside your own ship's, with the difference in green or red."
+ HELP_THE_PLANNER_TAB_AT_THE_TOP:0 ""
+
+ # "Its figures are the game's own: a planned ship is worked out by the very rules every pilot's is, yours and the other pilots' alike, so a change anywhere in the game shows in the planner too. Plan your own ship unchanged and the two columns agree to the last point."
+ HELP_ITS_FIGURES_ARE_THE_GAMES_OWN:0 ""
+
+ # "The three columns"
+ HELP_THE_THREE_COLUMNS:0 ""
+
+ # "**Left:** the build's parts, one page each, and what it uses that you do not own -- each line opens the article that says where to get it."
+ HELP_LEFT_THE_BUILDS_PARTS_ONE_PAGE:0 ""
+
+ # "**Middle:** the page you are on. Click a slot to choose what goes in it, right-click to empty it. Rows have their own tools: fill every slot, set every level at once."
+ HELP_MIDDLE_THE_PAGE_YOU_ARE_ON:0 ""
+
+ # "**Right:** the figures, in configuration 1 or 2: the ship, its lasers (under any ammunition), rockets and Hellstorm, what you earn, and the P.E.T. -- planned, set against, and the difference. Pick the ammunition, rocket and Hellstorm load over their rows."
+ HELP_RIGHT_THE_FIGURES_IN_CONFIGURATION_1:0 ""
+
+ # "Its pages"
+ HELP_ITS_PAGES:0 ""
+
+ # "**Ship and design**, and **configurations 1 and 2:** lasers, generators, extras (a slot extender opens more) and the rocket launcher, each at its upgrade level."
+ HELP_SHIP_AND_DESIGN_AND_CONFIGURATIONS_1:0 ""
+
+ # "**Drones** (the bay, their levels, designs and what they carry) and the **formation**."
+ HELP_DRONES_THE_BAY_THEIR_LEVELS_DESIGNS:0 ""
+
+ # "**The [[topic:pet|P.E.T.]]:** its level, hull upgrades and HEAT, and each configuration's slots, protocols and gears. Slots you have not bought are dashed."
+ HELP_THE_TOPIC_PET_P_E_T:0 ""
+
+ # "**Modules:** a stable one, one of your own rolls, or a roll of your own making to see what one could give."
+ HELP_MODULES_A_STABLE_ONE_ONE_OF:0 ""
+
+ # "**Boosters**, the **skill tree** (by its own rules, with what your plan would cost from yours), **[[pilots:personality|traits]]** and **refinery ore**."
+ HELP_BOOSTERS_THE_SKILL_TREE_BY_ITS:0 ""
+
+ # "**The situation:** what only lasts a while -- the map, Premium, your clan's stations, group mates sharing their B02s, infection, techs, your ship's abilities, an Eternal Gate run. It counts for both columns alike, so the difference stays the kit alone."
+ HELP_THE_SITUATION_WHAT_ONLY_LASTS_A:0 ""
+
+ # "Saving and comparing"
+ HELP_SAVING_AND_COMPARING:0 ""
+
+ # "The build you are on is kept as you leave it. Until you change something it follows your ship as it is; \"From my ship\" goes back to that, \"Blank\" starts from a bare hull. Save up to $COUNT$ builds under names of your own on the Saved builds page: load one to work on it, or compare against it in place of your ship (the list over the figures does the same)."
+ HELP_THE_BUILD_YOU_ARE_ON_IS:0 ""
+
+ # "Damage is one hit's lowest and highest. Experience and honour include your clan's battle stations; ore is what an alien's box gives."
+ HELP_DAMAGE_IS_ONE_HITS_LOWEST_AND:0 ""
+
+ # "The planner never changes your ship: nothing is bought, fitted or spent."
+ HELP_THE_PLANNER_NEVER_CHANGES_YOUR_SHIP:0 ""
+
+ # "Effects that act on other ships, or once (Backup Shields, Chain Pulse, most abilities), are described in words, not in the figures."
+ HELP_EFFECTS_THAT_ACT_ON_OTHER_SHIPS:0 ""

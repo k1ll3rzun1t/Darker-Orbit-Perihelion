@@ -18,29 +18,38 @@ l_language:
  # "Close"
  COMMON_CLOSE:0 ""
 
- # "Cancel"
- COMMON_CANCEL:0 ""
+ # "None"
+ COMMON_NONE:0 ""
+
+ # "Save"
+ COMMON_SAVE:0 ""
+
+ # "Add"
+ COMMON_ADD:0 ""
 
  # "Send"
  COMMON_SEND:0 ""
 
- # "Password"
- COMMON_PASSWORD:0 ""
-
- # "Username"
- COMMON_USERNAME:0 ""
-
- # "Create"
- COMMON_CREATE:0 ""
+ # "Cancel"
+ COMMON_CANCEL:0 ""
 
  # "Remove"
  COMMON_REMOVE:0 ""
 
- # "On"
- COMMON_ON:0 ""
-
  # "Delete"
  COMMON_DELETE:0 ""
+
+ # "Username"
+ COMMON_USERNAME:0 ""
+
+ # "Password"
+ COMMON_PASSWORD:0 ""
+
+ # "Create"
+ COMMON_CREATE:0 ""
+
+ # "On"
+ COMMON_ON:0 ""
 
  # " and "
  COMMON_AND:0 ""
@@ -60,11 +69,23 @@ l_language:
  # "Next"
  COMMON_NEXT:0 ""
 
- # "Save"
- COMMON_SAVE:0 ""
+ # "Yes"
+ COMMON_YES:0 ""
 
- # "Add"
- COMMON_ADD:0 ""
+ # "No"
+ COMMON_NO:0 ""
 
- # "None"
- COMMON_NONE:0 ""
+ # "DLC"
+ COMMON_DLC:0 ""
+
+ # "OK"
+ COMMON_OK:0 ""
+
+ # "Online"
+ COMMON_ONLINE:0 ""
+
+ # "Offline"
+ COMMON_OFFLINE:0 ""
+
+ # "N/A"
+ COMMON_NOT_AVAILABLE:0 ""

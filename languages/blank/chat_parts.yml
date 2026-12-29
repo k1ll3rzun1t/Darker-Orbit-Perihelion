@@ -1,0 +1,1379 @@
+l_language:
+ # These stand inside a line: "back in {when}" with "23 min", "can't, {why}" with "no uri for a new gate". Small letters, without a full stop, short.
+ # $N$, $TIME$ and the like are filled in by the game.
+
+ # Put together by the game
+
+ # "$N$ min"
+ SAY_PART_MINUTES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_MINUTES_one:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_MINUTES_two:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_MINUTES_few:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_MINUTES_many:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_MINUTES_other:0 ""   # every other number
+
+ # "$N$ h"
+ SAY_PART_HOURS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_HOURS_one:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_HOURS_two:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_HOURS_few:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_HOURS_many:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_HOURS_other:0 ""   # every other number
+
+ # "$N$ days"
+ SAY_PART_DAYS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_DAYS_one:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_DAYS_two:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_DAYS_few:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_DAYS_many:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_DAYS_other:0 ""   # every other number
+
+ # "$N$ weeks"
+ SAY_PART_WEEKS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_WEEKS_one:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_WEEKS_two:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_WEEKS_few:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_WEEKS_many:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_WEEKS_other:0 ""   # every other number
+
+ # "$N$ months"
+ SAY_PART_MONTHS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_MONTHS_one:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_MONTHS_two:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_MONTHS_few:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_MONTHS_many:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_MONTHS_other:0 ""   # every other number
+
+ # "$N$ years"
+ SAY_PART_YEARS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_YEARS_one:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_YEARS_two:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_YEARS_few:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_YEARS_many:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_YEARS_other:0 ""   # every other number
+
+ # "a day or so"
+ SAY_PART_NEW_HERE:0 ""
+
+ # "in $TIME$"
+ SAY_PART_IN_TIME:0 ""
+
+ # "on $DAY$"
+ SAY_PART_ON_DAY:0 ""
+
+ # "$AMOUNT$ credits"
+ SAY_PART_CREDITS:0 ""
+
+ # "$AMOUNT$ uridium"
+ SAY_PART_URIDIUM:0 ""
+
+ # "$AMOUNT$ Jackpot"
+ SAY_PART_JACKPOT_LONG:0 ""
+
+ # "$AMOUNT$ rp"
+ SAY_PART_RANK_POINTS:0 ""
+
+ # "level $LEVEL$"
+ SAY_PART_LEVEL:0 ""
+
+ # "$AMOUNT$ credits to join"
+ SAY_PART_CREDITS_TO_JOIN:0 ""
+
+ # "$N$ $ITEM$s or better"
+ SAY_PART_OR_BETTER_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_OR_BETTER_one:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_OR_BETTER_two:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_OR_BETTER_few:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_OR_BETTER_many:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_OR_BETTER_other:0 ""   # every other number
+
+ # "$ITEM$ in $VAULT$"
+ SAY_PART_IN_VAULT:0 ""
+
+ # "Vault $NUMBER$"
+ SAY_PART_VAULT:0 ""
+
+ # "$ITEM$ booster ($TIME$)"
+ SAY_PART_BOOSTER:0 ""
+
+ # "$LAP$ of $LAPS$"
+ SAY_PART_LAP:0 ""
+
+ # "the $MAP$ base"
+ SAY_PART_BASE:0 ""
+
+ # "slot $NUMBER$"
+ SAY_PART_SLOT:0 ""
+
+ # "a $THING$"
+ SAY_PART_ONE:0 ""
+
+ # "the $THING$"
+ SAY_PART_THE:0 ""
+
+ # "$THING$s"
+ SAY_PART_MANY:0 ""
+
+ # "I only have $AMOUNT$ J"
+ SAY_PART_ONLY_HAS:0 ""
+
+ # "$COST$ is more than I can spare right now"
+ SAY_PART_TOO_DEAR:0 ""
+
+ # "only those with rights to $VAULT$ can send it, ask a manager"
+ SAY_PART_RIGHTS:0 ""
+
+ # "I'd take them"
+ SAY_PART_TAKE_THEM:0 ""
+
+ # "I'd pass, $REASON$"
+ SAY_PART_PASS_ON:0 ""
+
+ # "not for us"
+ SAY_PART_NOT_FOR_US:0 ""
+
+ # "my gate's on stage $STAGE$"
+ SAY_PART_STAGE:0 ""
+
+ # "$HELD$/$PARTS$ parts and no uri for the rest"
+ SAY_PART_SHORT_OF:0 ""
+
+ # "there's no prometheus mission open to me"
+ SAY_PART_NO_PRL:0 ""
+
+ # "a prometheus mission"
+ SAY_PART_A_PRL:0 ""
+
+ # "All"
+ SAY_PART_CMD_ALL:0 ""
+
+ # "$WHO$, $ORDER$"
+ SAY_PART_CMD_ORDER:0 ""
+
+ # "$WHO$, $ORDER$: $TARGET$"
+ SAY_PART_CMD_ORDER_AT:0 ""
+
+ # "Formation: $SHAPE$"
+ SAY_PART_CMD_SHAPE:0 ""
+
+ # "$WHO$, what missions are you on?"
+ SAY_PART_CMD_MISSIONS:0 ""
+
+ # "$WHO$, what are your goals?"
+ SAY_PART_CMD_GOALS:0 ""
+
+ # "$GOAL$ today"
+ SAY_PART_TODAY:0 ""
+
+ # "$GOAL$ this week"
+ SAY_PART_THIS_WEEK:0 ""
+
+ # "$GOAL$ this month"
+ SAY_PART_THIS_MONTH:0 ""
+
+ # "$AMOUNT$k uridium"
+ SAY_PART_G_URIDIUM:0 ""
+
+ # "$AMOUNT$k honour"
+ SAY_PART_G_HONOUR:0 ""
+
+ # "$N$ bosses"
+ SAY_PART_G_BOSSES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_BOSSES_one:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_BOSSES_two:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_BOSSES_few:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_BOSSES_many:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_BOSSES_other:0 ""   # every other number
+
+ # "$N$ PvP wins"
+ SAY_PART_G_WINS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_WINS_one:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_WINS_two:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_WINS_few:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_WINS_many:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_WINS_other:0 ""   # every other number
+
+ # "$N$ small missions"
+ SAY_PART_G_SMALL_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_SMALL_one:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_SMALL_two:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_SMALL_few:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_SMALL_many:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_SMALL_other:0 ""   # every other number
+
+ # "$N$ missions"
+ SAY_PART_G_MISSIONS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_MISSIONS_one:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_MISSIONS_two:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_MISSIONS_few:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_MISSIONS_many:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_MISSIONS_other:0 ""   # every other number
+
+ # "$N$ gate runs"
+ SAY_PART_G_RUNS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_RUNS_one:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_RUNS_two:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_RUNS_few:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_RUNS_many:0 ""   # leave it empty if your language has no form of its own for this
+ SAY_PART_G_RUNS_other:0 ""   # every other number
+
+ # "save for $ITEM$"
+ SAY_PART_G_SAVE:0 ""
+
+ # "win an Iris"
+ SAY_PART_G_IRIS:0 ""
+
+ # "become Full Elite"
+ SAY_PART_G_FE:0 ""
+
+ # "the next rank"
+ SAY_PART_G_RANK:0 ""
+
+ # "\"$MISSION$\" to $PERCENT$%"
+ SAY_PART_G_SHARE:0 ""
+
+ # Words that stand in a line: some
+
+ # "the station"
+ SAY_PART_SOME_THE_STATION:0 ""
+
+ # "a battle station"
+ SAY_PART_SOME_A_BATTLE_STATION:0 ""
+
+ # "that pilot"
+ SAY_PART_SOME_THAT_PILOT:0 ""
+
+ # "your clan"
+ SAY_PART_SOME_YOUR_CLAN:0 ""
+
+ # "us"
+ SAY_PART_SOME_US:0 ""
+
+ # "leader"
+ SAY_PART_SOME_LEADER:0 ""
+
+ # "someone"
+ SAY_PART_SOME_SOMEONE:0 ""
+
+ # "you"
+ SAY_PART_SOME_YOU:0 ""
+
+ # Words that stand in a line: is
+
+ # "pilot"
+ SAY_PART_IS_PILOT:0 ""
+
+ # "nothing"
+ SAY_PART_IS_NOTHING:0 ""
+
+ # "all"
+ SAY_PART_IS_ALL:0 ""
+
+ # "an alien"
+ SAY_PART_IS_AN_ALIEN:0 ""
+
+ # "your group"
+ SAY_PART_IS_YOUR_GROUP:0 ""
+
+ # "the Hades run"
+ SAY_PART_IS_THE_HADES_RUN:0 ""
+
+ # "bosses and ubers of everything"
+ SAY_PART_IS_BOSSES_AND_UBERS_OF_EVERYTHING:0 ""
+
+ # "early game"
+ SAY_PART_IS_EARLY_GAME:0 ""
+
+ # "even"
+ SAY_PART_IS_EVEN:0 ""
+
+ # "custom"
+ SAY_PART_IS_CUSTOM:0 ""
+
+ # "rich"
+ SAY_PART_IS_RICH:0 ""
+
+ # "early"
+ SAY_PART_IS_EARLY:0 ""
+
+ # "standard"
+ SAY_PART_IS_STANDARD:0 ""
+
+ # "hourly"
+ SAY_PART_IS_HOURLY:0 ""
+
+ # "daily"
+ SAY_PART_IS_DAILY:0 ""
+
+ # "weekly"
+ SAY_PART_IS_WEEKLY:0 ""
+
+ # "tank"
+ SAY_PART_IS_TANK:0 ""
+
+ # "healer"
+ SAY_PART_IS_HEALER:0 ""
+
+ # "dps"
+ SAY_PART_IS_DPS:0 ""
+
+ # "deflector"
+ SAY_PART_IS_DEFLECTOR:0 ""
+
+ # "extra energy"
+ SAY_PART_IS_EXTRA_ENERGY:0 ""
+
+ # "uri"
+ SAY_PART_IS_URI:0 ""
+
+ # "energy and uri"
+ SAY_PART_IS_ENERGY_AND_URI:0 ""
+
+ # "the event"
+ SAY_PART_IS_THE_EVENT:0 ""
+
+ # "the station"
+ SAY_PART_IS_THE_STATION:0 ""
+
+ # Words that stand in a line: day
+
+ # "Monday"
+ SAY_PART_DAY_MONDAY:0 ""
+
+ # "Tuesday"
+ SAY_PART_DAY_TUESDAY:0 ""
+
+ # "Wednesday"
+ SAY_PART_DAY_WEDNESDAY:0 ""
+
+ # "Thursday"
+ SAY_PART_DAY_THURSDAY:0 ""
+
+ # "Friday"
+ SAY_PART_DAY_FRIDAY:0 ""
+
+ # "Saturday"
+ SAY_PART_DAY_SATURDAY:0 ""
+
+ # "Sunday"
+ SAY_PART_DAY_SUNDAY:0 ""
+
+ # Words that stand in a line: clan
+
+ # "active"
+ SAY_PART_CLAN_ACTIVE:0 ""
+
+ # "PvP"
+ SAY_PART_CLAN_PVP:0 ""
+
+ # "PvE"
+ SAY_PART_CLAN_PVE:0 ""
+
+ # "Missions"
+ SAY_PART_CLAN_MISSIONS:0 ""
+
+ # "CBS modules"
+ SAY_PART_CLAN_CBS_MODULES:0 ""
+
+ # "damage"
+ SAY_PART_CLAN_DAMAGE:0 ""
+
+ # "honour"
+ SAY_PART_CLAN_HONOUR:0 ""
+
+ # "XP"
+ SAY_PART_CLAN_XP:0 ""
+
+ # Words that stand in a line: why
+
+ # "busy"
+ SAY_PART_WHY_BUSY:0 ""
+
+ # "not level 16 yet"
+ SAY_PART_WHY_NOT_LEVEL_16_YET:0 ""
+
+ # "not level 12 yet"
+ SAY_PART_WHY_NOT_LEVEL_12_YET:0 ""
+
+ # "not FE yet"
+ SAY_PART_WHY_NOT_FE_YET:0 ""
+
+ # "spent enough on spins today"
+ SAY_PART_WHY_SPENT_ENOUGH_ON_SPINS_TODAY:0 ""
+
+ # "no uri for a new gate"
+ SAY_PART_WHY_NO_URI_FOR_A_NEW_GATE:0 ""
+
+ # "my mission slots are full"
+ SAY_PART_WHY_MY_MISSION_SLOTS_ARE_FULL:0 ""
+
+ # "I have that one already"
+ SAY_PART_WHY_I_HAVE_THAT_ONE_ALREADY:0 ""
+
+ # "I did it lately, it's on cooldown"
+ SAY_PART_WHY_I_DID_IT_LATELY_IT_S_ON_COOLDOWN:0 ""
+
+ # "there's no such mission"
+ SAY_PART_WHY_THERE_S_NO_SUCH_MISSION:0 ""
+
+ # "I need the missions before it first"
+ SAY_PART_WHY_I_NEED_THE_MISSIONS_BEFORE_IT_FIRST:0 ""
+
+ # "I'm logging off soon, no time for it"
+ SAY_PART_WHY_I_M_LOGGING_OFF_SOON_NO_TIME_FOR_IT:0 ""
+
+ # "I'm not high enough level for it"
+ SAY_PART_WHY_I_M_NOT_HIGH_ENOUGH_LEVEL_FOR_IT:0 ""
+
+ # "I've done that one already"
+ SAY_PART_WHY_I_VE_DONE_THAT_ONE_ALREADY:0 ""
+
+ # "I already have a dangerous one going"
+ SAY_PART_WHY_I_ALREADY_HAVE_A_DANGEROUS_ONE_GOING:0 ""
+
+ # "I've had my quest booster, it's once only"
+ SAY_PART_WHY_I_VE_HAD_MY_QUEST_BOOSTER_IT_S_ONCE_ONLY:0 ""
+
+ # "it wouldn't let me take it"
+ SAY_PART_WHY_IT_WOULDN_T_LET_ME_TAKE_IT:0 ""
+
+ # "I've done them all already"
+ SAY_PART_WHY_I_VE_DONE_THEM_ALL_ALREADY:0 ""
+
+ # "in a fight"
+ SAY_PART_WHY_IN_A_FIGHT:0 ""
+
+ # "flying somewhere"
+ SAY_PART_WHY_FLYING_SOMEWHERE:0 ""
+
+ # "repairing"
+ SAY_PART_WHY_REPAIRING:0 ""
+
+ # "at the shipyard"
+ SAY_PART_WHY_AT_THE_SHIPYARD:0 ""
+
+ # "in Hades already"
+ SAY_PART_WHY_IN_HADES_ALREADY:0 ""
+
+ # "in LoW already"
+ SAY_PART_WHY_IN_LOW_ALREADY:0 ""
+
+ # "too low for that"
+ SAY_PART_WHY_TOO_LOW_FOR_THAT:0 ""
+
+ # "not my level"
+ SAY_PART_WHY_NOT_MY_LEVEL:0 ""
+
+ # "not feeling it"
+ SAY_PART_WHY_NOT_FEELING_IT:0 ""
+
+ # "I solo"
+ SAY_PART_WHY_I_SOLO:0 ""
+
+ # "already grouped"
+ SAY_PART_WHY_ALREADY_GROUPED:0 ""
+
+ # "my ship is too slow for it"
+ SAY_PART_WHY_MY_SHIP_IS_TOO_SLOW_FOR_IT:0 ""
+
+ # "not with you"
+ SAY_PART_WHY_NOT_WITH_YOU:0 ""
+
+ # "no room"
+ SAY_PART_WHY_NO_ROOM:0 ""
+
+ # "semi-active"
+ SAY_PART_WHY_SEMI_ACTIVE:0 ""
+
+ # "below our requirements"
+ SAY_PART_WHY_BELOW_OUR_REQUIREMENTS:0 ""
+
+ # "hops clans"
+ SAY_PART_WHY_HOPS_CLANS:0 ""
+
+ # "too green for us"
+ SAY_PART_WHY_TOO_GREEN_FOR_US:0 ""
+
+ # "not what we look for"
+ SAY_PART_WHY_NOT_WHAT_WE_LOOK_FOR:0 ""
+
+ # Words that stand in a line: rank
+
+ # "outlaw"
+ SAY_PART_RANK_OUTLAW:0 ""
+
+ # "bsp"
+ SAY_PART_RANK_BSP:0 ""
+
+ # "basic space pilot"
+ SAY_PART_RANK_BASIC_SPACE_PILOT:0 ""
+
+ # "sp"
+ SAY_PART_RANK_SP:0 ""
+
+ # "space pilot"
+ SAY_PART_RANK_SPACE_PILOT:0 ""
+
+ # "csp"
+ SAY_PART_RANK_CSP:0 ""
+
+ # "chief space pilot"
+ SAY_PART_RANK_CHIEF_SPACE_PILOT:0 ""
+
+ # "basic sarge"
+ SAY_PART_RANK_BASIC_SARGE:0 ""
+
+ # "basic sergeant"
+ SAY_PART_RANK_BASIC_SERGEANT:0 ""
+
+ # "sarge"
+ SAY_PART_RANK_SARGE:0 ""
+
+ # "sergeant"
+ SAY_PART_RANK_SERGEANT:0 ""
+
+ # "chief sarge"
+ SAY_PART_RANK_CHIEF_SARGE:0 ""
+
+ # "chief sergeant"
+ SAY_PART_RANK_CHIEF_SERGEANT:0 ""
+
+ # "basic lt"
+ SAY_PART_RANK_BASIC_LT:0 ""
+
+ # "basic lieutenant"
+ SAY_PART_RANK_BASIC_LIEUTENANT:0 ""
+
+ # "lt"
+ SAY_PART_RANK_LT:0 ""
+
+ # "lieutenant"
+ SAY_PART_RANK_LIEUTENANT:0 ""
+
+ # "chief lt"
+ SAY_PART_RANK_CHIEF_LT:0 ""
+
+ # "chief lieutenant"
+ SAY_PART_RANK_CHIEF_LIEUTENANT:0 ""
+
+ # "basic cap"
+ SAY_PART_RANK_BASIC_CAP:0 ""
+
+ # "basic captain"
+ SAY_PART_RANK_BASIC_CAPTAIN:0 ""
+
+ # "cap"
+ SAY_PART_RANK_CAP:0 ""
+
+ # "captain"
+ SAY_PART_RANK_CAPTAIN:0 ""
+
+ # "chief cap"
+ SAY_PART_RANK_CHIEF_CAP:0 ""
+
+ # "chief captain"
+ SAY_PART_RANK_CHIEF_CAPTAIN:0 ""
+
+ # "basic major"
+ SAY_PART_RANK_BASIC_MAJOR:0 ""
+
+ # "major"
+ SAY_PART_RANK_MAJOR:0 ""
+
+ # "chief major"
+ SAY_PART_RANK_CHIEF_MAJOR:0 ""
+
+ # "basic col"
+ SAY_PART_RANK_BASIC_COL:0 ""
+
+ # "basic colonel"
+ SAY_PART_RANK_BASIC_COLONEL:0 ""
+
+ # "col"
+ SAY_PART_RANK_COL:0 ""
+
+ # "colonel"
+ SAY_PART_RANK_COLONEL:0 ""
+
+ # "chief col"
+ SAY_PART_RANK_CHIEF_COL:0 ""
+
+ # "chief colonel"
+ SAY_PART_RANK_CHIEF_COLONEL:0 ""
+
+ # "basic gen"
+ SAY_PART_RANK_BASIC_GEN:0 ""
+
+ # "basic general"
+ SAY_PART_RANK_BASIC_GENERAL:0 ""
+
+ # "gen"
+ SAY_PART_RANK_GEN:0 ""
+
+ # "general"
+ SAY_PART_RANK_GENERAL:0 ""
+
+ # "chief gen"
+ SAY_PART_RANK_CHIEF_GEN:0 ""
+
+ # "chief general"
+ SAY_PART_RANK_CHIEF_GENERAL:0 ""
+
+ # Words that stand in a line: skylab
+
+ # "basic module"
+ SAY_PART_SKYLAB_BASIC_MODULE:0 ""
+
+ # "solar module"
+ SAY_PART_SKYLAB_SOLAR_MODULE:0 ""
+
+ # "storage module"
+ SAY_PART_SKYLAB_STORAGE_MODULE:0 ""
+
+ # "transport module"
+ SAY_PART_SKYLAB_TRANSPORT_MODULE:0 ""
+
+ # "prometium collector"
+ SAY_PART_SKYLAB_PROMETIUM_COLLECTOR:0 ""
+
+ # "endurium collector"
+ SAY_PART_SKYLAB_ENDURIUM_COLLECTOR:0 ""
+
+ # "terbium collector"
+ SAY_PART_SKYLAB_TERBIUM_COLLECTOR:0 ""
+
+ # "prometid refinery"
+ SAY_PART_SKYLAB_PROMETID_REFINERY:0 ""
+
+ # "duranium refinery"
+ SAY_PART_SKYLAB_DURANIUM_REFINERY:0 ""
+
+ # "promerium refinery"
+ SAY_PART_SKYLAB_PROMERIUM_REFINERY:0 ""
+
+ # "seprom refinery"
+ SAY_PART_SKYLAB_SEPROM_REFINERY:0 ""
+
+ # "xeno module"
+ SAY_PART_SKYLAB_XENO_MODULE:0 ""
+
+ # "prometid"
+ SAY_PART_SKYLAB_PROMETID:0 ""
+
+ # "duranium"
+ SAY_PART_SKYLAB_DURANIUM:0 ""
+
+ # "promerium"
+ SAY_PART_SKYLAB_PROMERIUM:0 ""
+
+ # "seprom"
+ SAY_PART_SKYLAB_SEPROM:0 ""
+
+ # Words that stand in a line: gear
+
+ # "auto-looter"
+ SAY_PART_GEAR_AUTO_LOOTER:0 ""
+
+ # "resource collector"
+ SAY_PART_GEAR_RESOURCE_COLLECTOR:0 ""
+
+ # "resource locator"
+ SAY_PART_GEAR_RESOURCE_LOCATOR:0 ""
+
+ # "enemy locator"
+ SAY_PART_GEAR_ENEMY_LOCATOR:0 ""
+
+ # "cargo trader"
+ SAY_PART_GEAR_CARGO_TRADER:0 ""
+
+ # "P.E.T. repairer"
+ SAY_PART_GEAR_P_E_T_REPAIRER:0 ""
+
+ # "kamikaze detonator"
+ SAY_PART_GEAR_KAMIKAZE_DETONATOR:0 ""
+
+ # "combo ship repair"
+ SAY_PART_GEAR_COMBO_SHIP_REPAIR:0 ""
+
+ # "combo guard mode"
+ SAY_PART_GEAR_COMBO_GUARD_MODE:0 ""
+
+ # "sacrificial flame"
+ SAY_PART_GEAR_SACRIFICIAL_FLAME:0 ""
+
+ # "HP link"
+ SAY_PART_GEAR_HP_LINK:0 ""
+
+ # "retargeting"
+ SAY_PART_GEAR_RETARGETING:0 ""
+
+ # "heat release"
+ SAY_PART_GEAR_HEAT_RELEASE:0 ""
+
+ # "guard mode"
+ SAY_PART_GEAR_GUARD_MODE:0 ""
+
+ # Words that stand in a line: stat
+
+ # "damage"
+ SAY_PART_STAT_DAMAGE:0 ""
+
+ # "laser damage"
+ SAY_PART_STAT_LASER_DAMAGE:0 ""
+
+ # "rocket damage"
+ SAY_PART_STAT_ROCKET_DAMAGE:0 ""
+
+ # "alien damage"
+ SAY_PART_STAT_ALIEN_DAMAGE:0 ""
+
+ # "pvp damage"
+ SAY_PART_STAT_PVP_DAMAGE:0 ""
+
+ # "hp"
+ SAY_PART_STAT_HP:0 ""
+
+ # "shield"
+ SAY_PART_STAT_SHIELD:0 ""
+
+ # "shield pen"
+ SAY_PART_STAT_SHIELD_PEN:0 ""
+
+ # "evasion"
+ SAY_PART_STAT_EVASION:0 ""
+
+ # "laser accuracy"
+ SAY_PART_STAT_LASER_ACCURACY:0 ""
+
+ # "rocket accuracy"
+ SAY_PART_STAT_ROCKET_ACCURACY:0 ""
+
+ # "speed"
+ SAY_PART_STAT_SPEED:0 ""
+
+ # "experience"
+ SAY_PART_STAT_EXPERIENCE:0 ""
+
+ # "honour"
+ SAY_PART_STAT_HONOUR:0 ""
+
+ # "pvp"
+ SAY_PART_STAT_PVP:0 ""
+
+ # "gates"
+ SAY_PART_STAT_GATES:0 ""
+
+ # "missions"
+ SAY_PART_STAT_MISSIONS:0 ""
+
+ # "station defence"
+ SAY_PART_STAT_STATION_DEFENCE:0 ""
+
+ # "levelling"
+ SAY_PART_STAT_LEVELLING:0 ""
+
+ # "farming"
+ SAY_PART_STAT_FARMING:0 ""
+
+ # Words that stand in a line: gate
+
+ # "a gate"
+ SAY_PART_GATE_A_GATE:0 ""
+
+ # "the Eternal Gate"
+ SAY_PART_GATE_THE_ETERNAL_GATE:0 ""
+
+ # "Hades"
+ SAY_PART_GATE_HADES:0 ""
+
+ # "Lord of War"
+ SAY_PART_GATE_LORD_OF_WAR:0 ""
+
+ # "the QZ"
+ SAY_PART_GATE_THE_QZ:0 ""
+
+ # "something else"
+ SAY_PART_GATE_SOMETHING_ELSE:0 ""
+
+ # "the Quarantine Zone"
+ SAY_PART_GATE_THE_QUARANTINE_ZONE:0 ""
+
+ # Words that stand in a line: fx
+
+ # "fire"
+ SAY_PART_FX_FIRE:0 ""
+
+ # "pulse"
+ SAY_PART_FX_PULSE:0 ""
+
+ # "frost"
+ SAY_PART_FX_FROST:0 ""
+
+ # "poison"
+ SAY_PART_FX_POISON:0 ""
+
+ # "sandstorm"
+ SAY_PART_FX_SANDSTORM:0 ""
+
+ # What a pilot tells of the game ({fact}), right or wrong (_WRONG_), and asks ({question}: _ASK)
+
+ # "LF-1s and MP-1s are starter lasers, swap them out asap"
+ SAY_PART_KNOW_LF1:0 ""
+
+ # "is the MP-1 better than the LF-1?"
+ SAY_PART_KNOW_LF1_ASK:0 ""
+
+ # "the LF-1 hits harder than the MP-1"
+ SAY_PART_KNOW_LF1_WRONG_1:0 ""
+
+ # "the LF-2 is the first proper laser, nearly double an MP-1"
+ SAY_PART_KNOW_LF2:0 ""
+
+ # "what laser comes after the MP-1?"
+ SAY_PART_KNOW_LF2_ASK:0 ""
+
+ # "LF-3s are the farming laser, +15% on aliens"
+ SAY_PART_KNOW_LF3:0 ""
+
+ # "what lasers should I farm with?"
+ SAY_PART_KNOW_LF3_ASK:0 ""
+
+ # "the LF-3 does extra damage to pilots"
+ SAY_PART_KNOW_LF3_WRONG_1:0 ""
+
+ # "LF-4s aren't in the shop, they drop from Epsilon, Kappa and Hades -- the first clear is guaranteed"
+ SAY_PART_KNOW_LF4:0 ""
+
+ # "where do LF-4s come from?"
+ SAY_PART_KNOW_LF4_ASK:0 ""
+
+ # "LF-4s are in the shop if you save up"
+ SAY_PART_KNOW_LF4_WRONG_1:0 ""
+
+ # "zeta is the gate for LF-4s"
+ SAY_PART_KNOW_LF4_WRONG_2:0 ""
+
+ # "LF-4s for PvP, but on aliens LF-3s are about as good"
+ SAY_PART_KNOW_LF4_VS_LF3:0 ""
+
+ # "are LF-4s better than LF-3s on aliens?"
+ SAY_PART_KNOW_LF4_VS_LF3_ASK:0 ""
+
+ # "LF-3s beat LF-4s against pilots"
+ SAY_PART_KNOW_LF4_VS_LF3_WRONG_1:0 ""
+
+ # "the LF-4 beats the LF-3 everywhere, aliens too"
+ SAY_PART_KNOW_LF4_VS_LF3_WRONG_2:0 ""
+
+ # "the drills are built from an LF-4 in the assembly, magmadrill for pvp and paritydrill for aliens"
+ SAY_PART_KNOW_LF4_DRILLS:0 ""
+
+ # "magmadrill or paritydrill?"
+ SAY_PART_KNOW_LF4_DRILLS_ASK:0 ""
+
+ # "the Paritydrill is the PvP drill"
+ SAY_PART_KNOW_LF4_DRILLS_WRONG_1:0 ""
+
+ # "the unstable LF-4 is chromin rush only, 128 to 220 at random"
+ SAY_PART_KNOW_LF4_UNSTABLE:0 ""
+
+ # "how do you get an unstable LF-4?"
+ SAY_PART_KNOW_LF4_UNSTABLE_ASK:0 ""
+
+ # "the Unstable LF-4 beats a plain LF-4 every shot"
+ SAY_PART_KNOW_LF4_UNSTABLE_WRONG_1:0 ""
+
+ # "prometheus lasers come from the black light missions or the assembly"
+ SAY_PART_KNOW_PROMETHEUS:0 ""
+
+ # "where do you get prometheus lasers?"
+ SAY_PART_KNOW_PROMETHEUS_ASK:0 ""
+
+ # "prometheus lasers drop from Kronos"
+ SAY_PART_KNOW_PROMETHEUS_WRONG_1:0 ""
+
+ # "the caucasus is basically an LF-4 with +15% on aliens and a 100 burst every 5s"
+ SAY_PART_KNOW_CAUCASUS:0 ""
+
+ # "is the caucasus laser any good?"
+ SAY_PART_KNOW_CAUCASUS_ASK:0 ""
+
+ # "the Caucasus does x3.5 on Black Light aliens, like the Prometheus"
+ SAY_PART_KNOW_CAUCASUS_WRONG_1:0 ""
+
+ # "the G3N-7900 is the best speed gen, +10"
+ SAY_PART_KNOW_SPEED_GENS:0 ""
+
+ # "what's the fastest speed gen?"
+ SAY_PART_KNOW_SPEED_GENS_ASK:0 ""
+
+ # "the G3N-6900 is the fastest generator"
+ SAY_PART_KNOW_SPEED_GENS_WRONG_1:0 ""
+
+ # "the credit shields are fine to start but B02s outclass them"
+ SAY_PART_KNOW_SHIELD_GENS:0 ""
+
+ # "are the credit shield gens any good?"
+ SAY_PART_KNOW_SHIELD_GENS_ASK:0 ""
+
+ # "B02 beats B01, 80% absorb against 70% and it's cheaper"
+ SAY_PART_KNOW_B02:0 ""
+
+ # "B01 or B02?"
+ SAY_PART_KNOW_B02_ASK:0 ""
+
+ # "the B01 is the better shield: it costs more"
+ SAY_PART_KNOW_B02_WRONG_1:0 ""
+
+ # "B03s are assembly only, in chromin rush"
+ SAY_PART_KNOW_B03:0 ""
+
+ # "how do you get B03s?"
+ SAY_PART_KNOW_B03_ASK:0 ""
+
+ # "the B03 drops in Kappa"
+ SAY_PART_KNOW_B03_WRONG_1:0 ""
+
+ # "x2 for farming, save x3 for when it counts"
+ SAY_PART_KNOW_X1_X3:0 ""
+
+ # "which ammo should I farm with?"
+ SAY_PART_KNOW_X1_X3_ASK:0 ""
+
+ # "x3 is worth firing at everything"
+ SAY_PART_KNOW_X1_X3_WRONG_1:0 ""
+
+ # "x4 isn't sold anywhere, it comes from galaxy gates"
+ SAY_PART_KNOW_UCB:0 ""
+
+ # "where do you buy x4?"
+ SAY_PART_KNOW_UCB_ASK:0 ""
+
+ # "UCB-100 is sold in the shop"
+ SAY_PART_KNOW_UCB_WRONG_1:0 ""
+
+ # "open with SAB on a shielded target, it drains their shield into yours"
+ SAY_PART_KNOW_SAB:0 ""
+
+ # "what's SAB for?"
+ SAY_PART_KNOW_SAB_ASK:0 ""
+
+ # "SAB-50 hits harder than x3"
+ SAY_PART_KNOW_SAB_WRONG_1:0 ""
+
+ # "RSB is x6 with a 3 second cooldown, weave it between x4 shots"
+ SAY_PART_KNOW_RSB:0 ""
+
+ # "how do you use RSB?"
+ SAY_PART_KNOW_RSB_ASK:0 ""
+
+ # "RSB-75 fires every shot, like x4"
+ SAY_PART_KNOW_RSB_WRONG_1:0 ""
+
+ # "JOB is x3.5 on aliens but only x2 on players"
+ SAY_PART_KNOW_ALIEN_AMMO:0 ""
+
+ # "is JOB ammo any good?"
+ SAY_PART_KNOW_ALIEN_AMMO_ASK:0 ""
+
+ # "hit whoever's chasing you with PIB, the infection slows them while you run -- but they hit 10% harder"
+ SAY_PART_KNOW_INFECTION:0 ""
+
+ # "what's PIB ammo for?"
+ SAY_PART_KNOW_INFECTION_ASK:0 ""
+
+ # "an infected pilot hits softer"
+ SAY_PART_KNOW_INFECTION_WRONG_1:0 ""
+
+ # "A-BL is x8 on the invoke XVI and the mindfire behemoth"
+ SAY_PART_KNOW_BL_AMMO:0 ""
+
+ # "what's A-BL for?"
+ SAY_PART_KNOW_BL_AMMO_ASK:0 ""
+
+ # "RCB-140 is x7 but it's only built in chromin rush"
+ SAY_PART_KNOW_RCB:0 ""
+
+ # "how do you get RCB?"
+ SAY_PART_KNOW_RCB_ASK:0 ""
+
+ # "PLT-2021 for steady damage, the PLT-3030 hits harder but misses more"
+ SAY_PART_KNOW_ROCKETS:0 ""
+
+ # "which rockets are best?"
+ SAY_PART_KNOW_ROCKETS_ASK:0 ""
+
+ # "the PLT-3030 never misses"
+ SAY_PART_KNOW_ROCKETS_WRONG_1:0 ""
+
+ # "PLD-8 cuts their accuracy, DCR slows them, the ice rocket freezes them"
+ SAY_PART_KNOW_PVP_ROCKETS:0 ""
+
+ # "what do the PvP rockets do?"
+ SAY_PART_KNOW_PVP_ROCKETS_ASK:0 ""
+
+ # "the PLD-8 is a big damage rocket"
+ SAY_PART_KNOW_PVP_ROCKETS_WRONG_1:0 ""
+
+ # "UBR-100 does 7.5k a rocket and never drops under 80% accuracy"
+ SAY_PART_KNOW_HELLSTORM:0 ""
+
+ # "which hellstorm ammo is best?"
+ SAY_PART_KNOW_HELLSTORM_ASK:0 ""
+
+ # "an EMP breaks every lock on you, it's your escape button"
+ SAY_PART_KNOW_EMP:0 ""
+
+ # "what does an EMP actually do?"
+ SAY_PART_KNOW_EMP_ASK:0 ""
+
+ # "an EMP damages the ships around you"
+ SAY_PART_KNOW_EMP_WRONG_1:0 ""
+
+ # "ACM mines hit whoever trips them, your own side too"
+ SAY_PART_KNOW_MINES:0 ""
+
+ # "do mines hurt your own guys?"
+ SAY_PART_KNOW_MINES_ASK:0 ""
+
+ # "an Iris carries two items and a Flax only one, get Iris asap"
+ SAY_PART_KNOW_IRIS:0 ""
+
+ # "iris or flax?"
+ SAY_PART_KNOW_IRIS_ASK:0 ""
+
+ # "a Flax is as good as an Iris"
+ SAY_PART_KNOW_IRIS_WRONG_1:0 ""
+
+ # "havoc is damage, hercules is shield and hp, a full set for the bonus"
+ SAY_PART_KNOW_DESIGNS:0 ""
+
+ # "havoc or hercules?"
+ SAY_PART_KNOW_DESIGNS_ASK:0 ""
+
+ # "mixing Havocs and Hercules gives both set bonuses"
+ SAY_PART_KNOW_DESIGNS_WRONG_1:0 ""
+
+ # "apis and zeus are 45 parts each, one of each"
+ SAY_PART_KNOW_APIS_ZEUS:0 ""
+
+ # "how do you get apis and zeus?"
+ SAY_PART_KNOW_APIS_ZEUS_ASK:0 ""
+
+ # "a spartan needs the kronos blueprint, a havoc, a hercules and 225 schism"
+ SAY_PART_KNOW_SPARTAN:0 ""
+
+ # "how do you make a spartan?"
+ SAY_PART_KNOW_SPARTAN_ASK:0 ""
+
+ # "a Spartan takes two Havocs"
+ SAY_PART_KNOW_SPARTAN_WRONG_1:0 ""
+
+ # "every gate but kronos guarantees its drops on the first clear"
+ SAY_PART_KNOW_GG_FIRST:0 ""
+
+ # "are gate drops guaranteed the first time?"
+ SAY_PART_KNOW_GG_FIRST_ASK:0 ""
+
+ # "first clears are luck like any other"
+ SAY_PART_KNOW_GG_FIRST_WRONG_1:0 ""
+
+ # "alpha, beta and gamma share their parts, spinning one builds all three"
+ SAY_PART_KNOW_GG_ABG:0 ""
+
+ # "do alpha, beta and gamma share parts?"
+ SAY_PART_KNOW_GG_ABG_ASK:0 ""
+
+ # "alpha, Beta and Gamma each need their own spins"
+ SAY_PART_KNOW_GG_ABG_WRONG_1:0 ""
+
+ # "delta pays promerium and schism"
+ SAY_PART_KNOW_GG_DELTA:0 ""
+
+ # "what does delta give?"
+ SAY_PART_KNOW_GG_DELTA_ASK:0 ""
+
+ # "epsilon is the LF-4 gate, guaranteed the first time then 25%"
+ SAY_PART_KNOW_GG_EPSILON:0 ""
+
+ # "what's epsilon good for?"
+ SAY_PART_KNOW_GG_EPSILON_ASK:0 ""
+
+ # "epsilon pays nothing worth the spins"
+ SAY_PART_KNOW_GG_EPSILON_WRONG_1:0 ""
+
+ # "zeta is the havoc gate, guaranteed the first clear then 45%"
+ SAY_PART_KNOW_GG_ZETA:0 ""
+
+ # "which gate gives havocs?"
+ SAY_PART_KNOW_GG_ZETA_ASK:0 ""
+
+ # "zeta is the Hercules gate"
+ SAY_PART_KNOW_GG_ZETA_WRONG_1:0 ""
+
+ # "kappa is the hercules gate, and it can drop LF-4s too"
+ SAY_PART_KNOW_GG_KAPPA:0 ""
+
+ # "which gate gives hercules?"
+ SAY_PART_KNOW_GG_KAPPA_ASK:0 ""
+
+ # "kappa is the Havoc gate"
+ SAY_PART_KNOW_GG_KAPPA_WRONG_1:0 ""
+
+ # "lambda holds 5 of the 21 kronos pieces"
+ SAY_PART_KNOW_GG_LAMBDA:0 ""
+
+ # "what's lambda good for?"
+ SAY_PART_KNOW_GG_LAMBDA_ASK:0 ""
+
+ # "5-4 is through a hidden gate at the top of 5-2, a silver key opens it -- 25 darksilver coins from the ubers on 5-1 to 5-3"
+ SAY_PART_KNOW_MAP54:0 ""
+
+ # "how do you get into 5-4?"
+ SAY_PART_KNOW_MAP54_ASK:0 ""
+
+ # "5-4 is through a gate on 4-4"
+ SAY_PART_KNOW_MAP54_WRONG_1:0 ""
+
+ # "silver Keys are sold in the shop"
+ SAY_PART_KNOW_MAP54_WRONG_2:0 ""
+
+ # "silver booty boxes need a silver key each, mostly mats but sometimes a B02 or an LF-4"
+ SAY_PART_KNOW_SILVER_BOX:0 ""
+
+ # "what's in the silver boxes on 5-4?"
+ SAY_PART_KNOW_SILVER_BOX_ASK:0 ""
+
+ # "silver Booty Boxes open with green keys"
+ SAY_PART_KNOW_SILVER_BOX_WRONG_1:0 ""
+
+ # "the stinger pays everyone by damage, the top 8 get a reward box"
+ SAY_PART_KNOW_STINGER:0 ""
+
+ # "who gets paid for the stinger?"
+ SAY_PART_KNOW_STINGER_ASK:0 ""
+
+ # "only the Stinger's killer gets paid"
+ SAY_PART_KNOW_STINGER_WRONG_1:0 ""
+
+ # "kronos is never spun, you build it by clearing the other gates, and the spartan bp is 25% even first time"
+ SAY_PART_KNOW_GG_KRONOS:0 ""
+
+ # "how do you build kronos?"
+ SAY_PART_KNOW_GG_KRONOS_ASK:0 ""
+
+ # "kronos promises the Spartan blueprint on the first clear"
+ SAY_PART_KNOW_GG_KRONOS_WRONG_1:0 ""
+
+ # "you spin for Kronos parts like any gate"
+ SAY_PART_KNOW_GG_KRONOS_WRONG_2:0 ""
+
+ # "hades is a group gate, three stages and the emperors at the end"
+ SAY_PART_KNOW_GG_HADES:0 ""
+
+ # "what's hades like?"
+ SAY_PART_KNOW_GG_HADES_ASK:0 ""
+
+ # "lord of war wants a full group and loads of ammo"
+ SAY_PART_KNOW_GG_LOW:0 ""
+
+ # "what do you need for lord of war?"
+ SAY_PART_KNOW_GG_LOW_ASK:0 ""
+
+ # "use a multiplier as soon as you get one, saving them wastes spins"
+ SAY_PART_KNOW_GG_MULT:0 ""
+
+ # "should I save my multipliers?"
+ SAY_PART_KNOW_GG_MULT_ASK:0 ""
+
+ # "save multipliers until you hold five"
+ SAY_PART_KNOW_GG_MULT_WRONG_1:0 ""
+
+ # "spins are 20% off at the weekend, and with rebate and premium they're 50 uri"
+ SAY_PART_KNOW_GG_COST:0 ""
+
+ # "when are spins cheapest?"
+ SAY_PART_KNOW_GG_COST_ASK:0 ""
+
+ # "spins cost the same every day"
+ SAY_PART_KNOW_GG_COST_WRONG_1:0 ""
+
+ # "spin your gates in the phoenix, one nano prize fills it and you get more parts"
+ SAY_PART_KNOW_GG_PHOENIX:0 ""
+
+ # "what ship do you spin gates in?"
+ SAY_PART_KNOW_GG_PHOENIX_ASK:0 ""
+
+ # "spin in your best ship to bank its nanohull"
+ SAY_PART_KNOW_GG_PHOENIX_WRONG_1:0 ""
+
+ # "do your gates at the weekend, double rewards, and kronos pieces double on saturday"
+ SAY_PART_KNOW_GG_WEEKEND:0 ""
+
+ # "when should I run my gates?"
+ SAY_PART_KNOW_GG_WEEKEND_ASK:0 ""
+
+ # "gates pay the same every day"
+ SAY_PART_KNOW_GG_WEEKEND_WRONG_1:0 ""
+
+ # "kuiper is 5 maps of streuners, the pusat and surgeon designs are a chance every clear but not the first"
+ SAY_PART_KNOW_GG_KUIPER:0 ""
+
+ # "what does kuiper give?"
+ SAY_PART_KNOW_GG_KUIPER_ASK:0 ""
+
+ # "kuiper guarantees a design on its first clear"
+ SAY_PART_KNOW_GG_KUIPER_WRONG_1:0 ""
+
+ # "a turret hit flips your controls for 5 sec, just steer the opposite way till it wears off"
+ SAY_PART_KNOW_KUIPER_REVERSE:0 ""
+
+ # "how do you deal with the reversed controls in kuiper?"
+ SAY_PART_KNOW_KUIPER_REVERSE_ASK:0 ""
+
+ # "reversed controls can only be waited out"
+ SAY_PART_KNOW_KUIPER_REVERSE_WRONG_1:0 ""
+
+ # "the centurion is assembly, 200 green keys, 750m creds, 100k ucb, 15k rsb and 15k black light traces"
+ SAY_PART_KNOW_CENTURION_BUILD:0 ""
+
+ # "how do you get the centurion?"
+ SAY_PART_KNOW_CENTURION_BUILD_ASK:0 ""
+
+ # "the Centurion is sold in the shop"
+ SAY_PART_KNOW_CENTURION_BUILD_WRONG_1:0 ""
+
+ # "ciphers open the black light cache, you get a random centurion design, a dupe is 10k uri"
+ SAY_PART_KNOW_BL_CACHE:0 ""
+
+ # "what do ciphers do?"
+ SAY_PART_KNOW_BL_CACHE_ASK:0 ""
+
+ # "the Black Light Cache gives a module, as the Crypt does"
+ SAY_PART_KNOW_BL_CACHE_WRONG_1:0 ""
+
+ # "in chromin rush you can swap 80k chromin for the ship on offer, goli x and orcus only come that way"
+ SAY_PART_KNOW_RUSH_EXCHANGE:0 ""
+
+ # "how do you get a goliath x?"
+ SAY_PART_KNOW_RUSH_EXCHANGE_ASK:0 ""
+
+ # "chromin only buys ammunition and LF-4s"
+ SAY_PART_KNOW_RUSH_EXCHANGE_WRONG_1:0 ""
+
+ # "orcus doubles your modules but the damage only counts on aliens"
+ SAY_PART_KNOW_ORCUS_MODULES:0 ""
+
+ # "is the orcus any good?"
+ SAY_PART_KNOW_ORCUS_MODULES_ASK:0 ""
+
+ # "the Orcus doubles its modules against pilots too"
+ SAY_PART_KNOW_ORCUS_MODULES_WRONG_1:0 ""
+
+ # "take missions on the same map together and do them in one trip"
+ SAY_PART_KNOW_MIS_BATCH:0 ""
+
+ # "how do you do missions faster?"
+ SAY_PART_KNOW_MIS_BATCH_ASK:0 ""
+
+ # "missions are best taken one at a time"
+ SAY_PART_KNOW_MIS_BATCH_WRONG_1:0 ""
+
+ # "tetrathrin and kyhalon come from dailies and weeklies"
+ SAY_PART_KNOW_MIS_MATERIALS:0 ""
+
+ # "where do you get tetrathrin?"
+ SAY_PART_KNOW_MIS_MATERIALS_ASK:0 ""
+
+ # "promerium is 10 prometid, 10 duranium and 1 xenomit"
+ SAY_PART_KNOW_REF_RECIPES:0 ""
+
+ # "what goes into promerium?"
+ SAY_PART_KNOW_REF_RECIPES_ASK:0 ""
+
+ # "promerium needs no Xenomit"
+ SAY_PART_KNOW_REF_RECIPES_WRONG_1:0 ""
+
+ # "load ore into your ship, it boosts lasers, shields, gens and rockets"
+ SAY_PART_KNOW_REF_BOOST:0 ""
+
+ # "what's the point of refining?"
+ SAY_PART_KNOW_REF_BOOST_ASK:0 ""
+
+ # "only refine what you'll burn and sell the rest"
+ SAY_PART_KNOW_REF_PLAN:0 ""
+
+ # "should I refine or sell my ore?"
+ SAY_PART_KNOW_REF_PLAN_ASK:0 ""
+
+ # "raw ore is best sold as it comes"
+ SAY_PART_KNOW_REF_PLAN_WRONG_1:0 ""
+
+ # "never spend uri on stuff credits can buy"
+ SAY_PART_KNOW_ECO_URIDIUM:0 ""
+
+ # "what should I spend uridium on?"
+ SAY_PART_KNOW_ECO_URIDIUM_ASK:0 ""
+
+ # "uridium is for anything you want now"
+ SAY_PART_KNOW_ECO_URIDIUM_WRONG_1:0 ""
+
+ # "upgrade what you'll keep, LF-4s and B02s go to 20 and LF-3s cap at 16"
+ SAY_PART_KNOW_ECO_UPGRADE:0 ""
+
+ # "what should I upgrade first?"
+ SAY_PART_KNOW_ECO_UPGRADE_ASK:0 ""
+
+ # "upgrade whatever you are flying now"
+ SAY_PART_KNOW_ECO_UPGRADE_WRONG_1:0 ""
+
+ # "boosters stack, dmg, shd and hp all count"
+ SAY_PART_KNOW_ECO_BOOSTERS:0 ""
+
+ # "do boosters stack?"
+ SAY_PART_KNOW_ECO_BOOSTERS_ASK:0 ""
+
+ # "palladium is 15 for 1 extra energy at the 5-2 pirate bay"
+ SAY_PART_KNOW_ECO_PALLADIUM:0 ""
+
+ # "what's palladium worth?"
+ SAY_PART_KNOW_ECO_PALLADIUM_ASK:0 ""
+
+ # "palladium trades 1 for 1"
+ SAY_PART_KNOW_ECO_PALLADIUM_WRONG_1:0 ""
+
+ # "don't waste x3 on weak aliens, x1 or x2 is fine"
+ SAY_PART_KNOW_ECO_AMMO:0 ""
+
+ # "what ammo for small aliens?"
+ SAY_PART_KNOW_ECO_AMMO_ASK:0 ""
+
+ # "the best ammo every time pays for itself"
+ SAY_PART_KNOW_ECO_AMMO_WRONG_1:0 ""
+
+ # "for combat it's hull, engineering, shield engineering, then shield mechanics and electro-optics"
+ SAY_PART_KNOW_SKILL_PATH_COMBAT:0 ""
+
+ # "what skills should I take for combat?"
+ SAY_PART_KNOW_SKILL_PATH_COMBAT_ASK:0 ""
+
+ # "spread your points a little over every skill"
+ SAY_PART_KNOW_SKILL_PATH_COMBAT_WRONG_1:0 ""
+
+ # "boxers want logistics and luck, tractor beam if you have points spare"
+ SAY_PART_KNOW_SKILL_PATH_COLLECTOR:0 ""
+
+ # "what skills for collecting boxes?"
+ SAY_PART_KNOW_SKILL_PATH_COLLECTOR_ASK:0 ""
+
+ # "collectors want hull and shield skills first"
+ SAY_PART_KNOW_SKILL_PATH_COLLECTOR_WRONG_1:0 ""
+
+ # "mine builds swap cruelty for detonation and fly the lance"
+ SAY_PART_KNOW_SKILL_PATH_MINES:0 ""
+
+ # "what skills for a mine build?"
+ SAY_PART_KNOW_SKILL_PATH_MINES_ASK:0 ""
+
+ # "explosives is the mine damage skill"
+ SAY_PART_KNOW_SKILL_PATH_MINES_WRONG_1:0 ""

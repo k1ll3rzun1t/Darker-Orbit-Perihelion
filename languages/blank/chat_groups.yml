@@ -1,0 +1,5004 @@
+l_language:
+ # The AI pilots speak this language in a world whose settings say so. Write each line as a player of your language would chat it: short, and not word for word.
+ # A line may be left empty: it is not said then, and the others are. Of an occasion that has none in your language, the English ones are said.
+ # {name}, {map}, {item} are filled in by the game; use those of the English line, in any order, or leave one out if the line still says enough. {hi}, {lol}, {gg} is one of the words in chat_words.
+ # {:)} {:D} {:P} {:(} is a smile that some of them add. Small letters, without a full stop: the game writes a capital, a full stop or a typing slip for those pilots who would.
+
+ # friend_welcome: A friend of its ({name}) just logged on. It welcomes them by name, to the clan or the company.
+
+ # "wb {name}"
+ SAY_FRIEND_WELCOME_1:0 ""
+
+ # "{name}! o/"
+ SAY_FRIEND_WELCOME_2:0 ""
+
+ # "hey {name}"
+ SAY_FRIEND_WELCOME_3:0 ""
+
+ # "hi {name}"
+ SAY_FRIEND_WELCOME_4:0 ""
+
+ # "there you are {name}"
+ SAY_FRIEND_WELCOME_5:0 ""
+
+ # "wb {name}, you farming tonight?"
+ SAY_FRIEND_WELCOME_6:0 ""
+
+ # "{name} finally {lol}"
+ SAY_FRIEND_WELCOME_7:0 ""
+
+ # "hey {name}, been waiting on you"
+ SAY_FRIEND_WELCOME_8:0 ""
+
+ # "yo {name}"
+ SAY_FRIEND_WELCOME_9:0 ""
+
+ # "{name} is back {:)}"
+ SAY_FRIEND_WELCOME_10:0 ""
+
+ # "evening {name}"
+ SAY_FRIEND_WELCOME_11:0 ""
+
+ # "morning {name}"
+ SAY_FRIEND_WELCOME_12:0 ""
+
+ # "wb {name}, group up later?"
+ SAY_FRIEND_WELCOME_13:0 ""
+
+ # "{name}, about time"
+ SAY_FRIEND_WELCOME_14:0 ""
+
+ # friend_meet: It has just met a friend ({name}) on the same map ({map}). A friendly hello or a bit of banter, by name.
+
+ # "{name} o/"
+ SAY_FRIEND_MEET_1:0 ""
+
+ # "hey {name}, fancy seeing you on {map}"
+ SAY_FRIEND_MEET_2:0 ""
+
+ # "{name}! farming here too?"
+ SAY_FRIEND_MEET_3:0 ""
+
+ # "look who it is, {name}"
+ SAY_FRIEND_MEET_4:0 ""
+
+ # "hey {name}, how's the grind?"
+ SAY_FRIEND_MEET_5:0 ""
+
+ # "{name}! been a while"
+ SAY_FRIEND_MEET_6:0 ""
+
+ # "stick around {name}, it's busy here"
+ SAY_FRIEND_MEET_7:0 ""
+
+ # "{name} don't steal my kills {lol}"
+ SAY_FRIEND_MEET_8:0 ""
+
+ # "race you to the next boss {name}"
+ SAY_FRIEND_MEET_9:0 ""
+
+ # "{name}, want to group up?"
+ SAY_FRIEND_MEET_10:0 ""
+
+ # "good to see you {name}"
+ SAY_FRIEND_MEET_11:0 ""
+
+ # "{name} on {map}, now it's a party"
+ SAY_FRIEND_MEET_12:0 ""
+
+ # "{name} you still owe me one {:P}"
+ SAY_FRIEND_MEET_13:0 ""
+
+ # friend_meet_reply: A friend ({name}) just said hello to it in chat. It answers warmly.
+
+ # "hey {name} o/"
+ SAY_FRIEND_MEET_REPLY_1:0 ""
+
+ # "{name}! hi"
+ SAY_FRIEND_MEET_REPLY_2:0 ""
+
+ # "hi {name}, all good?"
+ SAY_FRIEND_MEET_REPLY_3:0 ""
+
+ # "yo, good to see you"
+ SAY_FRIEND_MEET_REPLY_4:0 ""
+
+ # "grind's slow, but better now"
+ SAY_FRIEND_MEET_REPLY_5:0 ""
+
+ # "been busy, good to be back"
+ SAY_FRIEND_MEET_REPLY_6:0 ""
+
+ # "{name}! you're alive"
+ SAY_FRIEND_MEET_REPLY_7:0 ""
+
+ # "haha hey {name}"
+ SAY_FRIEND_MEET_REPLY_8:0 ""
+
+ # "no promises on the kills {lol}"
+ SAY_FRIEND_MEET_REPLY_9:0 ""
+
+ # "sure, invite me"
+ SAY_FRIEND_MEET_REPLY_10:0 ""
+
+ # "always {name} {:)}"
+ SAY_FRIEND_MEET_REPLY_11:0 ""
+
+ # "you too {name}"
+ SAY_FRIEND_MEET_REPLY_12:0 ""
+
+ # friend_hello_whisper: The player, a friend of its (outside its clan), just logged on. It whispers them a hello by name.
+
+ # "hi {name}, on for long?"
+ SAY_FRIEND_HELLO_WHISPER_1:0 ""
+
+ # "{name}! there you are"
+ SAY_FRIEND_HELLO_WHISPER_2:0 ""
+
+ # "hey, you on tonight?"
+ SAY_FRIEND_HELLO_WHISPER_3:0 ""
+
+ # "{name} hi, farming later?"
+ SAY_FRIEND_HELLO_WHISPER_4:0 ""
+
+ # "hey {name}, group up if you want"
+ SAY_FRIEND_HELLO_WHISPER_5:0 ""
+
+ # "good to see you on {name}"
+ SAY_FRIEND_HELLO_WHISPER_6:0 ""
+
+ # "about time {name} {lol}"
+ SAY_FRIEND_HELLO_WHISPER_7:0 ""
+
+ # friend_gift: It is a close friend of the player ({name}) and has just sent them a gift ({gift}). It whispers them about it, warmly and briefly.
+
+ # "sent you something {name}: {gift}"
+ SAY_FRIEND_GIFT_1:0 ""
+
+ # "{name}, a little something for you: {gift}"
+ SAY_FRIEND_GIFT_2:0 ""
+
+ # "had some spare, sent you {gift}"
+ SAY_FRIEND_GIFT_3:0 ""
+
+ # "check your stuff, I sent {gift}"
+ SAY_FRIEND_GIFT_4:0 ""
+
+ # "{gift}, on me"
+ SAY_FRIEND_GIFT_5:0 ""
+
+ # "for all the help {name}: {gift}"
+ SAY_FRIEND_GIFT_6:0 ""
+
+ # "you've earned it {name}, {gift}"
+ SAY_FRIEND_GIFT_7:0 ""
+
+ # "don't spend it all at once {lol} ({gift})"
+ SAY_FRIEND_GIFT_8:0 ""
+
+ # "thanks for everything {name}. {gift}"
+ SAY_FRIEND_GIFT_9:0 ""
+
+ # "{name}! {gift}, enjoy {:)}"
+ SAY_FRIEND_GIFT_10:0 ""
+
+ # "sent {gift}, no need to pay me back"
+ SAY_FRIEND_GIFT_11:0 ""
+
+ # "happy grinding {name}, {gift} from me"
+ SAY_FRIEND_GIFT_12:0 ""
+
+ # group_split_moan: Its group's leader ({name}: the player, or an AI pilot) splits kills by {preset}, which gives it less than an even share. Unhappy.
+
+ # "this split is trash"
+ SAY_GROUP_SPLIT_MOAN_1:0 ""
+
+ # "{name} can we go even?"
+ SAY_GROUP_SPLIT_MOAN_2:0 ""
+
+ # "why do i get less?"
+ SAY_GROUP_SPLIT_MOAN_3:0 ""
+
+ # "not staying long with this split"
+ SAY_GROUP_SPLIT_MOAN_4:0 ""
+
+ # "{preset} split? really {name}?"
+ SAY_GROUP_SPLIT_MOAN_5:0 ""
+
+ # "can we go back to even?"
+ SAY_GROUP_SPLIT_MOAN_6:0 ""
+
+ # "I'm doing the work and getting less"
+ SAY_GROUP_SPLIT_MOAN_7:0 ""
+
+ # "this {preset} split isn't fair"
+ SAY_GROUP_SPLIT_MOAN_8:0 ""
+
+ # "I'll stay for now, but this split..."
+ SAY_GROUP_SPLIT_MOAN_9:0 ""
+
+ # "{name}, even split pls"
+ SAY_GROUP_SPLIT_MOAN_10:0 ""
+
+ # "less than an even share? hmm"
+ SAY_GROUP_SPLIT_MOAN_11:0 ""
+
+ # "not great, {name}"
+ SAY_GROUP_SPLIT_MOAN_12:0 ""
+
+ # "I'll leave if the split stays like this"
+ SAY_GROUP_SPLIT_MOAN_13:0 ""
+
+ # group_split_thanks: Its group's leader ({name}) changed the split; it is fair to it now.
+
+ # "ty for the fair split"
+ SAY_GROUP_SPLIT_THANKS_1:0 ""
+
+ # "better"
+ SAY_GROUP_SPLIT_THANKS_2:0 ""
+
+ # "fair, ty {name}"
+ SAY_GROUP_SPLIT_THANKS_3:0 ""
+
+ # "that's better, thanks"
+ SAY_GROUP_SPLIT_THANKS_4:0 ""
+
+ # "cheers {name}"
+ SAY_GROUP_SPLIT_THANKS_5:0 ""
+
+ # "much fairer {:)}"
+ SAY_GROUP_SPLIT_THANKS_6:0 ""
+
+ # "thanks for fixing the split"
+ SAY_GROUP_SPLIT_THANKS_7:0 ""
+
+ # "ok, now I'm happy"
+ SAY_GROUP_SPLIT_THANKS_8:0 ""
+
+ # "good call {name}"
+ SAY_GROUP_SPLIT_THANKS_9:0 ""
+
+ # "fair is fair, ty"
+ SAY_GROUP_SPLIT_THANKS_10:0 ""
+
+ # "appreciate it {name}"
+ SAY_GROUP_SPLIT_THANKS_11:0 ""
+
+ # "now we're talking"
+ SAY_GROUP_SPLIT_THANKS_12:0 ""
+
+ # group_split_set_generous: It leads the group and has set the split: it takes only {cut} of each currency, the members share the rest. To the group.
+
+ # "I only take {cut}, rest is yours"
+ SAY_GROUP_SPLIT_SET_GENEROUS_1:0 ""
+
+ # "split's set: {cut} for me, the rest for you lot"
+ SAY_GROUP_SPLIT_SET_GENEROUS_2:0 ""
+
+ # "leader cut is {cut}, enjoy"
+ SAY_GROUP_SPLIT_SET_GENEROUS_3:0 ""
+
+ # "taking {cut}, you guys keep the rest"
+ SAY_GROUP_SPLIT_SET_GENEROUS_4:0 ""
+
+ # "set the split, I'm on {cut}"
+ SAY_GROUP_SPLIT_SET_GENEROUS_5:0 ""
+
+ # "you keep most of it, I'm only on {cut}"
+ SAY_GROUP_SPLIT_SET_GENEROUS_6:0 ""
+
+ # "don't need much, {cut} is plenty for me"
+ SAY_GROUP_SPLIT_SET_GENEROUS_7:0 ""
+
+ # "{cut} for me, I'm just here to help"
+ SAY_GROUP_SPLIT_SET_GENEROUS_8:0 ""
+
+ # "split's generous today {:)}"
+ SAY_GROUP_SPLIT_SET_GENEROUS_9:0 ""
+
+ # "take it, I've got enough"
+ SAY_GROUP_SPLIT_SET_GENEROUS_10:0 ""
+
+ # "low cut for me, let's farm"
+ SAY_GROUP_SPLIT_SET_GENEROUS_11:0 ""
+
+ # "I'm on {cut}, so no slacking {lol}"
+ SAY_GROUP_SPLIT_SET_GENEROUS_12:0 ""
+
+ # group_split_set_early: It leads the group and has set the early-game split: experience and credits go to the newer pilots in it, honour and uridium even. To the group.
+
+ # "early game split, the new guys get the exp"
+ SAY_GROUP_SPLIT_SET_EARLY_1:0 ""
+
+ # "set it to early, newer pilots get the exp and credits"
+ SAY_GROUP_SPLIT_SET_EARLY_2:0 ""
+
+ # "newbies get the exp this run"
+ SAY_GROUP_SPLIT_SET_EARLY_3:0 ""
+
+ # "early split on, help them level"
+ SAY_GROUP_SPLIT_SET_EARLY_4:0 ""
+
+ # "exp goes to the low levels, uri stays even"
+ SAY_GROUP_SPLIT_SET_EARLY_5:0 ""
+
+ # "we carry the new ones today"
+ SAY_GROUP_SPLIT_SET_EARLY_6:0 ""
+
+ # "early split. level up, guys"
+ SAY_GROUP_SPLIT_SET_EARLY_7:0 ""
+
+ # "you newer pilots take the exp, we've had ours"
+ SAY_GROUP_SPLIT_SET_EARLY_8:0 ""
+
+ # "split's on early, the rest of us are here for fun"
+ SAY_GROUP_SPLIT_SET_EARLY_9:0 ""
+
+ # "credits and exp to the fresh ones, honour even"
+ SAY_GROUP_SPLIT_SET_EARLY_10:0 ""
+
+ # "early game mode, don't waste it {:)}"
+ SAY_GROUP_SPLIT_SET_EARLY_11:0 ""
+
+ # "getting you lot levelled, early split"
+ SAY_GROUP_SPLIT_SET_EARLY_12:0 ""
+
+ # group_split_set_greedy: It leads the group and has set a split in its own favour ({preset}: it takes {cut}). Unapologetic. To the group.
+
+ # "my group, my cut: {cut}"
+ SAY_GROUP_SPLIT_SET_GREEDY_1:0 ""
+
+ # "leader takes {cut}, that's how it works"
+ SAY_GROUP_SPLIT_SET_GREEDY_2:0 ""
+
+ # "split's set, I'm on {cut}"
+ SAY_GROUP_SPLIT_SET_GREEDY_3:0 ""
+
+ # "{preset} split, I'm running this"
+ SAY_GROUP_SPLIT_SET_GREEDY_4:0 ""
+
+ # "I'm doing the pulling, I take more"
+ SAY_GROUP_SPLIT_SET_GREEDY_5:0 ""
+
+ # "don't like the split, find another group"
+ SAY_GROUP_SPLIT_SET_GREEDY_6:0 ""
+
+ # "taking {cut}, I've earned it"
+ SAY_GROUP_SPLIT_SET_GREEDY_7:0 ""
+
+ # "leader's cut is {cut}, no arguing"
+ SAY_GROUP_SPLIT_SET_GREEDY_8:0 ""
+
+ # "I bring the ship, I take the bigger share"
+ SAY_GROUP_SPLIT_SET_GREEDY_9:0 ""
+
+ # "bigger cut for me, you still get paid"
+ SAY_GROUP_SPLIT_SET_GREEDY_10:0 ""
+
+ # "{cut} for the leader, rest is yours"
+ SAY_GROUP_SPLIT_SET_GREEDY_11:0 ""
+
+ # "keep up and you'll get your share"
+ SAY_GROUP_SPLIT_SET_GREEDY_12:0 ""
+
+ # "my rules, {preset} split"
+ SAY_GROUP_SPLIT_SET_GREEDY_13:0 ""
+
+ # group_split_generous: Its group's leader ({name}: the player, or an AI pilot) splits kills by {preset}, which gives it more than an even share. Grateful.
+
+ # "ty for the cut {name}"
+ SAY_GROUP_SPLIT_GENEROUS_1:0 ""
+
+ # "that's generous, thanks {name}"
+ SAY_GROUP_SPLIT_GENEROUS_2:0 ""
+
+ # "appreciate the split"
+ SAY_GROUP_SPLIT_GENEROUS_3:0 ""
+
+ # "wow, more than my share, ty"
+ SAY_GROUP_SPLIT_GENEROUS_4:0 ""
+
+ # "{name} you're a legend"
+ SAY_GROUP_SPLIT_GENEROUS_5:0 ""
+
+ # "best split I've had in a while"
+ SAY_GROUP_SPLIT_GENEROUS_6:0 ""
+
+ # "thanks {name}, I owe you one"
+ SAY_GROUP_SPLIT_GENEROUS_7:0 ""
+
+ # "nice split, I'm staying {:)}"
+ SAY_GROUP_SPLIT_GENEROUS_8:0 ""
+
+ # "cheers for the {preset} split"
+ SAY_GROUP_SPLIT_GENEROUS_9:0 ""
+
+ # "generous leader, love it"
+ SAY_GROUP_SPLIT_GENEROUS_10:0 ""
+
+ # "you sure {name}? thanks"
+ SAY_GROUP_SPLIT_GENEROUS_11:0 ""
+
+ # "that helps a lot, ty"
+ SAY_GROUP_SPLIT_GENEROUS_12:0 ""
+
+ # group_split_pick: Its group's leader ({name}) set a generous split ({preset}) and it is the toxic kind: it picks the choice apart instead of thanking them.
+
+ # "{preset} split? what's the catch {name}"
+ SAY_GROUP_SPLIT_PICK_1:0 ""
+
+ # "charity group now?"
+ SAY_GROUP_SPLIT_PICK_2:0 ""
+
+ # "generous until it isn't"
+ SAY_GROUP_SPLIT_PICK_3:0 ""
+
+ # "why take anything at all then"
+ SAY_GROUP_SPLIT_PICK_4:0 ""
+
+ # "{name} playing the nice guy"
+ SAY_GROUP_SPLIT_PICK_5:0 ""
+
+ # "don't need charity, just kill faster"
+ SAY_GROUP_SPLIT_PICK_6:0 ""
+
+ # "nice split, still a slow group"
+ SAY_GROUP_SPLIT_PICK_7:0 ""
+
+ # "sure {name}, we'll see"
+ SAY_GROUP_SPLIT_PICK_8:0 ""
+
+ # "I'd rather an even split and a faster group"
+ SAY_GROUP_SPLIT_PICK_9:0 ""
+
+ # "{lol} ok, saint {name}"
+ SAY_GROUP_SPLIT_PICK_10:0 ""
+
+ # "who asked for a {preset} split"
+ SAY_GROUP_SPLIT_PICK_11:0 ""
+
+ # "fine. whatever keeps you happy"
+ SAY_GROUP_SPLIT_PICK_12:0 ""
+
+ # "generous split, terrible pulls"
+ SAY_GROUP_SPLIT_PICK_13:0 ""
+
+ # rollcall_have: {name} asked the clan who has a {ship}; it has one, not flying it now.
+
+ # "I have one"
+ SAY_ROLLCALL_HAVE_1:0 ""
+
+ # "yep, got a {ship} in the hangar"
+ SAY_ROLLCALL_HAVE_2:0 ""
+
+ # "me, not flying it rn though"
+ SAY_ROLLCALL_HAVE_3:0 ""
+
+ # "got one {name}"
+ SAY_ROLLCALL_HAVE_4:0 ""
+
+ # "ye, me"
+ SAY_ROLLCALL_HAVE_5:0 ""
+
+ # "got one, not flying it"
+ SAY_ROLLCALL_HAVE_6:0 ""
+
+ # "{ship} in the hangar, yes"
+ SAY_ROLLCALL_HAVE_7:0 ""
+
+ # "I have a {ship}"
+ SAY_ROLLCALL_HAVE_8:0 ""
+
+ # "yes, parked at base"
+ SAY_ROLLCALL_HAVE_9:0 ""
+
+ # "got a {ship}, why?"
+ SAY_ROLLCALL_HAVE_10:0 ""
+
+ # "{ship}? yep"
+ SAY_ROLLCALL_HAVE_11:0 ""
+
+ # "one {ship} here"
+ SAY_ROLLCALL_HAVE_12:0 ""
+
+ # rollcall_not_flying: {name} asked the clan who is flying a {ship} now; it owns one but is flying its {active} instead.
+
+ # "not rn, flying my {active}"
+ SAY_ROLLCALL_NOT_FLYING_1:0 ""
+
+ # "nah, {active} now"
+ SAY_ROLLCALL_NOT_FLYING_2:0 ""
+
+ # "mine's parked, in the {active}"
+ SAY_ROLLCALL_NOT_FLYING_3:0 ""
+
+ # "not anymore, {active} these days"
+ SAY_ROLLCALL_NOT_FLYING_4:0 ""
+
+ # "got one but flying {active}"
+ SAY_ROLLCALL_NOT_FLYING_5:0 ""
+
+ # "{ship} is in the hangar, {active} for me"
+ SAY_ROLLCALL_NOT_FLYING_6:0 ""
+
+ # "used to, {active} now {lol}"
+ SAY_ROLLCALL_NOT_FLYING_7:0 ""
+
+ # "not today, {active}"
+ SAY_ROLLCALL_NOT_FLYING_8:0 ""
+
+ # rollcall_flying: {name} asked the clan who has a {ship}; it is flying one now.
+
+ # "flying one right now"
+ SAY_ROLLCALL_FLYING_1:0 ""
+
+ # "me, in it now"
+ SAY_ROLLCALL_FLYING_2:0 ""
+
+ # "{ship} gang {:D}"
+ SAY_ROLLCALL_FLYING_3:0 ""
+
+ # "yep, my main"
+ SAY_ROLLCALL_FLYING_4:0 ""
+
+ # "sat in mine as we speak"
+ SAY_ROLLCALL_FLYING_5:0 ""
+
+ # "flying my {ship} right now"
+ SAY_ROLLCALL_FLYING_6:0 ""
+
+ # "yep, in it"
+ SAY_ROLLCALL_FLYING_7:0 ""
+
+ # "{ship}, right now"
+ SAY_ROLLCALL_FLYING_8:0 ""
+
+ # "that's me, {ship}"
+ SAY_ROLLCALL_FLYING_9:0 ""
+
+ # "in my {ship} {:)}"
+ SAY_ROLLCALL_FLYING_10:0 ""
+
+ # "on it, {ship}"
+ SAY_ROLLCALL_FLYING_11:0 ""
+
+ # "current ship: {ship}"
+ SAY_ROLLCALL_FLYING_12:0 ""
+
+ # rollcall_no: {name} asked the clan who has a {ship}; it has none.
+
+ # "not me"
+ SAY_ROLLCALL_NO_1:0 ""
+
+ # "no {ship} here, saving for one"
+ SAY_ROLLCALL_NO_2:0 ""
+
+ # "don't have one sorry"
+ SAY_ROLLCALL_NO_3:0 ""
+
+ # "no {ship}, sorry"
+ SAY_ROLLCALL_NO_4:0 ""
+
+ # "not yet"
+ SAY_ROLLCALL_NO_5:0 ""
+
+ # "still saving for a {ship}"
+ SAY_ROLLCALL_NO_6:0 ""
+
+ # "don't have one"
+ SAY_ROLLCALL_NO_7:0 ""
+
+ # "nope, no {ship}"
+ SAY_ROLLCALL_NO_8:0 ""
+
+ # "I wish {lol}"
+ SAY_ROLLCALL_NO_9:0 ""
+
+ # "one day {ship}, one day"
+ SAY_ROLLCALL_NO_10:0 ""
+
+ # "not me {name}"
+ SAY_ROLLCALL_NO_11:0 ""
+
+ # "no, sorry"
+ SAY_ROLLCALL_NO_12:0 ""
+
+ # rollcall_ship: {name} asked the clan what everyone flies; it says its ship, {ship}.
+
+ # "{ship}"
+ SAY_ROLLCALL_SHIP_1:0 ""
+
+ # "{ship} atm"
+ SAY_ROLLCALL_SHIP_2:0 ""
+
+ # "flying a {ship}"
+ SAY_ROLLCALL_SHIP_3:0 ""
+
+ # "{ship}, saving for better"
+ SAY_ROLLCALL_SHIP_4:0 ""
+
+ # "{ship} {:)}"
+ SAY_ROLLCALL_SHIP_5:0 ""
+
+ # "{ship} for now"
+ SAY_ROLLCALL_SHIP_6:0 ""
+
+ # "my {ship}"
+ SAY_ROLLCALL_SHIP_7:0 ""
+
+ # "{ship}, nothing fancy"
+ SAY_ROLLCALL_SHIP_8:0 ""
+
+ # "still the {ship}"
+ SAY_ROLLCALL_SHIP_9:0 ""
+
+ # "{ship}, love it"
+ SAY_ROLLCALL_SHIP_10:0 ""
+
+ # "{ship}, you?"
+ SAY_ROLLCALL_SHIP_11:0 ""
+
+ # "a {ship}"
+ SAY_ROLLCALL_SHIP_12:0 ""
+
+ # rollcall_level: {name} asked the clan what level everyone is; it says its own, {level}.
+
+ # "{level}"
+ SAY_ROLLCALL_LEVEL_1:0 ""
+
+ # "lvl {level}"
+ SAY_ROLLCALL_LEVEL_2:0 ""
+
+ # "{level} here"
+ SAY_ROLLCALL_LEVEL_3:0 ""
+
+ # "level {level} {:)}"
+ SAY_ROLLCALL_LEVEL_4:0 ""
+
+ # "I'm {level}"
+ SAY_ROLLCALL_LEVEL_5:0 ""
+
+ # "{level}, you?"
+ SAY_ROLLCALL_LEVEL_6:0 ""
+
+ # "lvl {level}, getting there"
+ SAY_ROLLCALL_LEVEL_7:0 ""
+
+ # "{level} {ugh}"
+ SAY_ROLLCALL_LEVEL_8:0 ""
+
+ # "{level} and climbing"
+ SAY_ROLLCALL_LEVEL_9:0 ""
+
+ # "only {level}"
+ SAY_ROLLCALL_LEVEL_10:0 ""
+
+ # "{level}, been a while"
+ SAY_ROLLCALL_LEVEL_11:0 ""
+
+ # "{level} here {name}"
+ SAY_ROLLCALL_LEVEL_12:0 ""
+
+ # "level {level} gang"
+ SAY_ROLLCALL_LEVEL_13:0 ""
+
+ # rollcall_here: {name} asked who is online; it is.
+
+ # "here"
+ SAY_ROLLCALL_HERE_1:0 ""
+
+ # "o/"
+ SAY_ROLLCALL_HERE_2:0 ""
+
+ # "yo"
+ SAY_ROLLCALL_HERE_3:0 ""
+
+ # "present"
+ SAY_ROLLCALL_HERE_4:0 ""
+
+ # "on"
+ SAY_ROLLCALL_HERE_5:0 ""
+
+ # "here!"
+ SAY_ROLLCALL_HERE_6:0 ""
+
+ # "I'm on"
+ SAY_ROLLCALL_HERE_7:0 ""
+
+ # "online"
+ SAY_ROLLCALL_HERE_8:0 ""
+
+ # "here {name}"
+ SAY_ROLLCALL_HERE_9:0 ""
+
+ # "present and correct"
+ SAY_ROLLCALL_HERE_10:0 ""
+
+ # "yep, here"
+ SAY_ROLLCALL_HERE_11:0 ""
+
+ # "o7"
+ SAY_ROLLCALL_HERE_12:0 ""
+
+ # rollcall_gate_in: {name} called the clan for a {gate} run; it is in, and will take the invitation.
+
+ # "I'm in"
+ SAY_ROLLCALL_GATE_IN_1:0 ""
+
+ # "down for {gate}"
+ SAY_ROLLCALL_GATE_IN_2:0 ""
+
+ # "in, inv me"
+ SAY_ROLLCALL_GATE_IN_3:0 ""
+
+ # "{gate}? count me in"
+ SAY_ROLLCALL_GATE_IN_4:0 ""
+
+ # "ready when you are"
+ SAY_ROLLCALL_GATE_IN_5:0 ""
+
+ # "finally, someone wants {gate} {:D}"
+ SAY_ROLLCALL_GATE_IN_6:0 ""
+
+ # "in for {gate}"
+ SAY_ROLLCALL_GATE_IN_7:0 ""
+
+ # "me, inv"
+ SAY_ROLLCALL_GATE_IN_8:0 ""
+
+ # "count me in"
+ SAY_ROLLCALL_GATE_IN_9:0 ""
+
+ # "{gate}? yes please"
+ SAY_ROLLCALL_GATE_IN_10:0 ""
+
+ # "I'll come"
+ SAY_ROLLCALL_GATE_IN_11:0 ""
+
+ # "in, give me a sec"
+ SAY_ROLLCALL_GATE_IN_12:0 ""
+
+ # rollcall_gate_out: {name} called the clan for a {gate} run; it cannot come now ({why}).
+
+ # "can't rn, {why}"
+ SAY_ROLLCALL_GATE_OUT_1:0 ""
+
+ # "next one, {why}"
+ SAY_ROLLCALL_GATE_OUT_2:0 ""
+
+ # "sorry, {why}"
+ SAY_ROLLCALL_GATE_OUT_3:0 ""
+
+ # "not this time, {why}"
+ SAY_ROLLCALL_GATE_OUT_4:0 ""
+
+ # "can't, {why} {ugh}"
+ SAY_ROLLCALL_GATE_OUT_5:0 ""
+
+ # "{why}, catch the next {gate}"
+ SAY_ROLLCALL_GATE_OUT_6:0 ""
+
+ # "I'm out, {why}"
+ SAY_ROLLCALL_GATE_OUT_7:0 ""
+
+ # "{why}, but call me next time"
+ SAY_ROLLCALL_GATE_OUT_8:0 ""
+
+ # "{gate} without me, {why}"
+ SAY_ROLLCALL_GATE_OUT_9:0 ""
+
+ # "would love to, but {why}"
+ SAY_ROLLCALL_GATE_OUT_10:0 ""
+
+ # "{why}, sorry {name}"
+ SAY_ROLLCALL_GATE_OUT_11:0 ""
+
+ # "pass on {gate}, {why}"
+ SAY_ROLLCALL_GATE_OUT_12:0 ""
+
+ # hades_call_spin: {name} called for a {gate} run; it has no gate yet but can pay for the spins with its {paywith}, and is spinning for one now.
+
+ # "in, spinning my gate now"
+ SAY_HADES_CALL_SPIN_1:0 ""
+
+ # "in, gotta spin first"
+ SAY_HADES_CALL_SPIN_2:0 ""
+
+ # "need a gate, spinning"
+ SAY_HADES_CALL_SPIN_3:0 ""
+
+ # "in, give me a min to spin"
+ SAY_HADES_CALL_SPIN_4:0 ""
+
+ # "spinning for it now"
+ SAY_HADES_CALL_SPIN_5:0 ""
+
+ # "in, just need to build my gate"
+ SAY_HADES_CALL_SPIN_6:0 ""
+
+ # "in, spinning with my {paywith}"
+ SAY_HADES_CALL_SPIN_7:0 ""
+
+ # "gate first, then I'm in"
+ SAY_HADES_CALL_SPIN_8:0 ""
+
+ # "on it, materializer time"
+ SAY_HADES_CALL_SPIN_9:0 ""
+
+ # "in. spinning the parts now"
+ SAY_HADES_CALL_SPIN_10:0 ""
+
+ # "have the {paywith} for it, spinning"
+ SAY_HADES_CALL_SPIN_11:0 ""
+
+ # "sure, spinning, wish me luck {:D}"
+ SAY_HADES_CALL_SPIN_12:0 ""
+
+ # "ugh, more spins, fine, in"
+ SAY_HADES_CALL_SPIN_13:0 ""
+
+ # "spinning, rng be kind"
+ SAY_HADES_CALL_SPIN_14:0 ""
+
+ # "in, spinning, sec {name}"
+ SAY_HADES_CALL_SPIN_15:0 ""
+
+ # "yep, building my gate, brb"
+ SAY_HADES_CALL_SPIN_16:0 ""
+
+ # hades_gate_built: It spun its {gate} gate after the group called for a run, and the gate is built: it is ready.
+
+ # "gate's up"
+ SAY_HADES_GATE_BUILT_1:0 ""
+
+ # "built, ready"
+ SAY_HADES_GATE_BUILT_2:0 ""
+
+ # "gate done, ready when you are"
+ SAY_HADES_GATE_BUILT_3:0 ""
+
+ # "got it, ready"
+ SAY_HADES_GATE_BUILT_4:0 ""
+
+ # "{gate} gate built"
+ SAY_HADES_GATE_BUILT_5:0 ""
+
+ # "done, took {spins} spins"
+ SAY_HADES_GATE_BUILT_6:0 ""
+
+ # "ready, gate's up"
+ SAY_HADES_GATE_BUILT_7:0 ""
+
+ # "built it, let's go"
+ SAY_HADES_GATE_BUILT_8:0 ""
+
+ # "gate ready"
+ SAY_HADES_GATE_BUILT_9:0 ""
+
+ # "ok, built"
+ SAY_HADES_GATE_BUILT_10:0 ""
+
+ # "{spins} spins later, ready"
+ SAY_HADES_GATE_BUILT_11:0 ""
+
+ # "lucky, gate up already {:D}"
+ SAY_HADES_GATE_BUILT_12:0 ""
+
+ # "finally, gate's up {ugh}"
+ SAY_HADES_GATE_BUILT_13:0 ""
+
+ # "the materializer was kind, ready"
+ SAY_HADES_GATE_BUILT_14:0 ""
+
+ # "gate up, ready on my end"
+ SAY_HADES_GATE_BUILT_15:0 ""
+
+ # "done. {spins} spins, ready"
+ SAY_HADES_GATE_BUILT_16:0 ""
+
+ # hades_gate_short: It spun for its {gate} gate but ran out of energy and uridium at {parts}/{of} parts: it cannot come this time.
+
+ # "ran dry at {parts}/{of}, sorry"
+ SAY_HADES_GATE_SHORT_1:0 ""
+
+ # "stuck on {parts}/{of} parts, out of uri"
+ SAY_HADES_GATE_SHORT_2:0 ""
+
+ # "{parts}/{of} and broke, next time"
+ SAY_HADES_GATE_SHORT_3:0 ""
+
+ # "can't finish it, {parts}/{of}"
+ SAY_HADES_GATE_SHORT_4:0 ""
+
+ # "short on parts, {parts}/{of}, I'm out"
+ SAY_HADES_GATE_SHORT_5:0 ""
+
+ # "out of uri at {parts}/{of}, count me out"
+ SAY_HADES_GATE_SHORT_6:0 ""
+
+ # "no luck, {parts} parts, sorry"
+ SAY_HADES_GATE_SHORT_7:0 ""
+
+ # "spun out, can't make this one"
+ SAY_HADES_GATE_SHORT_8:0 ""
+
+ # "need more uri, only {parts}/{of}"
+ SAY_HADES_GATE_SHORT_9:0 ""
+
+ # "not enough, {parts}/{of}. next {gate}"
+ SAY_HADES_GATE_SHORT_10:0 ""
+
+ # "rng hates me, {parts}/{of} {ugh}"
+ SAY_HADES_GATE_SHORT_11:0 ""
+
+ # "{parts}/{of}, the materializer ate my uri"
+ SAY_HADES_GATE_SHORT_12:0 ""
+
+ # "sorry all, {parts}/{of}, go without me"
+ SAY_HADES_GATE_SHORT_13:0 ""
+
+ # "unlucky spins, stuck at {parts}/{of}"
+ SAY_HADES_GATE_SHORT_14:0 ""
+
+ # promise_broken: It told {name} it would come ({what}), then went off and did something else. Some minutes later it whispers {name} an apology or an excuse.
+
+ # "sorry {name}, something came up, couldn't make {what}"
+ SAY_PROMISE_BROKEN_1:0 ""
+
+ # "my bad {name}, got pulled away"
+ SAY_PROMISE_BROKEN_2:0 ""
+
+ # "ugh sorry, forgot about {what}"
+ SAY_PROMISE_BROKEN_3:0 ""
+
+ # "{name} sorry, clan stuff came up"
+ SAY_PROMISE_BROKEN_4:0 ""
+
+ # "sorry {name}, i bailed on {what}. won't happen again"
+ SAY_PROMISE_BROKEN_5:0 ""
+
+ # "apologies {name}, i got sidetracked"
+ SAY_PROMISE_BROKEN_6:0 ""
+
+ # "my fault {name}, got distracted farming"
+ SAY_PROMISE_BROKEN_7:0 ""
+
+ # "sorry about {what}, real life called"
+ SAY_PROMISE_BROKEN_8:0 ""
+
+ # "yeah i flaked on {what}, sorry"
+ SAY_PROMISE_BROKEN_9:0 ""
+
+ # "oops. {what} slipped my mind {name}"
+ SAY_PROMISE_BROKEN_10:0 ""
+
+ # "i know i said i'd come... sorry {name}"
+ SAY_PROMISE_BROKEN_11:0 ""
+
+ # "got a better offer, sorry {name}"
+ SAY_PROMISE_BROKEN_12:0 ""
+
+ # "eh, changed my mind about {what}"
+ SAY_PROMISE_BROKEN_13:0 ""
+
+ # "sorry {name}, lagged out and lost track"
+ SAY_PROMISE_BROKEN_14:0 ""
+
+ # "my bad, something more fun came up lol"
+ SAY_PROMISE_BROKEN_15:0 ""
+
+ # "forgive me {name}, next time i'm there"
+ SAY_PROMISE_BROKEN_16:0 ""
+
+ # hades_gate_ready: {name} told the group to spin their {gate} gates; its gate is already built, on stage {stage}.
+
+ # "already built"
+ SAY_HADES_GATE_READY_1:0 ""
+
+ # "mine's up"
+ SAY_HADES_GATE_READY_2:0 ""
+
+ # "gate's ready, stage {stage}"
+ SAY_HADES_GATE_READY_3:0 ""
+
+ # "got mine already"
+ SAY_HADES_GATE_READY_4:0 ""
+
+ # "ready, stage {stage}"
+ SAY_HADES_GATE_READY_5:0 ""
+
+ # "already done"
+ SAY_HADES_GATE_READY_6:0 ""
+
+ # "built, ready to go"
+ SAY_HADES_GATE_READY_7:0 ""
+
+ # "had one, ready"
+ SAY_HADES_GATE_READY_8:0 ""
+
+ # "yep, gate's up"
+ SAY_HADES_GATE_READY_9:0 ""
+
+ # "mine's up, stage {stage}"
+ SAY_HADES_GATE_READY_10:0 ""
+
+ # "all set {:)}"
+ SAY_HADES_GATE_READY_11:0 ""
+
+ # "ready ages ago"
+ SAY_HADES_GATE_READY_12:0 ""
+
+ # "already up, waiting on you {name}"
+ SAY_HADES_GATE_READY_13:0 ""
+
+ # "gate up, stage {stage}, ready"
+ SAY_HADES_GATE_READY_14:0 ""
+
+ # mission_done_brag: It just finished the mission {mission}. To the company.
+
+ # "{mission} done"
+ SAY_MISSION_DONE_BRAG_1:0 ""
+
+ # "finally finished {mission}"
+ SAY_MISSION_DONE_BRAG_2:0 ""
+
+ # "{mission} complete, next"
+ SAY_MISSION_DONE_BRAG_3:0 ""
+
+ # "{mission} done {:D} anyone else on it?"
+ SAY_MISSION_DONE_BRAG_4:0 ""
+
+ # "{mission} finished, finally"
+ SAY_MISSION_DONE_BRAG_5:0 ""
+
+ # "done with {mission} {:D}"
+ SAY_MISSION_DONE_BRAG_6:0 ""
+
+ # "{mission}: done"
+ SAY_MISSION_DONE_BRAG_7:0 ""
+
+ # "that's {mission} out of the way"
+ SAY_MISSION_DONE_BRAG_8:0 ""
+
+ # "{mission} complete, rewards in"
+ SAY_MISSION_DONE_BRAG_9:0 ""
+
+ # "ugh {mission} took forever, done now"
+ SAY_MISSION_DONE_BRAG_10:0 ""
+
+ # "{mission} done, who's next?"
+ SAY_MISSION_DONE_BRAG_11:0 ""
+
+ # "ticked off {mission}"
+ SAY_MISSION_DONE_BRAG_12:0 ""
+
+ # "{mission}, done and dusted"
+ SAY_MISSION_DONE_BRAG_13:0 ""
+
+ # rollcall_title: {name} asked the clan what titles everyone has; it says its own, {mytitle}.
+
+ # "{mytitle}"
+ SAY_ROLLCALL_TITLE_1:0 ""
+
+ # "{mytitle} here"
+ SAY_ROLLCALL_TITLE_2:0 ""
+
+ # "wearing {mytitle}"
+ SAY_ROLLCALL_TITLE_3:0 ""
+
+ # "mine's {mytitle}"
+ SAY_ROLLCALL_TITLE_4:0 ""
+
+ # "{mytitle}, nothing fancy"
+ SAY_ROLLCALL_TITLE_5:0 ""
+
+ # "{mytitle} {:)}"
+ SAY_ROLLCALL_TITLE_6:0 ""
+
+ # "{mytitle}, you?"
+ SAY_ROLLCALL_TITLE_7:0 ""
+
+ # "{mytitle}, finally got it"
+ SAY_ROLLCALL_TITLE_8:0 ""
+
+ # "{mytitle} obviously"
+ SAY_ROLLCALL_TITLE_9:0 ""
+
+ # "{mytitle} {lol}"
+ SAY_ROLLCALL_TITLE_10:0 ""
+
+ # "{mytitle}, check my name"
+ SAY_ROLLCALL_TITLE_11:0 ""
+
+ # rollcall_notitle: {name} asked the clan what titles everyone has; it wears none.
+
+ # "none"
+ SAY_ROLLCALL_NOTITLE_1:0 ""
+
+ # "no title"
+ SAY_ROLLCALL_NOTITLE_2:0 ""
+
+ # "nothing yet"
+ SAY_ROLLCALL_NOTITLE_3:0 ""
+
+ # "don't wear one"
+ SAY_ROLLCALL_NOTITLE_4:0 ""
+
+ # "none, not into that"
+ SAY_ROLLCALL_NOTITLE_5:0 ""
+
+ # "no title for me"
+ SAY_ROLLCALL_NOTITLE_6:0 ""
+
+ # "still working on one"
+ SAY_ROLLCALL_NOTITLE_7:0 ""
+
+ # "no title {ugh}"
+ SAY_ROLLCALL_NOTITLE_8:0 ""
+
+ # "titles are overrated {lol}"
+ SAY_ROLLCALL_NOTITLE_9:0 ""
+
+ # "none, I fly for the loot"
+ SAY_ROLLCALL_NOTITLE_10:0 ""
+
+ # rollcall_ap: {name} asked the clan how many Accolade Points everyone has; it says its own, {myap}.
+
+ # "{myap}"
+ SAY_ROLLCALL_AP_1:0 ""
+
+ # "{myap} AP"
+ SAY_ROLLCALL_AP_2:0 ""
+
+ # "{myap} here"
+ SAY_ROLLCALL_AP_3:0 ""
+
+ # "{myap} points"
+ SAY_ROLLCALL_AP_4:0 ""
+
+ # "{myap} and climbing"
+ SAY_ROLLCALL_AP_5:0 ""
+
+ # "{myap} AP last I looked"
+ SAY_ROLLCALL_AP_6:0 ""
+
+ # "{myap}, you?"
+ SAY_ROLLCALL_AP_7:0 ""
+
+ # "{myap} {:)}"
+ SAY_ROLLCALL_AP_8:0 ""
+
+ # "only {myap}"
+ SAY_ROLLCALL_AP_9:0 ""
+
+ # "{myap}, beat that"
+ SAY_ROLLCALL_AP_10:0 ""
+
+ # "{myap}, not that I count"
+ SAY_ROLLCALL_AP_11:0 ""
+
+ # group_lfg: Looking for a group to farm or hunt with. To the company.
+
+ # "lfg {map}"
+ SAY_GROUP_LFG_1:0 ""
+
+ # "anyone want to group? farming {map}"
+ SAY_GROUP_LFG_2:0 ""
+
+ # "looking for a group, level {level}"
+ SAY_GROUP_LFG_3:0 ""
+
+ # "lf group, {ship} here"
+ SAY_GROUP_LFG_4:0 ""
+
+ # "need a group for {map}, anyone?"
+ SAY_GROUP_LFG_5:0 ""
+
+ # "group up? I don't bite"
+ SAY_GROUP_LFG_6:0 ""
+
+ # "solo is boring, someone inv me"
+ SAY_GROUP_LFG_7:0 ""
+
+ # "can someone invite me please"
+ SAY_GROUP_LFG_8:0 ""
+
+ # "inv pls"
+ SAY_GROUP_LFG_9:0 ""
+
+ # "need a group, good damage, invite me"
+ SAY_GROUP_LFG_10:0 ""
+
+ # "anyone on {map} want to team up?"
+ SAY_GROUP_LFG_11:0 ""
+
+ # "lf group {map}"
+ SAY_GROUP_LFG_12:0 ""
+
+ # "group anyone? {ship}"
+ SAY_GROUP_LFG_13:0 ""
+
+ # group_lfm: Has a group and looks for more. To the company.
+
+ # "lf{count}m {map}"
+ SAY_GROUP_LFM_1:0 ""
+
+ # "group farming {map}, {count} spots, x to join"
+ SAY_GROUP_LFM_2:0 ""
+
+ # "need {count} more for {map}"
+ SAY_GROUP_LFM_3:0 ""
+
+ # "looking for {count} more, level {level}+"
+ SAY_GROUP_LFM_4:0 ""
+
+ # "group on {map}, anyone? we share the kills"
+ SAY_GROUP_LFM_5:0 ""
+
+ # "{count} spots in our group, no noobs"
+ SAY_GROUP_LFM_6:0 ""
+
+ # "need a damage dealer, {map}"
+ SAY_GROUP_LFM_7:0 ""
+
+ # "who wants in? {map}"
+ SAY_GROUP_LFM_8:0 ""
+
+ # "group for {map}, need {count}, whisper me"
+ SAY_GROUP_LFM_9:0 ""
+
+ # "{count} more and we go, {map}"
+ SAY_GROUP_LFM_10:0 ""
+
+ # "lfm {map}, chill group"
+ SAY_GROUP_LFM_11:0 ""
+
+ # "who wants easy ep? {map}, group"
+ SAY_GROUP_LFM_12:0 ""
+
+ # "need {count} for {map}"
+ SAY_GROUP_LFM_13:0 ""
+
+ # "lfm, {count} spots"
+ SAY_GROUP_LFM_14:0 ""
+
+ # group_joined: It joined a group. To the group.
+
+ # "{thx} for the inv"
+ SAY_GROUP_JOINED_1:0 ""
+
+ # "what are we doing?"
+ SAY_GROUP_JOINED_2:0 ""
+
+ # "where are you all?"
+ SAY_GROUP_JOINED_3:0 ""
+
+ # "omw to {map}"
+ SAY_GROUP_JOINED_4:0 ""
+
+ # "hey, I'll be there in a sec"
+ SAY_GROUP_JOINED_5:0 ""
+
+ # "let's go"
+ SAY_GROUP_JOINED_6:0 ""
+
+ # "thx for the invite"
+ SAY_GROUP_JOINED_7:0 ""
+
+ # group_need_heals: Hurt, it is on its way to its group's healer (an Aegis) for heals. To the group.
+
+ # "heals pls"
+ SAY_GROUP_NEED_HEALS_1:0 ""
+
+ # "{healer} heals?"
+ SAY_GROUP_NEED_HEALS_2:0 ""
+
+ # "need heals"
+ SAY_GROUP_NEED_HEALS_3:0 ""
+
+ # "heal me pls {healer}"
+ SAY_GROUP_NEED_HEALS_4:0 ""
+
+ # "{hullpct} hull, heal pls"
+ SAY_GROUP_NEED_HEALS_5:0 ""
+
+ # "coming to you {healer}, heal me"
+ SAY_GROUP_NEED_HEALS_6:0 ""
+
+ # "low, heading to the aegis"
+ SAY_GROUP_NEED_HEALS_7:0 ""
+
+ # "heals!!"
+ SAY_GROUP_NEED_HEALS_8:0 ""
+
+ # "{healer} heal heal heal"
+ SAY_GROUP_NEED_HEALS_9:0 ""
+
+ # "dying here, heals?"
+ SAY_GROUP_NEED_HEALS_10:0 ""
+
+ # "pod pls"
+ SAY_GROUP_NEED_HEALS_11:0 ""
+
+ # "{healer} pod?"
+ SAY_GROUP_NEED_HEALS_12:0 ""
+
+ # "need a repair {healer}"
+ SAY_GROUP_NEED_HEALS_13:0 ""
+
+ # "heals or I'm going home {lol}"
+ SAY_GROUP_NEED_HEALS_14:0 ""
+
+ # "on my way to you, heal pls"
+ SAY_GROUP_NEED_HEALS_15:0 ""
+
+ # group_heal_thanks: Its group's healer mended it. To the group.
+
+ # "{thx} for the heals"
+ SAY_GROUP_HEAL_THANKS_1:0 ""
+
+ # "ty {healer}"
+ SAY_GROUP_HEAL_THANKS_2:0 ""
+
+ # "ty for the heals {healer}"
+ SAY_GROUP_HEAL_THANKS_3:0 ""
+
+ # "back in it, ty"
+ SAY_GROUP_HEAL_THANKS_4:0 ""
+
+ # "saved me {healer}"
+ SAY_GROUP_HEAL_THANKS_5:0 ""
+
+ # "best healer {lol}"
+ SAY_GROUP_HEAL_THANKS_6:0 ""
+
+ # "legend {healer}"
+ SAY_GROUP_HEAL_THANKS_7:0 ""
+
+ # "ok back to work"
+ SAY_GROUP_HEAL_THANKS_8:0 ""
+
+ # "ty"
+ SAY_GROUP_HEAL_THANKS_9:0 ""
+
+ # "love a good aegis"
+ SAY_GROUP_HEAL_THANKS_10:0 ""
+
+ # "nice heals"
+ SAY_GROUP_HEAL_THANKS_11:0 ""
+
+ # group_left: It is leaving a group. To the group.
+
+ # "gtg, {thx} for the group"
+ SAY_GROUP_LEFT_1:0 ""
+
+ # "leaving, {gg} all"
+ SAY_GROUP_LEFT_2:0 ""
+
+ # "off, cya"
+ SAY_GROUP_LEFT_3:0 ""
+
+ # "heading out, good luck"
+ SAY_GROUP_LEFT_4:0 ""
+
+ # "this is going nowhere, bye"
+ SAY_GROUP_LEFT_5:0 ""
+
+ # "need to repair and sell, out"
+ SAY_GROUP_LEFT_6:0 ""
+
+ # "cargo full, leaving"
+ SAY_GROUP_LEFT_7:0 ""
+
+ # "logging off, cya"
+ SAY_GROUP_LEFT_8:0 ""
+
+ # "gotta go, {thx} {name}"
+ SAY_GROUP_LEFT_9:0 ""
+
+ # "too slow, bye"
+ SAY_GROUP_LEFT_10:0 ""
+
+ # "off to bed, gn"
+ SAY_GROUP_LEFT_11:0 ""
+
+ # group_afk: Stepping away for a moment, or back. To the group.
+
+ # "afk 5"
+ SAY_GROUP_AFK_1:0 ""
+
+ # "afk a sec"
+ SAY_GROUP_AFK_2:0 ""
+
+ # "brb, repairs"
+ SAY_GROUP_AFK_3:0 ""
+
+ # "selling, brb"
+ SAY_GROUP_AFK_4:0 ""
+
+ # "off to base, back soon"
+ SAY_GROUP_AFK_5:0 ""
+
+ # "brb 2 min"
+ SAY_GROUP_AFK_6:0 ""
+
+ # "afk, phone"
+ SAY_GROUP_AFK_7:0 ""
+
+ # "brb, real life"
+ SAY_GROUP_AFK_8:0 ""
+
+ # "re"
+ SAY_GROUP_AFK_9:0 ""
+
+ # "sorry, back now"
+ SAY_GROUP_AFK_10:0 ""
+
+ # "back, what did I miss"
+ SAY_GROUP_AFK_11:0 ""
+
+ # "back from base"
+ SAY_GROUP_AFK_12:0 ""
+
+ # "repaired, back"
+ SAY_GROUP_AFK_13:0 ""
+
+ # "back, where are we?"
+ SAY_GROUP_AFK_14:0 ""
+
+ # group_booster_ask: Asks a group mate to start a group booster (a B02, shared with the group). To the group.
+
+ # "anyone got a {booster} running?"
+ SAY_GROUP_BOOSTER_ASK_1:0 ""
+
+ # "can someone pop a {booster}?"
+ SAY_GROUP_BOOSTER_ASK_2:0 ""
+
+ # "{name}, got any {booster} left?"
+ SAY_GROUP_BOOSTER_ASK_3:0 ""
+
+ # "no {booster} in the group? come on"
+ SAY_GROUP_BOOSTER_ASK_4:0 ""
+
+ # "who has a {booster}? mine ran out"
+ SAY_GROUP_BOOSTER_ASK_5:0 ""
+
+ # "I'll do {booster} next time, promise"
+ SAY_GROUP_BOOSTER_ASK_6:0 ""
+
+ # "{booster} would help us all, anyone?"
+ SAY_GROUP_BOOSTER_ASK_7:0 ""
+
+ # "group booster anyone?"
+ SAY_GROUP_BOOSTER_ASK_8:0 ""
+
+ # "booster please"
+ SAY_GROUP_BOOSTER_ASK_9:0 ""
+
+ # "booster anyone?"
+ SAY_GROUP_BOOSTER_ASK_10:0 ""
+
+ # "anyone got a {booster}?"
+ SAY_GROUP_BOOSTER_ASK_11:0 ""
+
+ # "{booster} pls"
+ SAY_GROUP_BOOSTER_ASK_12:0 ""
+
+ # group_booster_answer: Answers a booster ask. To the asker.
+
+ # "done"
+ SAY_GROUP_BOOSTER_ANSWER_1:0 ""
+
+ # "on it"
+ SAY_GROUP_BOOSTER_ANSWER_2:0 ""
+
+ # "popped"
+ SAY_GROUP_BOOSTER_ANSWER_3:0 ""
+
+ # "{booster} up"
+ SAY_GROUP_BOOSTER_ANSWER_4:0 ""
+
+ # "sure, {booster} on"
+ SAY_GROUP_BOOSTER_ANSWER_5:0 ""
+
+ # "last one, popped"
+ SAY_GROUP_BOOSTER_ANSWER_6:0 ""
+
+ # "done {:)}"
+ SAY_GROUP_BOOSTER_ANSWER_7:0 ""
+
+ # "{booster} on"
+ SAY_GROUP_BOOSTER_ANSWER_8:0 ""
+
+ # "got it"
+ SAY_GROUP_BOOSTER_ANSWER_9:0 ""
+
+ # "popped it"
+ SAY_GROUP_BOOSTER_ANSWER_10:0 ""
+
+ # "running now"
+ SAY_GROUP_BOOSTER_ANSWER_11:0 ""
+
+ # "sure thing"
+ SAY_GROUP_BOOSTER_ANSWER_12:0 ""
+
+ # "yep, on"
+ SAY_GROUP_BOOSTER_ANSWER_13:0 ""
+
+ # "your turn next time"
+ SAY_GROUP_BOOSTER_ANSWER_14:0 ""
+
+ # "none left sorry"
+ SAY_GROUP_BOOSTER_ANSWER_15:0 ""
+
+ # "don't have that one"
+ SAY_GROUP_BOOSTER_ANSWER_16:0 ""
+
+ # "buy your own {lol}"
+ SAY_GROUP_BOOSTER_ANSWER_17:0 ""
+
+ # "I popped the last one yesterday, your turn"
+ SAY_GROUP_BOOSTER_ANSWER_18:0 ""
+
+ # "out of those"
+ SAY_GROUP_BOOSTER_ANSWER_19:0 ""
+
+ # "can't afford it right now"
+ SAY_GROUP_BOOSTER_ANSWER_20:0 ""
+
+ # gate_run_won: It just cleared {gate} with its group, in {time}. To the company.
+
+ # "{gate} cleared in {time} {:D}"
+ SAY_GATE_RUN_WON_1:0 ""
+
+ # "gg team, {gate} done in {time}"
+ SAY_GATE_RUN_WON_2:0 ""
+
+ # "another {gate} down, {time}"
+ SAY_GATE_RUN_WON_3:0 ""
+
+ # "{gate} in {time}, beat that"
+ SAY_GATE_RUN_WON_4:0 ""
+
+ # "{gate} done. who's up for another?"
+ SAY_GATE_RUN_WON_5:0 ""
+
+ # "{gate} clear! {time} {:)}"
+ SAY_GATE_RUN_WON_6:0 ""
+
+ # "{gate} done in {time}"
+ SAY_GATE_RUN_WON_7:0 ""
+
+ # "{time} on {gate}, not bad"
+ SAY_GATE_RUN_WON_8:0 ""
+
+ # "{gate} cleared {:D}"
+ SAY_GATE_RUN_WON_9:0 ""
+
+ # "gg all, {gate} in {time}"
+ SAY_GATE_RUN_WON_10:0 ""
+
+ # "{gate}: {time}. new best?"
+ SAY_GATE_RUN_WON_11:0 ""
+
+ # "another {gate} in the bag"
+ SAY_GATE_RUN_WON_12:0 ""
+
+ # gate_run_lost: Its group just wiped in {gate}, after {time}. To the company.
+
+ # "wiped in {gate} after {time}, rip"
+ SAY_GATE_RUN_LOST_1:0 ""
+
+ # "{gate} went badly, out after {time}"
+ SAY_GATE_RUN_LOST_2:0 ""
+
+ # "who pulled in {gate}... wiped at {time}"
+ SAY_GATE_RUN_LOST_3:0 ""
+
+ # "{gate} wipe. again later, anyone?"
+ SAY_GATE_RUN_LOST_4:0 ""
+
+ # "{time} into {gate} and we're all dead {lol}"
+ SAY_GATE_RUN_LOST_5:0 ""
+
+ # "{gate} wipe after {time} {ugh}"
+ SAY_GATE_RUN_LOST_6:0 ""
+
+ # "{time} in {gate} and it all went wrong"
+ SAY_GATE_RUN_LOST_7:0 ""
+
+ # "{gate} got us, {time}"
+ SAY_GATE_RUN_LOST_8:0 ""
+
+ # "lost {gate} at {time}, repairs time"
+ SAY_GATE_RUN_LOST_9:0 ""
+
+ # "{gate} wipe. who's in for another try?"
+ SAY_GATE_RUN_LOST_10:0 ""
+
+ # "{time} into {gate}, wiped"
+ SAY_GATE_RUN_LOST_11:0 ""
+
+ # "{gate}, {time}, dead. great"
+ SAY_GATE_RUN_LOST_12:0 ""
+
+ # gate_lfm: Gathering a group for a gate run (Hades, Lord of War...). To the company.
+
+ # "lf{count}m {gate}"
+ SAY_GATE_LFM_1:0 ""
+
+ # "lf{count}m {gate}, need a {role}"
+ SAY_GATE_LFM_2:0 ""
+
+ # "{gate} group forming, x to join"
+ SAY_GATE_LFM_3:0 ""
+
+ # "{gate} in 10, need {count} more"
+ SAY_GATE_LFM_4:0 ""
+
+ # "anyone for {gate}? level {level}+"
+ SAY_GATE_LFM_5:0 ""
+
+ # "{gate} run, need a {role}, good gear only"
+ SAY_GATE_LFM_6:0 ""
+
+ # "{gate}? anyone? please?"
+ SAY_GATE_LFM_7:0 ""
+
+ # "{gate} tonight, who's in"
+ SAY_GATE_LFM_8:0 ""
+
+ # "need a {role} for {gate}, pst"
+ SAY_GATE_LFM_9:0 ""
+
+ # "need {count} for {gate}"
+ SAY_GATE_LFM_10:0 ""
+
+ # "{gate} anyone? need a {role}"
+ SAY_GATE_LFM_11:0 ""
+
+ # gate_join: Answers a gate call. To the leader.
+
+ # "x"
+ SAY_GATE_JOIN_1:0 ""
+
+ # "me"
+ SAY_GATE_JOIN_2:0 ""
+
+ # "inv"
+ SAY_GATE_JOIN_3:0 ""
+
+ # "I can go {role}"
+ SAY_GATE_JOIN_4:0 ""
+
+ # "x, {role} here"
+ SAY_GATE_JOIN_5:0 ""
+
+ # "me! never done {gate} before"
+ SAY_GATE_JOIN_6:0 ""
+
+ # "in, if you have room"
+ SAY_GATE_JOIN_7:0 ""
+
+ # "me, I have the parts"
+ SAY_GATE_JOIN_8:0 ""
+
+ # "x, first {gate} for me"
+ SAY_GATE_JOIN_9:0 ""
+
+ # "inv, {role}"
+ SAY_GATE_JOIN_10:0 ""
+
+ # "room for one more?"
+ SAY_GATE_JOIN_11:0 ""
+
+ # "me pls"
+ SAY_GATE_JOIN_12:0 ""
+
+ # "in"
+ SAY_GATE_JOIN_13:0 ""
+
+ # gate_ready: Before a gate wave or a pull. To the group.
+
+ # "ready"
+ SAY_GATE_READY_1:0 ""
+
+ # "rdy"
+ SAY_GATE_READY_2:0 ""
+
+ # "go"
+ SAY_GATE_READY_3:0 ""
+
+ # "wait, repairing"
+ SAY_GATE_READY_4:0 ""
+
+ # "1 min"
+ SAY_GATE_READY_5:0 ""
+
+ # "wait for me"
+ SAY_GATE_READY_6:0 ""
+
+ # "switching config, sec"
+ SAY_GATE_READY_7:0 ""
+
+ # "go go go"
+ SAY_GATE_READY_8:0 ""
+
+ # "ready!"
+ SAY_GATE_READY_9:0 ""
+
+ # "good to go"
+ SAY_GATE_READY_10:0 ""
+
+ # "set"
+ SAY_GATE_READY_11:0 ""
+
+ # gate_role: Taking a role in a gate group. To the group.
+
+ # "I'll go {role}"
+ SAY_GATE_ROLE_1:0 ""
+
+ # "who's tanking?"
+ SAY_GATE_ROLE_2:0 ""
+
+ # "{role} again, I guess"
+ SAY_GATE_ROLE_3:0 ""
+
+ # "not tanking again"
+ SAY_GATE_ROLE_4:0 ""
+
+ # "I'll go {role}, don't pull without me"
+ SAY_GATE_ROLE_5:0 ""
+
+ # "I'll heal"
+ SAY_GATE_ROLE_6:0 ""
+
+ # "someone has to tank, fine"
+ SAY_GATE_ROLE_7:0 ""
+
+ # "dps, as always"
+ SAY_GATE_ROLE_8:0 ""
+
+ # "I'm {role}, stay behind me"
+ SAY_GATE_ROLE_9:0 ""
+
+ # "who's healing? not me"
+ SAY_GATE_ROLE_10:0 ""
+
+ # "what do we need?"
+ SAY_GATE_ROLE_11:0 ""
+
+ # "I'll take {role}"
+ SAY_GATE_ROLE_12:0 ""
+
+ # "need a {role}?"
+ SAY_GATE_ROLE_13:0 ""
+
+ # gate_wipe: The group died in a gate, or ran. To the group.
+
+ # "who pulled??"
+ SAY_GATE_WIPE_1:0 ""
+
+ # "again?"
+ SAY_GATE_WIPE_2:0 ""
+
+ # "need a break"
+ SAY_GATE_WIPE_3:0 ""
+
+ # "no heals at all..."
+ SAY_GATE_WIPE_4:0 ""
+
+ # "we need a better tank"
+ SAY_GATE_WIPE_5:0 ""
+
+ # "my bad"
+ SAY_GATE_WIPE_6:0 ""
+
+ # "once more?"
+ SAY_GATE_WIPE_7:0 ""
+
+ # "I'm out of repair money"
+ SAY_GATE_WIPE_8:0 ""
+
+ # "{name}, what was that?"
+ SAY_GATE_WIPE_9:0 ""
+
+ # "wiped"
+ SAY_GATE_WIPE_10:0 ""
+
+ # "what happened"
+ SAY_GATE_WIPE_11:0 ""
+
+ # "that went badly"
+ SAY_GATE_WIPE_12:0 ""
+
+ # "everyone dead?"
+ SAY_GATE_WIPE_13:0 ""
+
+ # "restart?"
+ SAY_GATE_WIPE_14:0 ""
+
+ # gate_win: The group cleared a gate, or a big part of it. To the group.
+
+ # "{gg} all"
+ SAY_GATE_WIN_1:0 ""
+
+ # "nice run"
+ SAY_GATE_WIN_2:0 ""
+
+ # "same again?"
+ SAY_GATE_WIN_3:0 ""
+
+ # "finally {gate} done"
+ SAY_GATE_WIN_4:0 ""
+
+ # "{nice}!"
+ SAY_GATE_WIN_5:0 ""
+
+ # "{thx} all"
+ SAY_GATE_WIN_6:0 ""
+
+ # "carried"
+ SAY_GATE_WIN_7:0 ""
+
+ # "good tanking {name}"
+ SAY_GATE_WIN_8:0 ""
+
+ # "{gate} cleared"
+ SAY_GATE_WIN_9:0 ""
+
+ # "good run all"
+ SAY_GATE_WIN_10:0 ""
+
+ # mission_help_ask: Wants help, or company, on a mission of its own: {mission} a block (its objectives and progress on hover). To the company.
+
+ # "anyone doing {mission}?"
+ SAY_MISSION_HELP_ASK_1:0 ""
+
+ # "anyone doing {mission}? {done}/{total}"
+ SAY_MISSION_HELP_ASK_2:0 ""
+
+ # "need help with {mission}"
+ SAY_MISSION_HELP_ASK_3:0 ""
+
+ # "lf group for {mission}"
+ SAY_MISSION_HELP_ASK_4:0 ""
+
+ # "{left} to go on {mission}, anyone want to help?"
+ SAY_MISSION_HELP_ASK_5:0 ""
+
+ # "{mission} anyone?"
+ SAY_MISSION_HELP_ASK_6:0 ""
+
+ # "stuck on {mission}"
+ SAY_MISSION_HELP_ASK_7:0 ""
+
+ # "can someone help me with {mission}? please"
+ SAY_MISSION_HELP_ASK_8:0 ""
+
+ # "{mission} is impossible solo"
+ SAY_MISSION_HELP_ASK_9:0 ""
+
+ # "doing {mission}, join if you want"
+ SAY_MISSION_HELP_ASK_10:0 ""
+
+ # "help with {mission}?"
+ SAY_MISSION_HELP_ASK_11:0 ""
+
+ # mission_where: Asks where an alien is found. To the company.
+
+ # "where do {alien} spawn?"
+ SAY_MISSION_WHERE_1:0 ""
+
+ # "which map for {alien}?"
+ SAY_MISSION_WHERE_2:0 ""
+
+ # "anyone know where to find {alien}?"
+ SAY_MISSION_WHERE_3:0 ""
+
+ # "where are all the {alien} today"
+ SAY_MISSION_WHERE_4:0 ""
+
+ # "{alien}? where?"
+ SAY_MISSION_WHERE_5:0 ""
+
+ # "need {alien} for a mission, where do I go?"
+ SAY_MISSION_WHERE_6:0 ""
+
+ # "any {alien} on the low maps?"
+ SAY_MISSION_WHERE_7:0 ""
+
+ # "where do I find {alien}, been flying for ages"
+ SAY_MISSION_WHERE_8:0 ""
+
+ # "{alien} spawn where?"
+ SAY_MISSION_WHERE_9:0 ""
+
+ # "help, need {alien} for a quest"
+ SAY_MISSION_WHERE_10:0 ""
+
+ # "{alien} where?"
+ SAY_MISSION_WHERE_11:0 ""
+
+ # "where can I find {alien}?"
+ SAY_MISSION_WHERE_12:0 ""
+
+ # "which map has {alien}?"
+ SAY_MISSION_WHERE_13:0 ""
+
+ # mission_where_answer: Tells an asker where an alien is found. To the asker.
+
+ # "{map}"
+ SAY_MISSION_WHERE_ANSWER_1:0 ""
+
+ # "try {map}"
+ SAY_MISSION_WHERE_ANSWER_2:0 ""
+
+ # "{map}, lots of them"
+ SAY_MISSION_WHERE_ANSWER_3:0 ""
+
+ # "{alien}? {map}"
+ SAY_MISSION_WHERE_ANSWER_4:0 ""
+
+ # "{map}, but watch out for campers"
+ SAY_MISSION_WHERE_ANSWER_5:0 ""
+
+ # "google it {lol}"
+ SAY_MISSION_WHERE_ANSWER_6:0 ""
+
+ # "{map}, good luck"
+ SAY_MISSION_WHERE_ANSWER_7:0 ""
+
+ # "everywhere on {map}, can't miss them"
+ SAY_MISSION_WHERE_ANSWER_8:0 ""
+
+ # "{map}, near the gates"
+ SAY_MISSION_WHERE_ANSWER_9:0 ""
+
+ # "{alien} are on {map}, I'm there now"
+ SAY_MISSION_WHERE_ANSWER_10:0 ""
+
+ # "look it up {lol}"
+ SAY_MISSION_WHERE_ANSWER_11:0 ""
+
+ # "{map} has them"
+ SAY_MISSION_WHERE_ANSWER_12:0 ""
+
+ # mission_progress: Telling its group how far a shared mission is. To the group.
+
+ # "{done}/{total}"
+ SAY_MISSION_PROGRESS_1:0 ""
+
+ # "{left} left"
+ SAY_MISSION_PROGRESS_2:0 ""
+
+ # "halfway there"
+ SAY_MISSION_PROGRESS_3:0 ""
+
+ # "{done}/{total} on {mission}"
+ SAY_MISSION_PROGRESS_4:0 ""
+
+ # "almost done, {left} more"
+ SAY_MISSION_PROGRESS_5:0 ""
+
+ # "this is taking forever"
+ SAY_MISSION_PROGRESS_6:0 ""
+
+ # "{done} down, {left} to go"
+ SAY_MISSION_PROGRESS_7:0 ""
+
+ # "nearly there"
+ SAY_MISSION_PROGRESS_8:0 ""
+
+ # "still {left} left {ugh}"
+ SAY_MISSION_PROGRESS_9:0 ""
+
+ # "{mission}: {done}/{total}"
+ SAY_MISSION_PROGRESS_10:0 ""
+
+ # "keep them coming, {left} more"
+ SAY_MISSION_PROGRESS_11:0 ""
+
+ # mission_done: Finished a mission. To the group, or its clan.
+
+ # "done!"
+ SAY_MISSION_DONE_1:0 ""
+
+ # "done, {thx} all"
+ SAY_MISSION_DONE_2:0 ""
+
+ # "{mission} done {:D}"
+ SAY_MISSION_DONE_3:0 ""
+
+ # "{thx} {name}, couldn't do it without you"
+ SAY_MISSION_DONE_4:0 ""
+
+ # "that was painful"
+ SAY_MISSION_DONE_5:0 ""
+
+ # "done, next one"
+ SAY_MISSION_DONE_6:0 ""
+
+ # "{mission}, finally {lol}"
+ SAY_MISSION_DONE_7:0 ""
+
+ # "done! ty for the help {name}"
+ SAY_MISSION_DONE_8:0 ""
+
+ # "finished"
+ SAY_MISSION_DONE_9:0 ""
+
+ # "{mission} complete"
+ SAY_MISSION_DONE_10:0 ""
+
+ # "done, finally"
+ SAY_MISSION_DONE_11:0 ""
+
+ # "mission done"
+ SAY_MISSION_DONE_12:0 ""
+
+ # cubikon_seen: A Cubikon on the map. To the company.
+
+ # "cubikon at {place}"
+ SAY_CUBIKON_SEEN_1:0 ""
+
+ # "cubi on {map}, who's coming?"
+ SAY_CUBIKON_SEEN_2:0 ""
+
+ # "cubikon {place}, need people"
+ SAY_CUBIKON_SEEN_3:0 ""
+
+ # "cube at {place}, careful of the protegits"
+ SAY_CUBIKON_SEEN_4:0 ""
+
+ # "cubi {map}"
+ SAY_CUBIKON_SEEN_5:0 ""
+
+ # "cubikon at {place}, mine, go away"
+ SAY_CUBIKON_SEEN_6:0 ""
+
+ # "cube on {map}, bring heals"
+ SAY_CUBIKON_SEEN_7:0 ""
+
+ # "cubikon up at {place}, hurry"
+ SAY_CUBIKON_SEEN_8:0 ""
+
+ # "cubi on {map}, I need heals"
+ SAY_CUBIKON_SEEN_9:0 ""
+
+ # "cubikon {map}, free loot"
+ SAY_CUBIKON_SEEN_10:0 ""
+
+ # "who killed my cubi?? {map}"
+ SAY_CUBIKON_SEEN_11:0 ""
+
+ # "cubikon on {map}"
+ SAY_CUBIKON_SEEN_12:0 ""
+
+ # "cubi at {place}"
+ SAY_CUBIKON_SEEN_13:0 ""
+
+ # boss_seen: A boss or a rare alien on the map (a Boss Kristallon, an UFE...). To the company.
+
+ # "{alien} at {place}"
+ SAY_BOSS_SEEN_1:0 ""
+
+ # "boss {alien} on {map}"
+ SAY_BOSS_SEEN_2:0 ""
+
+ # "{alien} {place}, anyone?"
+ SAY_BOSS_SEEN_3:0 ""
+
+ # "{alien} on {map}, I'll pull, need damage"
+ SAY_BOSS_SEEN_4:0 ""
+
+ # "{alien} at {place}, come quick"
+ SAY_BOSS_SEEN_5:0 ""
+
+ # "{alien} here, not sharing {:P}"
+ SAY_BOSS_SEEN_6:0 ""
+
+ # "{alien} spawned on {map}"
+ SAY_BOSS_SEEN_7:0 ""
+
+ # "boss at {place}, quick"
+ SAY_BOSS_SEEN_8:0 ""
+
+ # "{alien} at {place}, need a tank"
+ SAY_BOSS_SEEN_9:0 ""
+
+ # "anyone up for {alien}? {map}"
+ SAY_BOSS_SEEN_10:0 ""
+
+ # "{alien} on {map}"
+ SAY_BOSS_SEEN_11:0 ""
+
+ # "{alien} up at {place}"
+ SAY_BOSS_SEEN_12:0 ""
+
+ # "heads up, {alien} on {map}"
+ SAY_BOSS_SEEN_13:0 ""
+
+ # "anyone near {place}? {alien} up"
+ SAY_BOSS_SEEN_14:0 ""
+
+ # "{alien} just spawned, {place}"
+ SAY_BOSS_SEEN_15:0 ""
+
+ # "free {alien} at {place}"
+ SAY_BOSS_SEEN_16:0 ""
+
+ # "need help on {alien}, {place}"
+ SAY_BOSS_SEEN_17:0 ""
+
+ # "big one on {map}: {alien}"
+ SAY_BOSS_SEEN_18:0 ""
+
+ # battle_rally: A 4-4 battle is on: calling its company in (ai-pvp-battle.js). To the company.
+
+ # "{company} to 4-4!"
+ SAY_BATTLE_RALLY_1:0 ""
+
+ # "battle in 4-4, everyone"
+ SAY_BATTLE_RALLY_2:0 ""
+
+ # "4-4 now, they're everywhere"
+ SAY_BATTLE_RALLY_3:0 ""
+
+ # "everyone to 4-4, {enemyco} are pushing"
+ SAY_BATTLE_RALLY_4:0 ""
+
+ # "gather at {place}"
+ SAY_BATTLE_RALLY_5:0 ""
+
+ # "4-4! we need numbers"
+ SAY_BATTLE_RALLY_6:0 ""
+
+ # "all {company} to 4-4, let's go"
+ SAY_BATTLE_RALLY_7:0 ""
+
+ # "4-4 is on, bring your best config"
+ SAY_BATTLE_RALLY_8:0 ""
+
+ # "everyone to 4-4"
+ SAY_BATTLE_RALLY_9:0 ""
+
+ # "4-4, everyone, now"
+ SAY_BATTLE_RALLY_10:0 ""
+
+ # "{enemyco} are in 4-4, come on"
+ SAY_BATTLE_RALLY_11:0 ""
+
+ # "to {place}, {company}!"
+ SAY_BATTLE_RALLY_12:0 ""
+
+ # battle_focus: Calling a target in a 4-4 battle. To the company.
+
+ # "focus {name}"
+ SAY_BATTLE_FOCUS_1:0 ""
+
+ # "kill the healer"
+ SAY_BATTLE_FOCUS_2:0 ""
+
+ # "target {name}"
+ SAY_BATTLE_FOCUS_3:0 ""
+
+ # "all on {name}"
+ SAY_BATTLE_FOCUS_4:0 ""
+
+ # "{name} is low, finish them"
+ SAY_BATTLE_FOCUS_5:0 ""
+
+ # "ignore the tank, hit {name}"
+ SAY_BATTLE_FOCUS_6:0 ""
+
+ # "everyone on {name}"
+ SAY_BATTLE_FOCUS_7:0 ""
+
+ # "{name} at {place}, kill"
+ SAY_BATTLE_FOCUS_8:0 ""
+
+ # "focus fire, {name}"
+ SAY_BATTLE_FOCUS_9:0 ""
+
+ # "{name} has no shield, hit them"
+ SAY_BATTLE_FOCUS_10:0 ""
+
+ # "kill {name}"
+ SAY_BATTLE_FOCUS_11:0 ""
+
+ # battle_retreat: Calling a pull back in a 4-4 battle. To the company.
+
+ # "pull back to the gate"
+ SAY_BATTLE_RETREAT_1:0 ""
+
+ # "retreat"
+ SAY_BATTLE_RETREAT_2:0 ""
+
+ # "regroup at {place}"
+ SAY_BATTLE_RETREAT_3:0 ""
+
+ # "back, back, back"
+ SAY_BATTLE_RETREAT_4:0 ""
+
+ # "too many of them, pull back"
+ SAY_BATTLE_RETREAT_5:0 ""
+
+ # "repair and come back"
+ SAY_BATTLE_RETREAT_6:0 ""
+
+ # "we're losing, pull back"
+ SAY_BATTLE_RETREAT_7:0 ""
+
+ # "retreat to {place}, now"
+ SAY_BATTLE_RETREAT_8:0 ""
+
+ # "out! they have more"
+ SAY_BATTLE_RETREAT_9:0 ""
+
+ # "fall back and heal"
+ SAY_BATTLE_RETREAT_10:0 ""
+
+ # battle_over: The 4-4 battle ended. To the company.
+
+ # "4-4 is ours"
+ SAY_BATTLE_OVER_1:0 ""
+
+ # "{gg} {enemyco}"
+ SAY_BATTLE_OVER_2:0 ""
+
+ # "they got 4-4 {ugh}"
+ SAY_BATTLE_OVER_3:0 ""
+
+ # "we got crushed"
+ SAY_BATTLE_OVER_4:0 ""
+
+ # "{company} rules"
+ SAY_BATTLE_OVER_5:0 ""
+
+ # "where was everyone?"
+ SAY_BATTLE_OVER_6:0 ""
+
+ # "good fight everyone"
+ SAY_BATTLE_OVER_7:0 ""
+
+ # "that was close"
+ SAY_BATTLE_OVER_8:0 ""
+
+ # "next time bring more people"
+ SAY_BATTLE_OVER_9:0 ""
+
+ # "4-4 is ours again {:D}"
+ SAY_BATTLE_OVER_10:0 ""
+
+ # "it's over"
+ SAY_BATTLE_OVER_11:0 ""
+
+ # "well, that's that"
+ SAY_BATTLE_OVER_12:0 ""
+
+ # "4-4 done"
+ SAY_BATTLE_OVER_13:0 ""
+
+ # "gg everyone"
+ SAY_BATTLE_OVER_14:0 ""
+
+ # meet_ready: It took the player's 1v1 and is at the meeting point {place}; the player challenged, so they shoot first -- it holds fire until they do.
+
+ # "here. your shot"
+ SAY_MEET_READY_1:0 ""
+
+ # "at {place}. go when ready"
+ SAY_MEET_READY_2:0 ""
+
+ # "here {name}, fire when ready"
+ SAY_MEET_READY_3:0 ""
+
+ # "ready. you called it, you shoot first"
+ SAY_MEET_READY_4:0 ""
+
+ # "waiting at {place}"
+ SAY_MEET_READY_5:0 ""
+
+ # "made it. your move"
+ SAY_MEET_READY_6:0 ""
+
+ # "I'm here, where are you?"
+ SAY_MEET_READY_7:0 ""
+
+ # "{place}, ready when you are"
+ SAY_MEET_READY_8:0 ""
+
+ # "here. no tricks"
+ SAY_MEET_READY_9:0 ""
+
+ # "ready. make it quick"
+ SAY_MEET_READY_10:0 ""
+
+ # "here {lol}"
+ SAY_MEET_READY_11:0 ""
+
+ # meet_nudge: At the meeting point for the player's 1v1, both there a while and the player has not shot yet (they shoot first).
+
+ # "well? shoot"
+ SAY_MEET_NUDGE_1:0 ""
+
+ # "waiting on you {name}"
+ SAY_MEET_NUDGE_2:0 ""
+
+ # "you gonna shoot or what"
+ SAY_MEET_NUDGE_3:0 ""
+
+ # "your shot, {name}"
+ SAY_MEET_NUDGE_4:0 ""
+
+ # "any time now"
+ SAY_MEET_NUDGE_5:0 ""
+
+ # "go on then"
+ SAY_MEET_NUDGE_6:0 ""
+
+ # "scared? {lol}"
+ SAY_MEET_NUDGE_7:0 ""
+
+ # "I'm not shooting first, you called it"
+ SAY_MEET_NUDGE_8:0 ""
+
+ # "hello? 1v1?"
+ SAY_MEET_NUDGE_9:0 ""
+
+ # "still waiting"
+ SAY_MEET_NUDGE_10:0 ""
+
+ # meet_noshow: It waited at {place} for the player's 1v1 and they never came or never shot; it leaves.
+
+ # "no show. typical"
+ SAY_MEET_NOSHOW_1:0 ""
+
+ # "waited at {place}, you never came"
+ SAY_MEET_NOSHOW_2:0 ""
+
+ # "guess you chickened out {name}"
+ SAY_MEET_NOSHOW_3:0 ""
+
+ # "bored, leaving"
+ SAY_MEET_NOSHOW_4:0 ""
+
+ # "ok I'm off. next time"
+ SAY_MEET_NOSHOW_5:0 ""
+
+ # "{name} talks big, never shows"
+ SAY_MEET_NOSHOW_6:0 ""
+
+ # "nvm then"
+ SAY_MEET_NOSHOW_7:0 ""
+
+ # "too slow, gone"
+ SAY_MEET_NOSHOW_8:0 ""
+
+ # "waste of time"
+ SAY_MEET_NOSHOW_9:0 ""
+
+ # "another time maybe"
+ SAY_MEET_NOSHOW_10:0 ""
+
+ # gcmd_attack_ack: A member acknowledges "attack my target".
+
+ # "attacking {target}"
+ SAY_GCMD_ATTACK_ACK_1:0 ""
+
+ # "roger"
+ SAY_GCMD_ATTACK_ACK_2:0 ""
+
+ # "{target}, ok"
+ SAY_GCMD_ATTACK_ACK_3:0 ""
+
+ # "switching"
+ SAY_GCMD_ATTACK_ACK_4:0 ""
+
+ # "locked"
+ SAY_GCMD_ATTACK_ACK_5:0 ""
+
+ # "focusing {target}"
+ SAY_GCMD_ATTACK_ACK_6:0 ""
+
+ # "finally, something to shoot"
+ SAY_GCMD_ATTACK_ACK_7:0 ""
+
+ # "already on it {:P}"
+ SAY_GCMD_ATTACK_ACK_8:0 ""
+
+ # gcmd_follow_ack: A member acknowledges "follow me".
+
+ # "following"
+ SAY_GCMD_FOLLOW_ACK_1:0 ""
+
+ # "right behind you"
+ SAY_GCMD_FOLLOW_ACK_2:0 ""
+
+ # "lead the way"
+ SAY_GCMD_FOLLOW_ACK_3:0 ""
+
+ # "on your six"
+ SAY_GCMD_FOLLOW_ACK_4:0 ""
+
+ # "wait up"
+ SAY_GCMD_FOLLOW_ACK_5:0 ""
+
+ # "slow down {lol}"
+ SAY_GCMD_FOLLOW_ACK_6:0 ""
+
+ # "coming"
+ SAY_GCMD_FOLLOW_ACK_7:0 ""
+
+ # "on you"
+ SAY_GCMD_FOLLOW_ACK_8:0 ""
+
+ # "ok, following"
+ SAY_GCMD_FOLLOW_ACK_9:0 ""
+
+ # gcmd_regroup_ack: A member acknowledges "regroup at".
+
+ # "coming to {place}"
+ SAY_GCMD_REGROUP_ACK_1:0 ""
+
+ # "regrouping"
+ SAY_GCMD_REGROUP_ACK_2:0 ""
+
+ # "ok, 20 sec"
+ SAY_GCMD_REGROUP_ACK_3:0 ""
+
+ # "there in a sec"
+ SAY_GCMD_REGROUP_ACK_4:0 ""
+
+ # "where exactly?"
+ SAY_GCMD_REGROUP_ACK_5:0 ""
+
+ # "coming, low on hp"
+ SAY_GCMD_REGROUP_ACK_6:0 ""
+
+ # "regrouping at {place}"
+ SAY_GCMD_REGROUP_ACK_7:0 ""
+
+ # "be right there"
+ SAY_GCMD_REGROUP_ACK_8:0 ""
+
+ # "ok, {place}"
+ SAY_GCMD_REGROUP_ACK_9:0 ""
+
+ # gcmd_hold_ack: A member acknowledges "hold position".
+
+ # "holding"
+ SAY_GCMD_HOLD_ACK_1:0 ""
+
+ # "ok, staying here"
+ SAY_GCMD_HOLD_ACK_2:0 ""
+
+ # "waiting"
+ SAY_GCMD_HOLD_ACK_3:0 ""
+
+ # "holding position"
+ SAY_GCMD_HOLD_ACK_4:0 ""
+
+ # "standing by"
+ SAY_GCMD_HOLD_ACK_5:0 ""
+
+ # "how long?"
+ SAY_GCMD_HOLD_ACK_6:0 ""
+
+ # "ok but hurry"
+ SAY_GCMD_HOLD_ACK_7:0 ""
+
+ # "ok"
+ SAY_GCMD_HOLD_ACK_8:0 ""
+
+ # "staying"
+ SAY_GCMD_HOLD_ACK_9:0 ""
+
+ # "holding here"
+ SAY_GCMD_HOLD_ACK_10:0 ""
+
+ # gcmd_retreat_ack: A member acknowledges "retreat".
+
+ # "pulling back"
+ SAY_GCMD_RETREAT_ACK_1:0 ""
+
+ # "out"
+ SAY_GCMD_RETREAT_ACK_2:0 ""
+
+ # "retreating"
+ SAY_GCMD_RETREAT_ACK_3:0 ""
+
+ # "running {lol}"
+ SAY_GCMD_RETREAT_ACK_4:0 ""
+
+ # "ok ok, going"
+ SAY_GCMD_RETREAT_ACK_5:0 ""
+
+ # "I could've won that {lol}"
+ SAY_GCMD_RETREAT_ACK_6:0 ""
+
+ # "leaving, cover me"
+ SAY_GCMD_RETREAT_ACK_7:0 ""
+
+ # "going"
+ SAY_GCMD_RETREAT_ACK_8:0 ""
+
+ # gcmd_jump_ack: A member acknowledges "jump to".
+
+ # "jumping to {map}"
+ SAY_GCMD_JUMP_ACK_1:0 ""
+
+ # "jumping"
+ SAY_GCMD_JUMP_ACK_2:0 ""
+
+ # "{map}? fine"
+ SAY_GCMD_JUMP_ACK_3:0 ""
+
+ # "following to {map}"
+ SAY_GCMD_JUMP_ACK_4:0 ""
+
+ # "jumping now"
+ SAY_GCMD_JUMP_ACK_5:0 ""
+
+ # "{map}, on it"
+ SAY_GCMD_JUMP_ACK_6:0 ""
+
+ # "right, {map}"
+ SAY_GCMD_JUMP_ACK_7:0 ""
+
+ # "with you, {map}"
+ SAY_GCMD_JUMP_ACK_8:0 ""
+
+ # gcmd_tag_ack: A member acknowledges the PvE "tag it" order: one hit for the reward and the objective credit.
+
+ # "tagged"
+ SAY_GCMD_TAG_ACK_1:0 ""
+
+ # "hit it"
+ SAY_GCMD_TAG_ACK_2:0 ""
+
+ # "got my hit on {target}"
+ SAY_GCMD_TAG_ACK_3:0 ""
+
+ # "tagged, staying back"
+ SAY_GCMD_TAG_ACK_4:0 ""
+
+ # "done, I'm on it"
+ SAY_GCMD_TAG_ACK_5:0 ""
+
+ # "tagged {:)}"
+ SAY_GCMD_TAG_ACK_6:0 ""
+
+ # "one shot in, ty"
+ SAY_GCMD_TAG_ACK_7:0 ""
+
+ # "tagged it"
+ SAY_GCMD_TAG_ACK_8:0 ""
+
+ # "hit"
+ SAY_GCMD_TAG_ACK_9:0 ""
+
+ # gcmd_arrived: A member got where it was ordered to.
+
+ # "in position"
+ SAY_GCMD_ARRIVED_1:0 ""
+
+ # "arrived"
+ SAY_GCMD_ARRIVED_2:0 ""
+
+ # "at {place}"
+ SAY_GCMD_ARRIVED_3:0 ""
+
+ # "made it"
+ SAY_GCMD_ARRIVED_4:0 ""
+
+ # "here, where's everyone?"
+ SAY_GCMD_ARRIVED_5:0 ""
+
+ # "in place"
+ SAY_GCMD_ARRIVED_6:0 ""
+
+ # "there"
+ SAY_GCMD_ARRIVED_7:0 ""
+
+ # "here now"
+ SAY_GCMD_ARRIVED_8:0 ""
+
+ # "in position at {place}"
+ SAY_GCMD_ARRIVED_9:0 ""
+
+ # "made it to {place}"
+ SAY_GCMD_ARRIVED_10:0 ""
+
+ # "arrived, {name}"
+ SAY_GCMD_ARRIVED_11:0 ""
+
+ # gate_talk: It talks about the {gate} galaxy gate on its company chat -- its parts, waves, rewards, its own runs.
+
+ # "still need parts for {gate}"
+ SAY_GATE_TALK_1:0 ""
+
+ # "anyone running {gate} later?"
+ SAY_GATE_TALK_2:0 ""
+
+ # "{gate} spins are killing me {ugh}"
+ SAY_GATE_TALK_3:0 ""
+
+ # "finally finished building {gate}"
+ SAY_GATE_TALK_4:0 ""
+
+ # "{gate} waves are no joke"
+ SAY_GATE_TALK_5:0 ""
+
+ # "who's done {gate} solo?"
+ SAY_GATE_TALK_6:0 ""
+
+ # "{gate} rewards are worth it"
+ SAY_GATE_TALK_7:0 ""
+
+ # "need a group for {gate}, not soloing that"
+ SAY_GATE_TALK_8:0 ""
+
+ # "spinning for {gate} parts again"
+ SAY_GATE_TALK_9:0 ""
+
+ # "the last wave of {gate} is brutal"
+ SAY_GATE_TALK_10:0 ""
+
+ # "did {gate} again, easy money"
+ SAY_GATE_TALK_11:0 ""
+
+ # "lost count of my {gate} runs"
+ SAY_GATE_TALK_12:0 ""
+
+ # "never done a gate, is {gate} hard?"
+ SAY_GATE_TALK_13:0 ""
+
+ # "how do you even build {gate}?"
+ SAY_GATE_TALK_14:0 ""
+
+ # "zeta is a nightmare with a weak ship"
+ SAY_GATE_TALK_15:0 ""
+
+ # "kappa took me forever"
+ SAY_GATE_TALK_16:0 ""
+
+ # "lambda boss hits like a truck"
+ SAY_GATE_TALK_17:0 ""
+
+ # "kronos crown or nothing"
+ SAY_GATE_TALK_18:0 ""
+
+ # "kuiper is a different beast"
+ SAY_GATE_TALK_19:0 ""
+
+ # "gates are where the LF-4s are"
+ SAY_GATE_TALK_20:0 ""
+
+ # "alpha beta gamma, the classic grind"
+ SAY_GATE_TALK_21:0 ""
+
+ # gate_talk_reply: Someone answers {name}, who was talking about the {gate} gate.
+
+ # "I need parts for {gate} too"
+ SAY_GATE_TALK_REPLY_1:0 ""
+
+ # "down for {gate} later"
+ SAY_GATE_TALK_REPLY_2:0 ""
+
+ # "{gate} is easy with a group"
+ SAY_GATE_TALK_REPLY_3:0 ""
+
+ # "bring a tank for {gate}"
+ SAY_GATE_TALK_REPLY_4:0 ""
+
+ # "spins are rigged {lol}"
+ SAY_GATE_TALK_REPLY_5:0 ""
+
+ # "how many parts you got?"
+ SAY_GATE_TALK_REPLY_6:0 ""
+
+ # "did it last week, worth it"
+ SAY_GATE_TALK_REPLY_7:0 ""
+
+ # "not touching {gate} again"
+ SAY_GATE_TALK_REPLY_8:0 ""
+
+ # "use your best ammo on the last wave"
+ SAY_GATE_TALK_REPLY_9:0 ""
+
+ # "inv me if you go"
+ SAY_GATE_TALK_REPLY_10:0 ""
+
+ # "gl {name}"
+ SAY_GATE_TALK_REPLY_11:0 ""
+
+ # "{gate}? brave {lol}"
+ SAY_GATE_TALK_REPLY_12:0 ""
+
+ # gate_cleared_gz: {name} (the player) just cleared the {gate} galaxy gate; a mate congratulates them.
+
+ # "gz on {gate} {name}"
+ SAY_GATE_CLEARED_GZ_1:0 ""
+
+ # "{gate} done? nice one"
+ SAY_GATE_CLEARED_GZ_2:0 ""
+
+ # "what did {gate} drop?"
+ SAY_GATE_CLEARED_GZ_3:0 ""
+
+ # "take me next time {name}"
+ SAY_GATE_CLEARED_GZ_4:0 ""
+
+ # "solo? respect"
+ SAY_GATE_CLEARED_GZ_5:0 ""
+
+ # "the crown! gz {name}"
+ SAY_GATE_CLEARED_GZ_6:0 ""
+
+ # "{gate} cleared, show off {lol}"
+ SAY_GATE_CLEARED_GZ_7:0 ""
+
+ # "how long did {gate} take you?"
+ SAY_GATE_CLEARED_GZ_8:0 ""
+
+ # "I'm still stuck on {gate} parts"
+ SAY_GATE_CLEARED_GZ_9:0 ""
+
+ # "nice, any LF-4s?"
+ SAY_GATE_CLEARED_GZ_10:0 ""
+
+ # "well flown {name}"
+ SAY_GATE_CLEARED_GZ_11:0 ""
+
+ # emperor_bomb_self: In a Hades run, Emperor Kristallon threw a sticky bomb on it; it warns its group.
+
+ # "bomb on me!"
+ SAY_EMPEROR_BOMB_SELF_1:0 ""
+
+ # "sticky bomb on me, stay away"
+ SAY_EMPEROR_BOMB_SELF_2:0 ""
+
+ # "I've got the bomb, moving off"
+ SAY_EMPEROR_BOMB_SELF_3:0 ""
+
+ # "get away from me, bomb"
+ SAY_EMPEROR_BOMB_SELF_4:0 ""
+
+ # "bomb! clear out"
+ SAY_EMPEROR_BOMB_SELF_5:0 ""
+
+ # "bomb carrier here, give me space"
+ SAY_EMPEROR_BOMB_SELF_6:0 ""
+
+ # "bomb on me, don't follow"
+ SAY_EMPEROR_BOMB_SELF_7:0 ""
+
+ # "bomb on me, ISH ready"
+ SAY_EMPEROR_BOMB_SELF_8:0 ""
+
+ # "waiting for red then ISH"
+ SAY_EMPEROR_BOMB_SELF_9:0 ""
+
+ # "ugh, bomb again"
+ SAY_EMPEROR_BOMB_SELF_10:0 ""
+
+ # "taking the bomb away from the group"
+ SAY_EMPEROR_BOMB_SELF_11:0 ""
+
+ # "why is it always me"
+ SAY_EMPEROR_BOMB_SELF_12:0 ""
+
+ # "no ISH, I'm just going to eat it"
+ SAY_EMPEROR_BOMB_SELF_13:0 ""
+
+ # emperor_bomb_player: In a Hades run, the sticky bomb landed on {name} (the player); a group mate warns them.
+
+ # "{name} bomb on you!"
+ SAY_EMPEROR_BOMB_PLAYER_1:0 ""
+
+ # "{name} get away from us, bomb"
+ SAY_EMPEROR_BOMB_PLAYER_2:0 ""
+
+ # "bomb on {name}, spread"
+ SAY_EMPEROR_BOMB_PLAYER_3:0 ""
+
+ # "{name} move! bomb"
+ SAY_EMPEROR_BOMB_PLAYER_4:0 ""
+
+ # "{name} has the bomb, everyone back off"
+ SAY_EMPEROR_BOMB_PLAYER_5:0 ""
+
+ # "take it away {name}"
+ SAY_EMPEROR_BOMB_PLAYER_6:0 ""
+
+ # "{name} sticky bomb, fly away from the group"
+ SAY_EMPEROR_BOMB_PLAYER_7:0 ""
+
+ # "bomb on {name}!"
+ SAY_EMPEROR_BOMB_PLAYER_8:0 ""
+
+ # "{name} ISH when it goes red"
+ SAY_EMPEROR_BOMB_PLAYER_9:0 ""
+
+ # "don't come near me {name} {lol}"
+ SAY_EMPEROR_BOMB_PLAYER_10:0 ""
+
+ # "careful {name}, it's on you"
+ SAY_EMPEROR_BOMB_PLAYER_11:0 ""
+
+ # "{name} you're ticking"
+ SAY_EMPEROR_BOMB_PLAYER_12:0 ""
+
+ # emperor_charge: In a Hades run, Emperor Kristallon's shock wave charged it {sign}; it calls its charge so the opposites keep apart.
+
+ # "I'm {sign}"
+ SAY_EMPEROR_CHARGE_1:0 ""
+
+ # "{sign} here"
+ SAY_EMPEROR_CHARGE_2:0 ""
+
+ # "{sign} on me, keep the opposites away"
+ SAY_EMPEROR_CHARGE_3:0 ""
+
+ # "charged {sign}, where are the others?"
+ SAY_EMPEROR_CHARGE_4:0 ""
+
+ # "{sign}, moving to my side"
+ SAY_EMPEROR_CHARGE_5:0 ""
+
+ # "{sign} again"
+ SAY_EMPEROR_CHARGE_6:0 ""
+
+ # "plus here, minus stay away"
+ SAY_EMPEROR_CHARGE_7:0 ""
+
+ # "positive, going left"
+ SAY_EMPEROR_CHARGE_8:0 ""
+
+ # "minus here, plus keep clear"
+ SAY_EMPEROR_CHARGE_9:0 ""
+
+ # "negative, going right"
+ SAY_EMPEROR_CHARGE_10:0 ""
+
+ # "shock wave! split by charge"
+ SAY_EMPEROR_CHARGE_11:0 ""
+
+ # "charges out, don't touch the other sign"
+ SAY_EMPEROR_CHARGE_12:0 ""
+
+ # "which one am I... {sign}"
+ SAY_EMPEROR_CHARGE_13:0 ""
+
+ # "{sign}{sign}{sign}"
+ SAY_EMPEROR_CHARGE_14:0 ""
+
+ # emperor_capsule: In a Hades run, Emperor Sibelon speeds off for a buff capsule (and lays mines when it gets it); a group mate calls it.
+
+ # "sibelon going for a capsule!"
+ SAY_EMPEROR_CAPSULE_1:0 ""
+
+ # "capsule run, chase it"
+ SAY_EMPEROR_CAPSULE_2:0 ""
+
+ # "it's getting a buff, focus it"
+ SAY_EMPEROR_CAPSULE_3:0 ""
+
+ # "there it goes again"
+ SAY_EMPEROR_CAPSULE_4:0 ""
+
+ # "mines incoming, spread"
+ SAY_EMPEROR_CAPSULE_5:0 ""
+
+ # "follow it, keep shooting"
+ SAY_EMPEROR_CAPSULE_6:0 ""
+
+ # "capsule! don't let it heal"
+ SAY_EMPEROR_CAPSULE_7:0 ""
+
+ # "speed boost on the emperor, careful"
+ SAY_EMPEROR_CAPSULE_8:0 ""
+
+ # "watch the mines when it picks it up"
+ SAY_EMPEROR_CAPSULE_9:0 ""
+
+ # "cut it off before the capsule"
+ SAY_EMPEROR_CAPSULE_10:0 ""
+
+ # "ugh, another buff"
+ SAY_EMPEROR_CAPSULE_11:0 ""
+
+ # "it's running {lol}"
+ SAY_EMPEROR_CAPSULE_12:0 ""
+
+ # emperor_decoys: In a Hades run, Emperor Lordakium jumped away and hid among decoys; a group mate calls it.
+
+ # "decoys! shoot them all"
+ SAY_EMPEROR_DECOYS_1:0 ""
+
+ # "which one is real?"
+ SAY_EMPEROR_DECOYS_2:0 ""
+
+ # "it's hiding again"
+ SAY_EMPEROR_DECOYS_3:0 ""
+
+ # "decoys up"
+ SAY_EMPEROR_DECOYS_4:0 ""
+
+ # "I'll take the left one"
+ SAY_EMPEROR_DECOYS_5:0 ""
+
+ # "I'll take the right one"
+ SAY_EMPEROR_DECOYS_6:0 ""
+
+ # "three of them, go go"
+ SAY_EMPEROR_DECOYS_7:0 ""
+
+ # "split up, one each"
+ SAY_EMPEROR_DECOYS_8:0 ""
+
+ # "tap each one, the real one will show"
+ SAY_EMPEROR_DECOYS_9:0 ""
+
+ # "find it before it heals"
+ SAY_EMPEROR_DECOYS_10:0 ""
+
+ # "not the decoys again {ugh}"
+ SAY_EMPEROR_DECOYS_11:0 ""
+
+ # "shell game time {lol}"
+ SAY_EMPEROR_DECOYS_12:0 ""
+
+ # emperor_found: In a Hades run, the real Emperor Lordakium was found among the decoys -- by {name}, or by it; it tells the group.
+
+ # "found it!"
+ SAY_EMPEROR_FOUND_1:0 ""
+
+ # "this one's real, on me"
+ SAY_EMPEROR_FOUND_2:0 ""
+
+ # "got the real one, focus here"
+ SAY_EMPEROR_FOUND_3:0 ""
+
+ # "real one here!"
+ SAY_EMPEROR_FOUND_4:0 ""
+
+ # "{name} found it, everyone on {name}'s target"
+ SAY_EMPEROR_FOUND_5:0 ""
+
+ # "{name} first try?"
+ SAY_EMPEROR_FOUND_6:0 ""
+
+ # "there it is, go go"
+ SAY_EMPEROR_FOUND_7:0 ""
+
+ # "found, focus!"
+ SAY_EMPEROR_FOUND_8:0 ""
+
+ # "real one located"
+ SAY_EMPEROR_FOUND_9:0 ""
+
+ # "finally, the real one"
+ SAY_EMPEROR_FOUND_10:0 ""
+
+ # "good eye {name}"
+ SAY_EMPEROR_FOUND_11:0 ""
+
+ # "lucky shot {name} {lol}"
+ SAY_EMPEROR_FOUND_12:0 ""
+
+ # hades_tell: In a Hades run, group mate {name} has missed something -- the sticky bomb on it, its {sign} charge next to the opposites, or a mine under it -- and it tells them.
+
+ # "{name} bomb on you, get away from us!"
+ SAY_HADES_TELL_1:0 ""
+
+ # "{name} MOVE, you have the bomb"
+ SAY_HADES_TELL_2:0 ""
+
+ # "{name} you're carrying the bomb, fly off"
+ SAY_HADES_TELL_3:0 ""
+
+ # "{name} bomb!! away from the group"
+ SAY_HADES_TELL_4:0 ""
+
+ # "{name} you're ticking, go go go"
+ SAY_HADES_TELL_5:0 ""
+
+ # "{name} take the bomb away pls"
+ SAY_HADES_TELL_6:0 ""
+
+ # "{name} ISH when it goes red, and get away from us"
+ SAY_HADES_TELL_7:0 ""
+
+ # "{name} you're {sign}, wrong side!"
+ SAY_HADES_TELL_8:0 ""
+
+ # "{name} other side, you're {sign}"
+ SAY_HADES_TELL_9:0 ""
+
+ # "{name} get to the {sign} side"
+ SAY_HADES_TELL_10:0 ""
+
+ # "{name} you're hurting us, go to your side"
+ SAY_HADES_TELL_11:0 ""
+
+ # "{name} check your charge, split!"
+ SAY_HADES_TELL_12:0 ""
+
+ # "{name} mine under you!"
+ SAY_HADES_TELL_13:0 ""
+
+ # "{name} move, you're on a mine"
+ SAY_HADES_TELL_14:0 ""
+
+ # "{name} careful, mine right next to you"
+ SAY_HADES_TELL_15:0 ""
+
+ # "{name} get off that mine"
+ SAY_HADES_TELL_16:0 ""
+
+ # "{name} move!!"
+ SAY_HADES_TELL_17:0 ""
+
+ # "{name} wake up {lol}"
+ SAY_HADES_TELL_18:0 ""
+
+ # "{name} hello?? move"
+ SAY_HADES_TELL_19:0 ""
+
+ # hades_told: In a Hades run it missed the sticky bomb on it, its charge or a mine by it; {name} told it, and it answers as it moves.
+
+ # "oops, moving"
+ SAY_HADES_TOLD_1:0 ""
+
+ # "sorry!"
+ SAY_HADES_TOLD_2:0 ""
+
+ # "didn't see it, ty {name}"
+ SAY_HADES_TOLD_3:0 ""
+
+ # "whoops"
+ SAY_HADES_TOLD_4:0 ""
+
+ # "omg moving"
+ SAY_HADES_TOLD_5:0 ""
+
+ # "taking it away, sorry"
+ SAY_HADES_TOLD_6:0 ""
+
+ # "didn't even see the bomb"
+ SAY_HADES_TOLD_7:0 ""
+
+ # "wrong side, sorry"
+ SAY_HADES_TOLD_8:0 ""
+
+ # "thought I was the other one"
+ SAY_HADES_TOLD_9:0 ""
+
+ # "didn't see that mine"
+ SAY_HADES_TOLD_10:0 ""
+
+ # "ty, nearly ate that mine"
+ SAY_HADES_TOLD_11:0 ""
+
+ # "brain lag {lol}"
+ SAY_HADES_TOLD_12:0 ""
+
+ # "first time here, still learning"
+ SAY_HADES_TOLD_13:0 ""
+
+ # eternal_talk: It talks about the Eternal Black Light Gate on its company chat: whether to go in, the boosters, the Strokelight, the shards -- its own furthest wave {furthest} if it has run it ({cpus} Eternal CPUs held, or none).
+
+ # "anyone tried the eternal gate yet?"
+ SAY_ETERNAL_TALK_1:0 ""
+
+ # "is the eternal gate worth a CPU?"
+ SAY_ETERNAL_TALK_2:0 ""
+
+ # "the eternal gate is off the x-8 gate, right?"
+ SAY_ETERNAL_TALK_3:0 ""
+
+ # "heard the eternal goes in laps of 50 waves"
+ SAY_ETERNAL_TALK_4:0 ""
+
+ # "heard the strokelight fires rockets that chase you"
+ SAY_ETERNAL_TALK_5:0 ""
+
+ # "black light shards only come out of the eternal gate"
+ SAY_ETERNAL_TALK_6:0 ""
+
+ # "the eternal gate is solo, no group can carry you"
+ SAY_ETERNAL_TALK_7:0 ""
+
+ # "everyone says take damage cards early in the eternal"
+ SAY_ETERNAL_TALK_8:0 ""
+
+ # "got {cpus} eternal CPUs sitting in the hangar"
+ SAY_ETERNAL_TALK_9:0 ""
+
+ # "{cpus} CPUs and I still haven't gone in"
+ SAY_ETERNAL_TALK_10:0 ""
+
+ # "my best in the eternal is wave {furthest}"
+ SAY_ETERNAL_TALK_11:0 ""
+
+ # "wave {furthest} in the eternal, can't get past it"
+ SAY_ETERNAL_TALK_12:0 ""
+
+ # "going for wave {furthest} again tonight"
+ SAY_ETERNAL_TALK_13:0 ""
+
+ # "the second lap is a different game"
+ SAY_ETERNAL_TALK_14:0 ""
+
+ # "damage cards early, then hp, worked for me"
+ SAY_ETERNAL_TALK_15:0 ""
+
+ # "died to the strokelight's rocket, again"
+ SAY_ETERNAL_TALK_16:0 ""
+
+ # "not going in till my ship is full elite"
+ SAY_ETERNAL_TALK_17:0 ""
+
+ # "might try the eternal tonight, {cpus} CPUs to burn"
+ SAY_ETERNAL_TALK_18:0 ""
+
+ # "no eternal CPUs left, need to craft one"
+ SAY_ETERNAL_TALK_19:0 ""
+
+ # "need black light shards for modules, eternal gate it is"
+ SAY_ETERNAL_TALK_20:0 ""
+
+ # "the strokelight's rockets fly at half your speed, keep moving"
+ SAY_ETERNAL_TALK_21:0 ""
+
+ # "the escorts in there only fight if you hit them"
+ SAY_ETERNAL_TALK_22:0 ""
+
+ # "uri stops after round 153 in the eternal, credits keep coming till the 10T cap, the rest keeps scaling"
+ SAY_ETERNAL_TALK_23:0 ""
+
+ # "you can leave at the end of a lap and keep the run"
+ SAY_ETERNAL_TALK_24:0 ""
+
+ # "die mid-lap in the eternal and the run is gone"
+ SAY_ETERNAL_TALK_25:0 ""
+
+ # "eternal gate is a black hole for CPUs"
+ SAY_ETERNAL_TALK_26:0 ""
+
+ # "gold cards are double the blue ones, grab them"
+ SAY_ETERNAL_TALK_27:0 ""
+
+ # eternal_talk_reply: Someone answers {name}, who was talking about the Eternal Gate; by whether the one answering has run it (its best wave {furthest}).
+
+ # "not yet, scared to waste a CPU"
+ SAY_ETERNAL_TALK_REPLY_1:0 ""
+
+ # "saving mine for when I'm stronger"
+ SAY_ETERNAL_TALK_REPLY_2:0 ""
+
+ # "I got to wave {furthest}"
+ SAY_ETERNAL_TALK_REPLY_3:0 ""
+
+ # "wave {furthest} is my best so far"
+ SAY_ETERNAL_TALK_REPLY_4:0 ""
+
+ # "the waves with the attends hurt the most"
+ SAY_ETERNAL_TALK_REPLY_5:0 ""
+
+ # "heard it gets nasty after the first lap"
+ SAY_ETERNAL_TALK_REPLY_6:0 ""
+
+ # "let us know how far you get"
+ SAY_ETERNAL_TALK_REPLY_7:0 ""
+
+ # "shards for modules, that's the only reason to go"
+ SAY_ETERNAL_TALK_REPLY_8:0 ""
+
+ # "I'll try it this weekend"
+ SAY_ETERNAL_TALK_REPLY_9:0 ""
+
+ # "it's solo in there, nobody can help you"
+ SAY_ETERNAL_TALK_REPLY_10:0 ""
+
+ # "gold cards, always gold cards"
+ SAY_ETERNAL_TALK_REPLY_11:0 ""
+
+ # "someone said evasion cards are underrated"
+ SAY_ETERNAL_TALK_REPLY_12:0 ""
+
+ # "go full damage cards {lol}"
+ SAY_ETERNAL_TALK_REPLY_13:0 ""
+
+ # "the strokelight wrecked a mate of mine"
+ SAY_ETERNAL_TALK_REPLY_14:0 ""
+
+ # "a CPU sink {ugh}"
+ SAY_ETERNAL_TALK_REPLY_15:0 ""
+
+ # "eternal gate is endgame stuff, not for me yet"
+ SAY_ETERNAL_TALK_REPLY_16:0 ""
+
+ # "craft more CPUs at the assembly"
+ SAY_ETERNAL_TALK_REPLY_17:0 ""
+
+ # eternal_died: Its own Eternal Gate run just ended: destroyed at wave {wave} (its best {furthest}); it tells its company.
+
+ # "died at wave {wave} in the eternal"
+ SAY_ETERNAL_DIED_1:0 ""
+
+ # "eternal run over, wave {wave}"
+ SAY_ETERNAL_DIED_2:0 ""
+
+ # "wave {wave}, that's my eternal run done"
+ SAY_ETERNAL_DIED_3:0 ""
+
+ # "lost my eternal run at wave {wave}"
+ SAY_ETERNAL_DIED_4:0 ""
+
+ # "the eternal ate me at wave {wave}"
+ SAY_ETERNAL_DIED_5:0 ""
+
+ # "one life in there, gone at wave {wave}"
+ SAY_ETERNAL_DIED_6:0 ""
+
+ # "new best: wave {wave}!"
+ SAY_ETERNAL_DIED_7:0 ""
+
+ # "wave {wave}, further than ever"
+ SAY_ETERNAL_DIED_8:0 ""
+
+ # "short of my best ({furthest}) this time"
+ SAY_ETERNAL_DIED_9:0 ""
+
+ # "the strokelight got me"
+ SAY_ETERNAL_DIED_10:0 ""
+
+ # "should have taken more hp cards {ugh}"
+ SAY_ETERNAL_DIED_11:0 ""
+
+ # "there goes a CPU"
+ SAY_ETERNAL_DIED_12:0 ""
+
+ # eternal_died_reply: Someone answers {name}, whose Eternal Gate run just ended at wave {wave}.
+
+ # "wave {wave} is good going"
+ SAY_ETERNAL_DIED_REPLY_1:0 ""
+
+ # "what got you?"
+ SAY_ETERNAL_DIED_REPLY_2:0 ""
+
+ # "next run"
+ SAY_ETERNAL_DIED_REPLY_3:0 ""
+
+ # "what cards did you take?"
+ SAY_ETERNAL_DIED_REPLY_4:0 ""
+
+ # "better than my best"
+ SAY_ETERNAL_DIED_REPLY_5:0 ""
+
+ # "I got further {lol}"
+ SAY_ETERNAL_DIED_REPLY_6:0 ""
+
+ # "take hp cards early"
+ SAY_ETERNAL_DIED_REPLY_7:0 ""
+
+ # "the second lap is brutal"
+ SAY_ETERNAL_DIED_REPLY_8:0 ""
+
+ # "{gz} on the run anyway"
+ SAY_ETERNAL_DIED_REPLY_9:0 ""
+
+ # eternal_lap: It just cleared lap {lap} of its Eternal Gate run (the Strokelight down) -- going on, or out with the run saved.
+
+ # "strokelight down, lap {lap} done"
+ SAY_ETERNAL_LAP_1:0 ""
+
+ # "eternal lap {lap} cleared"
+ SAY_ETERNAL_LAP_2:0 ""
+
+ # "killed the strokelight!"
+ SAY_ETERNAL_LAP_3:0 ""
+
+ # "lap {lap} of the eternal, done"
+ SAY_ETERNAL_LAP_4:0 ""
+
+ # "wave {wave} cleared, the strokelight is dead"
+ SAY_ETERNAL_LAP_5:0 ""
+
+ # "made it through lap {lap}"
+ SAY_ETERNAL_LAP_6:0 ""
+
+ # "on to the next lap, wish me luck"
+ SAY_ETERNAL_LAP_7:0 ""
+
+ # "going on, aliens 80% stronger now {ugh}"
+ SAY_ETERNAL_LAP_8:0 ""
+
+ # "out with the run saved, back later"
+ SAY_ETERNAL_LAP_9:0 ""
+
+ # "saved the run, not risking the next lap yet"
+ SAY_ETERNAL_LAP_10:0 ""
+
+ # "those shards add up"
+ SAY_ETERNAL_LAP_11:0 ""
+
+ # "the rockets nearly had me"
+ SAY_ETERNAL_LAP_12:0 ""
+
+ # eternal_lap_reply: Someone answers {name}, who just cleared lap {lap} of its Eternal Gate run.
+
+ # "how many shards?"
+ SAY_ETERNAL_LAP_REPLY_1:0 ""
+
+ # "strokelight down, respect"
+ SAY_ETERNAL_LAP_REPLY_2:0 ""
+
+ # "go on!"
+ SAY_ETERNAL_LAP_REPLY_3:0 ""
+
+ # "what cards?"
+ SAY_ETERNAL_LAP_REPLY_4:0 ""
+
+ # "lap {lap}, nice"
+ SAY_ETERNAL_LAP_REPLY_5:0 ""
+
+ # "I haven't even gone in yet"
+ SAY_ETERNAL_LAP_REPLY_6:0 ""
+
+ # "I'm stuck on my first lap {ugh}"
+ SAY_ETERNAL_LAP_REPLY_7:0 ""
+
+ # "carry me {lol}"
+ SAY_ETERNAL_LAP_REPLY_8:0 ""
+
+ # handin_boost_ask_group: Its mission ({mission}) is done and pays big in experience or honour; before handing it in it asks the group for {boosts}.
+
+ # "{mission} is done, anyone got {boosts} to pop before I hand it in?"
+ SAY_HANDIN_BOOST_ASK_GROUP_1:0 ""
+
+ # "hold on, handing in {mission} -- {boosts} up anyone?"
+ SAY_HANDIN_BOOST_ASK_GROUP_2:0 ""
+
+ # "big hand-in coming, {boosts} pls if you have them"
+ SAY_HANDIN_BOOST_ASK_GROUP_3:0 ""
+
+ # "anyone running {boosts}? {mission} pays a lot"
+ SAY_HANDIN_BOOST_ASK_GROUP_4:0 ""
+
+ # "pop {boosts} if you got them, cashing in {mission}"
+ SAY_HANDIN_BOOST_ASK_GROUP_5:0 ""
+
+ # "{boosts} anyone? want the most out of {mission}"
+ SAY_HANDIN_BOOST_ASK_GROUP_6:0 ""
+
+ # "would be a waste to hand in {mission} without {boosts} {lol}"
+ SAY_HANDIN_BOOST_ASK_GROUP_7:0 ""
+
+ # "{boosts} anyone? handing in {mission}"
+ SAY_HANDIN_BOOST_ASK_GROUP_8:0 ""
+
+ # "before I hand in {mission}: {boosts}?"
+ SAY_HANDIN_BOOST_ASK_GROUP_9:0 ""
+
+ # "{boosts} would be great for {mission}"
+ SAY_HANDIN_BOOST_ASK_GROUP_10:0 ""
+
+ # "{mission} hand-in, {boosts} please"
+ SAY_HANDIN_BOOST_ASK_GROUP_11:0 ""
+
+ # "who's got {boosts}? {mission} is ready"
+ SAY_HANDIN_BOOST_ASK_GROUP_12:0 ""
+
+ # handin_boost_ask_lf: Its mission ({mission}) is done and pays big; it asks its company for a group running {boosts} before handing it in.
+
+ # "LF group with {boosts}, big hand-in on {mission}"
+ SAY_HANDIN_BOOST_ASK_LF_1:0 ""
+
+ # "anyone running {boosts}? need a group for a hand-in"
+ SAY_HANDIN_BOOST_ASK_LF_2:0 ""
+
+ # "inv pls if you have {boosts} up, handing in {mission}"
+ SAY_HANDIN_BOOST_ASK_LF_3:0 ""
+
+ # "looking for {boosts} for a few min, {mission} pays a lot"
+ SAY_HANDIN_BOOST_ASK_LF_4:0 ""
+
+ # "need {boosts} for a hand-in, anyone?"
+ SAY_HANDIN_BOOST_ASK_LF_5:0 ""
+
+ # "group with {boosts}? quick hand-in, I leave after"
+ SAY_HANDIN_BOOST_ASK_LF_6:0 ""
+
+ # "need {boosts} quick for {mission}"
+ SAY_HANDIN_BOOST_ASK_LF_7:0 ""
+
+ # "anyone with {boosts} running? short group, big hand-in"
+ SAY_HANDIN_BOOST_ASK_LF_8:0 ""
+
+ # "{boosts} pls, {mission} hand-in"
+ SAY_HANDIN_BOOST_ASK_LF_9:0 ""
+
+ # "inv me if you've got {boosts}, 2 minutes"
+ SAY_HANDIN_BOOST_ASK_LF_10:0 ""
+
+ # "looking for a group with {boosts} for {mission}"
+ SAY_HANDIN_BOOST_ASK_LF_11:0 ""
+
+ # "who has {boosts}? I'll be quick"
+ SAY_HANDIN_BOOST_ASK_LF_12:0 ""
+
+ # handin_boost_invite: It runs {boost} and has just taken {name} into its group for a boosted hand-in.
+
+ # "inv sent {name}, {boost} is up"
+ SAY_HANDIN_BOOST_INVITE_1:0 ""
+
+ # "got {boost} running, come in {name}"
+ SAY_HANDIN_BOOST_INVITE_2:0 ""
+
+ # "{name} inv'd, enjoy the {boost}"
+ SAY_HANDIN_BOOST_INVITE_3:0 ""
+
+ # "sent, {boost} on"
+ SAY_HANDIN_BOOST_INVITE_4:0 ""
+
+ # "here {name}, {boost} is on"
+ SAY_HANDIN_BOOST_INVITE_5:0 ""
+
+ # "inv. don't forget to thank me {lol}"
+ SAY_HANDIN_BOOST_INVITE_6:0 ""
+
+ # "inv sent, {boost} is on {name}"
+ SAY_HANDIN_BOOST_INVITE_7:0 ""
+
+ # "{name} come in, {boost} running"
+ SAY_HANDIN_BOOST_INVITE_8:0 ""
+
+ # "here {name}, {boost} up"
+ SAY_HANDIN_BOOST_INVITE_9:0 ""
+
+ # "{boost} on, hand it in {name}"
+ SAY_HANDIN_BOOST_INVITE_10:0 ""
+
+ # "{name}, in you go, {boost} is up"
+ SAY_HANDIN_BOOST_INVITE_11:0 ""
+
+ # "inv {name}, {boost} active"
+ SAY_HANDIN_BOOST_INVITE_12:0 ""
+
+ # gcmd_aliens_ack: A member acknowledges "attack aliens": it farms the aliens about the player.
+
+ # "on the aliens"
+ SAY_GCMD_ALIENS_ACK_1:0 ""
+
+ # "farming"
+ SAY_GCMD_ALIENS_ACK_2:0 ""
+
+ # "clearing them"
+ SAY_GCMD_ALIENS_ACK_3:0 ""
+
+ # "killing everything near you"
+ SAY_GCMD_ALIENS_ACK_4:0 ""
+
+ # "got it, aliens"
+ SAY_GCMD_ALIENS_ACK_5:0 ""
+
+ # "finally, some loot"
+ SAY_GCMD_ALIENS_ACK_6:0 ""
+
+ # "free uridium {:D}"
+ SAY_GCMD_ALIENS_ACK_7:0 ""
+
+ # "pulling them off you"
+ SAY_GCMD_ALIENS_ACK_8:0 ""
+
+ # "I take the left ones"
+ SAY_GCMD_ALIENS_ACK_9:0 ""
+
+ # gcmd_defend_me_ack: A member acknowledges "defend me": it stays by the player and goes for whoever attacks them.
+
+ # "got your back"
+ SAY_GCMD_DEFEND_ME_ACK_1:0 ""
+
+ # "covering you"
+ SAY_GCMD_DEFEND_ME_ACK_2:0 ""
+
+ # "nobody touches you"
+ SAY_GCMD_DEFEND_ME_ACK_3:0 ""
+
+ # "escorting"
+ SAY_GCMD_DEFEND_ME_ACK_4:0 ""
+
+ # "staying close"
+ SAY_GCMD_DEFEND_ME_ACK_5:0 ""
+
+ # "bodyguard mode {lol}"
+ SAY_GCMD_DEFEND_ME_ACK_6:0 ""
+
+ # "let them come"
+ SAY_GCMD_DEFEND_ME_ACK_7:0 ""
+
+ # "watching your six"
+ SAY_GCMD_DEFEND_ME_ACK_8:0 ""
+
+ # "I'll keep them off you"
+ SAY_GCMD_DEFEND_ME_ACK_9:0 ""
+
+ # gcmd_defend_base_ack: A member acknowledges "defend base": it goes to {base} and guards it.
+
+ # "omw to {base}"
+ SAY_GCMD_DEFEND_BASE_ACK_1:0 ""
+
+ # "guarding {base}"
+ SAY_GCMD_DEFEND_BASE_ACK_2:0 ""
+
+ # "heading to the base"
+ SAY_GCMD_DEFEND_BASE_ACK_3:0 ""
+
+ # "on the station"
+ SAY_GCMD_DEFEND_BASE_ACK_4:0 ""
+
+ # "defending"
+ SAY_GCMD_DEFEND_BASE_ACK_5:0 ""
+
+ # "going, {base}"
+ SAY_GCMD_DEFEND_BASE_ACK_6:0 ""
+
+ # "nobody takes our rock"
+ SAY_GCMD_DEFEND_BASE_ACK_7:0 ""
+
+ # "I hope they bring friends"
+ SAY_GCMD_DEFEND_BASE_ACK_8:0 ""
+
+ # "on guard"
+ SAY_GCMD_DEFEND_BASE_ACK_9:0 ""
+
+ # gcmd_free_ack: The player lifted its order ("as you were"): back to its own business.
+
+ # "back to farming"
+ SAY_GCMD_FREE_ACK_1:0 ""
+
+ # "free to roam"
+ SAY_GCMD_FREE_ACK_2:0 ""
+
+ # "call if you need me"
+ SAY_GCMD_FREE_ACK_3:0 ""
+
+ # "doing my own thing then"
+ SAY_GCMD_FREE_ACK_4:0 ""
+
+ # "ok, on my own"
+ SAY_GCMD_FREE_ACK_5:0 ""
+
+ # "off I go"
+ SAY_GCMD_FREE_ACK_6:0 ""
+
+ # gcmd_formation_ack: The player set the group formation ({formation}); one member says so.
+
+ # "{formation}, got it"
+ SAY_GCMD_FORMATION_ACK_1:0 ""
+
+ # "forming up"
+ SAY_GCMD_FORMATION_ACK_2:0 ""
+
+ # "in formation"
+ SAY_GCMD_FORMATION_ACK_3:0 ""
+
+ # "{formation} it is"
+ SAY_GCMD_FORMATION_ACK_4:0 ""
+
+ # "moving into place"
+ SAY_GCMD_FORMATION_ACK_5:0 ""
+
+ # "fancy {lol}"
+ SAY_GCMD_FORMATION_ACK_6:0 ""
+
+ # "tight formation, nice"
+ SAY_GCMD_FORMATION_ACK_7:0 ""
+
+ # "{formation}, ok"
+ SAY_GCMD_FORMATION_ACK_8:0 ""
+
+ # "in {formation}"
+ SAY_GCMD_FORMATION_ACK_9:0 ""
+
+ # "formation set"
+ SAY_GCMD_FORMATION_ACK_10:0 ""
+
+ # gcmd_event_ack: A member acknowledges an order to join a daily event (ctx event: its name -- the Demaner Freighter, Ice Meteoroids, Capture the Beacon, Team Deathmatch, Spaceball, the Invasion Gate, Crazy Cubikon).
+
+ # "heading in"
+ SAY_GCMD_EVENT_ACK_1:0 ""
+
+ # "{event}, on my way"
+ SAY_GCMD_EVENT_ACK_2:0 ""
+
+ # "{ok}, {event} it is"
+ SAY_GCMD_EVENT_ACK_3:0 ""
+
+ # "right, joining you"
+ SAY_GCMD_EVENT_ACK_4:0 ""
+
+ # "let's get those boxes"
+ SAY_GCMD_EVENT_ACK_5:0 ""
+
+ # "finally, been waiting for {event}"
+ SAY_GCMD_EVENT_ACK_6:0 ""
+
+ # "in, stay close"
+ SAY_GCMD_EVENT_ACK_7:0 ""
+
+ # gcmd_cant: A member truly cannot follow the order right now; it says why (ctx: dead, gate (inside a gate run), trip (on its way to its gate for a run, not in it yet), repairing, target, base; a daily event order: none (nothing there now -- no Freighter on the ring, no round, no Meteoroid it can take), level (too low for it), far (no way there)).
+
+ # "I'm dead, give me a min"
+ SAY_GCMD_CANT_1:0 ""
+
+ # "dead, respawning"
+ SAY_GCMD_CANT_2:0 ""
+
+ # "popped, back soon"
+ SAY_GCMD_CANT_3:0 ""
+
+ # "in a gate run, after"
+ SAY_GCMD_CANT_4:0 ""
+
+ # "can't, I'm inside a gate"
+ SAY_GCMD_CANT_5:0 ""
+
+ # "stuck in the gate till it ends"
+ SAY_GCMD_CANT_6:0 ""
+
+ # "on my way to the gate"
+ SAY_GCMD_CANT_7:0 ""
+
+ # "heading for my gate, after"
+ SAY_GCMD_CANT_8:0 ""
+
+ # "omw into the gate run"
+ SAY_GCMD_CANT_9:0 ""
+
+ # "can't, going to my gate"
+ SAY_GCMD_CANT_10:0 ""
+
+ # "repairing, I'll come after"
+ SAY_GCMD_CANT_11:0 ""
+
+ # "need to repair first, then omw"
+ SAY_GCMD_CANT_12:0 ""
+
+ # "low hp, coming once fixed"
+ SAY_GCMD_CANT_13:0 ""
+
+ # "what target?"
+ SAY_GCMD_CANT_14:0 ""
+
+ # "lock something first"
+ SAY_GCMD_CANT_15:0 ""
+
+ # "nothing locked"
+ SAY_GCMD_CANT_16:0 ""
+
+ # "what base?"
+ SAY_GCMD_CANT_17:0 ""
+
+ # "no base to defend"
+ SAY_GCMD_CANT_18:0 ""
+
+ # "nothing there right now"
+ SAY_GCMD_CANT_19:0 ""
+
+ # "nothing to go for yet"
+ SAY_GCMD_CANT_20:0 ""
+
+ # "too low for that one"
+ SAY_GCMD_CANT_21:0 ""
+
+ # "not my level yet"
+ SAY_GCMD_CANT_22:0 ""
+
+ # "can't get there from here"
+ SAY_GCMD_CANT_23:0 ""
+
+ # "no way through to it"
+ SAY_GCMD_CANT_24:0 ""
+
+ # "give me a sec"
+ SAY_GCMD_CANT_25:0 ""
+
+ # "one sec"
+ SAY_GCMD_CANT_26:0 ""
+
+ # "wait"
+ SAY_GCMD_CANT_27:0 ""
+
+ # "soon"
+ SAY_GCMD_CANT_28:0 ""
+
+ # "low hp, wait"
+ SAY_GCMD_CANT_29:0 ""
+
+ # "I'm dead {lol}"
+ SAY_GCMD_CANT_30:0 ""
+
+ # "say again? no target"
+ SAY_GCMD_CANT_31:0 ""
+
+ # "ping it on the map?"
+ SAY_GCMD_CANT_32:0 ""
+
+ # "huh? lock it first"
+ SAY_GCMD_CANT_33:0 ""
+
+ # gcmd_attack_done: The target it was ordered onto ({target}) is down or gone; it says so and falls back to its standing order.
+
+ # "{target} down"
+ SAY_GCMD_ATTACK_DONE_1:0 ""
+
+ # "target down"
+ SAY_GCMD_ATTACK_DONE_2:0 ""
+
+ # "next?"
+ SAY_GCMD_ATTACK_DONE_3:0 ""
+
+ # "back on you"
+ SAY_GCMD_ATTACK_DONE_4:0 ""
+
+ # "that one hurt {ugh}"
+ SAY_GCMD_ATTACK_DONE_5:0 ""
+
+ # "clean"
+ SAY_GCMD_ATTACK_DONE_6:0 ""
+
+ # "{target} is down"
+ SAY_GCMD_ATTACK_DONE_7:0 ""
+
+ # "got {target}"
+ SAY_GCMD_ATTACK_DONE_8:0 ""
+
+ # "done, what's next?"
+ SAY_GCMD_ATTACK_DONE_9:0 ""
+
+ # gcmd_missions_report: The player asked for its missions; it lists them ({missions}: each a block with its progress).
+
+ # "{missions}"
+ SAY_GCMD_MISSIONS_REPORT_1:0 ""
+
+ # "on {missions}"
+ SAY_GCMD_MISSIONS_REPORT_2:0 ""
+
+ # "doing {missions}"
+ SAY_GCMD_MISSIONS_REPORT_3:0 ""
+
+ # "got {missions}"
+ SAY_GCMD_MISSIONS_REPORT_4:0 ""
+
+ # "mine: {missions}"
+ SAY_GCMD_MISSIONS_REPORT_5:0 ""
+
+ # "{missions} rn"
+ SAY_GCMD_MISSIONS_REPORT_6:0 ""
+
+ # "still on {missions} {ugh}"
+ SAY_GCMD_MISSIONS_REPORT_7:0 ""
+
+ # "{missions}, almost there"
+ SAY_GCMD_MISSIONS_REPORT_8:0 ""
+
+ # "here: {missions}"
+ SAY_GCMD_MISSIONS_REPORT_9:0 ""
+
+ # "these: {missions}"
+ SAY_GCMD_MISSIONS_REPORT_10:0 ""
+
+ # "current: {missions}"
+ SAY_GCMD_MISSIONS_REPORT_11:0 ""
+
+ # "{missions}, help welcome"
+ SAY_GCMD_MISSIONS_REPORT_12:0 ""
+
+ # gcmd_missions_none: The player asked for its missions; it has none running.
+
+ # "no missions rn"
+ SAY_GCMD_MISSIONS_NONE_1:0 ""
+
+ # "nothing running"
+ SAY_GCMD_MISSIONS_NONE_2:0 ""
+
+ # "need new ones"
+ SAY_GCMD_MISSIONS_NONE_3:0 ""
+
+ # "all done for now"
+ SAY_GCMD_MISSIONS_NONE_4:0 ""
+
+ # "no missions, just farming"
+ SAY_GCMD_MISSIONS_NONE_5:0 ""
+
+ # "finished mine {:D}"
+ SAY_GCMD_MISSIONS_NONE_6:0 ""
+
+ # "no missions"
+ SAY_GCMD_MISSIONS_NONE_7:0 ""
+
+ # "nothing on"
+ SAY_GCMD_MISSIONS_NONE_8:0 ""
+
+ # "all done"
+ SAY_GCMD_MISSIONS_NONE_9:0 ""
+
+ # "need to pick some up"
+ SAY_GCMD_MISSIONS_NONE_10:0 ""
+
+ # "none at the moment"
+ SAY_GCMD_MISSIONS_NONE_11:0 ""
+
+ # gcmd_goals_report: The player asked for its goals; it lists them ({goals}: its day, week and month goals, each a block with its progress).
+
+ # "{goals}"
+ SAY_GCMD_GOALS_REPORT_1:0 ""
+
+ # "going for {goals}"
+ SAY_GCMD_GOALS_REPORT_2:0 ""
+
+ # "my goals: {goals}"
+ SAY_GCMD_GOALS_REPORT_3:0 ""
+
+ # "aiming for {goals}"
+ SAY_GCMD_GOALS_REPORT_4:0 ""
+
+ # "{goals}, wish me luck"
+ SAY_GCMD_GOALS_REPORT_5:0 ""
+
+ # "trying for {goals}"
+ SAY_GCMD_GOALS_REPORT_6:0 ""
+
+ # "{goals}. long way to go {ugh}"
+ SAY_GCMD_GOALS_REPORT_7:0 ""
+
+ # "{goals}, easy"
+ SAY_GCMD_GOALS_REPORT_8:0 ""
+
+ # "current goals: {goals}"
+ SAY_GCMD_GOALS_REPORT_9:0 ""
+
+ # "here you go: {goals}"
+ SAY_GCMD_GOALS_REPORT_10:0 ""
+
+ # "{goals}, getting there"
+ SAY_GCMD_GOALS_REPORT_11:0 ""
+
+ # "{goals}, help appreciated"
+ SAY_GCMD_GOALS_REPORT_12:0 ""
+
+ # gcmd_goals_none: The player asked for its goals; it has set itself none just now.
+
+ # "no goals rn"
+ SAY_GCMD_GOALS_NONE_1:0 ""
+
+ # "none, just playing"
+ SAY_GCMD_GOALS_NONE_2:0 ""
+
+ # "nothing set"
+ SAY_GCMD_GOALS_NONE_3:0 ""
+
+ # "just chilling"
+ SAY_GCMD_GOALS_NONE_4:0 ""
+
+ # "no plan, going with it"
+ SAY_GCMD_GOALS_NONE_5:0 ""
+
+ # "will set some later"
+ SAY_GCMD_GOALS_NONE_6:0 ""
+
+ # "no goals"
+ SAY_GCMD_GOALS_NONE_7:0 ""
+
+ # "nothing planned"
+ SAY_GCMD_GOALS_NONE_8:0 ""
+
+ # "just flying"
+ SAY_GCMD_GOALS_NONE_9:0 ""
+
+ # "haven't set any"
+ SAY_GCMD_GOALS_NONE_10:0 ""
+
+ # "no goals today"
+ SAY_GCMD_GOALS_NONE_11:0 ""
+
+ # "not today {lol}"
+ SAY_GCMD_GOALS_NONE_12:0 ""
+
+ # gcmd_call_attack: An AI leader orders an attack.
+
+ # "all on {target}"
+ SAY_GCMD_CALL_ATTACK_1:0 ""
+
+ # "attack {target}"
+ SAY_GCMD_CALL_ATTACK_2:0 ""
+
+ # "focus {target}"
+ SAY_GCMD_CALL_ATTACK_3:0 ""
+
+ # "kill {target}"
+ SAY_GCMD_CALL_ATTACK_4:0 ""
+
+ # "everyone on {target}, now"
+ SAY_GCMD_CALL_ATTACK_5:0 ""
+
+ # "{target}, go"
+ SAY_GCMD_CALL_ATTACK_6:0 ""
+
+ # "hit {target}"
+ SAY_GCMD_CALL_ATTACK_7:0 ""
+
+ # "go for {target}"
+ SAY_GCMD_CALL_ATTACK_8:0 ""
+
+ # "target {target}"
+ SAY_GCMD_CALL_ATTACK_9:0 ""
+
+ # "everyone on {target}"
+ SAY_GCMD_CALL_ATTACK_10:0 ""
+
+ # "take down {target}"
+ SAY_GCMD_CALL_ATTACK_11:0 ""
+
+ # "{target}, now"
+ SAY_GCMD_CALL_ATTACK_12:0 ""
+
+ # gcmd_call_follow: An AI leader says follow.
+
+ # "follow me"
+ SAY_GCMD_CALL_FOLLOW_1:0 ""
+
+ # "on me"
+ SAY_GCMD_CALL_FOLLOW_2:0 ""
+
+ # "stick with me"
+ SAY_GCMD_CALL_FOLLOW_3:0 ""
+
+ # "follow, keep up"
+ SAY_GCMD_CALL_FOLLOW_4:0 ""
+
+ # "with me"
+ SAY_GCMD_CALL_FOLLOW_5:0 ""
+
+ # "follow"
+ SAY_GCMD_CALL_FOLLOW_6:0 ""
+
+ # "come with me"
+ SAY_GCMD_CALL_FOLLOW_7:0 ""
+
+ # "this way"
+ SAY_GCMD_CALL_FOLLOW_8:0 ""
+
+ # "everyone with me"
+ SAY_GCMD_CALL_FOLLOW_9:0 ""
+
+ # "keep up"
+ SAY_GCMD_CALL_FOLLOW_10:0 ""
+
+ # gcmd_call_regroup: An AI leader calls a regroup.
+
+ # "everyone to {place}"
+ SAY_GCMD_CALL_REGROUP_1:0 ""
+
+ # "back to {place}, now"
+ SAY_GCMD_CALL_REGROUP_2:0 ""
+
+ # "group up at {place}"
+ SAY_GCMD_CALL_REGROUP_3:0 ""
+
+ # "regroup"
+ SAY_GCMD_CALL_REGROUP_4:0 ""
+
+ # "back to {place}"
+ SAY_GCMD_CALL_REGROUP_5:0 ""
+
+ # "meet at {place}"
+ SAY_GCMD_CALL_REGROUP_6:0 ""
+
+ # "everyone, {place}"
+ SAY_GCMD_CALL_REGROUP_7:0 ""
+
+ # "regroup, {place}"
+ SAY_GCMD_CALL_REGROUP_8:0 ""
+
+ # "on me at {place}"
+ SAY_GCMD_CALL_REGROUP_9:0 ""
+
+ # "all to {place}"
+ SAY_GCMD_CALL_REGROUP_10:0 ""
+
+ # gcmd_call_hold: An AI leader says hold.
+
+ # "hold here"
+ SAY_GCMD_CALL_HOLD_1:0 ""
+
+ # "wait here"
+ SAY_GCMD_CALL_HOLD_2:0 ""
+
+ # "stay put"
+ SAY_GCMD_CALL_HOLD_3:0 ""
+
+ # "don't move"
+ SAY_GCMD_CALL_HOLD_4:0 ""
+
+ # "hold, wait for my call"
+ SAY_GCMD_CALL_HOLD_5:0 ""
+
+ # "hold"
+ SAY_GCMD_CALL_HOLD_6:0 ""
+
+ # "hold position"
+ SAY_GCMD_CALL_HOLD_7:0 ""
+
+ # "hold here, everyone"
+ SAY_GCMD_CALL_HOLD_8:0 ""
+
+ # "stop, wait"
+ SAY_GCMD_CALL_HOLD_9:0 ""
+
+ # "hold for now"
+ SAY_GCMD_CALL_HOLD_10:0 ""
+
+ # "nobody move"
+ SAY_GCMD_CALL_HOLD_11:0 ""
+
+ # gcmd_call_retreat: An AI leader calls a retreat.
+
+ # "retreat!"
+ SAY_GCMD_CALL_RETREAT_1:0 ""
+
+ # "pull back"
+ SAY_GCMD_CALL_RETREAT_2:0 ""
+
+ # "out, out, out"
+ SAY_GCMD_CALL_RETREAT_3:0 ""
+
+ # "back to base"
+ SAY_GCMD_CALL_RETREAT_4:0 ""
+
+ # "run {lol}"
+ SAY_GCMD_CALL_RETREAT_5:0 ""
+
+ # "abort, retreat"
+ SAY_GCMD_CALL_RETREAT_6:0 ""
+
+ # "fall back"
+ SAY_GCMD_CALL_RETREAT_7:0 ""
+
+ # "everyone out"
+ SAY_GCMD_CALL_RETREAT_8:0 ""
+
+ # "retreat, now"
+ SAY_GCMD_CALL_RETREAT_9:0 ""
+
+ # "back, back"
+ SAY_GCMD_CALL_RETREAT_10:0 ""
+
+ # "get out of there"
+ SAY_GCMD_CALL_RETREAT_11:0 ""
+
+ # gcmd_call_jump: An AI leader orders a jump.
+
+ # "jump to {map}"
+ SAY_GCMD_CALL_JUMP_1:0 ""
+
+ # "everyone to {map}"
+ SAY_GCMD_CALL_JUMP_2:0 ""
+
+ # "jumping to {map}, follow"
+ SAY_GCMD_CALL_JUMP_3:0 ""
+
+ # "{map}, now"
+ SAY_GCMD_CALL_JUMP_4:0 ""
+
+ # "jumping, {map}"
+ SAY_GCMD_CALL_JUMP_5:0 ""
+
+ # "on to {map}"
+ SAY_GCMD_CALL_JUMP_6:0 ""
+
+ # "next map: {map}"
+ SAY_GCMD_CALL_JUMP_7:0 ""
+
+ # "jump to {map}, everyone"
+ SAY_GCMD_CALL_JUMP_8:0 ""
+
+ # "{map}, follow me"
+ SAY_GCMD_CALL_JUMP_9:0 ""
+
+ # "we're going to {map}"
+ SAY_GCMD_CALL_JUMP_10:0 ""
+
+ # "to {map}"
+ SAY_GCMD_CALL_JUMP_11:0 ""
+
+ # "heading to {map}, keep up"
+ SAY_GCMD_CALL_JUMP_12:0 ""
+
+ # gcmd_call_tag: An AI leader gives the PvE "tag it" order.
+
+ # "everyone hit {target} once for the credit"
+ SAY_GCMD_CALL_TAG_1:0 ""
+
+ # "tag {target}"
+ SAY_GCMD_CALL_TAG_2:0 ""
+
+ # "one shot each on {target}"
+ SAY_GCMD_CALL_TAG_3:0 ""
+
+ # "hit it once and back off"
+ SAY_GCMD_CALL_TAG_4:0 ""
+
+ # "tag it, everyone gets the credit"
+ SAY_GCMD_CALL_TAG_5:0 ""
+
+ # "tag {target}, everyone"
+ SAY_GCMD_CALL_TAG_6:0 ""
+
+ # "everyone tag it"
+ SAY_GCMD_CALL_TAG_7:0 ""
+
+ # "hit {target} once each"
+ SAY_GCMD_CALL_TAG_8:0 ""
+
+ # "tag {target} for the credit"
+ SAY_GCMD_CALL_TAG_9:0 ""
+
+ # "one hit each on {target}"
+ SAY_GCMD_CALL_TAG_10:0 ""
+
+ # "everyone tag {target}"
+ SAY_GCMD_CALL_TAG_11:0 ""
+
+ # "hit {target} once"
+ SAY_GCMD_CALL_TAG_12:0 ""
+
+ # cubikon_seen_reply: Someone answers a Cubikon call.
+
+ # "save me some"
+ SAY_CUBIKON_SEEN_REPLY_1:0 ""
+
+ # "too far {ugh}"
+ SAY_CUBIKON_SEEN_REPLY_2:0 ""
+
+ # "careful with the protegits"
+ SAY_CUBIKON_SEEN_REPLY_3:0 ""
+
+ # "who needs heals?"
+ SAY_CUBIKON_SEEN_REPLY_4:0 ""
+
+ # "mine {lol}"
+ SAY_CUBIKON_SEEN_REPLY_5:0 ""
+
+ # "coming, don't pull it"
+ SAY_CUBIKON_SEEN_REPLY_6:0 ""
+
+ # "already dead? {lol}"
+ SAY_CUBIKON_SEEN_REPLY_7:0 ""
+
+ # "how many protegits?"
+ SAY_CUBIKON_SEEN_REPLY_8:0 ""
+
+ # boss_seen_reply: Someone answers a boss call.
+
+ # "solo it {lol}"
+ SAY_BOSS_SEEN_REPLY_1:0 ""
+
+ # "I'll tank"
+ SAY_BOSS_SEEN_REPLY_2:0 ""
+
+ # "dibs"
+ SAY_BOSS_SEEN_REPLY_3:0 ""
+
+ # "need help?"
+ SAY_BOSS_SEEN_REPLY_4:0 ""
+
+ # "{alien} on {map}? coming"
+ SAY_BOSS_SEEN_REPLY_5:0 ""
+
+ # battle_rally_reply: Someone answers a 4-4 rally.
+
+ # "can't, farming"
+ SAY_BATTLE_RALLY_REPLY_1:0 ""
+
+ # "we'll lose anyway"
+ SAY_BATTLE_RALLY_REPLY_2:0 ""
+
+ # "repairing, then coming"
+ SAY_BATTLE_RALLY_REPLY_3:0 ""
+
+ # "where do we gather?"
+ SAY_BATTLE_RALLY_REPLY_4:0 ""
+
+ # "at {place}?"
+ SAY_BATTLE_RALLY_REPLY_5:0 ""
+
+ # assist_thanks: The player hit an alien this pilot holds the tag on (a company-mate): help with its kill.
+
+ # "ty for the help"
+ SAY_ASSIST_THANKS_1:0 ""
+
+ # "thx {name}"
+ SAY_ASSIST_THANKS_2:0 ""
+
+ # "appreciated"
+ SAY_ASSIST_THANKS_3:0 ""
+
+ # "nice, almost down"
+ SAY_ASSIST_THANKS_4:0 ""
+
+ # "ty, this one hits hard"
+ SAY_ASSIST_THANKS_5:0 ""
+
+ # "thanks for the assist {:)}"
+ SAY_ASSIST_THANKS_6:0 ""
+
+ # "oh hey {name}, ty"
+ SAY_ASSIST_THANKS_7:0 ""
+
+ # "I had it, but ty"
+ SAY_ASSIST_THANKS_8:0 ""
+
+ # "ty, the {alien} is all yours next time {lol}"
+ SAY_ASSIST_THANKS_9:0 ""
+
+ # "finally some help"
+ SAY_ASSIST_THANKS_10:0 ""
+
+ # "you a saint {name}"
+ SAY_ASSIST_THANKS_11:0 ""
+
+ # heal_thanks: The player healed this pilot (an HP or shield repair, a repair pod, a nano heal).
+
+ # "ty for the heal"
+ SAY_HEAL_THANKS_1:0 ""
+
+ # "heals, nice"
+ SAY_HEAL_THANKS_2:0 ""
+
+ # "needed that"
+ SAY_HEAL_THANKS_3:0 ""
+
+ # "ty healer"
+ SAY_HEAL_THANKS_4:0 ""
+
+ # "bless you {name} {:)}"
+ SAY_HEAL_THANKS_5:0 ""
+
+ # "best healer {:D}"
+ SAY_HEAL_THANKS_6:0 ""
+
+ # "I was fine, but ty"
+ SAY_HEAL_THANKS_7:0 ""
+
+ # "keep them coming {lol}"
+ SAY_HEAL_THANKS_8:0 ""
+
+ # "just in time"
+ SAY_HEAL_THANKS_9:0 ""
+
+ # "ty, almost died there"
+ SAY_HEAL_THANKS_10:0 ""
+
+ # defend_thanks: The player hit a pilot that was attacking this one (its company-mate).
+
+ # "thx for the backup"
+ SAY_DEFEND_THANKS_1:0 ""
+
+ # "get them!"
+ SAY_DEFEND_THANKS_2:0 ""
+
+ # "focus {foe}"
+ SAY_DEFEND_THANKS_3:0 ""
+
+ # "2v1 now {lol}"
+ SAY_DEFEND_THANKS_4:0 ""
+
+ # "finally, help"
+ SAY_DEFEND_THANKS_5:0 ""
+
+ # "nice timing"
+ SAY_DEFEND_THANKS_6:0 ""
+
+ # "I had them, but ty"
+ SAY_DEFEND_THANKS_7:0 ""
+
+ # "let's kill {foe}"
+ SAY_DEFEND_THANKS_8:0 ""
+
+ # "you came {:D}"
+ SAY_DEFEND_THANKS_9:0 ""
+
+ # "cover me, repairing"
+ SAY_DEFEND_THANKS_10:0 ""
+
+ # "ty, they jumped me"
+ SAY_DEFEND_THANKS_11:0 ""
+
+ # "go go"
+ SAY_DEFEND_THANKS_12:0 ""
+
+ # rescue_thanks: The player killed a pilot that was attacking this one: a rescue.
+
+ # "saved me"
+ SAY_RESCUE_THANKS_1:0 ""
+
+ # "ty {name}!"
+ SAY_RESCUE_THANKS_2:0 ""
+
+ # "nice kill"
+ SAY_RESCUE_THANKS_3:0 ""
+
+ # "bye {foe} {lol}"
+ SAY_RESCUE_THANKS_4:0 ""
+
+ # "you the best {name} {:D}"
+ SAY_RESCUE_THANKS_5:0 ""
+
+ # "I was about to kill them myself"
+ SAY_RESCUE_THANKS_6:0 ""
+
+ # "ty, I was nearly dead"
+ SAY_RESCUE_THANKS_7:0 ""
+
+ # "now that's teamwork"
+ SAY_RESCUE_THANKS_8:0 ""
+
+ # "ty, they won't be back soon"
+ SAY_RESCUE_THANKS_9:0 ""
+
+ # rollcall_qz_in: {name} called the clan or group for a Quarantine Zone run; it has {cpus} Immunizer CPUs and is in.
+
+ # "in, got {cpus} cpus"
+ SAY_ROLLCALL_QZ_IN_1:0 ""
+
+ # "in, I've got my cpu"
+ SAY_ROLLCALL_QZ_IN_2:0 ""
+
+ # "{cpus} cpus ready, let's go"
+ SAY_ROLLCALL_QZ_IN_3:0 ""
+
+ # "always, inv"
+ SAY_ROLLCALL_QZ_IN_4:0 ""
+
+ # "me, need the oil"
+ SAY_ROLLCALL_QZ_IN_5:0 ""
+
+ # "qz? yes"
+ SAY_ROLLCALL_QZ_IN_6:0 ""
+
+ # "in, I'll tank"
+ SAY_ROLLCALL_QZ_IN_7:0 ""
+
+ # "in, I'll heal"
+ SAY_ROLLCALL_QZ_IN_8:0 ""
+
+ # "in, let's get some oil"
+ SAY_ROLLCALL_QZ_IN_9:0 ""
+
+ # "finally, been waiting for a qz group {:D}"
+ SAY_ROLLCALL_QZ_IN_10:0 ""
+
+ # rollcall_qz_make: {name} called for a Quarantine Zone run; it has no Immunizer CPU but has the Hybrid Alloy ({alloy}) to make one, and is in.
+
+ # "in, making a cpu now"
+ SAY_ROLLCALL_QZ_MAKE_1:0 ""
+
+ # "need to craft a cpu first, then in"
+ SAY_ROLLCALL_QZ_MAKE_2:0 ""
+
+ # "in, give me a few min for the cpu"
+ SAY_ROLLCALL_QZ_MAKE_3:0 ""
+
+ # "got the alloy, crafting my cpu"
+ SAY_ROLLCALL_QZ_MAKE_4:0 ""
+
+ # "in, cpu on the way"
+ SAY_ROLLCALL_QZ_MAKE_5:0 ""
+
+ # "count me in, making one"
+ SAY_ROLLCALL_QZ_MAKE_6:0 ""
+
+ # "in once my cpu is done"
+ SAY_ROLLCALL_QZ_MAKE_7:0 ""
+
+ # "yes, {alloy} alloy, making a cpu"
+ SAY_ROLLCALL_QZ_MAKE_8:0 ""
+
+ # "in, used my last cpu but I've got the alloy"
+ SAY_ROLLCALL_QZ_MAKE_9:0 ""
+
+ # "sure, my first qz {:D}"
+ SAY_ROLLCALL_QZ_MAKE_10:0 ""
+
+ # rollcall_qz_nocpu: {name} called for a Quarantine Zone run; it has no Immunizer CPU and only {alloy} of the 30 Hybrid Alloy one takes, so it is out.
+
+ # "no cpu, sorry"
+ SAY_ROLLCALL_QZ_NOCPU_1:0 ""
+
+ # "out of cpus, {alloy}/30 alloy"
+ SAY_ROLLCALL_QZ_NOCPU_2:0 ""
+
+ # "can't, no cpu"
+ SAY_ROLLCALL_QZ_NOCPU_3:0 ""
+
+ # "no cpu and no alloy {ugh}"
+ SAY_ROLLCALL_QZ_NOCPU_4:0 ""
+
+ # "next one, need to farm alloy first"
+ SAY_ROLLCALL_QZ_NOCPU_5:0 ""
+
+ # "I'm out, no cpu"
+ SAY_ROLLCALL_QZ_NOCPU_6:0 ""
+
+ # "need {need} more alloy for a cpu"
+ SAY_ROLLCALL_QZ_NOCPU_7:0 ""
+
+ # "would love to, but no cpu"
+ SAY_ROLLCALL_QZ_NOCPU_8:0 ""
+
+ # "off to x-7 for alloy, call me next time"
+ SAY_ROLLCALL_QZ_NOCPU_9:0 ""
+
+ # "pass, no cpu on me"
+ SAY_ROLLCALL_QZ_NOCPU_10:0 ""
+
+ # "no cpu, burnt them all last night {lol}"
+ SAY_ROLLCALL_QZ_NOCPU_11:0 ""
+
+ # qz_lfm: Gathering a group for a Quarantine Zone run; it still wants {count} more, and a {role}. To the company.
+
+ # "lf{count}m qz"
+ SAY_QZ_LFM_1:0 ""
+
+ # "lf{count}m qz, need a {role}"
+ SAY_QZ_LFM_2:0 ""
+
+ # "qz group forming, bring a cpu"
+ SAY_QZ_LFM_3:0 ""
+
+ # "need a {role} for qz, x to join"
+ SAY_QZ_LFM_4:0 ""
+
+ # "qz run, need {count} more"
+ SAY_QZ_LFM_5:0 ""
+
+ # "anyone for qz? need a {role}"
+ SAY_QZ_LFM_6:0 ""
+
+ # "qz farm, cpus ready, lf{count}m"
+ SAY_QZ_LFM_7:0 ""
+
+ # "qz, level 16+ with a cpu"
+ SAY_QZ_LFM_8:0 ""
+
+ # "qz anyone? oils won't farm themselves"
+ SAY_QZ_LFM_9:0 ""
+
+ # "lf{count}m qz, good gear only"
+ SAY_QZ_LFM_10:0 ""
+
+ # "need {count} for qz, pst"
+ SAY_QZ_LFM_11:0 ""
+
+ # qz_join: Answers a Quarantine Zone group call by {name}. To the leader.
+
+ # "x, {role}"
+ SAY_QZ_JOIN_1:0 ""
+
+ # "in, I can go {role}"
+ SAY_QZ_JOIN_2:0 ""
+
+ # "x, first qz for me"
+ SAY_QZ_JOIN_3:0 ""
+
+ # "inv, I need the oil"
+ SAY_QZ_JOIN_4:0 ""
+
+ # qz_lead_call: It leads the group and is taking it into the Quarantine Zone: off to its X-7 rift to open the run. To the group.
+
+ # "qz time, heading to the rift"
+ SAY_QZ_LEAD_CALL_1:0 ""
+
+ # "let's do qz, bring your cpus"
+ SAY_QZ_LEAD_CALL_2:0 ""
+
+ # "going qz, meet at the x-7 rift"
+ SAY_QZ_LEAD_CALL_3:0 ""
+
+ # "qz run, opening it now"
+ SAY_QZ_LEAD_CALL_4:0 ""
+
+ # "to the rift everyone, qz"
+ SAY_QZ_LEAD_CALL_5:0 ""
+
+ # "qz, I'll open it, follow me in"
+ SAY_QZ_LEAD_CALL_6:0 ""
+
+ # "who's got a cpu? we're doing qz"
+ SAY_QZ_LEAD_CALL_7:0 ""
+
+ # "oil run, to x-7"
+ SAY_QZ_LEAD_CALL_8:0 ""
+
+ # "qz again, same as last time"
+ SAY_QZ_LEAD_CALL_9:0 ""
+
+ # "let's try qz, first time leading it"
+ SAY_QZ_LEAD_CALL_10:0 ""
+
+ # qz_lead_reply: {name}, its group leader, is taking the group into the Quarantine Zone; the answer by its own Immunizer CPUs ({cpus}).
+
+ # "omw"
+ SAY_QZ_LEAD_REPLY_1:0 ""
+
+ # "coming, got {cpus} cpus"
+ SAY_QZ_LEAD_REPLY_2:0 ""
+
+ # "making a cpu, then I'm there"
+ SAY_QZ_LEAD_REPLY_3:0 ""
+
+ # "give me a sec, crafting my cpu"
+ SAY_QZ_LEAD_REPLY_4:0 ""
+
+ # "no cpu, I'll sit this one out"
+ SAY_QZ_LEAD_REPLY_5:0 ""
+
+ # "too low for it, have fun"
+ SAY_QZ_LEAD_REPLY_6:0 ""
+
+ # "qz? ok"
+ SAY_QZ_LEAD_REPLY_7:0 ""
+
+ # "who else is coming?"
+ SAY_QZ_LEAD_REPLY_8:0 ""
+
+ # "the x-7 rift, right?"
+ SAY_QZ_LEAD_REPLY_9:0 ""
+
+ # "again? {lol}"
+ SAY_QZ_LEAD_REPLY_10:0 ""
+
+ # qz_member_cpu: The group is going into the Quarantine Zone; it has no Immunizer CPU and is making one (ctx:make), or has none and cannot (ctx:none). To the group.
+
+ # "making a cpu, wait for me"
+ SAY_QZ_MEMBER_CPU_1:0 ""
+
+ # "crafting my cpu, be there soon"
+ SAY_QZ_MEMBER_CPU_2:0 ""
+
+ # "cpu in the assembly, 1 min"
+ SAY_QZ_MEMBER_CPU_3:0 ""
+
+ # "no cpu, sorry, go without me"
+ SAY_QZ_MEMBER_CPU_4:0 ""
+
+ # "out of cpus, I can't come in"
+ SAY_QZ_MEMBER_CPU_5:0 ""
+
+ # "no alloy for a cpu {ugh}"
+ SAY_QZ_MEMBER_CPU_6:0 ""
+
+ # "sorry"
+ SAY_QZ_MEMBER_CPU_7:0 ""
+
+ # "should have made one earlier"
+ SAY_QZ_MEMBER_CPU_8:0 ""
+
+ # "forgot about the cpu {lol}"
+ SAY_QZ_MEMBER_CPU_9:0 ""
+
+ # "sorry all"
+ SAY_QZ_MEMBER_CPU_10:0 ""
+
+ # qz_shield_down: In the Quarantine Zone: the Gygerim Overlord's shield just went down. To the group.
+
+ # "shield's down, go go"
+ SAY_QZ_SHIELD_DOWN_1:0 ""
+
+ # "shield down!"
+ SAY_QZ_SHIELD_DOWN_2:0 ""
+
+ # "on the overlord"
+ SAY_QZ_SHIELD_DOWN_3:0 ""
+
+ # "get close, the ray hurts"
+ SAY_QZ_SHIELD_DOWN_4:0 ""
+
+ # "hit it now"
+ SAY_QZ_SHIELD_DOWN_5:0 ""
+
+ # "all on the boss"
+ SAY_QZ_SHIELD_DOWN_6:0 ""
+
+ # "shield gone"
+ SAY_QZ_SHIELD_DOWN_7:0 ""
+
+ # "go!"
+ SAY_QZ_SHIELD_DOWN_8:0 ""
+
+ # "finally, shield's down {:D}"
+ SAY_QZ_SHIELD_DOWN_9:0 ""
+
+ # "watch the rockets"
+ SAY_QZ_SHIELD_DOWN_10:0 ""
+
+ # "stay close or the death ray gets you"
+ SAY_QZ_SHIELD_DOWN_11:0 ""
+
+ # qz_oil_got: In the Quarantine Zone: it just opened its I-Oil Box and got {oil} Indoctrine Oil. To the group.
+
+ # "{oil} oil"
+ SAY_QZ_OIL_GOT_1:0 ""
+
+ # "{oil} oil, nice"
+ SAY_QZ_OIL_GOT_2:0 ""
+
+ # "got {oil}"
+ SAY_QZ_OIL_GOT_3:0 ""
+
+ # "{oil} oil, not bad"
+ SAY_QZ_OIL_GOT_4:0 ""
+
+ # "only {oil} {ugh}"
+ SAY_QZ_OIL_GOT_5:0 ""
+
+ # "{oil}! {:D}"
+ SAY_QZ_OIL_GOT_6:0 ""
+
+ # "{oil} oil, again?"
+ SAY_QZ_OIL_GOT_7:0 ""
+
+ # "{oil} in the box"
+ SAY_QZ_OIL_GOT_8:0 ""
+
+ # "{oil} oil, prc worked"
+ SAY_QZ_OIL_GOT_9:0 ""
+
+ # "{oil}, that's my upgrade sorted"
+ SAY_QZ_OIL_GOT_10:0 ""
+
+ # "{oil} oil, ty all"
+ SAY_QZ_OIL_GOT_11:0 ""
+
+ # "{oil}. rng hates me"
+ SAY_QZ_OIL_GOT_12:0 ""
+
+ # qz_go_hard: It just cleared the Quarantine Zone and has decided to grind it for Indoctrine Oil from now on. To the company.
+
+ # "ok I'm hooked on qz now"
+ SAY_QZ_GO_HARD_1:0 ""
+
+ # "need way more oil, time to grind qz"
+ SAY_QZ_GO_HARD_2:0 ""
+
+ # "stocking up on cpus, qz every day now"
+ SAY_QZ_GO_HARD_3:0 ""
+
+ # "qz is worth it for the oil"
+ SAY_QZ_GO_HARD_4:0 ""
+
+ # "30 cpus, here I come"
+ SAY_QZ_GO_HARD_5:0 ""
+
+ # "upgrades need oil, so qz it is"
+ SAY_QZ_GO_HARD_6:0 ""
+
+ # "off to farm alloy for cpus"
+ SAY_QZ_GO_HARD_7:0 ""
+
+ # "that oil though {:D}"
+ SAY_QZ_GO_HARD_8:0 ""
+
+ # "qz grinder now, help"
+ SAY_QZ_GO_HARD_9:0 ""
+
+ # "who wants to run qz with me every night?"
+ SAY_QZ_GO_HARD_10:0 ""
+
+ # qz_talk: It talks about the Quarantine Zone on its company chat: its Immunizer CPUs ({cpus}), its Hybrid Alloy ({alloy}), runs it has cleared ({cleared}), the Overlord, the oil.
+
+ # "anyone running qz tonight?"
+ SAY_QZ_TALK_1:0 ""
+
+ # "is qz worth the cpus?"
+ SAY_QZ_TALK_2:0 ""
+
+ # "how much oil do you lot get from qz?"
+ SAY_QZ_TALK_3:0 ""
+
+ # "the death ray is brutal if you hang back"
+ SAY_QZ_TALK_4:0 ""
+
+ # "heard the overlord swaps targets every few seconds"
+ SAY_QZ_TALK_5:0 ""
+
+ # "the plague rockets in qz hit for 100k"
+ SAY_QZ_TALK_6:0 ""
+
+ # "got {cpus} cpus, need a group"
+ SAY_QZ_TALK_7:0 ""
+
+ # "{cpus} cpus in stock, qz every night"
+ SAY_QZ_TALK_8:0 ""
+
+ # "{alloy} alloy, almost a cpu"
+ SAY_QZ_TALK_9:0 ""
+
+ # "farming blighted kristallons for alloy {ugh}"
+ SAY_QZ_TALK_10:0 ""
+
+ # "got the alloy, making a cpu tonight"
+ SAY_QZ_TALK_11:0 ""
+
+ # "cleared qz {cleared} times now"
+ SAY_QZ_TALK_12:0 ""
+
+ # "never done qz, is it hard?"
+ SAY_QZ_TALK_13:0 ""
+
+ # "need 16 before I can try qz"
+ SAY_QZ_TALK_14:0 ""
+
+ # "no dmz at the qz rift, got ganked waiting"
+ SAY_QZ_TALK_15:0 ""
+
+ # "bring a tank to qz, trust me"
+ SAY_QZ_TALK_16:0 ""
+
+ # "prc booster before qz, every time"
+ SAY_QZ_TALK_17:0 ""
+
+ # "oils for upgrades, so qz it is"
+ SAY_QZ_TALK_18:0 ""
+
+ # qz_talk_reply: Someone answers {name}, who was talking about the Quarantine Zone; by whether the one answering has cleared it.
+
+ # "I'm in if you have a cpu"
+ SAY_QZ_TALK_REPLY_1:0 ""
+
+ # "need a few runs for my upgrades"
+ SAY_QZ_TALK_REPLY_2:0 ""
+
+ # "the oil is worth it"
+ SAY_QZ_TALK_REPLY_3:0 ""
+
+ # "haven't tried it yet"
+ SAY_QZ_TALK_REPLY_4:0 ""
+
+ # "too low for it still"
+ SAY_QZ_TALK_REPLY_5:0 ""
+
+ # "stay close to the overlord, the ray hurts"
+ SAY_QZ_TALK_REPLY_6:0 ""
+
+ # "shoot the rockets first"
+ SAY_QZ_TALK_REPLY_7:0 ""
+
+ # "kill the gygerthralls before they blow"
+ SAY_QZ_TALK_REPLY_8:0 ""
+
+ # "bring a healer and it's easy"
+ SAY_QZ_TALK_REPLY_9:0 ""
+
+ # "qz with randoms is a nightmare"
+ SAY_QZ_TALK_REPLY_10:0 ""
+
+ # "what group do you need?"
+ SAY_QZ_TALK_REPLY_11:0 ""
+
+ # "how many cpus have you got?"
+ SAY_QZ_TALK_REPLY_12:0 ""
+
+ # "I'd go if I had the alloy"
+ SAY_QZ_TALK_REPLY_13:0 ""
+
+ # "how much oil do you get a run?"
+ SAY_QZ_TALK_REPLY_14:0 ""
+
+ # "qz is fun with a good group"
+ SAY_QZ_TALK_REPLY_15:0 ""
+
+ # map54_go: It sets out for 5-4: with no Silver Key it goes hunting the uber pirates on 5-1 to 5-3 for Darksilver Coins ({coins} so far); with one ({keys}) it heads for the hidden gate on 5-2. To the company.
+
+ # "off to farm ubers for darksilver coins"
+ SAY_MAP54_GO_1:0 ""
+
+ # "need 25 coins for a silver key, ubers here I come"
+ SAY_MAP54_GO_2:0 ""
+
+ # "{coins} coins, need 25 for a key"
+ SAY_MAP54_GO_3:0 ""
+
+ # "hunting ubers on the pirate maps tonight"
+ SAY_MAP54_GO_4:0 ""
+
+ # "got a silver key, going into 5-4"
+ SAY_MAP54_GO_5:0 ""
+
+ # "{keys} silver keys, 5-4 time"
+ SAY_MAP54_GO_6:0 ""
+
+ # "heading for 5-4, wish me luck"
+ SAY_MAP54_GO_7:0 ""
+
+ # "need LF-4s, 5-4 it is"
+ SAY_MAP54_GO_8:0 ""
+
+ # "5-4 for some B02s"
+ SAY_MAP54_GO_9:0 ""
+
+ # "anyone else going for 5-4?"
+ SAY_MAP54_GO_10:0 ""
+
+ # "darksilver grind {ugh}"
+ SAY_MAP54_GO_11:0 ""
+
+ # "5-4 here I come {:D}"
+ SAY_MAP54_GO_12:0 ""
+
+ # map54_in: It has just used a Silver Key on 5-2 and jumped through the hidden gate into 5-4 (visit {visits}). To the company.
+
+ # "in 5-4"
+ SAY_MAP54_IN_1:0 ""
+
+ # "made it into 5-4 {:D}"
+ SAY_MAP54_IN_2:0 ""
+
+ # "first time in 5-4, this map is huge"
+ SAY_MAP54_IN_3:0 ""
+
+ # "5-4 again, the pikes pay"
+ SAY_MAP54_IN_4:0 ""
+
+ # "back in 5-4, {keys} keys left for boxes"
+ SAY_MAP54_IN_5:0 ""
+
+ # "in 5-4, anyone on the stinger?"
+ SAY_MAP54_IN_6:0 ""
+
+ # "silver key used, farming 5-4"
+ SAY_MAP54_IN_7:0 ""
+
+ # "watch the walls in 5-4, can't fly through them"
+ SAY_MAP54_IN_8:0 ""
+
+ # map54_box: It opened a Silver Booty Box on 5-4 with a Silver Key and got {item} out of it. To the company.
+
+ # "{item} from a silver box {:D}"
+ SAY_MAP54_BOX_1:0 ""
+
+ # "silver box gave me {item}"
+ SAY_MAP54_BOX_2:0 ""
+
+ # "nice, {item} out of a silver booty box"
+ SAY_MAP54_BOX_3:0 ""
+
+ # "another LF-4 from 5-4"
+ SAY_MAP54_BOX_4:0 ""
+
+ # "a caucasus from a silver box, no way"
+ SAY_MAP54_BOX_5:0 ""
+
+ # "got a {item}, worth the key"
+ SAY_MAP54_BOX_6:0 ""
+
+ # "silver boxes are paying out today"
+ SAY_MAP54_BOX_7:0 ""
+
+ # map54_leave: It was on a 5-4 run with {name} and the squad; out of 5-4 (mending, or on its way back) it has gone off to do {gate} instead, and tells {name}. To the company, addressed to {name}.
+
+ # "{name} I'm off to do {gate}, good luck with the stinger"
+ SAY_MAP54_LEAVE_1:0 ""
+
+ # "{name} heading to {gate}, carry on without me"
+ SAY_MAP54_LEAVE_2:0 ""
+
+ # "{name} sorry, doing {gate} instead, back in 5-4 another time"
+ SAY_MAP54_LEAVE_3:0 ""
+
+ # "{name} gonna do {gate}, 5-4 is too much for me today"
+ SAY_MAP54_LEAVE_4:0 ""
+
+ # "{name} out of 5-4 for now, {gate} time"
+ SAY_MAP54_LEAVE_5:0 ""
+
+ # "{name} {gate} calls, see you in there later"
+ SAY_MAP54_LEAVE_6:0 ""
+
+ # "{name} leaving the 5-4 squad, off to {gate}"
+ SAY_MAP54_LEAVE_7:0 ""
+
+ # "{name} done with 5-4, going {gate}"
+ SAY_MAP54_LEAVE_8:0 ""
+
+ # "{name} gate run time {:D}"
+ SAY_MAP54_LEAVE_9:0 ""
+
+ # "{name} need my I-Accs from the eternal gate anyway"
+ SAY_MAP54_LEAVE_10:0 ""
+
+ # "{name} qz run with some guys, later"
+ SAY_MAP54_LEAVE_11:0 ""
+
+ # "{name} hades with another group, gl in there"
+ SAY_MAP54_LEAVE_12:0 ""
+
+ # "{name} lord of war is up, I'm out"
+ SAY_MAP54_LEAVE_13:0 ""
+
+ # map54_talk: It talks about 5-4 on its company chat: the hidden gate on 5-2 and its Silver Keys ({keys}), its Darksilver Coins ({coins}), the visits it has made ({visits}), the Stinger, the Silver Booty Boxes.
+
+ # "anyone been in 5-4?"
+ SAY_MAP54_TALK_1:0 ""
+
+ # "how do you even get into 5-4?"
+ SAY_MAP54_TALK_2:0 ""
+
+ # "the stinger in 5-4 is huge"
+ SAY_MAP54_TALK_3:0 ""
+
+ # "stinger's singularity hurts, get out of range"
+ SAY_MAP54_TALK_4:0 ""
+
+ # "the stinger pays the top 8, bring a group"
+ SAY_MAP54_TALK_5:0 ""
+
+ # "{keys} silver keys saved up"
+ SAY_MAP54_TALK_6:0 ""
+
+ # "{coins} darksilver coins, almost a key"
+ SAY_MAP54_TALK_7:0 ""
+
+ # "been in 5-4 {visits} times now"
+ SAY_MAP54_TALK_8:0 ""
+
+ # "pikes drop 5 coins every kill, that's where keys come from"
+ SAY_MAP54_TALK_9:0 ""
+
+ # "silver boxes eat keys {lol}"
+ SAY_MAP54_TALK_10:0 ""
+
+ # "got an LF-4 from a silver box once"
+ SAY_MAP54_TALK_11:0 ""
+
+ # "the barbs slow you, carry emp"
+ SAY_MAP54_TALK_12:0 ""
+
+ # "need 12 for 5-4 still"
+ SAY_MAP54_TALK_13:0 ""
+
+ # "ubers on 5-x drop darksilver, 1 in 3"
+ SAY_MAP54_TALK_14:0 ""
+
+ # map54_talk_reply: Someone answers {name}, who was talking about 5-4; by whether the one answering has been in.
+
+ # "silver key on 5-2, the gate is at the top"
+ SAY_MAP54_TALK_REPLY_1:0 ""
+
+ # "25 coins at the assembly for a key"
+ SAY_MAP54_TALK_REPLY_2:0 ""
+
+ # "been in, the pikes are worth it"
+ SAY_MAP54_TALK_REPLY_3:0 ""
+
+ # "never been, too many coins for a key"
+ SAY_MAP54_TALK_REPLY_4:0 ""
+
+ # "get a group for the stinger"
+ SAY_MAP54_TALK_REPLY_5:0 ""
+
+ # "the walls in there are a pain"
+ SAY_MAP54_TALK_REPLY_6:0 ""
+
+ # "silver boxes are a gamble"
+ SAY_MAP54_TALK_REPLY_7:0 ""
+
+ # "how many keys have you got?"
+ SAY_MAP54_TALK_REPLY_8:0 ""

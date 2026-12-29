@@ -1,0 +1,3994 @@
+l_language:
+ # pet-heat.js
+
+ # "PvE damage"
+ HEAT_PVE_DAMAGE:0 ""
+
+ # "PvP damage"
+ HEAT_PVP_DAMAGE:0 ""
+
+ # "Hit points"
+ HEAT_HIT_POINTS:0 ""
+
+ # "Shield penetration"
+ HEAT_SHIELD_PENETRATION:0 ""
+
+ # "Laser accuracy"
+ HEAT_LASER_ACCURACY:0 ""
+
+ # "Evasion"
+ HEAT_EVASION:0 ""
+
+ # "HEAT"
+ HEAT_HEAT:0 ""
+
+ # "P.E.T. HEAT level $LEVEL$ reached."
+ HEAT_LEVEL_REACHED:0 ""
+
+ # "P.E.T. cooled to HEAT level $LEVEL$."
+ HEAT_COOLED_TO:0 ""
+
+ # "Heat Release: the P.E.T. is not out."
+ HEAT_RELEASE_NOT_OUT:0 ""
+
+ # "Heat Release: the P.E.T. has no heat to release."
+ HEAT_RELEASE_NONE:0 ""
+
+ # "Heat Release: HEAT $BEFORE$ down to $AFTER$."
+ HEAT_RELEASED:0 ""
+
+ # manage-game-windows.js
+
+ # "No level restriction"
+ TIP_NO_LEVEL_RESTRICTION:0 ""
+
+ # "Level $NEED$ required"
+ TIP_LEVEL_REQUIRED:0 ""
+
+ # "Upg. Level: $LEVEL$"
+ TIP_UPGRADE_LEVEL:0 ""
+
+ # "Purchase $ITEM$"
+ TIP_PURCHASE:0 ""
+
+ # "Cost: x$AMOUNT$ $ITEM$, x$AMOUNT2$ $ITEM2$"
+ TIP_COST_TWO:0 ""
+
+ # "Cost: x$AMOUNT$ $ITEM$"
+ TIP_COST:0 ""
+
+ # "Laser Battery: x$TIMES$ damage (Players)"
+ AMMO_LASER_PLAYERS:0 ""
+
+ # "Laser Battery: x$TIMES$ damage (Aliens)"
+ AMMO_LASER_ALIENS:0 ""
+
+ # "Laser Battery: x$TIMES$ damage"
+ AMMO_LASER:0 ""
+
+ # "Damage: $DAMAGE$ (Players)"
+ AMMO_DAMAGE_PLAYERS:0 ""
+
+ # "Damage: $DAMAGE$ (Aliens)"
+ AMMO_DAMAGE_ALIENS:0 ""
+
+ # "Damage: $DAMAGE$ Shield Absorption"
+ AMMO_ABSORBS:0 ""
+
+ # "Damage: $DAMAGE$"
+ AMMO_DAMAGE:0 ""
+
+ # "Cooldown: $N$ seconds"
+ TIP_COOLDOWN_zero:0 ""   # leave it empty if your language has no form of its own for this
+ TIP_COOLDOWN_one:0 ""   # leave it empty if your language has no form of its own for this
+ TIP_COOLDOWN_two:0 ""   # leave it empty if your language has no form of its own for this
+ TIP_COOLDOWN_few:0 ""   # leave it empty if your language has no form of its own for this
+ TIP_COOLDOWN_many:0 ""   # leave it empty if your language has no form of its own for this
+ TIP_COOLDOWN_other:0 ""   # every other number
+
+ # "Repairs your entire hull in $SECONDS$ seconds"
+ TIP_REPAIRS_HULL_IN:0 ""
+
+ # "Duration: $DURATION$ seconds. Cooldown: $COOLDOWN$ seconds."
+ ABILITY_TIMES:0 ""
+
+ # "Cooldown: $COOLDOWN$ seconds."
+ ABILITY_COOLDOWN:0 ""
+
+ # "Cooldown: $COOLDOWN$ minutes."
+ ABILITY_COOLDOWN_MINUTES:0 ""
+
+ # "Travel to map \"$MAP$\""
+ TIP_TRAVEL_TO_MAP:0 ""
+
+ # "Arrival port from map \"$MAP$\""
+ TIP_ARRIVAL_FROM_MAP:0 ""
+
+ # "One-way: this gate cannot be entered."
+ TIP_NO_ENTRY:0 ""
+
+ # "$COMPANY$ Only"
+ TIP_COMPANY_ONLY:0 ""
+
+ # "WARNING: This is a one-way jumpgate. You will not be able to return to $MAP$ once you enter."
+ TIP_ONE_WAY:0 ""
+
+ # "Galaxy Gate: $NAME$"
+ TIP_GALAXY_GATE:0 ""
+
+ # "WARNING: The gate will continually run wave after wave until you are defeated or victorious"
+ TIP_GATE_WAVES:0 ""
+
+ # "Hit Points"
+ STAT_HIT_POINTS:0 ""
+
+ # "Shields"
+ STAT_SHIELDS:0 ""
+
+ # "Shield Penetration: $PERCENT$"
+ TIP_SHIELD_PENETRATION:0 ""
+
+ # "Nanohull"
+ STAT_NANOHULL:0 ""
+
+ # "Cargo"
+ STAT_CARGO:0 ""
+
+ # "Ship Speed"
+ STAT_SHIP_SPEED:0 ""
+
+ # "Evasion: $PERCENT$"
+ TIP_EVASION:0 ""
+
+ # "Ship Configuration"
+ TIP_SHIP_CONFIGURATION:0 ""
+
+ # "Hotkey: $KEY$"
+ TIP_HOTKEY:0 ""
+
+ # "Experience"
+ STAT_EXPERIENCE:0 ""
+
+ # "$NEED$ to level $NEXT$"
+ TIP_TO_LEVEL:0 ""
+
+ # "Level $LEVEL$: $PERCENT$% done"
+ TIP_LEVEL_DONE:0 ""
+
+ # "Level"
+ STAT_LEVEL:0 ""
+
+ # "$NEED$ experience to level $NEXT$"
+ TIP_EXPERIENCE_TO_LEVEL:0 ""
+
+ # "Honour"
+ STAT_HONOUR:0 ""
+
+ # "Jackpot"
+ STAT_JACKPOT:0 ""
+
+ # "Jump Credits"
+ STAT_JUMP_CREDITS:0 ""
+
+ # "Booty Keys"
+ TIP_BOOTY_KEYS:0 ""
+
+ # "Green Keys: $AMOUNT$"
+ TIP_KEYS_GREEN:0 ""
+
+ # "Red Keys: $AMOUNT$"
+ TIP_KEYS_RED:0 ""
+
+ # "Blue Keys: $AMOUNT$"
+ TIP_KEYS_BLUE:0 ""
+
+ # "Silver Keys: $AMOUNT$"
+ TIP_KEYS_SILVER:0 ""
+
+ # "Black Light Decoders: $AMOUNT$"
+ TIP_BLACK_LIGHT_DECODERS:0 ""
+
+ # "Black Light Ciphers: $AMOUNT$"
+ TIP_BLACK_LIGHT_CIPHERS:0 ""
+
+ # "HEAT level $LEVEL$"
+ TIP_HEAT_LEVEL:0 ""
+
+ # "$HEAT$ / $MOST$ heat"
+ TIP_HEAT:0 ""
+
+ # "Generation $RATE$ a minute (HEAT $NEXT$ needs $NEEDED$)"
+ TIP_GENERATION_A_MINUTE_HEAT_NEEDS:0 ""
+
+ # "Generation $RATE$ a minute"
+ TIP_GENERATION_A_MINUTE:0 ""
+
+ # "HEAT slots active"
+ TIP_HEAT_SLOTS_ACTIVE:0 ""
+
+ # "HEAT slots count from HEAT 4"
+ TIP_HEAT_SLOTS_COUNT_FROM_HEAT_4:0 ""
+
+ # "Cooling in $HOURS$h $MINUTES$m"
+ HEAT_COOLING_IN_HOURS:0 ""
+
+ # "Cooling in $MINUTES$ min"
+ HEAT_COOLING_IN:0 ""
+
+ # "Cooling"
+ HEAT_COOLING:0 ""
+
+ # "Fuel"
+ STAT_FUEL:0 ""
+
+ # "$EXPERIENCE$ (Max Level)"
+ TIP_MAX_LEVEL:0 ""
+
+ # "User"
+ WINDOW_USER:0 ""
+
+ # "Ship"
+ WINDOW_SHIP:0 ""
+
+ # "Ship Warp"
+ WINDOW_SHIP_WARP:0 ""
+
+ # "Chat"
+ WINDOW_CHAT:0 ""
+
+ # "Group"
+ WINDOW_GROUP:0 ""
+
+ # "Minimap"
+ WINDOW_MINIMAP:0 ""
+
+ # "Star System"
+ WINDOW_STAR_SYSTEM:0 ""
+
+ # "Missions"
+ WINDOW_MISSIONS:0 ""
+
+ # "Refinery"
+ WINDOW_REFINERY:0 ""
+
+ # "Logs"
+ WINDOW_LOGS:0 ""
+
+ # "Boosters"
+ WINDOW_BOOSTERS:0 ""
+
+ # "Galaxy Gates"
+ WINDOW_GALAXY_GATES:0 ""
+
+ # "Contacts"
+ WINDOW_CONTACTS:0 ""
+
+ # "Shop"
+ WINDOW_SHOP:0 ""
+
+ # "Settings"
+ WINDOW_SETTINGS:0 ""
+
+ # "Help"
+ WINDOW_HELP:0 ""
+
+ # "Logout"
+ WINDOW_LOGOUT:0 ""
+
+ # "Fullscreen"
+ WINDOW_FULLSCREEN:0 ""
+
+ # "Skylab"
+ WINDOW_SKYLAB:0 ""
+
+ # "Pilot Sheet"
+ WINDOW_PILOT_SHEET:0 ""
+
+ # "Clan"
+ WINDOW_CLAN:0 ""
+
+ # "Performance"
+ WINDOW_PERFORMANCE:0 ""
+
+ # "Laser Ammunition"
+ TIP_LASER_AMMUNITION:0 ""
+
+ # "Rocket Ammunition"
+ TIP_ROCKET_AMMUNITION:0 ""
+
+ # "Hellstorm Rocket Ammunition"
+ TIP_HELLSTORM_ROCKET_AMMUNITION:0 ""
+
+ # "Consumables"
+ TIP_CONSUMABLES:0 ""
+
+ # "Mines"
+ TIP_MINES:0 ""
+
+ # "Extras"
+ TIP_EXTRAS:0 ""
+
+ # "Purchase Ammunition"
+ TIP_PURCHASE_AMMUNITION:0 ""
+
+ # "Tech"
+ TIP_TECH:0 ""
+
+ # "Ship Abilities"
+ TIP_SHIP_ABILITIES:0 ""
+
+ # "Drone Formations"
+ TIP_DRONE_FORMATIONS:0 ""
+
+ # "Laser Battery: x2 shield leech damage"
+ TIP_LASER_BATTERY_X2_SHIELD_LEECH_DAMAGE:0 ""
+
+ # "Laser Battery: x1 shield leech damage, x3 damage"
+ TIP_LASER_BATTERY_X1_SHIELD_LEECH_DAMAGE:0 ""
+
+ # "Laser Battery: x6"
+ TIP_LASER_BATTERY_X6:0 ""
+
+ # "Fire Rate: Slow"
+ TIP_FIRE_RATE_SLOW:0 ""
+
+ # "Laser Battery: x4"
+ TIP_LASER_BATTERY_X4:0 ""
+
+ # "Infect Ammunition"
+ TIP_INFECT_AMMUNITION:0 ""
+
+ # "Effects: +10% Damage, -15% HP, -10% Speed"
+ TIP_EFFECTS_10_DAMAGE_15_HP_10:0 ""
+
+ # "x8 against Invoke XVI and the Mindfire Behemoth"
+ TIP_X8_AGAINST_INVOKE_XVI_AND_THE:0 ""
+
+ # "x8 against the demaNeR"
+ TIP_X8_AGAINST_THE_DEMANER:0 ""
+
+ # "Effect: Reduces enemy accuracy by 40% for 5 seconds"
+ TIP_EFFECT_REDUCES_ENEMY_ACCURACY_BY_40:0 ""
+
+ # "Damage: none"
+ TIP_DAMAGE_NONE:0 ""
+
+ # "Effect: Reduces enemy speed by 30% for 5 seconds"
+ TIP_EFFECT_REDUCES_ENEMY_SPEED_BY_30:0 ""
+
+ # "Effect: Changes the appearance of the target's ship for a short time. Deals no damage."
+ TIP_EFFECT_CHANGES_THE_APPEARANCE_OF_THE:0 ""
+
+ # "Effect: Freezes the enemy ship for 2 seconds"
+ TIP_EFFECT_FREEZES_THE_ENEMY_SHIP_FOR:0 ""
+
+ # "Damage: ~80,000 shield damage"
+ TIP_DAMAGE_80_000_SHIELD_DAMAGE:0 ""
+
+ # "Effect: 50% of damage absorbed"
+ TIP_EFFECT_50_OF_DAMAGE_ABSORBED:0 ""
+
+ # "Effect: slows you by 25% for 3 seconds"
+ TIP_EFFECT_SLOWS_YOU_BY_25_FOR:0 ""
+
+ # "No Hellstorm Launchers"
+ TIP_NO_HELLSTORM_LAUNCHERS:0 ""
+
+ # "Please install a hellstorm launcher"
+ TIP_PLEASE_INSTALL_A_HELLSTORM_LAUNCHER:0 ""
+
+ # "Hellstorm Launcher 1"
+ TIP_HELLSTORM_LAUNCHER_1:0 ""
+
+ # "Hellstorm Launcher 2"
+ TIP_HELLSTORM_LAUNCHER_2:0 ""
+
+ # "Effect: Provides damage immunity for 3 seconds"
+ TIP_EFFECT_PROVIDES_DAMAGE_IMMUNITY_FOR_3:0 ""
+
+ # "Xenomit"
+ ITEM_XENOMIT:0 ""
+
+ # "Effect: Creates an instant bomb (no damage to self)"
+ TIP_EFFECT_CREATES_AN_INSTANT_BOMB_NO:0 ""
+
+ # "Effect: Forces decloaking and dropping lock of nearby players"
+ TIP_EFFECT_FORCES_DECLOAKING_AND_DROPPING_LOCK:0 ""
+
+ # "Effect: Creates a small firework effect"
+ TIP_EFFECT_CREATES_A_SMALL_FIREWORK_EFFECT:0 ""
+
+ # "Effect: Creates a firework effect"
+ TIP_EFFECT_CREATES_A_FIREWORK_EFFECT:0 ""
+
+ # "Effect: Creates a large firework effect"
+ TIP_EFFECT_CREATES_A_LARGE_FIREWORK_EFFECT:0 ""
+
+ # "Effect: Creates a firework effect themed to your company"
+ TIP_EFFECT_CREATES_A_FIREWORK_EFFECT_THEMED:0 ""
+
+ # "Effect: Creates a firework effect themed to Razer, the tech brand"
+ TIP_EFFECT_CREATES_A_FIREWORK_EFFECT_THEMED_2:0 ""
+
+ # "Eternal CPU"
+ TIP_ETERNAL_CPU:0 ""
+
+ # "Effect: Opens the Eternal Black Light Gate on your X-BL sector, with one life. It asks first."
+ TIP_EFFECT_OPENS_THE_ETERNAL_BLACK_LIGHT:0 ""
+
+ # "Silver Key"
+ TIP_SILVER_KEY:0 ""
+
+ # "Effect: On 5-2, opens the hidden gate to 5-4 at the top of the map, for one jump. It also opens a silver booty box."
+ TIP_EFFECT_ON_5_2_OPENS_THE:0 ""
+
+ # "Immunizer CPU"
+ TIP_IMMUNIZER_CPU:0 ""
+
+ # "Effect: Lets you into the Quarantine Zone. Use it at the gate in the middle of an X-7 sector, in a group of at least 2."
+ TIP_EFFECT_LETS_YOU_INTO_THE_QUARANTINE:0 ""
+
+ # "Effect: 20% damage to HP and Shields"
+ TIP_EFFECT_20_DAMAGE_TO_HP_AND:0 ""
+
+ # "Effect: 20% damage directly to HP"
+ TIP_EFFECT_20_DAMAGE_DIRECTLY_TO_HP:0 ""
+
+ # "Effect: 50% damage to Shield"
+ TIP_EFFECT_50_DAMAGE_TO_SHIELD:0 ""
+
+ # "Effect: Uncloaks players"
+ TIP_EFFECT_UNCLOAKS_PLAYERS:0 ""
+
+ # "Effect: Slows target ship down by 50% for 5 seconds"
+ TIP_EFFECT_SLOWS_TARGET_SHIP_DOWN_BY:0 ""
+
+ # "Effect: 20% damage to HP"
+ TIP_EFFECT_20_DAMAGE_TO_HP:0 ""
+
+ # "Repair 1,000 HP per minute"
+ TIP_REPAIR_1_000_HP_PER_MINUTE:0 ""
+
+ # "$JUMPS$ jumps to X-1"
+ TIP_JUMPS_TO_X_1:0 ""
+
+ # "Cannot be used beyond X-4 maps"
+ TIP_CANNOT_BE_USED_BEYOND_X_4:0 ""
+
+ # "Cannot be used in 5-X or X-BL maps"
+ TIP_CANNOT_BE_USED_IN_5_X:0 ""
+
+ # "Allows you to jump to any target map"
+ TIP_ALLOWS_YOU_TO_JUMP_TO_ANY:0 ""
+
+ # "Cannot be used in 5-X, X-BL, Galaxy Gate or Lord of War maps"
+ TIP_CANNOT_BE_USED_IN_5_X_2:0 ""
+
+ # "Jump Credit"
+ ITEM_JUMP_CREDIT:0 ""
+
+ # "Decreases the rocket firing cooldown by half"
+ TIP_DECREASE_THE_ROCKET_FIRING_COOLDOWN_BY:1 ""
+
+ # "Rapidly fires the selected type of rocket automatically for you during your own laser attacks"
+ TIP_RAPIDLY_FIRES_THE_SELECTED_TYPE_OF:0 ""
+
+ # "Automatically reloads your rocket launcher with a specified rocket type to rain fire on your enemies when you launch a laser attack"
+ TIP_AUTOMATICALLY_RELOADS_YOUR_ROCKET_LAUNCHER_W:0 ""
+
+ # "Automatically gives your engines a boost using the best raw materials available."
+ TIP_AUTOMATICALLY_GIVES_YOUR_ENGINES_A_BOOST:0 ""
+
+ # "Ship stays cloaked until your first attack."
+ TIP_SHIP_STAYS_CLOAKED_UNTIL_YOUR_FIRST:0 ""
+
+ # "Enemies can still see cloaked ships on the minimap."
+ TIP_ENEMIES_CAN_STILL_SEE_CLOAKED_SHIPS:1 ""
+
+ # "Cloak your ship 10 times and stay invisible until you launch an attack yourself."
+ TIP_CLOAK_YOUR_SHIP_10_TIMES_AND:0 ""
+
+ # "Cloak your ship 50 times and stay invisible until you launch an attack yourself."
+ TIP_CLOAK_YOUR_SHIP_50_TIMES_AND:0 ""
+
+ # "Automatically buys 10,000 laser rounds if there are fewer than 1,000 rounds on board."
+ TIP_AUTOMATICALLY_BUYS_10_000_LASER_ROUNDS:1 ""
+
+ # "Settings can be adjusted in Equipment."
+ TIP_SETTINGS_CAN_BE_ADJUSTED_IN_EQUIPMENT:0 ""
+
+ # "Automatically buys 1,000 rockets if there are fewer than 100 rockets on board."
+ TIP_AUTOMATICALLY_BUYS_1_000_ROCKETS_IF:0 ""
+
+ # "Automatically buys 10,000 fuel for your P.E.T. if there is less than 1,000 fuel on board."
+ TIP_AUTOMATICALLY_BUY_10_000_FUEL_FOR:1 ""
+
+ # "Displays diplomacy status on minimap."
+ TIP_DISPLAYS_DIPLOMACY_STATUS_ON_MINI_MAP:1 ""
+
+ # "Coloured dots: enemy and war – red, NAP – yellow, clan and alliance – green."
+ TIP_COLORED_DOTS_ENEMY_AND_WAR_RED:1 ""
+
+ # "Premium status has the same effect."
+ TIP_PREMIUM_STATUS_HAS_THE_SAME_EFFECT:0 ""
+
+ # "Provides you with protection for 3 seconds during enemy attacks."
+ TIP_PROVIDES_YOU_WITH_PROTECTION_FOR_3:0 ""
+
+ # "The shield cooldown time is the same as for mines."
+ TIP_THE_SHIELD_COOLDOWN_TIME_IS_THE:0 ""
+
+ # "Improves your chances of hitting a ship and reduces the rate of ship lasers missing the target by 25%."
+ TIP_IMPROVES_YOUR_CHANCES_OF_HITTING_A:0 ""
+
+ # "Improves your chances of hitting a ship and reduces the rate of ship lasers missing the target by 50%."
+ TIP_IMPROVES_YOUR_CHANCES_OF_HITTING_A_2:0 ""
+
+ # "Creates an instant bomb which explodes like a mine, but doesn’t cause any damage to your ship."
+ TIP_CREATES_AN_INSTANT_BOMB_WHICH_EXPLODES:0 ""
+
+ # "The cooldown time for bombs is the same as for mines."
+ TIP_THE_COOLDOWN_TIME_FOR_BOMBS_IS:0 ""
+
+ # "Reduces the cooldown time of mines and items made from mines by 25%."
+ TIP_REDUCES_THE_COOLDOWN_TIME_OF_MINES:0 ""
+
+ # "Reduces the cooldown time of mines and items made from mines by 50%."
+ TIP_REDUCES_THE_COOLDOWN_TIME_OF_MINES_2:0 ""
+
+ # "Automatically upgrades your lasers with the resource you are using from your cargo bay."
+ TIP_AUTOMATICALLY_UPGRADE_YOUR_LASERS_WITH_CURRE:1 ""
+
+ # "Automatically upgrades your rockets with the resource you are using from your cargo bay."
+ TIP_AUTOMATICALLY_UPGRADE_YOUR_ROCKETS_WITH_CURR:1 ""
+
+ # "Automatically upgrades your lasers and rockets with the best resource you have in your cargo bay."
+ TIP_AUTOMATICALLY_UPGRADE_YOUR_LASERS_AND_ROCKET:1 ""
+
+ # "Automatically activates any repair bot you have equipped in the current configuration and only if your current ship is missing HP."
+ TIP_AUTOMATICALLY_ACTIVATES_ANY_REPAIR_BOT_YOU:0 ""
+
+ # "8 automatic drone repairs, one for each drone whose damage reaches 100%."
+ TIP_8_AUTOMATIC_DRONE_REPAIRS_IF_SHIP:1 ""
+
+ # "32 automatic drone repairs, one for each drone whose damage reaches 100%."
+ TIP_32_AUTOMATIC_DRONE_REPAIRS_IF_SHIP:1 ""
+
+ # "Drone that allows you to sell the resource ore no matter where in space you are."
+ TIP_DRONE_THAT_ALLOWS_YOU_TO_SELL:0 ""
+
+ # "Transactions remaining: $USES$"
+ TIP_TRANSACTIONS_REMAINING:0 ""
+
+ # "Cures the Infection at once: its -15% HP and -10% speed, and its +10% damage, end."
+ TIP_CURES_THE_INFECTION_AT_ONCE_ITS:0 ""
+
+ # "Used only while infected."
+ TIP_USED_ONLY_WHILE_INFECTED:0 ""
+
+ # "Doses left: $DOSES$"
+ TIP_DOSES_LEFT:0 ""
+
+ # "Energy Leech"
+ ITEM_ENERGY_LEECH:0 ""
+
+ # "10% of the laser damage you cause comes back as hull (any ammo but LCB-10)."
+ TIP_10_OF_THE_LASER_DAMAGE_YOU:0 ""
+
+ # "Effect: 15 minutes. Cooldown: 20 minutes."
+ TIP_EFFECT_15_MINUTES_COOLDOWN_20_MINUTES:0 ""
+
+ # "Chain Pulse"
+ ITEM_CHAIN_PULSE:0 ""
+
+ # "Chain lightning: 10,000 damage to each of up to 7 hostile targets in your immediate vicinity."
+ TIP_CHAIN_LIGHTNING_10_000_DAMAGE_TO:0 ""
+
+ # "Precision Targeter"
+ ITEM_PRECISION_TARGETER:0 ""
+
+ # "Improves rocket accuracy by 100%: every rocket hits."
+ TIP_IMPROVES_ROCKET_ACCURACY_BY_100_EVERY:0 ""
+
+ # "Effect: 1 hour. Cooldown: 20 minutes."
+ TIP_EFFECT_1_HOUR_COOLDOWN_20_MINUTES:0 ""
+
+ # "Backup Shields"
+ TECH_BACKUP_SHIELDS:0 ""
+
+ # "Instantly restores 75,000 shield. Only works on a ship with shields - best used above 75,000 maximum."
+ TIP_INSTANTLY_RESTORES_75_000_SHIELD_ONLY:0 ""
+
+ # "Battle Repair Robot"
+ TECH_BATTLE_REPAIR_ROBOT:0 ""
+
+ # "Repairs 10,000 hull a second for 15 seconds, in combat too."
+ TIP_REPAIRS_10_000_HULL_A_SECOND:0 ""
+
+ # "HP Repair"
+ ABILITY_HP_REPAIR:0 ""
+
+ # "Select an allied pilot and heal the pilot up to 280k HP and yourself up to 140k HP."
+ TIP_SELECT_AN_ALLIED_PILOT_AND_HEAL:0 ""
+
+ # "Shield Repair"
+ ABILITY_SHIELD_REPAIR:0 ""
+
+ # "Select an allied pilot and repair the pilot’s shield power up to 125k and your shield power up to 75k."
+ TIP_SELECT_AN_ALLIED_PILOT_AND_REPAIR:0 ""
+
+ # "Repair Pod"
+ ABILITY_REPAIR_POD:0 ""
+
+ # "Drops a repair pod to heal all allied ships in a medium radius up to 180k HP."
+ TIP_DROPS_A_REPAIR_POD_TO_HEAL:0 ""
+
+ # "Draw Fire"
+ ABILITY_DRAW_FIRE:0 ""
+
+ # "Forces enemies to attack the Citadel within its range."
+ TIP_FORCES_ENEMIES_TO_ATTACK_THE_CITADEL:0 ""
+
+ # "Using it while cloaked reveals you."
+ TIP_USING_IT_WHILE_CLOAKED_REVEALS_YOU:0 ""
+
+ # "Travel"
+ ABILITY_TRAVEL:0 ""
+
+ # "Increases the Citadel’s speed 25% above its maximum."
+ TIP_INCREASES_THE_CITADELS_SPEED_25_ABOVE:0 ""
+
+ # "Protection"
+ ABILITY_PROTECTION:0 ""
+
+ # "25% of the damage taken by nearby allies is redirected to the Citadel."
+ TIP_25_OF_THE_DAMAGE_TAKEN_BY:0 ""
+
+ # "Fortify"
+ ABILITY_FORTIFY:0 ""
+
+ # "Reduces damage by 50% and immobilises you."
+ TIP_REDUCES_DAMAGE_BY_50_AND_IMMOBILIZES:1 ""
+
+ # "You cannot jump while fortified."
+ TIP_YOU_CANNOT_JUMP_WHILE_FORTIFIED:0 ""
+
+ # "Singularity II"
+ ABILITY_SINGULARITY_II:0 ""
+
+ # "Deals continuous damage to the target’s hull over time. Damage: 6,900, then 300 more with each hit, up to 13,600. Total: 315k"
+ TIP_DEALS_CONTINUOUS_DAMAGE_TO_THE_TARGETS:1 ""
+
+ # "Can be removed by the target’s EMP-01."
+ TIP_CAN_BE_REMOVED_BY_THE_TARGETS:0 ""
+
+ # "Weaken Shields"
+ ABILITY_WEAKEN_SHIELDS:0 ""
+
+ # "Weakens your target’s shields by 50% to laser damage but removes 30% of your current shield strength on activation."
+ TIP_WEAKENS_YOUR_TARGETS_SHIELDS_BY_50:0 ""
+
+ # "Bonus damage doesn’t work for other allied ships."
+ TIP_BONUS_DAMAGE_DOESNT_WORK_FOR_OTHER:0 ""
+
+ # "Redirect"
+ ABILITY_REDIRECT:0 ""
+
+ # "Redirects the damage done to the Disruptor to your target."
+ TIP_REDIRECT_THE_DAMAGE_DONE_TO_DISRUPTOR:1 ""
+
+ # "The target will have the lasers disabled for 4 seconds and will have True Sight on them, meaning that you’ll see their location through any cloaking."
+ TIP_THE_TARGET_WILL_HAVE_THE_LASERS:0 ""
+
+ # "Shield Disarray"
+ ABILITY_SHIELD_DISARRAY:0 ""
+
+ # "Reduces the enemy’s maximum shield by 50% temporarily. The enemy regains the shield when the ability is over."
+ TIP_REDUCES_THE_ENEMYS_MAXIMUM_SHIELD_BY:1 ""
+
+ # "Disrupts the enemy’s lasers’s cooldown at random, for between 3 and 5 seconds."
+ TIP_DISRUPTS_THE_ENEMYS_LASERSS_COOLDOWN_RANDOML:1 ""
+
+ # "Frozen Claw"
+ ABILITY_FROZEN_CLAW:0 ""
+
+ # "Freezes an enemy ship for 2 seconds."
+ TIP_FREEZES_AN_ENEMY_SHIP_FOR_2:0 ""
+
+ # "HP Repair II"
+ ABILITY_HP_REPAIR_II:0 ""
+
+ # "Repairs HP: 175k to self, 350k to ally"
+ TIP_REPAIRS_HP_175K_TO_SELF_350K:0 ""
+
+ # "Shield Repair II"
+ ABILITY_SHIELD_REPAIR_II:0 ""
+
+ # "Repairs Shield: 120k to self, 180k to ally"
+ TIP_REPAIRS_SHIELD_120K_TO_SELF_180K:0 ""
+
+ # "Repair Pod II"
+ ABILITY_REPAIR_POD_II:0 ""
+
+ # "Drops a repair pod to heal all allied ships in a medium radius up to 175k HP."
+ TIP_DROPS_A_REPAIR_POD_TO_HEAL_2:0 ""
+
+ # "Particle Beam"
+ ABILITY_PARTICLE_BEAM:0 ""
+
+ # "Deals damage similar to Venom’s ability, slows the Hecate down by 10%. Damage: Starts from 8,050 then adds 6,000 each hit, to 40,050. Total damage: 146,300."
+ TIP_DEALS_DAMAGE_SIMILAR_TO_VENOMS_ABILITY:1 ""
+
+ # "Scramble"
+ ABILITY_SCRAMBLE:0 ""
+
+ # "Gives you +65% evasion, +25% laser damage and +25% speed but you lose 10% of your max shield per second."
+ TIP_GIVES_YOU_65_EVASION_25_LASER:0 ""
+
+ # "Ends when your shield runs out or you change configuration. Can be disrupted by JAMX."
+ TIP_ENDS_WHEN_YOUR_SHIELD_RUNS_OUT:0 ""
+
+ # "Phase Out"
+ ABILITY_PHASE_OUT:0 ""
+
+ # "Your ship is instantly teleported 50 units in a random direction, excluding the radiation zone restrictions."
+ TIP_YOUR_SHIP_IS_INSTANTLY_TELEPORTED_50:0 ""
+
+ # "Cannot be used in Galaxy Gates or on the pirate maps."
+ TIP_CANNOT_BE_USED_IN_GALAXY_GATES:0 ""
+
+ # "The Fortress"
+ ABILITY_THE_FORTRESS:0 ""
+
+ # "Decreases damage done to your shields by 30%."
+ TIP_DECREASES_DAMAGE_DONE_TO_YOUR_SHIELDS:0 ""
+
+ # "Can be disrupted by JAMX."
+ TIP_CAN_BE_DISRUPTED_BY_JAMX:0 ""
+
+ # "Nano-Cluster Repairer"
+ ABILITY_NANO_CLUSTER_REPAIRER:0 ""
+
+ # "Repairs 35% of your own health and 15% of your group members’ health."
+ TIP_REPAIRS_35_OF_YOUR_OWN_HEALTH:0 ""
+
+ # "Group members must be on the same map as you. More maximum health means better healing."
+ TIP_GROUP_MEMBERS_MUST_BE_ON_THE:0 ""
+
+ # "Ultimate Cloaking"
+ ABILITY_ULTIMATE_CLOAKING:0 ""
+
+ # "Hides you in a special type of cloak which hides you from the enemy’s minimap but reveals you once you attack a pilot/alien, collect something or jump through a portal."
+ TIP_HIDES_YOU_IN_A_SPECIAL_TYPE:0 ""
+
+ # "Your Ultimate Cloaking is immune to EMP, and works in ???. Using a normal cloak ends it."
+ TIP_YOUR_ULTIMATE_CLOAKING_IS_IMMUNE_TO:0 ""
+
+ # "Disables an enemy ship’s abilities: everything it has running ends at once."
+ TIP_DISABLES_ENEMY_SHIPS_ABILITIES_EVERYTHING_IT:1 ""
+
+ # "Target Marker"
+ ABILITY_TARGET_MARKER:0 ""
+
+ # "Marks a target so you and your allies deal 20% more damage to it."
+ TIP_MARKS_A_TARGET_SO_YOU_AND:0 ""
+
+ # "Recon"
+ ABILITY_RECON:0 ""
+
+ # "Doubles your range on the minimap."
+ TIP_DOUBLES_YOUR_RANGE_ON_THE_MINIMAP:0 ""
+
+ # "Prismatic Shielding"
+ ABILITY_PRISMATIC_SHIELDING:0 ""
+
+ # "Reduces enemy laser damage by 90% to your ship and reduces your laser damage by 25%."
+ TIP_REDUCES_ENEMY_LASER_DAMAGE_BY_90:0 ""
+
+ # "Rapid Fire"
+ ABILITY_RAPID_FIRE:0 ""
+
+ # "Instantly loads your rocket launcher with the maximum number of rockets it can fire."
+ TIP_INSTANTLY_LOADS_YOUR_ROCKET_LAUNCHER_WITH:0 ""
+
+ # "Reduces the rocket launcher cooldown to 1 second."
+ TIP_REDUCES_THE_ROCKET_LAUNCHER_COOLDOWN_TO:0 ""
+
+ # "Speed Boost"
+ ABILITY_SPEED_BOOST:0 ""
+
+ # "Increases the user’s speed by 30%. Reduces the user’s laser damage by 5%."
+ TIP_INCREASES_THE_USERS_SPEED_BY_30:1 ""
+
+ # "Singularity"
+ ABILITY_SINGULARITY:0 ""
+
+ # "Deals damage straight to the target’s hull over time. It begins at 1,500 damage and adds 200 with each strike, up to 8,500."
+ TIP_DEALS_DAMAGE_IN_TOTAL_STRAIGHT_TO:1 ""
+
+ # "Total damage: 180,000."
+ TIP_TOTAL_DAMAGE_180_000:0 ""
+
+ # "Standard Formation"
+ FORMATION_STANDARD:0 ""
+
+ # "Effects: None"
+ TIP_EFFECTS_NONE:0 ""
+
+ # "Turtle Formation"
+ FORMATION_TURTLE:0 ""
+
+ # "Shield"
+ STAT_SHIELD:0 ""
+
+ # "Damage"
+ STAT_DAMAGE:0 ""
+
+ # "Arrow Formation"
+ FORMATION_ARROW:0 ""
+
+ # "Rocket Damage"
+ STAT_ROCKET_DAMAGE:0 ""
+
+ # "Laser Damage"
+ STAT_LASER_DAMAGE:0 ""
+
+ # "Moth Formation"
+ FORMATION_MOTH:0 ""
+
+ # "Shield Penetration"
+ STAT_SHIELD_PENETRATION:0 ""
+
+ # "In a Galaxy Gate"
+ STAT_IN_A_GALAXY_GATE:0 ""
+
+ # "HP"
+ STAT_HP:0 ""
+
+ # "Heart Formation"
+ FORMATION_HEART:0 ""
+
+ # "Double Arrow Formation"
+ FORMATION_DOUBLE_ARROW:0 ""
+
+ # "Diamond Formation"
+ FORMATION_DIAMOND:0 ""
+
+ # "Shield Regeneration"
+ STAT_SHIELD_REGENERATION:0 ""
+
+ # "(Max: $MOST$/s)"
+ STAT_AT_MOST:0 ""
+
+ # "Star Formation"
+ FORMATION_STAR:0 ""
+
+ # "Evasion"
+ STAT_EVASION:0 ""
+
+ # "Rocket Launcher Reload"
+ STAT_ROCKET_LAUNCHER_RELOAD:0 ""
+
+ # "Barrage Formation"
+ FORMATION_BARRAGE:0 ""
+
+ # "Alien Laser Damage"
+ STAT_ALIEN_LASER_DAMAGE:0 ""
+
+ # "Experience Points"
+ STAT_EXPERIENCE_POINTS:0 ""
+
+ # "Shield Absorption"
+ STAT_SHIELD_ABSORPTION:0 ""
+
+ # "Crab Formation"
+ FORMATION_CRAB:0 ""
+
+ # "Speed"
+ STAT_SPEED:0 ""
+
+ # "Chevron Formation"
+ FORMATION_CHEVRON:0 ""
+
+ # "Pincer Formation"
+ FORMATION_PINCER:0 ""
+
+ # "Player Laser Damage"
+ STAT_PLAYER_LASER_DAMAGE:0 ""
+
+ # "Bat Formation"
+ FORMATION_BAT:0 ""
+
+ # "Alien Damage"
+ STAT_ALIEN_DAMAGE:0 ""
+
+ # "Lance Formation"
+ FORMATION_LANCE:0 ""
+
+ # "Mine Damage"
+ STAT_MINE_DAMAGE:0 ""
+
+ # "Wave Formation"
+ FORMATION_WAVE:0 ""
+
+ # "X Formation"
+ FORMATION_X:0 ""
+
+ # "Dome Formation"
+ FORMATION_DOME:0 ""
+
+ # "Rocket Cooldown"
+ STAT_ROCKET_COOLDOWN:0 ""
+
+ # "Rocket Launcher Cooldown"
+ STAT_ROCKET_LAUNCHER_COOLDOWN:0 ""
+
+ # "Ring Formation"
+ FORMATION_RING:0 ""
+
+ # "Drill Formation"
+ FORMATION_DRILL:0 ""
+
+ # "Shield Spread"
+ STAT_SHIELD_SPREAD:0 ""
+
+ # "Wheel Formation"
+ FORMATION_WHEEL:0 ""
+
+ # "Shield Strength"
+ STAT_SHIELD_STRENGTH:0 ""
+
+ # "Veteran Formation"
+ FORMATION_VETERAN:0 ""
+
+ # "Resource Locator"
+ GEAR_RESOURCE_LOCATOR:0 ""
+
+ # "Points your way to the nearest ore of one kind on this map."
+ TIP_POINTS_YOUR_WAY_TO_THE_NEAREST:0 ""
+
+ # "Click while locating: the next ore"
+ TIP_CLICK_WHILE_LOCATING_THE_NEXT_ORE:0 ""
+
+ # "Auto-Looter"
+ GEAR_AUTO_LOOTER:0 ""
+
+ # "Your P.E.T. collects bonus boxes and cargo boxes in range."
+ TIP_YOUR_P_E_T_COLLECTS_BONUS:0 ""
+
+ # "Resource Collector"
+ GEAR_RESOURCE_COLLECTOR:0 ""
+
+ # "Your P.E.T. collects ores in range."
+ TIP_YOUR_P_E_T_COLLECTS_ORES:0 ""
+
+ # "Enemy Locator"
+ GEAR_ENEMY_LOCATOR:0 ""
+
+ # "Points your way to the nearest alien of one kind on this map."
+ TIP_POINTS_YOUR_WAY_TO_THE_NEAREST_2:0 ""
+
+ # "Click while locating: the next alien"
+ TIP_CLICK_WHILE_LOCATING_THE_NEXT_ALIEN:0 ""
+
+ # "P.E.T. Repairer"
+ GEAR_P_E_T_REPAIRER:0 ""
+
+ # "Repairs your P.E.T.'s hull, using its fuel."
+ TIP_REPAIRS_YOUR_P_E_T_S:0 ""
+
+ # "Cargo Trader"
+ GEAR_CARGO_TRADER:0 ""
+
+ # "Opens the trade window to sell cargo anywhere in the galaxy."
+ TIP_OPENS_THE_TRADE_WINDOW_TO_SELL:0 ""
+
+ # "Kamikaze Detonator"
+ GEAR_KAMIKAZE_DETONATOR:0 ""
+
+ # "Below 15% hull your P.E.T. dives at your target, or your attacker, and explodes."
+ TIP_BELOW_15_HULL_YOUR_P_E:0 ""
+
+ # "Heat Release"
+ GEAR_HEAT_RELEASE:0 ""
+
+ # "Vents half your P.E.T.'s HEAT at once, for 10% of its hull, and hits the aliens close to it."
+ TIP_VENTS_HALF_YOUR_P_E_T:0 ""
+
+ # "Combo Ship Repair"
+ GEAR_COMBO_SHIP_REPAIR:0 ""
+
+ # "Your P.E.T. repairs your ship for 5 seconds, using its fuel."
+ TIP_YOUR_P_E_T_REPAIRS_YOUR:0 ""
+
+ # "Combo Guard Mode"
+ GEAR_COMBO_GUARD_MODE:0 ""
+
+ # "For 20 seconds your ship deflects a share of the hits on it, using P.E.T. fuel."
+ TIP_FOR_20_SECONDS_YOUR_SHIP_DEFLECTS:0 ""
+
+ # "Sacrificial Flame"
+ GEAR_SACRIFICIAL_FLAME:0 ""
+
+ # "Your P.E.T. gives itself up, passing part of its hull to your shields."
+ TIP_YOUR_P_E_T_GIVES_ITSELF:0 ""
+
+ # "LASER CANNON"
+ TYPE_LASER_CANNON:0 ""
+
+ # "Unstable LF-4"
+ ITEM_UNSTABLE_LF_4:0 ""
+
+ # "LF-4 Hyperplasmoid"
+ ITEM_LF_4_HYPERPLASMOID:0 ""
+
+ # "LF-4 Magmadrill"
+ ITEM_LF_4_MAGMADRILL:0 ""
+
+ # "LF-4 Paritydrill"
+ ITEM_LF_4_PARITYDRILL:0 ""
+
+ # "Prometheus"
+ ITEM_PROMETHEUS:0 ""
+
+ # "Caucasus"
+ ITEM_CAUCASUS:0 ""
+
+ # "Odysseus"
+ ITEM_ODYSSEUS:0 ""
+
+ # "3 or more in a set: 9% crit chance on aliens, +3% each (at most 50%)"
+ TIP_3_OR_MORE_IN_A_SET:0 ""
+
+ # "LASER CANNON (P.E.T.)"
+ TYPE_LASER_CANNON_PET:0 ""
+
+ # "ROCKET LAUNCHER"
+ TYPE_ROCKET_LAUNCHER:0 ""
+
+ # "SPEED GENERATOR"
+ TYPE_SPEED_GENERATOR:0 ""
+
+ # "SHIELD GENERATOR"
+ TYPE_SHIELD_GENERATOR:0 ""
+
+ # "SHIELD GENERATOR (P.E.T.)"
+ TYPE_SHIELD_GENERATOR_PET:0 ""
+
+ # "SLOT EXTENDER"
+ TYPE_SLOT_EXTENDER:0 ""
+
+ # "Adds $SLOTS$ extra slots to your ship."
+ TIP_EXTRA_SLOTS:0 ""
+
+ # "REPAIR ROBOT"
+ TYPE_REPAIR_ROBOT:0 ""
+
+ # "Green Booty Key"
+ ITEM_GREEN_BOOTY_KEY:0 ""
+
+ # "BOOTY KEY"
+ TYPE_BOOTY_KEY:0 ""
+
+ # "Advanced Jump Chip"
+ ITEM_ADVANCED_JUMP_CHIP:0 ""
+
+ # "ADVANCED JUMP CHIP"
+ TYPE_ADVANCED_JUMP_CHIP:0 ""
+
+ # "Rocket Turbo"
+ ITEM_ROCKET_TURBO:0 ""
+
+ # "TURBO ROCKET"
+ TYPE_TURBO_ROCKET:0 ""
+
+ # "Turbo Mine CPU 1"
+ ITEM_TURBO_MINE_CPU_1:0 ""
+
+ # "TURBO MINE CPU"
+ TYPE_TURBO_MINE_CPU:0 ""
+
+ # "Turbo Mine CPU 2"
+ ITEM_TURBO_MINE_CPU_2:0 ""
+
+ # "Repair-Bot Auto CPU"
+ ITEM_REPAIR_BOT_AUTO_CPU:0 ""
+
+ # "REPAIR BOT AUTO CPU"
+ TYPE_REPAIR_BOT_AUTO_CPU:0 ""
+
+ # "Cloaking Device Type A"
+ ITEM_CLOAKING_DEVICE_TYPE_A:0 ""
+
+ # "CLOAKING CPU"
+ TYPE_CLOAKING_CPU:0 ""
+
+ # "Auto Rocket CPU"
+ ITEM_AUTO_ROCKET_CPU:0 ""
+
+ # "AUTO ROCKET CPU"
+ TYPE_AUTO_ROCKET_CPU:0 ""
+
+ # "Cloaking CPU"
+ ITEM_CLOAKING_CPU:0 ""
+
+ # "Cloaking CPU XL"
+ ITEM_CLOAKING_CPU_XL:0 ""
+
+ # "Lab CPU 1"
+ ITEM_LAB_CPU_1:0 ""
+
+ # "AUTO WEAPON BOOST CPU"
+ TYPE_AUTO_WEAPON_BOOST_CPU:0 ""
+
+ # "Lab CPU 2"
+ ITEM_LAB_CPU_2:0 ""
+
+ # "AUTO ROCKET BOOST CPU"
+ TYPE_AUTO_ROCKET_BOOST_CPU:0 ""
+
+ # "Lab CPU 3"
+ ITEM_LAB_CPU_3:0 ""
+
+ # "AUTO LASER BOOST CPU"
+ TYPE_AUTO_LASER_BOOST_CPU:0 ""
+
+ # "Cargo Bay Expansion"
+ ITEM_CARGO_BAY_EXPANSION:0 ""
+
+ # "CARGO CPU"
+ TYPE_CARGO_CPU:0 ""
+
+ # "Radar CPU"
+ ITEM_RADAR_CPU:0 ""
+
+ # "RADAR CPU"
+ TYPE_RADAR_CPU:0 ""
+
+ # "Jump CPU 1"
+ ITEM_JUMP_CPU_1:0 ""
+
+ # "GALAXY JUMP CPU"
+ TYPE_GALAXY_JUMP_CPU:0 ""
+
+ # "Jump CPU 2"
+ ITEM_JUMP_CPU_2:0 ""
+
+ # "Auto CPU Fuel Assistant"
+ ITEM_AUTO_CPU_FUEL_ASSISTANT:0 ""
+
+ # "AUTOMATIC FUEL ASSISTANT"
+ TYPE_AUTOMATIC_FUEL_ASSISTANT:0 ""
+
+ # "Ammunition CPU"
+ ITEM_AMMUNITION_CPU:0 ""
+
+ # "AMMO BUY CPU"
+ TYPE_AMMO_BUY_CPU:0 ""
+
+ # "Rocket CPU"
+ ITEM_ROCKET_CPU:0 ""
+
+ # "ROCKET BUY CPU"
+ TYPE_ROCKET_BUY_CPU:0 ""
+
+ # "Smart Bomb CPU"
+ ITEM_SMART_BOMB_CPU:0 ""
+
+ # "SMART BOMB CREATOR"
+ TYPE_SMART_BOMB_CREATOR:0 ""
+
+ # "Insta-Shield CPU"
+ ITEM_INSTA_SHIELD_CPU:0 ""
+
+ # "ADVANCED SHIELD"
+ TYPE_ADVANCED_SHIELD:0 ""
+
+ # "Generator Boost CPU"
+ ITEM_GENERATOR_BOOST_CPU:0 ""
+
+ # "GENERATOR BOOST"
+ TYPE_GENERATOR_BOOST:0 ""
+
+ # "Targeting Guidance CPU 1"
+ ITEM_TARGETING_GUIDANCE_CPU_1:0 ""
+
+ # "TARGETING GUIDANCE CPU"
+ TYPE_TARGETING_GUIDANCE_CPU:0 ""
+
+ # "Targeting Guidance CPU 2"
+ ITEM_TARGETING_GUIDANCE_CPU_2:0 ""
+
+ # "Rocket-Launcher CPU"
+ ITEM_ROCKET_LAUNCHER_CPU:0 ""
+
+ # "ROCKET LAUNCHER CPU"
+ TYPE_ROCKET_LAUNCHER_CPU:0 ""
+
+ # "Drone Repair CPU 1"
+ ITEM_DRONE_REPAIR_CPU_1:0 ""
+
+ # "DRONE REPAIR CPU"
+ TYPE_DRONE_REPAIR_CPU:0 ""
+
+ # "Drone Repair CPU 2"
+ ITEM_DRONE_REPAIR_CPU_2:0 ""
+
+ # "Serum CPU"
+ ITEM_SERUM_CPU:0 ""
+
+ # "SERUM CPU"
+ TYPE_SERUM_CPU:0 ""
+
+ # "Cures the Infection: $N$ doses"
+ TIP_CURES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ TIP_CURES_one:0 ""   # leave it empty if your language has no form of its own for this
+ TIP_CURES_two:0 ""   # leave it empty if your language has no form of its own for this
+ TIP_CURES_few:0 ""   # leave it empty if your language has no form of its own for this
+ TIP_CURES_many:0 ""   # leave it empty if your language has no form of its own for this
+ TIP_CURES_other:0 ""   # every other number
+
+ # "Serum CPU XL"
+ ITEM_SERUM_CPU_XL:0 ""
+
+ # "Havoc"
+ ITEM_HAVOC:0 ""
+
+ # "DRONE DESIGN - Strategic"
+ TYPE_DRONE_DESIGN_STRATEGIC:0 ""
+
+ # "Effect: +1% Laser Damage"
+ TIP_EFFECT_1_LASER_DAMAGE:0 ""
+
+ # "Set (one per drone bay): +10% Laser Damage to ALL drones"
+ TIP_SET_ONE_PER_DRONE_BAY_10:0 ""
+
+ # "Hercules"
+ ITEM_HERCULES:0 ""
+
+ # "Effect: +15% Shield from this drone's shield generators"
+ TIP_EFFECT_15_SHIELD_FROM_THIS_DRONES:0 ""
+
+ # "Set (one per drone bay): +20% Hit Points"
+ TIP_SET_ONE_PER_DRONE_BAY_20:0 ""
+
+ # "Spartan"
+ ITEM_SPARTAN:0 ""
+
+ # "Effect: +1% Laser Damage, +1% Hit Points"
+ TIP_EFFECT_1_LASER_DAMAGE_1_HIT:0 ""
+
+ # "Set (one per drone bay): +10% Laser Damage and +10% Shield to ALL drones, +15% Hit Points"
+ TIP_SET_ONE_PER_DRONE_BAY_10_2:0 ""
+
+ # "Skull - Standard"
+ ITEM_SKULL_STANDARD:0 ""
+
+ # "DRONE DESIGN - Vanity"
+ TYPE_DRONE_DESIGN_VANITY:0 ""
+
+ # "Auto-Looter G-AL"
+ ITEM_AUTO_LOOTER_G_AL:0 ""
+
+ # "Enables the P.E.T. to collect cargo and bonus boxes within its detection range."
+ TIP_ENABLES_THE_P_E_T_TO:0 ""
+
+ # "Auto-Resource Collector G-AR"
+ ITEM_AUTO_RESOURCE_COLLECTOR_G_AR:0 ""
+
+ # "Enables the P.E.T. to collect any resources within its detection range."
+ TIP_ENABLES_THE_P_E_T_TO_2:0 ""
+
+ # "Enemy Locator G-EL"
+ ITEM_ENEMY_LOCATOR_G_EL:0 ""
+
+ # "Enables the P.E.T. to scan and ping selected aliens within its detection range."
+ TIP_ENABLES_THE_P_E_T_TO_3:0 ""
+
+ # "The ping will appear on the minimap when detected."
+ TIP_THE_PING_WILL_APPEAR_ON_THE:0 ""
+
+ # "Resource Locator G-RL"
+ ITEM_RESOURCE_LOCATOR_G_RL:0 ""
+
+ # "Enables the P.E.T. to detect which resources you want the P.E.T. to find within its detection range."
+ TIP_ENABLES_THE_P_E_T_TO_4:0 ""
+
+ # "Cargo Trader G-TRA"
+ ITEM_CARGO_TRADER_G_TRA:0 ""
+
+ # "Allows you to sell your resources outside of the base station or HM7."
+ TIP_ALLOWS_FOR_YOU_TO_SELL_YOUR:1 ""
+
+ # "P.E.T. Repairer G-REP"
+ ITEM_PET_REPAIRER_G_REP:0 ""
+
+ # "Repairs the P.E.T. as it cannot do it on its own."
+ TIP_REPAIRS_THE_P_E_T_AS:0 ""
+
+ # "Kamikaze Detonator G-KK"
+ ITEM_KAMIKAZE_DETONATOR_G_KK:0 ""
+
+ # "Allows the P.E.T. to run at an enemy and detonate on contact, causing damage."
+ TIP_ALLOWS_FOR_THE_P_E_T:1 ""
+
+ # "Sacrificial Flame G-SF"
+ ITEM_SACRIFICIAL_FLAME_G_SF:0 ""
+
+ # "When selected, the P.E.T. will become passive and wait for a damaged player to come into range."
+ TIP_WHEN_SELECTED_THE_P_E_T:0 ""
+
+ # "If a friendly ship with less than 50% shield is in range, then the P.E.T. will fly towards the player and explode."
+ TIP_IF_A_FRIENDLY_SHIP_WITH_LESS:1 ""
+
+ # "Friendly ships count as players in the same clan and/or group."
+ TIP_FRIENDLY_SHIPS_COUNT_AS_PLAYERS_IN:0 ""
+
+ # "Upon death, a set percent of shield is transferred from the P.E.T. to the friendly ship."
+ TIP_UPON_DEATH_A_SET_PERCENT_OF:0 ""
+
+ # "Combo Guard Mode G-GM"
+ ITEM_COMBO_GUARD_MODE_G_GM:0 ""
+
+ # "Enables the P.E.T. to deflect attacks at the expense of additional fuel."
+ TIP_ENABLES_THE_P_E_T_TO_5:0 ""
+
+ # "Combo Ship Repair G-SR"
+ ITEM_COMBO_SHIP_REPAIR_G_SR:0 ""
+
+ # "The P.E.T. repairs your ship while flying, so long as the player is not taking damage."
+ TIP_THE_P_E_T_REPAIRS_YOUR:0 ""
+
+ # "Simultaneously providing a chance to deflect attacks back to the attacker."
+ TIP_SIMULTANEOUSLY_PROVIDING_A_CHANCE_TO_DEFLECT:0 ""
+
+ # "HEAT Release Gear G-HR"
+ ITEM_HEAT_RELEASE_GEAR_G_HR:0 ""
+
+ # "Activating this P.E.T. gear consumes P.E.T. HP to reduce HEAT and damage"
+ TIP_ACTIVATING_THIS_P_E_T_GEAR:0 ""
+
+ # "surrounding enemies. Will bypass cooldown delay when reducing HEAT to lower HEAT levels."
+ TIP_SURROUNDING_ENEMIES_WILL_BYPASS_COOLDOWN_DEL:0 ""
+
+ # "Cargo Protocol AI-CR"
+ ITEM_CARGO_PROTOCOL_AI_CR:0 ""
+
+ # "The Cargo Protocol increases your ship cargo space."
+ TIP_THE_CARGO_PROTOCOL_INCREASES_YOUR_SHIP:0 ""
+
+ # "- The protocol is still in effect even when the P.E.T. is not active."
+ TIP_THE_PROTOCOL_IS_STILL_IN_EFFECT:0 ""
+
+ # "Radar Protocol AI-R"
+ ITEM_RADAR_PROTOCOL_AI_R:0 ""
+
+ # "The Radar Protocol increases the range in which the P.E.T.'s gear is effective."
+ TIP_THE_RADAR_PROTOCOL_INCREASES_THE_RANGE:1 ""
+
+ # "Salvage Protocol AI-S"
+ ITEM_SALVAGE_PROTOCOL_AI_S:0 ""
+
+ # "The Salvage Protocol increases the amount of collected resources from cargo and bonus boxes."
+ TIP_THE_SALVAGE_PROTOCOL_INCREASES_THE_AMOUNT:0 ""
+
+ # "Be warned! It has the chance of \"malfunctioning,\" yielding a 10% increase instead of the level of the protocol."
+ TIP_BE_WARNED_IT_HAS_THE_CHANCE:0 ""
+
+ # "Shield Management Protocol AI-SM"
+ ITEM_SHIELD_MANAGEMENT_PROTOCOL_AI_SM:0 ""
+
+ # "This protocol increases the shield value of the P.E.T. by a set percentage."
+ TIP_THIS_PROTOCOL_INCREASES_THE_SHIELD_VALUE:0 ""
+
+ # "Laser Management Protocol AI-LM"
+ ITEM_LASER_MANAGEMENT_PROTOCOL_AI_LM:0 ""
+
+ # "This protocol increases the damage caused by the lasers installed on the P.E.T. by a set percentage."
+ TIP_THIS_PROTOCOL_INCREASES_THE_DAMAGE_CAUSED:0 ""
+
+ # "Targeting Protocol AI-AIM"
+ ITEM_TARGETING_PROTOCOL_AI_AIM:0 ""
+
+ # "This protocol increases the accuracy of the lasers installed on the P.E.T. by a set percentage."
+ TIP_THIS_PROTOCOL_INCREASES_THE_ACCURACY_OF:0 ""
+
+ # "Evasion Protocol AI-E"
+ ITEM_EVASION_PROTOCOL_AI_E:0 ""
+
+ # "This protocol increases the evasion of the P.E.T. by a set percentage."
+ TIP_THIS_PROTOCOL_INCREASES_THE_EVASION_OF:0 ""
+
+ # "Hitpoint Protocol AI-HP"
+ ITEM_HITPOINT_PROTOCOL_AI_HP:0 ""
+
+ # "This protocol increases the hitpoint value of the P.E.T. by a set percentage."
+ TIP_THIS_PROTOCOL_INCREASES_THE_HITPOINT_VALUE:0 ""
+
+ # "Alien Protocol AI-AL"
+ ITEM_ALIEN_PROTOCOL_AI_AL:0 ""
+
+ # "This protocol increases the laser damage from the P.E.T. by a set percentage."
+ TIP_THIS_PROTOCOL_INCREASES_THE_LASER_DAMAGE:0 ""
+
+ # "Economy Protocol AI-ECO"
+ ITEM_ECONOMY_PROTOCOL_AI_ECO:0 ""
+
+ # "This protocol reduces the fuel consumption of the P.E.T. by a set percentage."
+ TIP_THIS_PROTOCOL_REDUCES_THE_FUEL_CONSUMPTION:0 ""
+
+ # "HEAT Protocol AI-AH"
+ ITEM_HEAT_PROTOCOL_AI_AH:0 ""
+
+ # "This protocol increases the temperature of your P.E.T. by a set percentage."
+ TIP_THIS_PROTOCOL_INCREASES_THE_TEMPERATURE_OF:0 ""
+
+ # "Red P.E.T. Design"
+ ITEM_RED_PET_DESIGN:0 ""
+
+ # "P.E.T. DESIGN - Vanity"
+ TYPE_PET_DESIGN_VANITY:0 ""
+
+ # "Prometium"
+ ITEM_PROMETIUM:0 ""
+
+ # "RESOURCE - Skylab"
+ TYPE_RESOURCE_SKYLAB:0 ""
+
+ # "Endurium"
+ ITEM_ENDURIUM:0 ""
+
+ # "Terbium"
+ ITEM_TERBIUM:0 ""
+
+ # "Prometid"
+ ITEM_PROMETID:0 ""
+
+ # "Duranium"
+ ITEM_DURANIUM:0 ""
+
+ # "Promerium"
+ ITEM_PROMERIUM:0 ""
+
+ # "Seprom"
+ ITEM_SEPROM:0 ""
+
+ # "RESOURCE"
+ TYPE_RESOURCE:0 ""
+
+ # "Log Disk"
+ ITEM_LOG_DISK:0 ""
+
+ # "Scrap"
+ ITEM_SCRAP:0 ""
+
+ # "Mucosum"
+ ITEM_MUCOSUM:0 ""
+
+ # "Plasmide"
+ ITEM_PLASMIDE:0 ""
+
+ # "Prismatium"
+ ITEM_PRISMATIUM:0 ""
+
+ # "Aurus"
+ ITEM_AURUS:0 ""
+
+ # "Bifenon"
+ ITEM_BIFENON:0 ""
+
+ # "Tetrathrin"
+ ITEM_TETRATHRIN:0 ""
+
+ # "Kyhalon"
+ ITEM_KYHALON:0 ""
+
+ # "Schism Crystal"
+ ITEM_SCHISM_CRYSTAL:0 ""
+
+ # "Rinusk"
+ ITEM_RINUSK:0 ""
+
+ # "Mindfire Cerebrum"
+ ITEM_MINDFIRE_CEREBRUM:0 ""
+
+ # "Black Light Trace"
+ ITEM_BLACK_LIGHT_TRACE:0 ""
+
+ # "Black Light Shard"
+ ITEM_BLACK_LIGHT_SHARD:0 ""
+
+ # "Darksilver Coin"
+ ITEM_DARKSILVER_COIN:0 ""
+
+ # "Axion Beam Regulator"
+ ITEM_AXION_BEAM_REGULATOR:0 ""
+
+ # "Indoctrine Oil"
+ ITEM_INDOCTRINE_OIL:0 ""
+
+ # "Indoctrine Accelerator"
+ ITEM_INDOCTRINE_ACCELERATOR:0 ""
+
+ # "Hybrid Alloy"
+ ITEM_HYBRID_ALLOY:0 ""
+
+ # "Isochronate"
+ ITEM_ISOCHRONATE:0 ""
+
+ # "Chromin"
+ ITEM_CHROMIN:0 ""
+
+ # "BOOSTER"
+ TYPE_BOOSTER:0 ""
+
+ # "Experience: +100%"
+ TIP_EXPERIENCE_100:0 ""
+
+ # "Honour: +100%"
+ TIP_HONOUR_100:0 ""
+
+ # "Quest Booster"
+ ITEM_QUEST_BOOSTER:0 ""
+
+ # "Quest rewards: +100%"
+ TIP_QUEST_REWARDS_100:0 ""
+
+ # "Lasts 3 days. Can only be bought once."
+ TIP_LASTS_3_DAYS_CAN_ONLY_BE:0 ""
+
+ # "Bought"
+ TIP_PREMIUM_BOUGHT:0 ""
+
+ # "Not bought yet"
+ TIP_PREMIUM_NOT_BOUGHT_YET:0 ""
+
+ # "Eternal CPU"
+ ITEM_ETERNAL_CPU:0 ""
+
+ # "CONSUMABLES"
+ TYPE_CONSUMABLES:0 ""
+
+ # "Opens the Eternal Black Light Gate, with one life: use it from the action bar or the Eternal Black Light window."
+ TIP_OPENS_THE_ETERNAL_BLACK_LIGHT_GATE:0 ""
+
+ # "Black Light Decoder"
+ ITEM_BLACK_LIGHT_DECODER:0 ""
+
+ # "KEY"
+ TYPE_KEY:0 ""
+
+ # "Opens the Black Light Crypt."
+ TIP_OPENS_THE_BLACK_LIGHT_CRYPT:0 ""
+
+ # "Silver Key"
+ ITEM_SILVER_KEY:0 ""
+
+ # "Opens 5-2's hidden gate to 5-4, or a Silver Booty Box."
+ TIP_OPENS_5_2S_HIDDEN_GATE_TO:0 ""
+
+ # "Black Light Cipher"
+ ITEM_BLACK_LIGHT_CIPHER:0 ""
+
+ # "Opens a Black Light Cache."
+ TIP_OPENS_A_BLACK_LIGHT_CACHE:0 ""
+
+ # "Eternal Fragment"
+ ITEM_ETERNAL_FRAGMENT:0 ""
+
+ # "Prismatic Socket"
+ ITEM_PRISMATIC_SOCKET:0 ""
+
+ # "COMPONENT"
+ TYPE_COMPONENT:0 ""
+
+ # "Nano Condenser"
+ ITEM_NANO_CONDENSER:0 ""
+
+ # "Nano Case"
+ ITEM_NANO_CASE:0 ""
+
+ # "Micro Transistors"
+ ITEM_MICRO_TRANSISTORS:0 ""
+
+ # "Hybrid Processor"
+ ITEM_HYBRID_PROCESSOR:0 ""
+
+ # "High Frequency Cable"
+ ITEM_HIGH_FREQUENCY_CABLE:0 ""
+
+ # "AMMUNITION - Laser"
+ TYPE_AMMUNITION_LASER:0 ""
+
+ # "AMMUNITION - Rocket"
+ TYPE_AMMUNITION_ROCKET:0 ""
+
+ # "AMMUNITION - Launcher"
+ TYPE_AMMUNITION_LAUNCHER:0 ""
+
+ # "Immunizer CPU"
+ ITEM_IMMUNIZER_CPU:0 ""
+
+ # "Used at the Quarantine Zone gate in the middle of an X-7 sector: one lets you in."
+ TIP_USED_AT_THE_QUARANTINE_ZONE_GATE:0 ""
+
+ # "MINES"
+ TYPE_MINES:0 ""
+
+ # "TECH"
+ TYPE_TECH:0 ""
+
+ # "Backup Shield"
+ ITEM_BACKUP_SHIELD:0 ""
+
+ # "Battle Repair Bot"
+ ITEM_BATTLE_REPAIR_BOT:0 ""
+
+ # "DRONE FORMATIONS"
+ TYPE_DRONE_FORMATIONS:0 ""
+
+ # "Laser"
+ STAT_LASER:0 ""
+
+ # "Rocket"
+ STAT_ROCKET:0 ""
+
+ # "Generator"
+ STAT_GENERATOR:0 ""
+
+ # "Osmium"
+ ITEM_OSMIUM:0 ""
+
+ # "Opened by a Silver Key: one jump, then it is hidden again."
+ TIP_OPENED_BY_A_SILVER_KEY_ONE:0 ""
+
+ # "WARNING: 5-4 is one-way. Its way out leads to 4-4."
+ TIP_5_4_ONE_WAY:0 ""
+
+ # "Devolarium"
+ GATE_NAME_DEVOLARIUM:0 ""
+
+ # "A four-wave hunt. Destroy the Devolarium to claim the reward."
+ TIP_A_FOUR_WAVE_HUNT_DESTROY_THE:0 ""
+
+ # "Sector Exit"
+ TIP_SECTOR_EXIT:0 ""
+
+ # "Leave the gate and return to your home base. Appears once the run is over."
+ TIP_LEAVE_THE_GATE_AND_RETURN_TO:0 ""
+
+ # "Alpha α"
+ GATE_NAME_ALPHA:0 ""
+
+ # "Beta β"
+ GATE_NAME_BETA:0 ""
+
+ # "Gamma γ"
+ GATE_NAME_GAMMA:0 ""
+
+ # "Delta δ"
+ GATE_NAME_DELTA:0 ""
+
+ # "Epsilon ε"
+ GATE_NAME_EPSILON:0 ""
+
+ # "Zeta ζ"
+ GATE_NAME_ZETA:0 ""
+
+ # "Kappa κ"
+ GATE_NAME_KAPPA:0 ""
+
+ # "Lambda λ"
+ GATE_NAME_LAMBDA:0 ""
+
+ # "Hades"
+ GATE_NAME_HADES:0 ""
+
+ # "This gate requires a minimum of 4 players in a group on the same wave to run."
+ TIP_THIS_GATE_REQUIRES_A_MINIMUM_OF:0 ""
+
+ # "Hades: the next stage"
+ TIP_HADES_THE_NEXT_STAGE:0 ""
+
+ # "Into the next stage of the gate, for the pilots who were here when its emperor fell."
+ TIP_INTO_THE_NEXT_STAGE_OF_THE:0 ""
+
+ # "Kuiper"
+ GATE_NAME_KUIPER:0 ""
+
+ # "Kronos"
+ GATE_NAME_KRONOS:0 ""
+
+ # "Newsletter"
+ TIP_NEWSLETTER:0 ""
+
+ # "View and Edit Applications"
+ TIP_VIEW_AND_EDIT_APPLICATIONS:0 ""
+
+ # "Dismiss Members"
+ TIP_DISMISS_MEMBERS:0 ""
+
+ # "Edit Ranks"
+ TIP_EDIT_RANKS:0 ""
+
+ # "Diplomacy:"
+ TIP_DIPLOMACY:0 ""
+
+ # "View Requests, Start Diplomatic Agreement"
+ TIP_VIEW_REQUESTS_START_DIPLOMATIC_AGREEMENT:0 ""
+
+ # "End Alliances"
+ TIP_END_ALLIANCES:0 ""
+
+ # "Declare War"
+ TIP_DECLARE_WAR:0 ""
+
+ # "Payment from Clan Treasury"
+ TIP_PAYMENT_FROM_CLAN_TREASURY:0 ""
+
+ # "Change Tax Rate"
+ TIP_CHANGE_TAX_RATE:0 ""
+
+ # "Create Clan News"
+ TIP_CREATE_CLAN_NEWS:0 ""
+
+ # "Manage Battle Station Modules"
+ TIP_MANAGE_BATTLE_STATION_MODULES:0 ""
+
+ # "Toggle Battle Station Deflector"
+ TIP_TOGGLE_BATTLE_STATION_DEFLECTOR:0 ""
+
+ # "Build Battle Station"
+ TIP_BUILD_BATTLE_STATION:0 ""
+
+ # "$MAP$ ($COMPANY$ Base)"
+ MAP_NAME_BASE:0 ""
+
+ # "$MAP$ (PvP)"
+ MAP_NAME_PVP:0 ""
+
+ # "$MAP$ (Pirate)"
+ MAP_NAME_PIRATE:0 ""
+
+ # "LoW Gate"
+ MAP_NAME_LOW:0 ""
+
+ # "Unknown Map"
+ MAP_NAME_UNKNOWN:0 ""
+
+ # "Repair"
+ STAT_REPAIR:0 ""
+
+ # "Resources"
+ STAT_RESOURCES:0 ""
+
+ # "Cooldown"
+ STAT_COOLDOWN:0 ""
+
+ # "Bonus Boxes"
+ STAT_BONUS_BOXES:0 ""
+
+ # "Quests"
+ STAT_QUESTS:0 ""
+
+ # "Special Probability"
+ STAT_SPECIAL_PROBABILITY:0 ""
+
+ # "Company Prize"
+ BOOSTER_COMPANY_PRIZE:0 ""
+
+ # "Every $COMPANY$ pilot's, won in a daily event"
+ BOOSTER_PRIZE_WHOSE:0 ""
+
+ # "Booster"
+ BOOSTER_BOOSTER:0 ""
+
+ # "($COUNT$x module)"
+ BOOSTER_FROM_MODULES:0 ""
+
+ # "Design"
+ BOOSTER_DESIGN:0 ""
+
+ # "(design)"
+ BOOSTER_FROM_DESIGN:0 ""
+
+ # "Ship"
+ BOOSTER_SHIP:0 ""
+
+ # "(ship)"
+ BOOSTER_FROM_SHIP:0 ""
+
+ # "(group)"
+ BOOSTER_FROM_GROUP:0 ""
+
+ # "Group"
+ BOOSTER_GROUP:0 ""
+
+ # "($N$ mates)"
+ BOOSTER_FROM_MATES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ BOOSTER_FROM_MATES_one:0 ""   # leave it empty if your language has no form of its own for this
+ BOOSTER_FROM_MATES_two:0 ""   # leave it empty if your language has no form of its own for this
+ BOOSTER_FROM_MATES_few:0 ""   # leave it empty if your language has no form of its own for this
+ BOOSTER_FROM_MATES_many:0 ""   # leave it empty if your language has no form of its own for this
+ BOOSTER_FROM_MATES_other:0 ""   # every other number
+
+ # "vs rival faction"
+ BOOSTER_VS_RIVALS:0 ""
+
+ # "Not active"
+ BOOSTER_NOT_ACTIVE:0 ""
+
+ # "Hull Module Slot"
+ TIP_HULL_MODULE_SLOT:0 ""
+
+ # "The station's hull. It cannot be built without one."
+ TIP_THE_STATIONS_HULL_IT_CANNOT_BE:0 ""
+
+ # "Deflector Module Slot"
+ TIP_DEFLECTOR_MODULE_SLOT:0 ""
+
+ # "Powers the station's deflector shield."
+ TIP_POWERS_THE_STATIONS_DEFLECTOR_SHIELD:0 ""
+
+ # "Clan Battle Station"
+ TIP_CLAN_BATTLE_STATION:0 ""
+
+ # "$NAME$ Battle Station ($MAP$)"
+ TIP_BATTLE_STATION:0 ""
+
+ # "Unclaimed"
+ TIP_UNCLAIMED:0 ""
+
+ # "Held by [$TAG$] $NAME$"
+ TIP_CLAIMED_BY:0 ""
+
+ # "Quarantine Zone"
+ TIP_QUARANTINE_ZONE:0 ""
+
+ # "An Immunizer CPU each, in a group of at least 2."
+ TIP_AN_IMMUNIZER_CPU_EACH_IN_A:0 ""
+
+ # "Leave the Quarantine Zone"
+ TIP_LEAVE_THE_QUARANTINE_ZONE:0 ""
+
+ # "Back to the X-7 sector you came from."
+ TIP_BACK_TO_THE_X_7_SECTOR:0 ""
+
+ # "Booster $BOOSTER$ has expired"
+ BOOSTER_HAS_EXPIRED:0 ""
+
+ # "Booster diagnostic started..."
+ BOOSTER_DIAGNOSTIC_STARTED:0 ""
+
+ # manage-hotbars.js
+
+ # "Click: fire · Right-click: unload"
+ BAR_HELLSTORM_CLICKS:0 ""
+
+ # "Click: fire"
+ BAR_HELLSTORM_CLICK:0 ""
+
+ # "Hellstorm Launcher"
+ ITEM_HELLSTORM_LAUNCHER:0 ""
+
+ # "Nothing loaded"
+ BAR_NOTHING_LOADED:0 ""
+
+ # "Not for sale"
+ BAR_NOT_FOR_SALE:0 ""
+
+ # "Cost: $COST$ $CURRENCY$ ($PERCENT$% off)"
+ BAR_COST_OFF:0 ""
+
+ # "Cost: $COST$ $CURRENCY$"
+ BAR_COST:0 ""
+
+ # "Buys $AMOUNT$ rockets"
+ BAR_BUYS_ROCKETS:0 ""
+
+ # "Buys $AMOUNT$ rounds"
+ BAR_BUYS_ROUNDS:0 ""
+
+ # "Not enough $CURRENCY$: $COUNT$x $ITEM$ costs $PRICE$ $CURRENCY$."
+ BAR_NOT_ENOUGH:0 ""
+
+ # "Purchased $COUNT$x $ITEM$ for $PRICE$ $CURRENCY$"
+ BAR_PURCHASED:0 ""
+
+ # "Ship is already cloaked."
+ BAR_ALREADY_CLOAKED:0 ""
+
+ # "Cloaking CPU used up and discarded."
+ BAR_CLOAK_USED_UP:0 ""
+
+ # "Cloaking CPU has no charges left!"
+ BAR_CLOAK_EMPTY:0 ""
+
+ # "Pro Action Bar"
+ BAR_PRO_ACTION_BAR:0 ""
+
+ # "CPU $ITEM$ activated."
+ BAR_CPU_ON:0 ""
+
+ # "CPU $ITEM$ deactivated."
+ BAR_CPU_OFF:0 ""
+
+ # "Jump CPU Activated! Charges left: $COUNT$"
+ BAR_JUMP_CPU_USED:0 ""
+
+ # "Jump anomaly: you have arrived in ???."
+ BAR_JUMP_ANOMALY:0 ""
+
+ # "Jump failed: No charges remaining!"
+ BAR_JUMP_NO_CHARGES:0 ""
+
+ # "Jump failed: You cannot jump during combat!"
+ BAR_JUMP_IN_COMBAT:0 ""
+
+ # "Jump failed: you are fortified."
+ BAR_JUMP_FORTIFIED:0 ""
+
+ # "Jump failed: jump chips do not work in ???."
+ BAR_JUMP_NOT_HERE:0 ""
+
+ # "Jump failed: you are already in $MAP$."
+ BAR_JUMP_ALREADY_THERE:0 ""
+
+ # "Jump failed: $ITEM$ is not supported in this sector."
+ BAR_JUMP_NOT_SUPPORTED:0 ""
+
+ # "Smart Bomb"
+ BAR_SMART_BOMB:0 ""
+
+ # "Insta-Shield"
+ BAR_INSTA_SHIELD:0 ""
+
+ # "Unavailable in this sector."
+ BAR_NOT_IN_THIS_SECTOR:0 ""
+
+ # "You are not infected."
+ BAR_NOT_INFECTED:0 ""
+
+ # "Unavailable."
+ BAR_UNAVAILABLE:0 ""
+
+ # "$ITEM$ failed: no $CPU$ fitted in this configuration."
+ BAR_CPU_NOT_FITTED:0 ""
+
+ # "$ABILITY$ needs $SHIPS$."
+ ABILITY_NEEDS:0 ""
+
+ # "No Serum CPU is fitted in this configuration."
+ BAR_NO_SERUM_FITTED:0 ""
+
+ # "Serum CPU has no doses left!"
+ BAR_SERUM_EMPTY:0 ""
+
+ # "Serum administered. Doses left: $COUNT$"
+ BAR_SERUM_USED:0 ""
+
+ # "Serum CPU used up and discarded."
+ BAR_SERUM_USED_UP:0 ""
+
+ # "Auto-Refiner: Upgraded Generators with $COUNT$ $ORE$."
+ BAR_REFINED_GENERATORS:0 ""
+
+ # "Auto-Refiner: Split $COUNT$ $ORE$ between Lasers and Rockets."
+ BAR_REFINED_SPLIT:0 ""
+
+ # "Auto-Refiner: Upgraded Lasers with $COUNT$ $ORE$."
+ BAR_REFINED_LASERS:0 ""
+
+ # "Auto-Refiner: Upgraded Rockets with $COUNT$ $ORE$."
+ BAR_REFINED_ROCKETS:0 ""
+
+ # drone-formations.js
+
+ # "You do not own this formation."
+ FORMATION_NOT_OWNED:0 ""
+
+ # "Formation switch cooling down... ($SECONDS$s)"
+ FORMATION_COOLING:0 ""
+
+ # "Drone Formation changed to: $FORMATION$"
+ FORMATION_CHANGED:0 ""
+
+ # ship-abilities.js
+
+ # "the $SHIP$"
+ ABILITY_THE_SHIP:0 ""
+
+ # "$A$ or $B$"
+ ABILITY_ONE_OR_OTHER:0 ""
+
+ # "Your P.E.T. is not out."
+ ABILITY_PET_NOT_OUT:0 ""
+
+ # "Collecting revealed you."
+ ABILITY_REVEALED_COLLECT:0 ""
+
+ # "Jumping revealed you."
+ ABILITY_REVEALED_JUMP:0 ""
+
+ # "JAMX dropped your Ultimate Cloak."
+ ABILITY_JAMX_CLOAK:0 ""
+
+ # "Your abilities were jammed!"
+ ABILITY_JAMMED:0 ""
+
+ # "Scramble ended: you changed configuration."
+ ABILITY_SCRAMBLE_CONFIG:0 ""
+
+ # "Scramble ended: your shield is gone."
+ ABILITY_SCRAMBLE_SHIELD:0 ""
+
+ # "$NAME$ drew your fire!"
+ ABILITY_DREW_YOUR_FIRE:0 ""
+
+ # "A Citadel"
+ ABILITY_A_CITADEL:0 ""
+
+ # "Phase Out does not work in a gate."
+ ABILITY_PHASE_NOT_GATE:0 ""
+
+ # "Phase Out does not work on the pirate maps."
+ ABILITY_PHASE_NOT_PIRATE:0 ""
+
+ # "You cannot phase out while jumping."
+ ABILITY_PHASE_NOT_JUMPING:0 ""
+
+ # "Draw Fire revealed you."
+ ABILITY_REVEALED_DRAW_FIRE:0 ""
+
+ # "That ability is not available yet."
+ ABILITY_NOT_YET:0 ""
+
+ # "$ABILITY$ needs a design that gives it."
+ ABILITY_NEEDS_DESIGN:0 ""
+
+ # "$ABILITY$ is recharging: $SECONDS$ s."
+ ABILITY_RECHARGING:0 ""
+
+ # "You cannot fortify while jumping."
+ ABILITY_FORTIFY_JUMPING:0 ""
+
+ # "Scramble needs your shield up."
+ ABILITY_SCRAMBLE_NEEDS_SHIELD:0 ""
+
+ # "$ABILITY$ needs a target."
+ ABILITY_NEEDS_TARGET:0 ""
+
+ # "$ABILITY$ needs an enemy pilot's ship."
+ ABILITY_NEEDS_ENEMY_SHIP:0 ""
+
+ # "$ABILITY$ needs an enemy."
+ ABILITY_NEEDS_ENEMY:0 ""
+
+ # "Target is out of range."
+ ABILITY_OUT_OF_RANGE:0 ""
+
+ # "$ABILITY$ activated on $NAME$."
+ ABILITY_ACTIVATED_ON:0 ""
+
+ # "$ABILITY$ activated."
+ ABILITY_ACTIVATED:0 ""
+
+ # "Ultimate Cloak has worn off."
+ ABILITY_CLOAK_WORN_OFF:0 ""
+
+ # ship-modules.js
+
+ # "Damage"
+ MODULE_CLASS_DAMAGE:0 ""
+
+ # "HP"
+ MODULE_CLASS_HP:0 ""
+
+ # "Shield"
+ MODULE_CLASS_SHIELD:0 ""
+
+ # "Special"
+ MODULE_CLASS_SPECIAL:0 ""
+
+ # "Damage"
+ MODULE_STAT_DMG:0 ""
+
+ # "Laser damage"
+ MODULE_STAT_LDMG:0 ""
+
+ # "Rocket damage"
+ MODULE_STAT_RDMG:0 ""
+
+ # "Damage to aliens"
+ MODULE_STAT_ADMG:0 ""
+
+ # "Damage to pilots"
+ MODULE_STAT_PDMG:0 ""
+
+ # "Hit points"
+ MODULE_STAT_HP:0 ""
+
+ # "Shield"
+ MODULE_STAT_SHD:0 ""
+
+ # "Shield penetration"
+ MODULE_STAT_SPEN:0 ""
+
+ # "Speed"
+ MODULE_STAT_SPD:0 ""
+
+ # "Experience"
+ MODULE_STAT_EP:0 ""
+
+ # "Honour"
+ MODULE_STAT_HON:0 ""
+
+ # "That module cannot be fitted on the $SHIP$."
+ MODULE_THAT_DOES_NOT_FIT:0 ""
+
+ # "The $MODULE$ could not be fitted."
+ MODULE_NOT_FITTED:0 ""
+
+ # "That module could not be fitted."
+ MODULE_THAT_NOT_FITTED:0 ""
+
+ # "Small ships"
+ MODULE_SMALL_SHIPS:0 ""
+
+ # "Large ships"
+ MODULE_LARGE_SHIPS:0 ""
+
+ # "Every ship"
+ MODULE_EVERY_SHIP:0 ""
+
+ # "Ships"
+ MODULE_SHIPS:0 ""
+
+ # "Level $LEVEL$"
+ MODULE_LEVEL:0 ""
+
+ # "No effect above"
+ MODULE_NO_EFFECT:0 ""
+
+ # "A ship module for the $KIND$ slot. Fit it in the hangar."
+ MODULE_FOR_SLOT:0 ""
+
+ # "Small ships: $SHIPS$."
+ MODULE_SMALL_SHIPS_ARE:0 ""
+
+ # "Cannot be installed on the $SHIP$"
+ MODULE_TIP_NOT_ON:0 ""
+
+ # "No effect above level $LEVEL$"
+ MODULE_TIP_NO_EFFECT_ABOVE:0 ""
+
+ # "Restabilized: $AMOUNT$/$LIMIT$"
+ MODULE_TIP_RESTABILIZED:0 ""
+
+ # "Restabilized $AMOUNT$/$LIMIT$."
+ MODULE_RESTABILIZED:0 ""
+
+ # "No effect above level $LEVEL$."
+ MODULE_NO_EFFECT_ABOVE:0 ""
+
+ # "Ships: $SHIPS$."
+ MODULE_SHIPS_ARE:0 ""
+
+ # "The Black Light Cache cannot be opened yet."
+ BL_CACHE_LOCKED:0 ""
+
+ # "You have received the $ITEM$ again: $AMOUNT$ Uridium instead."
+ BL_CACHE_AGAIN:0 ""
+
+ # "You have received the $ITEM$."
+ LOG_YOU_HAVE_RECEIVED_THE:0 ""
+
+ # "The Black Light Cache can be opened now: $AMOUNT$ Black Light Ciphers are added to your booty keys. A Cipher opens a Cache, on the Black Light maps or from your Unboxing stash, for one of the Centurion's designs."
+ BL_CACHE_GIFT:0 ""
+
+ # "You need a $KEY$ to open the $BOX$."
+ BL_BOX_NEEDS_KEY:0 ""
+
+ # "Rolls a ship and 1 to 4 stats; restabilize it at the Assembly."
+ MODULE_ROLLS:0 ""
+
+ # "Fits: every ship."
+ MODULE_FITS_ALL:0 ""
+
+ # "Fits: small ships."
+ MODULE_FITS_SMALL:0 ""
+
+ # "Fits: large ships."
+ MODULE_FITS_LARGE:0 ""
+
+ # "Fits: $SHIPS$."
+ MODULE_FITS_THESE:0 ""
+
+ # "Left by a recycled unstable module. Pays for restabilizing one at the Assembly."
+ ITEM_ABOUT_UNSTABLE_SHARD:0 ""
+
+ # techs.js
+
+ # "You cannot use a tech while your ship is destroyed."
+ TECH_WHILE_DESTROYED:0 ""
+
+ # "Backup Shields needs a ship with shields."
+ TECH_NEEDS_SHIELDS:0 ""
+
+ # "Your shield is full - Backup Shields would be wasted."
+ TECH_SHIELD_FULL:0 ""
+
+ # "No hostile targets in reach for Chain Pulse."
+ TECH_NO_TARGETS:0 ""
+
+ # "$TECH$ is cooling down - $TIME$ left."
+ TECH_COOLING:0 ""
+
+ # "You have no $TECH$ - build one in the Assembly."
+ TECH_NONE_LEFT:0 ""
+
+ # "Precision Targeter active: every rocket hits for $TIME$."
+ TECH_TARGETER_ON:0 ""
+
+ # "Energy Leech active: 10% of your laser damage (any ammo but LCB-10) comes back as hull for $TIME$."
+ TECH_LEECH_ON:0 ""
+
+ # "Battle Repair Robot deployed: 10,000 hull a second for 15 s."
+ TECH_BOT_ON:0 ""
+
+ # "Backup Shields: +$SHIELD$ shield."
+ TECH_SHIELDS_GAVE:0 ""
+
+ # "Chain Pulse hit $N$ targets for $DAMAGE$ each."
+ TECH_PULSE_HIT_zero:0 ""   # leave it empty if your language has no form of its own for this
+ TECH_PULSE_HIT_one:0 ""   # leave it empty if your language has no form of its own for this
+ TECH_PULSE_HIT_two:0 ""   # leave it empty if your language has no form of its own for this
+ TECH_PULSE_HIT_few:0 ""   # leave it empty if your language has no form of its own for this
+ TECH_PULSE_HIT_many:0 ""   # leave it empty if your language has no form of its own for this
+ TECH_PULSE_HIT_other:0 ""   # every other number
+
+ # "The Battle Repair Robot is done."
+ TECH_BOT_DONE:0 ""
+
+ # "$TECH$ has worn off."
+ TECH_WORN_OFF:0 ""
+
+ # "Active: $TIME$ left"
+ TECH_ACTIVE_LEFT:0 ""
+
+ # "Cooldown: $TIME$"
+ TECH_COOLDOWN_LEFT:0 ""
+
+ # "Ready"
+ TECH_READY:0 ""
+
+ # "Piranha Ship"
+ ITEM_PIRANHA_SHIP:0 ""
+
+ # "Log-Disk"
+ ITEM_LOG_DISK_2:0 ""
+
+ # "Jump Voucher"
+ ITEM_JUMP_VOUCHER:0 ""
+
+ # "Repair Voucher"
+ ITEM_REPAIR_VOUCHER:0 ""
+
+ # "HR Laser Module"
+ ITEM_HR_LASER_MODULE:0 ""
+
+ # "Booty Key"
+ ITEM_BOOTY_KEY:0 ""
+
+ # "HM7 Trade Drone"
+ ITEM_HM7_TRADE_DRONE:0 ""
+
+ # "Flax Drone"
+ ITEM_FLAX_DRONE:0 ""
+
+ # "EMP Burst"
+ ITEM_EMP_BURST:0 ""
+
+ # "Prometheus Laser"
+ ITEM_PROMETHEUS_LASER:0 ""
+
+ # "DMG-B01 (24 hours)"
+ ITEM_DMG_B01_24_HOURS:0 ""
+
+ # "SHD-B01 (24 hours)"
+ ITEM_SHD_B01_24_HOURS:0 ""
+
+ # "Blacklight Cipher"
+ ITEM_BLACKLIGHT_CIPHER:0 ""
+
+ # "EP-B01 (10 hours)"
+ ITEM_EP_B01_10_HOURS:0 ""
+
+ # "STAR JET"
+ ITEM_TYPE_STAR_JET:0 ""
+
+ # "STAR FIGHTER"
+ ITEM_TYPE_STAR_FIGHTER:0 ""
+
+ # "BATTLE CRUISER"
+ ITEM_TYPE_BATTLE_CRUISER:0 ""
+
+ # "ENGINEERING VESSEL"
+ ITEM_TYPE_ENGINEERING_VESSEL:0 ""
+
+ # "HEAVY BATTLECRUISER"
+ ITEM_TYPE_HEAVY_BATTLECRUISER:0 ""
+
+ # "RECON SHIP"
+ ITEM_TYPE_RECON_SHIP:0 ""
+
+ # "BATTLE DRONE"
+ ITEM_TYPE_BATTLE_DRONE:0 ""
+
+ # "LASER CANNON"
+ ITEM_TYPE_LASER_CANNON:0 ""
+
+ # "SHIELD GENERATOR"
+ ITEM_TYPE_SHIELD_GENERATOR:0 ""
+
+ # "SPEED GENERATOR"
+ ITEM_TYPE_SPEED_GENERATOR:0 ""
+
+ # "ROCKET LAUNCHER"
+ ITEM_TYPE_ROCKET_LAUNCHER:0 ""
+
+ # "EXPANSION"
+ ITEM_TYPE_EXPANSION:0 ""
+
+ # "REPAIR ROBOT"
+ ITEM_TYPE_REPAIR_ROBOT:0 ""
+
+ # "BOOTY KEY"
+ ITEM_TYPE_BOOTY_KEY:0 ""
+
+ # "ADVANCED JUMP CPU"
+ ITEM_TYPE_ADVANCED_JUMP_CPU:0 ""
+
+ # "ROCKET TURBO"
+ ITEM_TYPE_ROCKET_TURBO:0 ""
+
+ # "TURBO MINE CPU"
+ ITEM_TYPE_TURBO_MINE_CPU:0 ""
+
+ # "REPAIR BOT AUTO CPU"
+ ITEM_TYPE_REPAIR_BOT_AUTO_CPU:0 ""
+
+ # "CLOAKING CPU"
+ ITEM_TYPE_CLOAKING_CPU:0 ""
+
+ # "AUTO ROCKET CPU"
+ ITEM_TYPE_AUTO_ROCKET_CPU:0 ""
+
+ # "AUTO WEAPON BOOST CPU"
+ ITEM_TYPE_AUTO_WEAPON_BOOST_CPU:0 ""
+
+ # "AUTO ROCKET BOOST CPU"
+ ITEM_TYPE_AUTO_ROCKET_BOOST_CPU:0 ""
+
+ # "AUTO LASER BOOST CPU"
+ ITEM_TYPE_AUTO_LASER_BOOST_CPU:0 ""
+
+ # "CARGO COMPRESSOR"
+ ITEM_TYPE_CARGO_COMPRESSOR:0 ""
+
+ # "RADAR CPU"
+ ITEM_TYPE_RADAR_CPU:0 ""
+
+ # "GALAXY JUMP CPU"
+ ITEM_TYPE_GALAXY_JUMP_CPU:0 ""
+
+ # "AUTOMATIC FUEL ASSISTANT"
+ ITEM_TYPE_AUTOMATIC_FUEL_ASSISTANT:0 ""
+
+ # "AMMO BUY CPU"
+ ITEM_TYPE_AMMO_BUY_CPU:0 ""
+
+ # "ROCKET BUY CPU"
+ ITEM_TYPE_ROCKET_BUY_CPU:0 ""
+
+ # "SMART BOMB CREATOR"
+ ITEM_TYPE_SMART_BOMB_CREATOR:0 ""
+
+ # "ADVANCED SHIELD"
+ ITEM_TYPE_ADVANCED_SHIELD:0 ""
+
+ # "GENERATOR BOOST"
+ ITEM_TYPE_GENERATOR_BOOST:0 ""
+
+ # "TARGETING GUIDANCE CPU"
+ ITEM_TYPE_TARGETING_GUIDANCE_CPU:0 ""
+
+ # "ROCKET LAUNCHER CPU"
+ ITEM_TYPE_ROCKET_LAUNCHER_CPU:0 ""
+
+ # "DRONE REPAIR CPU"
+ ITEM_TYPE_DRONE_REPAIR_CPU:0 ""
+
+ # "SERUM CPU"
+ ITEM_TYPE_SERUM_CPU:0 ""
+
+ # "AUTO LOOTER"
+ ITEM_TYPE_AUTO_LOOTER:0 ""
+
+ # "AUTO-RESOURCE COLLECTOR"
+ ITEM_TYPE_AUTO_RESOURCE_COLLECTOR:0 ""
+
+ # "ENEMY LOCATOR"
+ ITEM_TYPE_ENEMY_LOCATOR:0 ""
+
+ # "RESOURCE LOCATOR"
+ ITEM_TYPE_RESOURCE_LOCATOR:0 ""
+
+ # "CARGO TRADER"
+ ITEM_TYPE_CARGO_TRADER:0 ""
+
+ # "P.E.T. REPAIRER"
+ ITEM_TYPE_P_E_T_REPAIRER:0 ""
+
+ # "KAMIKAZE DETONATOR"
+ ITEM_TYPE_KAMIKAZE_DETONATOR:0 ""
+
+ # "COMBO GUARD MODE GEAR"
+ ITEM_TYPE_COMBO_GUARD_MODE_GEAR:0 ""
+
+ # "COMBO SHIP REPAIR GEAR"
+ ITEM_TYPE_COMBO_SHIP_REPAIR_GEAR:0 ""
+
+ # "SACRIFICIAL FLAME GEAR"
+ ITEM_TYPE_SACRIFICIAL_FLAME_GEAR:0 ""
+
+ # "HEAT RELEASE GEAR"
+ ITEM_TYPE_HEAT_RELEASE_GEAR:0 ""
+
+ # "CARGO PROTOCOL"
+ ITEM_TYPE_CARGO_PROTOCOL:0 ""
+
+ # "RADAR PROTOCOL X"
+ ITEM_TYPE_RADAR_PROTOCOL_X:0 ""
+
+ # "SALVAGE PROTOCOL X"
+ ITEM_TYPE_SALVAGE_PROTOCOL_X:0 ""
+
+ # "SHIELD PROTOCOL X"
+ ITEM_TYPE_SHIELD_PROTOCOL_X:0 ""
+
+ # "LASER PROTOCOL"
+ ITEM_TYPE_LASER_PROTOCOL:0 ""
+
+ # "TARGETING PROTOCOL X"
+ ITEM_TYPE_TARGETING_PROTOCOL_X:0 ""
+
+ # "EVASION PROTOCOL X"
+ ITEM_TYPE_EVASION_PROTOCOL_X:0 ""
+
+ # "HIT POINT PROTOCOL X"
+ ITEM_TYPE_HIT_POINT_PROTOCOL_X:0 ""
+
+ # "ALIEN PROTOCOL X"
+ ITEM_TYPE_ALIEN_PROTOCOL_X:0 ""
+
+ # "FUEL PROTOCOL X"
+ ITEM_TYPE_FUEL_PROTOCOL_X:0 ""
+
+ # "HEAT PROTOCOL X"
+ ITEM_TYPE_HEAT_PROTOCOL_X:0 ""
+
+ # "DRONE FORMATION"
+ ITEM_TYPE_DRONE_FORMATION:0 ""
+
+ # "EXPERIENCE BOOSTER"
+ ITEM_TYPE_EXPERIENCE_BOOSTER:0 ""
+
+ # "HONOUR BOOSTER"
+ ITEM_TYPE_HONOUR_BOOSTER:0 ""
+
+ # "DAMAGE BOOSTER"
+ ITEM_TYPE_DAMAGE_BOOSTER:0 ""
+
+ # "BOOSTER"
+ ITEM_TYPE_BOOSTER:0 ""
+
+ # "SUPER BOOSTER"
+ ITEM_TYPE_SUPER_BOOSTER:0 ""
+
+ # "QUEST BOOSTER"
+ ITEM_TYPE_QUEST_BOOSTER:0 ""
+
+ # "SHIELD BOOSTER"
+ ITEM_TYPE_SHIELD_BOOSTER:0 ""
+
+ # "REPAIR BOOSTER"
+ ITEM_TYPE_REPAIR_BOOSTER:0 ""
+
+ # "SHIELD RECHARGE BOOSTER"
+ ITEM_TYPE_SHIELD_RECHARGE_BOOSTER:0 ""
+
+ # "RESOURCE BOOSTER"
+ ITEM_TYPE_RESOURCE_BOOSTER:0 ""
+
+ # "HIT POINTS BOOSTER"
+ ITEM_TYPE_HIT_POINTS_BOOSTER:0 ""
+
+ # "COOLDOWN BOOSTER"
+ ITEM_TYPE_COOLDOWN_BOOSTER:0 ""
+
+ # "SHARED EXPERIENCE BOOSTER"
+ ITEM_TYPE_SHARED_EXPERIENCE_BOOSTER:0 ""
+
+ # "SHARED HONOUR BOOSTER"
+ ITEM_TYPE_SHARED_HONOUR_BOOSTER:0 ""
+
+ # "SHARED DAMAGE BOOSTER"
+ ITEM_TYPE_SHARED_DAMAGE_BOOSTER:0 ""
+
+ # "SHARED SHIELD BOOSTER"
+ ITEM_TYPE_SHARED_SHIELD_BOOSTER:0 ""
+
+ # "SHARED REPAIR BOOSTER"
+ ITEM_TYPE_SHARED_REPAIR_BOOSTER:0 ""
+
+ # "SHARED SHIELD RECHARGE BOOSTER"
+ ITEM_TYPE_SHARED_SHIELD_RECHARGE_BOOSTER:0 ""
+
+ # "SPECIAL PROBABILITY BOOSTER"
+ ITEM_TYPE_SPECIAL_PROBABILITY_BOOSTER:0 ""
+
+ # "SHARED RESOURCE BOOSTER"
+ ITEM_TYPE_SHARED_RESOURCE_BOOSTER:0 ""
+
+ # "SHARED HIT POINTS BOOSTER"
+ ITEM_TYPE_SHARED_HIT_POINTS_BOOSTER:0 ""
+
+ # "CLAN BATTLE STATION MODULE"
+ ITEM_TYPE_CLAN_BATTLE_STATION_MODULE:0 ""
+
+ # "DRONE DESIGN - Strategic"
+ ITEM_TYPE_DRONE_DESIGN_STRATEGIC:0 ""
+
+ # "DRONE DESIGN - Vanity"
+ ITEM_TYPE_DRONE_DESIGN_VANITY:0 ""
+
+ # "P.E.T. DESIGN"
+ ITEM_TYPE_P_E_T_DESIGN:0 ""
+
+ # "RESOURCE"
+ ITEM_TYPE_RESOURCE:0 ""
+
+ # "CONSUMABLE"
+ ITEM_TYPE_CONSUMABLE:0 ""
+
+ # "KEY"
+ ITEM_TYPE_KEY:0 ""
+
+ # "AMMUNITION"
+ ITEM_TYPE_AMMUNITION:0 ""
+
+ # "TECH"
+ ITEM_TYPE_TECH:0 ""
+
+ # "PREMIUM STATUS"
+ ITEM_TYPE_PREMIUM_STATUS:0 ""
+
+ # "BOX DOUBLER"
+ ITEM_TYPE_BOX_DOUBLER:0 ""
+
+ # "URIDIUM DISCOUNT"
+ ITEM_TYPE_URIDIUM_DISCOUNT:0 ""
+
+ # "WEEKLY URIDIUM PACK"
+ ITEM_TYPE_WEEKLY_URIDIUM_PACK:0 ""
+
+ # "URIDIUM PACK"
+ ITEM_TYPE_URIDIUM_PACK:0 ""
+
+ # "STARTER PACK"
+ ITEM_TYPE_STARTER_PACK:0 ""
+
+ # "LASER PACK"
+ ITEM_TYPE_LASER_PACK:0 ""
+
+ # "SHIELD PACK"
+ ITEM_TYPE_SHIELD_PACK:0 ""
+
+ # "Battle Drone"
+ ITEM_TYPE_BATTLE_DRONE_SMALL:0 ""
+
+ # "TURTLE FORMATION"
+ ITEM_TYPE_TURTLE_FORMATION:0 ""
+
+ # "ARROW FORMATION"
+ ITEM_TYPE_ARROW_FORMATION:0 ""
+
+ # "STAR FORMATION"
+ ITEM_TYPE_STAR_FORMATION:0 ""
+
+ # "PINCER FORMATION"
+ ITEM_TYPE_PINCER_FORMATION:0 ""
+
+ # "DOUBLE ARROW FORMATION"
+ ITEM_TYPE_DOUBLE_ARROW_FORMATION:0 ""
+
+ # "DIAMOND FORMATION"
+ ITEM_TYPE_DIAMOND_FORMATION:0 ""
+
+ # "CHEVRON FORMATION"
+ ITEM_TYPE_CHEVRON_FORMATION:0 ""
+
+ # "MOTH FORMATION"
+ ITEM_TYPE_MOTH_FORMATION:0 ""
+
+ # "CRAB FORMATION"
+ ITEM_TYPE_CRAB_FORMATION:0 ""
+
+ # "HEART FORMATION"
+ ITEM_TYPE_HEART_FORMATION:0 ""
+
+ # "BARRAGE FORMATION"
+ ITEM_TYPE_BARRAGE_FORMATION:0 ""
+
+ # "RING FORMATION"
+ ITEM_TYPE_RING_FORMATION:0 ""
+
+ # "DRILL FORMATION"
+ ITEM_TYPE_DRILL_FORMATION:0 ""
+
+ # "VETERAN FORMATION"
+ ITEM_TYPE_VETERAN_FORMATION:0 ""
+
+ # "DOME FORMATION"
+ ITEM_TYPE_DOME_FORMATION:0 ""
+
+ # "WHEEL FORMATION"
+ ITEM_TYPE_WHEEL_FORMATION:0 ""
+
+ # "X FORMATION"
+ ITEM_TYPE_X_FORMATION:0 ""
+
+ # "WAVE FORMATION"
+ ITEM_TYPE_WAVE_FORMATION:0 ""
+
+ # "LOW CAPACITY BATTERY"
+ ITEM_TYPE_LOW_CAPACITY_BATTERY:0 ""
+
+ # "MID-CAPACITY BATTERY"
+ ITEM_TYPE_MID_CAPACITY_BATTERY:0 ""
+
+ # "MAXIMUM CAPACITY BATTERY"
+ ITEM_TYPE_MAXIMUM_CAPACITY_BATTERY:0 ""
+
+ # "SHIELD LEECH BATTERY"
+ ITEM_TYPE_SHIELD_LEECH_BATTERY:0 ""
+
+ # "RAPID SALVO BATTERY"
+ ITEM_TYPE_RAPID_SALVO_BATTERY:0 ""
+
+ # "COMBO BATTERY ORDNANCE"
+ ITEM_TYPE_COMBO_BATTERY_ORDNANCE:0 ""
+
+ # "JACK-O-BATTERY"
+ ITEM_TYPE_JACK_O_BATTERY:0 ""
+
+ # "RADIATIUM BATTERY"
+ ITEM_TYPE_RADIATIUM_BATTERY:0 ""
+
+ # "INFECTIOUS BATTERY"
+ ITEM_TYPE_INFECTIOUS_BATTERY:0 ""
+
+ # "SHORT-RANGE ROCKET"
+ ITEM_TYPE_SHORT_RANGE_ROCKET:0 ""
+
+ # "MID-RANGE ROCKET"
+ ITEM_TYPE_MID_RANGE_ROCKET:0 ""
+
+ # "LONG-RANGE ROCKET"
+ ITEM_TYPE_LONG_RANGE_ROCKET:0 ""
+
+ # "PLASMA CHARGER"
+ ITEM_TYPE_PLASMA_CHARGER:0 ""
+
+ # "EMP BURST"
+ ITEM_TYPE_EMP_BURST:0 ""
+
+ # "HELLSTORM"
+ ITEM_TYPE_HELLSTORM:0 ""
+
+ # "MINE"
+ ITEM_TYPE_MINE:0 ""
+
+ # "COMBAT UPGRADE"
+ ITEM_TYPE_COMBAT_UPGRADE:0 ""
+
+ # "P.E.T. FUEL"
+ ITEM_TYPE_P_E_T_FUEL:0 ""
+
+ # "Battle Cruiser"
+ ITEM_TYPE_BATTLE_CRUISER_SMALL:0 ""
+
+ # "STARFIGHTER"
+ ITEM_TYPE_STARFIGHTER:0 ""
+
+ # "Batteries"
+ ITEM_TYPE_BATTERIES_SMALL:0 ""
+
+ # "Rockets and Mines"
+ ITEM_TYPE_ROCKETS_AND_MINES_SMALL:0 ""
+
+ # "Weaponry"
+ ITEM_TYPE_WEAPONRY_SMALL:0 ""
+
+ # "Special"
+ ITEM_TYPE_SPECIAL_SMALL:0 ""
+
+ # "SHIP MODULE (DAMAGE)"
+ ITEM_TYPE_SHIP_MODULE_DAMAGE:0 ""
+
+ # "SHIP MODULE (HP)"
+ ITEM_TYPE_SHIP_MODULE_HP:0 ""
+
+ # "SHIP MODULE (SHIELD)"
+ ITEM_TYPE_SHIP_MODULE_SHIELD:0 ""
+
+ # "SHIP MODULE (SPECIAL)"
+ ITEM_TYPE_SHIP_MODULE_SPECIAL:0 ""
+
+ # "UNSTABLE SHIP MODULE (DAMAGE)"
+ ITEM_TYPE_UNSTABLE_SHIP_MODULE_DAMAGE:0 ""
+
+ # "UNSTABLE SHIP MODULE (HP)"
+ ITEM_TYPE_UNSTABLE_SHIP_MODULE_HP:0 ""
+
+ # "UNSTABLE SHIP MODULE (SHIELD)"
+ ITEM_TYPE_UNSTABLE_SHIP_MODULE_SHIELD:0 ""
+
+ # "UNSTABLE SHIP MODULE (SPECIAL)"
+ ITEM_TYPE_UNSTABLE_SHIP_MODULE_SPECIAL:0 ""
+
+ # "SHIP DESIGN - Vanity"
+ ITEM_TYPE_SHIP_DESIGN_VANITY:0 ""
+
+ # "P.E.T. DESIGN - Vanity"
+ ITEM_TYPE_P_E_T_DESIGN_VANITY:0 ""
+
+ # "SHIP DESIGN - Strategic"
+ ITEM_TYPE_SHIP_DESIGN_STRATEGIC:0 ""
+
+ # "DESIGN PACK"
+ ITEM_TYPE_DESIGN_PACK:0 ""
+
+ # "SHARED SPECIAL PROBABILITY BOOSTER"
+ ITEM_TYPE_SHARED_SPECIAL_PROBABILITY_BOOSTER:0 ""
+
+ # "Strike Module S"
+ MODULE_NAME_STRIKE_MODULE_S:0 ""
+
+ # "Strike Module L"
+ MODULE_NAME_STRIKE_MODULE_L:0 ""
+
+ # "Alien Hunter Module"
+ MODULE_NAME_ALIEN_HUNTER_MODULE:0 ""
+
+ # "Duellist Module"
+ MODULE_NAME_DUELLIST_MODULE:0 ""
+
+ # "Goliath Strike Module"
+ MODULE_NAME_GOLIATH_STRIKE_MODULE:0 ""
+
+ # "Venom Strike Module"
+ MODULE_NAME_VENOM_STRIKE_MODULE:0 ""
+
+ # "Pusat Strike Module"
+ MODULE_NAME_PUSAT_STRIKE_MODULE:0 ""
+
+ # "Cyborg Strike Module"
+ MODULE_NAME_CYBORG_STRIKE_MODULE:0 ""
+
+ # "Spearhead Strike Module"
+ MODULE_NAME_SPEARHEAD_STRIKE_MODULE:0 ""
+
+ # "Barrage Module"
+ MODULE_NAME_BARRAGE_MODULE:0 ""
+
+ # "Leonov Strike Module"
+ MODULE_NAME_LEONOV_STRIKE_MODULE:0 ""
+
+ # "Nostromo Strike Module"
+ MODULE_NAME_NOSTROMO_STRIKE_MODULE:0 ""
+
+ # "Hull Plating S"
+ MODULE_NAME_HULL_PLATING_S:0 ""
+
+ # "Hull Plating L"
+ MODULE_NAME_HULL_PLATING_L:0 ""
+
+ # "Vengeance Hull Module"
+ MODULE_NAME_VENGEANCE_HULL_MODULE:0 ""
+
+ # "Solace Hull Module"
+ MODULE_NAME_SOLACE_HULL_MODULE:0 ""
+
+ # "Diminisher Hull Module"
+ MODULE_NAME_DIMINISHER_HULL_MODULE:0 ""
+
+ # "Aegis Hull Module"
+ MODULE_NAME_AEGIS_HULL_MODULE:0 ""
+
+ # "Citadel Hull Module"
+ MODULE_NAME_CITADEL_HULL_MODULE:0 ""
+
+ # "Spearhead Hull Module"
+ MODULE_NAME_SPEARHEAD_HULL_MODULE:0 ""
+
+ # "Hammerclaw Hull Module"
+ MODULE_NAME_HAMMERCLAW_HULL_MODULE:0 ""
+
+ # "Defcom Hull Module"
+ MODULE_NAME_DEFCOM_HULL_MODULE:0 ""
+
+ # "Shield Cell S"
+ MODULE_NAME_SHIELD_CELL_S:0 ""
+
+ # "Shield Matrix L"
+ MODULE_NAME_SHIELD_MATRIX_L:0 ""
+
+ # "Goliath Shield Module"
+ MODULE_NAME_GOLIATH_SHIELD_MODULE:0 ""
+
+ # "Sentinel Shield Module"
+ MODULE_NAME_SENTINEL_SHIELD_MODULE:0 ""
+
+ # "Spectrum Shield Module"
+ MODULE_NAME_SPECTRUM_SHIELD_MODULE:0 ""
+
+ # "Citadel Shield Module"
+ MODULE_NAME_CITADEL_SHIELD_MODULE:0 ""
+
+ # "Disruptor Shield Module"
+ MODULE_NAME_DISRUPTOR_SHIELD_MODULE:0 ""
+
+ # "Mimesis Shield Module"
+ MODULE_NAME_MIMESIS_SHIELD_MODULE:0 ""
+
+ # "Cadet Experience Module"
+ MODULE_NAME_CADET_EXPERIENCE_MODULE:0 ""
+
+ # "Veteran Experience Module"
+ MODULE_NAME_VETERAN_EXPERIENCE_MODULE:0 ""
+
+ # "Thruster Module S"
+ MODULE_NAME_THRUSTER_MODULE_S:0 ""
+
+ # "Thruster Module L"
+ MODULE_NAME_THRUSTER_MODULE_L:0 ""
+
+ # "Evasion Module"
+ MODULE_NAME_EVASION_MODULE:0 ""
+
+ # "Honour Module"
+ MODULE_NAME_HONOUR_MODULE:0 ""
+
+ # "Rocket Targeting Module"
+ MODULE_NAME_ROCKET_TARGETING_MODULE:0 ""
+
+ # "Laser Targeting Module"
+ MODULE_NAME_LASER_TARGETING_MODULE:0 ""
+
+ # "Diminisher Breach Module"
+ MODULE_NAME_DIMINISHER_BREACH_MODULE:0 ""
+
+ # "Spectrum Evasion Module"
+ MODULE_NAME_SPECTRUM_EVASION_MODULE:0 ""
+
+ # "Tartarus Thruster Module"
+ MODULE_NAME_TARTARUS_THRUSTER_MODULE:0 ""
+
+ # "Vengeance Drive Module"
+ MODULE_NAME_VENGEANCE_DRIVE_MODULE:0 ""
+
+ # "Disruptor Breach Module"
+ MODULE_NAME_DISRUPTOR_BREACH_MODULE:0 ""
+
+ # "Unstable Damage Module X1"
+ MODULE_NAME_UNSTABLE_DAMAGE_MODULE_X1:0 ""
+
+ # "Unstable HP Module X1"
+ MODULE_NAME_UNSTABLE_HP_MODULE_X1:0 ""
+
+ # "Unstable Shield Module X1"
+ MODULE_NAME_UNSTABLE_SHIELD_MODULE_X1:0 ""
+
+ # "Unstable Special Module X1"
+ MODULE_NAME_UNSTABLE_SPECIAL_MODULE_X1:0 ""
+
+ # "Unstable Damage Module X2"
+ MODULE_NAME_UNSTABLE_DAMAGE_MODULE_X2:0 ""
+
+ # "Unstable HP Module X2"
+ MODULE_NAME_UNSTABLE_HP_MODULE_X2:0 ""
+
+ # "Unstable Shield Module X2"
+ MODULE_NAME_UNSTABLE_SHIELD_MODULE_X2:0 ""
+
+ # "Unstable Special Module X2"
+ MODULE_NAME_UNSTABLE_SPECIAL_MODULE_X2:0 ""
+
+ # "Unstable Damage Module X3"
+ MODULE_NAME_UNSTABLE_DAMAGE_MODULE_X3:0 ""
+
+ # "Unstable HP Module X3"
+ MODULE_NAME_UNSTABLE_HP_MODULE_X3:0 ""
+
+ # "Unstable Shield Module X3"
+ MODULE_NAME_UNSTABLE_SHIELD_MODULE_X3:0 ""
+
+ # "Unstable Special Module X3"
+ MODULE_NAME_UNSTABLE_SPECIAL_MODULE_X3:0 ""
+
+ # "Lab CPU"
+ ITEM_LAB_CPU:0 ""
+
+ # "Automatic CPU Fuel Assistant"
+ ITEM_AUTOMATIC_CPU_FUEL_ASSISTANT:0 ""
+
+ # "Auto Resource Collector G-AR"
+ ITEM_AUTO_RESOURCE_COLLECTOR_G_AR_2:0 ""
+
+ # "Combo Ship Mode G-SR"
+ ITEM_COMBO_SHIP_MODE_G_SR:0 ""
+
+ # "Sacrificial Flame Gear G-SF"
+ ITEM_SACRIFICIAL_FLAME_GEAR_G_SF:0 ""
+
+ # "Heat Release Gear G-HR"
+ ITEM_HEAT_RELEASE_GEAR_G_HR_2:0 ""
+
+ # "Experience Booster"
+ ITEM_EXPERIENCE_BOOSTER:0 ""
+
+ # "Honour Booster"
+ ITEM_HONOUR_BOOSTER:0 ""
+
+ # "Damage Booster"
+ ITEM_DAMAGE_BOOSTER:0 ""
+
+ # "Super Booster"
+ ITEM_SUPER_BOOSTER:0 ""
+
+ # "Shield Booster"
+ ITEM_SHIELD_BOOSTER:0 ""
+
+ # "Repair Booster"
+ ITEM_REPAIR_BOOSTER:0 ""
+
+ # "Shield Recharge Booster"
+ ITEM_SHIELD_RECHARGE_BOOSTER:0 ""
+
+ # "Resource Booster"
+ ITEM_RESOURCE_BOOSTER:0 ""
+
+ # "Hit Points Booster"
+ ITEM_HIT_POINTS_BOOSTER:0 ""
+
+ # "Cooldown Booster 01"
+ ITEM_COOLDOWN_BOOSTER_01:0 ""
+
+ # "Shared Experience Booster"
+ ITEM_SHARED_EXPERIENCE_BOOSTER:0 ""
+
+ # "Shared Honour Booster"
+ ITEM_SHARED_HONOUR_BOOSTER:0 ""
+
+ # "Shared Damage Booster"
+ ITEM_SHARED_DAMAGE_BOOSTER:0 ""
+
+ # "Shared Shield Booster"
+ ITEM_SHARED_SHIELD_BOOSTER:0 ""
+
+ # "Shared Repair Booster"
+ ITEM_SHARED_REPAIR_BOOSTER:0 ""
+
+ # "Shared Shield Recharge Booster"
+ ITEM_SHARED_SHIELD_RECHARGE_BOOSTER:0 ""
+
+ # "Special Probability Booster"
+ ITEM_SPECIAL_PROBABILITY_BOOSTER:0 ""
+
+ # "Shared Resource Booster"
+ ITEM_SHARED_RESOURCE_BOOSTER:0 ""
+
+ # "Shared Hit Points Booster"
+ ITEM_SHARED_HIT_POINTS_BOOSTER:0 ""
+
+ # "Cooldown Booster 02"
+ ITEM_COOLDOWN_BOOSTER_02:0 ""
+
+ # "Hull Module"
+ ITEM_HULL_MODULE:0 ""
+
+ # "Deflector Module"
+ ITEM_DEFLECTOR_MODULE:0 ""
+
+ # "Repair Module"
+ ITEM_REPAIR_MODULE:0 ""
+
+ # "Honour Booster Module"
+ ITEM_HONOUR_BOOSTER_MODULE:0 ""
+
+ # "Damage Booster Module"
+ ITEM_DAMAGE_BOOSTER_MODULE:0 ""
+
+ # "Experience Booster Module"
+ ITEM_EXPERIENCE_BOOSTER_MODULE:0 ""
+
+ # "LR Laser Module"
+ ITEM_LR_LASER_MODULE:0 ""
+
+ # "MR Laser Module"
+ ITEM_MR_LASER_MODULE:0 ""
+
+ # "LA Rocket Module"
+ ITEM_LA_ROCKET_MODULE:0 ""
+
+ # "MA Rocket Module"
+ ITEM_MA_ROCKET_MODULE:0 ""
+
+ # "Standard Skull"
+ ITEM_STANDARD_SKULL:0 ""
+
+ # "Red P.E.T."
+ ITEM_RED_PET:0 ""
+
+ # "Micro-Transistors"
+ ITEM_MICRO_TRANSISTORS_2:0 ""
+
+ # "High-Frequency Cable"
+ ITEM_HIGH_FREQUENCY_CABLE_2:0 ""
+
+ # "Chain Impulse"
+ ITEM_CHAIN_IMPULSE:0 ""
+
+ # "Premium Status: Bronze"
+ ITEM_PREMIUM_STATUS_BRONZE:0 ""
+
+ # "Premium Status: Silver"
+ ITEM_PREMIUM_STATUS_SILVER:0 ""
+
+ # "Premium Status: Gold"
+ ITEM_PREMIUM_STATUS_GOLD:0 ""
+
+ # "Premium Package"
+ ITEM_PREMIUM_PACKAGE:0 ""
+
+ # "Doubler Advantage Pack"
+ ITEM_DOUBLER_ADVANTAGE_PACK:0 ""
+
+ # "Rebate Advantage Pack"
+ ITEM_REBATE_ADVANTAGE_PACK:0 ""
+
+ # "Uridium Advantage Pack"
+ ITEM_URIDIUM_ADVANTAGE_PACK:0 ""
+
+ # "XL Doubler Advantage Pack"
+ ITEM_XL_DOUBLER_ADVANTAGE_PACK:0 ""
+
+ # "XL Rebate Advantage Pack"
+ ITEM_XL_REBATE_ADVANTAGE_PACK:0 ""
+
+ # "XL Uridium Advantage Pack"
+ ITEM_XL_URIDIUM_ADVANTAGE_PACK:0 ""
+
+ # "5,000 Uridium"
+ ITEM_5_000_URIDIUM:0 ""
+
+ # "15,000 Uridium"
+ ITEM_15_000_URIDIUM:0 ""
+
+ # "30,000 Uridium"
+ ITEM_30_000_URIDIUM:0 ""
+
+ # "75,000 Uridium"
+ ITEM_75_000_URIDIUM:0 ""
+
+ # "150,000 Uridium"
+ ITEM_150_000_URIDIUM:0 ""
+
+ # "330,000 Uridium"
+ ITEM_330_000_URIDIUM:0 ""
+
+ # "Space Rogue"
+ ITEM_SPACE_ROGUE:0 ""
+
+ # "High-Flyer"
+ ITEM_HIGH_FLYER:0 ""
+
+ # "Daredevil"
+ ITEM_DAREDEVIL:0 ""
+
+ # "Laser Pack M"
+ ITEM_LASER_PACK_M:0 ""
+
+ # "Laser Pack L"
+ ITEM_LASER_PACK_L:0 ""
+
+ # "Laser Pack XL"
+ ITEM_LASER_PACK_XL:0 ""
+
+ # "Shield Pack M"
+ ITEM_SHIELD_PACK_M:0 ""
+
+ # "Shield Pack L"
+ ITEM_SHIELD_PACK_L:0 ""
+
+ # "Shield Pack XL"
+ ITEM_SHIELD_PACK_XL:0 ""
+
+ # "P.E.T. Hull Upgrade"
+ ITEM_PET_HULL_UPGRADE:0 ""
+
+ # "P.E.T. Fuel"
+ ITEM_PET_FUEL:0 ""
+
+ # "Red Robo-bat Drone Designs (10)"
+ ITEM_RED_ROBO_BAT_DRONE_DESIGNS_10:0 ""
+
+ # "Green Robo-bat Drone Designs (10)"
+ ITEM_GREEN_ROBO_BAT_DRONE_DESIGNS_10:0 ""
+
+ # "Blue Robo-bat Drone Designs (10)"
+ ITEM_BLUE_ROBO_BAT_DRONE_DESIGNS_10:0 ""
+
+ # "Robo-bat Drone Designs, all three colours (30)"
+ ITEM_ROBO_BAT_DRONE_DESIGNS_ALL_THREE_COLOURS_30:0 ""
+
+ # "Red Skull Drone Designs (10)"
+ ITEM_RED_SKULL_DRONE_DESIGNS_10:0 ""
+
+ # "Green Skull Drone Designs (10)"
+ ITEM_GREEN_SKULL_DRONE_DESIGNS_10:0 ""
+
+ # "Blue Skull Drone Designs (10)"
+ ITEM_BLUE_SKULL_DRONE_DESIGNS_10:0 ""
+
+ # "Skull Drone Designs, all three colours (30)"
+ ITEM_SKULL_DRONE_DESIGNS_ALL_THREE_COLOURS_30:0 ""
+
+ # "Red Reaper Drone Designs (10)"
+ ITEM_RED_REAPER_DRONE_DESIGNS_10:0 ""
+
+ # "Green Reaper Drone Designs (10)"
+ ITEM_GREEN_REAPER_DRONE_DESIGNS_10:0 ""
+
+ # "Blue Reaper Drone Designs (10)"
+ ITEM_BLUE_REAPER_DRONE_DESIGNS_10:0 ""
+
+ # "Reaper Drone Designs, all three colours (30)"
+ ITEM_REAPER_DRONE_DESIGNS_ALL_THREE_COLOURS_30:0 ""
+
+ # "Red Phantom Drone Designs (10)"
+ ITEM_RED_PHANTOM_DRONE_DESIGNS_10:0 ""
+
+ # "Green Phantom Drone Designs (10)"
+ ITEM_GREEN_PHANTOM_DRONE_DESIGNS_10:0 ""
+
+ # "Orange Phantom Drone Designs (10)"
+ ITEM_ORANGE_PHANTOM_DRONE_DESIGNS_10:0 ""
+
+ # "Phantom Drone Designs, all three colours (30)"
+ ITEM_PHANTOM_DRONE_DESIGNS_ALL_THREE_COLOURS_30:0 ""
+
+ # "Arctic Drone Designs (10)"
+ ITEM_ARCTIC_DRONE_DESIGNS_10:0 ""
+
+ # "P.E.T. Design Pack"
+ ITEM_PET_DESIGN_PACK:0 ""
+
+ # "The Red Box"
+ ITEM_THE_RED_BOX:0 ""
+
+ # "The Green Box"
+ ITEM_THE_GREEN_BOX:0 ""
+
+ # "The Orange Box"
+ ITEM_THE_ORANGE_BOX:0 ""
+
+ # "The Blue Box"
+ ITEM_THE_BLUE_BOX:0 ""
+
+ # "Poison A-Elite Set"
+ ITEM_POISON_A_ELITE_SET:0 ""
+
+ # "Poison Pusat Set"
+ ITEM_POISON_PUSAT_SET:0 ""
+
+ # "Poison Spectrum Set"
+ ITEM_POISON_SPECTRUM_SET:0 ""
+
+ # "Blaze Spectrum Set"
+ ITEM_BLAZE_SPECTRUM_SET:0 ""
+
+ # "Blaze Pusat Set"
+ ITEM_BLAZE_PUSAT_SET:0 ""
+
+ # "Spectrum Chroma"
+ ITEM_SPECTRUM_CHROMA:0 ""
+
+ # "Pusat Chroma"
+ ITEM_PUSAT_CHROMA:0 ""
+
+ # "Red Robo-bat"
+ ITEM_RED_ROBO_BAT:0 ""
+
+ # "Green Robo-bat"
+ ITEM_GREEN_ROBO_BAT:0 ""
+
+ # "Blue Robo-bat"
+ ITEM_BLUE_ROBO_BAT:0 ""
+
+ # "Apis Parts"
+ ITEM_APIS_PARTS:0 ""
+
+ # "Zeus Parts"
+ ITEM_ZEUS_PARTS:0 ""
+
+ # "Green Key"
+ ITEM_GREEN_KEY:0 ""
+
+ # "Havoc Design"
+ ITEM_HAVOC_DESIGN:0 ""
+
+ # "Hercules Design"
+ ITEM_HERCULES_DESIGN:0 ""
+
+ # "Spartan Design"
+ ITEM_SPARTAN_DESIGN:0 ""
+
+ # "Shared Special Probability Booster"
+ ITEM_SHARED_SPECIAL_PROBABILITY_BOOSTER:0 ""
+
+ # "Starter drone with one slot"
+ ITEM_ABOUT_BD_01_F:0 ""
+
+ # "Power drone with two slots"
+ ITEM_ABOUT_BD_02_I:0 ""
+
+ # "Small laser: causes up to 65 damage points per shot."
+ ITEM_ABOUT_LF_1:0 ""
+
+ # "Average laser: causes up to 75 damage points per round."
+ ITEM_ABOUT_MP_1:0 ""
+
+ # "Strong laser: causes up to 140 damage points per round."
+ ITEM_ABOUT_LF_2:0 ""
+
+ # "Much stronger laser: Causes up to 175 damage points per round. Damage is increased by 15% against NPCs."
+ ITEM_ABOUT_LF_3:0 ""
+
+ # "Ultra-Elite laser: causes up to 200 damage points per round."
+ ITEM_ABOUT_LF_4:0 ""
+
+ # "Unstable laser: causes 128 to 220 damage points per round, at random."
+ ITEM_ABOUT_LF_4_U:0 ""
+
+ # "Ultra-Elite laser: causes up to 225 damage points per round. Each one fitted adds 0.5% to the ship's hit points."
+ ITEM_ABOUT_LF_4_HP:0 ""
+
+ # "Ultra-Elite laser: causes up to 230 damage points per round, and 5 more against other pilots."
+ ITEM_ABOUT_LF_4_MD:0 ""
+
+ # "Ultra-Elite laser: causes up to 230 damage points per round, and 5 more against aliens."
+ ITEM_ABOUT_LF_4_PD:0 ""
+
+ # "Black Light laser: causes up to 210 damage points per round, 3.5 times that against Black Light aliens. Every 5 seconds it fires a burst of 200 extra damage."
+ ITEM_ABOUT_PR_L:0 ""
+
+ # "Pirate laser: causes up to 200 damage points per round, 15% more against aliens. Every 5 seconds it fires a burst of 100 extra damage."
+ ITEM_ABOUT_CAUCASUS:0 ""
+
+ # "Event laser: causes up to 220 damage points per round. Three or more fitted in one set -- your ship's laser slots, your drones', your P.E.T.'s -- give that set a 9% chance of a critical hit against aliens, +3% for each one more (at most 50%): +50% damage on all that set's lasers."
+ ITEM_ABOUT_ODYSSEUS:0 ""
+
+ # "Small laser specially designed for P.E.T.s: causes up to 280 damage points per shot. Fits a P.E.T. only."
+ ITEM_ABOUT_LF_P01:0 ""
+
+ # "1,000 shield strength / 40% less damage."
+ ITEM_ABOUT_SG3_N_A01:0 ""
+
+ # "2,000 shield strength / 50% less damage."
+ ITEM_ABOUT_SG3_N_A02:0 ""
+
+ # "5,000 shield strength / 60% less damage."
+ ITEM_ABOUT_SG3_N_A03:0 ""
+
+ # "9,500 shield strength / 70% less damage."
+ ITEM_ABOUT_SG3_N_B01:0 ""
+
+ # "10,000 shield strength / 80% less damage."
+ ITEM_ABOUT_SG3_N_B02:0 ""
+
+ # "11,450 shield strength / 80% less damage."
+ ITEM_ABOUT_SG3_N_B03:0 ""
+
+ # "A compact shield generator specially designed for P.E.T.s: 11,900 shield strength / 80% less damage. Fits a P.E.T. only."
+ ITEM_ABOUT_SG3_N_P01:0 ""
+
+ # "Increases ship speed by 2."
+ ITEM_ABOUT_G3_N_1010:0 ""
+
+ # "Increases ship speed by 3."
+ ITEM_ABOUT_G3_N_2010:0 ""
+
+ # "Increases ship speed by 4."
+ ITEM_ABOUT_G3_N_3210:0 ""
+
+ # "Increases ship speed by 5."
+ ITEM_ABOUT_G3_N_3310:0 ""
+
+ # "Increases ship speed by 7."
+ ITEM_ABOUT_G3_N_6900:0 ""
+
+ # "Increases ship speed by 10."
+ ITEM_ABOUT_G3_N_7900:0 ""
+
+ # "Fires up to 3 Hellstorm rockets in a single salvo."
+ ITEM_ABOUT_HST_1:0 ""
+
+ # "Fires up to 5 Hellstorm rockets in a single salvo."
+ ITEM_ABOUT_HST_2:0 ""
+
+ # "+2 new slots for extras."
+ ITEM_ABOUT_SLO1_CPU:0 ""
+
+ # "+4 new slots for extras."
+ ITEM_ABOUT_SLO2_CPU:0 ""
+
+ # "+6 new slots for extras."
+ ITEM_ABOUT_SLO3_CPU:0 ""
+
+ # "+10 new slots for extras."
+ ITEM_ABOUT_SLO4_CPU:0 ""
+
+ # "This repair bot recovers your ship's hull in 165 seconds."
+ ITEM_ABOUT_REP_1:0 ""
+
+ # "This repair bot recovers your ship's hull in 120 seconds."
+ ITEM_ABOUT_REP_2:0 ""
+
+ # "This repair bot recovers your ship's hull in 105 seconds."
+ ITEM_ABOUT_REP_3:0 ""
+
+ # "This repair bot recovers your ship's hull in 90 seconds."
+ ITEM_ABOUT_REP_4:0 ""
+
+ # "This repair bot recovers your ship's HP by 1,000 every minute."
+ ITEM_ABOUT_REP_S:0 ""
+
+ # "Used to open pirate booty and collect the valuable treasure contained within."
+ ITEM_ABOUT_BK_100:0 ""
+
+ # "Allows you to jump to any of the valid target maps. May not be used during combat."
+ ITEM_ABOUT_AJP01_CPU:0 ""
+
+ # "Doubles rocket firing speed."
+ ITEM_ABOUT_ROK_T01:0 ""
+
+ # "25% shorter cooldown for mines and items made from mines."
+ ITEM_ABOUT_MINT01_CPU:0 ""
+
+ # "50% shorter cooldown for mines and items made from mines."
+ ITEM_ABOUT_MINT02_CPU:0 ""
+
+ # "Automatically activates an available repair robot."
+ ITEM_ABOUT_NC_RRB_CPU:1 ""
+
+ # "Automatic rocket rapid fire during your laser attacks."
+ ITEM_ABOUT_AROL_X:0 ""
+
+ # "This module contains 10 charges of cloaking power."
+ ITEM_ABOUT_CL04_K_CPU:0 ""
+
+ # "This module contains 50 charges of cloaking power."
+ ITEM_ABOUT_CL04_K_XL_CPU:0 ""
+
+ # "Boosts rockets and lasers with raw materials currently in lab use."
+ ITEM_ABOUT_NC_AWB:0 ""
+
+ # "Boosts rockets with raw materials currently in lab use."
+ ITEM_ABOUT_NC_AWR:0 ""
+
+ # "Boosts lasers with raw materials currently in lab use."
+ ITEM_ABOUT_NC_AWL:0 ""
+
+ # "x2 cargo space thanks to molecular compression."
+ ITEM_ABOUT_GEMINEX_XI:0 ""
+
+ # "10 jumps to X-1 home map. You may not jump from farther out than map X-4 and NOT from PvP maps (4-X). May not be used during battle."
+ ITEM_ABOUT_JP01_CPU:1 ""
+
+ # "Jump to X-1 home map, works everywhere except the pirate sector. 20 total jumps. May not be used during battle."
+ ITEM_ABOUT_JP02_CPU:0 ""
+
+ # "Automatically buys 10,000 units of P.E.T. fuel when your fuel reserves fall below 1,000 units."
+ ITEM_ABOUT_FB_X_CPU:0 ""
+
+ # "Automatically buys 10,000 laser rounds if there are fewer than 1,000 rounds on board. Settings can be adjusted in Shipyard."
+ ITEM_ABOUT_AM_CPU:1 ""
+
+ # "Automatically buys 1,000 rockets if there are fewer than 100 rockets on board. To set the rocket type, go to Shipyard."
+ ITEM_ABOUT_RB_CPU:1 ""
+
+ # "Instant bomb made from 10 mines and 100 Xenomit; doesn't cause any damage to your ship."
+ ITEM_ABOUT_SMB01_CPU:0 ""
+
+ # "3-second protection against enemies; 10 mines and 100 Xenomit used every time."
+ ITEM_ABOUT_ISH01_CPU:0 ""
+
+ # "Automatically gives your generators a boost using the best resources available."
+ ITEM_ABOUT_NC_AGB_CPU:0 ""
+
+ # "25% less chance that lasers will miss their target; 10 Xenomit used per volley."
+ ITEM_ABOUT_AIM01_CPU:0 ""
+
+ # "50% less chance that lasers will miss their target; 10 Xenomit used per volley."
+ ITEM_ABOUT_AIM02_CPU:0 ""
+
+ # "The rocket-launcher CPU automatically reloads your rocket launcher with a specified rocket type to rain fire on your enemies when you launch a laser attack."
+ ITEM_ABOUT_RL_LB1_CPU:0 ""
+
+ # "One dose of anti-infection serum: cures the Infection at once."
+ ITEM_ABOUT_ANTI_Z1:0 ""
+
+ # "10 doses of anti-infection serum: each cures the Infection at once."
+ ITEM_ABOUT_ANTI_Z1_XL:0 ""
+
+ # "Your P.E.T. will automatically collect bonus boxes and cargo boxes within close range."
+ ITEM_ABOUT_AUTO_LOOTER_G_AL:0 ""
+
+ # "Your P.E.T. will automatically collect resources within close range."
+ ITEM_ABOUT_AUTO_RESOURCE_COLLECTOR_G_AR:1 ""
+
+ # "Pinpoint every alien in the current star system."
+ ITEM_ABOUT_ENEMY_LOCATOR_G_EL:0 ""
+
+ # "Track down nearby resources in the current star system."
+ ITEM_ABOUT_RESOURCE_LOCATOR_G_RL:0 ""
+
+ # "Makes it possible for your P.E.T. to trade cargo from anywhere in the galaxy."
+ ITEM_ABOUT_CARGO_TRADER_G_TRA:0 ""
+
+ # "The P.E.T. repairer will fix your P.E.T. by 2000 HP per second."
+ ITEM_ABOUT_P_E_T_REPAIRER_G_REP:0 ""
+
+ # "Starts a self-destruct sequence to take out all enemies in the vicinity."
+ ITEM_ABOUT_KAMIKAZE_DETONATOR_G_KK:0 ""
+
+ # "Connects the Guard Mode to the new Insta Shield. Uses 35% more fuel."
+ ITEM_ABOUT_COMBO_GUARD_MODE_G_GM:0 ""
+
+ # "Repairs your ship during flight. Uses extra fuel for each repair."
+ ITEM_ABOUT_COMBO_SHIP_MODE_G_SR:0 ""
+
+ # "Sacrifices your P.E.T. to save a friend as some of its energy transfers to their shields!"
+ ITEM_ABOUT_SACRIFICIAL_FLAME_GEAR_G_SF:0 ""
+
+ # "Activating this P.E.T. gear consumes P.E.T. HP to reduce HEAT and damage surrounding enemies. Will bypass cooldown delay when reducing HEAT to lower HEAT levels!"
+ ITEM_ABOUT_HEAT_RELEASE_GEAR_G_HR:1 ""
+
+ # "Increases your ship cargo space."
+ ITEM_ABOUT_CARGO_PROTOCOL_AI_CR:0 ""
+
+ # "Increases the range of P.E.T. gear effectiveness."
+ ITEM_ABOUT_RADAR_PROTOCOL_AI_R:0 ""
+
+ # "Increases the amount of collected resources from boxes."
+ ITEM_ABOUT_SALVAGE_PROTOCOL_AI_S:0 ""
+
+ # "Increases the shield value of the P.E.T."
+ ITEM_ABOUT_SHIELD_MANAGEMENT_PROTOCOL_AI_SM:0 ""
+
+ # "Increases the damage caused by the lasers installed on the P.E.T."
+ ITEM_ABOUT_LASER_MANAGEMENT_PROTOCOL_AI_LM:0 ""
+
+ # "Default formation with no bonuses or penalties."
+ ITEM_ABOUT_STANDARD:0 ""
+
+ # "Increases shield power by 10%, but laser and rocket damage decrease by 7.5%."
+ ITEM_ABOUT_TURTLE:0 ""
+
+ # "Increases rocket damage by 20%, but reduces laser damage by 3%."
+ ITEM_ABOUT_ARROW:0 ""
+
+ # "Increases shield penetration and HP by 20%. Weakens shield by 5% per second."
+ ITEM_ABOUT_MOTH:0 ""
+
+ # "Increases shield power and HP by 20%. Laser damage reduced by 5%."
+ ITEM_ABOUT_HEART:0 ""
+
+ # "Increases rocket damage by 30%, shield penetration by 10%, but reduces shield power by 20%."
+ ITEM_ABOUT_DOUBLE_ARROW:0 ""
+
+ # "Regenerates 1% max shield per second. HP reduced by 30%."
+ ITEM_ABOUT_DIAMOND:0 ""
+
+ # "Increases rocket damage by 25% and evasion by 5%, but also rocket launcher reload time by 33%."
+ ITEM_ABOUT_STAR:1 ""
+
+ # "Increases laser damage to NPCs by 5% and provides an additional 5% XP from NPC kills. Shield leech will, however, be reduced by 15%."
+ ITEM_ABOUT_BARRAGE:1 ""
+
+ # "Increases shield absorption by 20%, but reduces speed by 15%."
+ ITEM_ABOUT_CRAB:1 ""
+
+ # "Increases rocket damage by 65%, but reduces ship hit points by 20%."
+ ITEM_ABOUT_CHEVRON:0 ""
+
+ # "Increases laser damage by 3% against other players and provides an additional 5% honour point bonus. However, it reduces shield penetration by 10%."
+ ITEM_ABOUT_PINCER:1 ""
+
+ # "Increases damage to NPCs by 8% and earns 8% more XP. However, your speed will be reduced by 15%."
+ ITEM_ABOUT_BAT:1 ""
+
+ # "Increases mine damage by 50%."
+ ITEM_ABOUT_LANCE:0 ""
+
+ # "Drones will make waves, but otherwise this formation grants neither benefits nor penalties."
+ ITEM_ABOUT_WAVE:0 ""
+
+ # "Reduces honour by 100% and damage to players by 100%; however, it increases laser damage to aliens by 5%, XP from aliens by 5%, and HP by 8%."
+ ITEM_ABOUT_X:1 ""
+
+ # "Shield points are increased by 30% and regenerate by 0.5% per second. Cooldown times for rockets and rocket launchers are reduced by 25%; however, laser damage and speed are both reduced by 50%."
+ ITEM_ABOUT_DOME:1 ""
+
+ # "Shield points increased by 85%. Speed reduced by 5% and laser damage by 25%; rocket and rocket launcher cooldowns increased by 25%."
+ ITEM_ABOUT_RING:0 ""
+
+ # "Laser damage increased by 20%. Shield points reduced by 25%."
+ ITEM_ABOUT_DRILL:0 ""
+
+ # "Speed increased by 5%. Laser damage reduced by 20%. Drains shields."
+ ITEM_ABOUT_WHEEL:0 ""
+
+ # "Honour is increased by 20%; however, laser damage, hit points and shields are all reduced by 20%."
+ ITEM_ABOUT_VETERAN:1 ""
+
+ # "Gives you a 10% EP bonus for 10 h."
+ ITEM_ABOUT_EP_B01:0 ""
+
+ # "+10% honour for 10 h."
+ ITEM_ABOUT_HON_B01:1 ""
+
+ # "+10% damage for all damage inflicted for 10 h."
+ ITEM_ABOUT_DMG_B01:0 ""
+
+ # "+100% experience and +100% honour for 2 h."
+ ITEM_ABOUT_EPHON_1:0 ""
+
+ # "Grab this unique package with most rare and useful boosters for just a handful of pennies. You'll get: DMG-B02 Damage Booster (+10% damage, 10 hours, works for the group), SHD-B02 Shield Booster (+25% shield, 10 hours, works for the group) and HP-B02 Hitpoints Booster (+10% hitpoints, 10 hours, works for the group), with an incredible discount! On sale one day a week."
+ ITEM_ABOUT_SBP_01:0 ""
+
+ # "+100% quest rewards, Prometheus lasers included, for 3 days. Can only be bought once."
+ ITEM_ABOUT_QB_B01:0 ""
+
+ # "+25% shield power for 10 h."
+ ITEM_ABOUT_SHD_B01:0 ""
+
+ # "+10% faster ship repairs for 10 h."
+ ITEM_ABOUT_REP_B01:0 ""
+
+ # "+10% shield regeneration speed for 10 h."
+ ITEM_ABOUT_SREG_B01:0 ""
+
+ # "The resource booster increases the number of resources from collected NPC cargo boxes by 25% for 10 h."
+ ITEM_ABOUT_RES_B01:0 ""
+
+ # "+10% ship HP for 10 h."
+ ITEM_ABOUT_HP_B01:0 ""
+
+ # "20% quicker cooldown times for all ship skills for 10 h."
+ ITEM_ABOUT_CD_B01:0 ""
+
+ # "+10% EP; 5% of this EP bonus can be shared with friendly ships nearby for 10 h."
+ ITEM_ABOUT_EP_B02:0 ""
+
+ # "Grants a +10% bonus to earning Honour Points, and 5% of that bonus is applied to friendly ships nearby for 10 h."
+ ITEM_ABOUT_HON_B02:1 ""
+
+ # "+10% damage for damage inflicted. 1% of bonus damage can be shared with friendly ships nearby for 10 h."
+ ITEM_ABOUT_DMG_B02:0 ""
+
+ # "Increases ship's maximum shield power by 25% and allows you to share 2% of this bonus with friendly ships nearby for 10 h."
+ ITEM_ABOUT_SHD_B02:0 ""
+
+ # "+10% repair speed; increases ship repair speed. 1% of this bonus can be shared with friendly ships nearby for 10 h."
+ ITEM_ABOUT_REP_B02:0 ""
+
+ # "Increases the shield's regeneration speed by 25% and allows you to share 2% of this bonus with friendly ships nearby for 10 h."
+ ITEM_ABOUT_SREG_B02:0 ""
+
+ # "The resource booster increases the number of resources from collected NPC cargo boxes by 25% and provides 10% of this bonus for friendly ships in the vicinity for 10 h."
+ ITEM_ABOUT_RES_B02:1 ""
+
+ # "Increases ship's maximum HP by 10% and allows you to share 1% of this bonus with friendly ships nearby for 10 h."
+ ITEM_ABOUT_HP_B02:0 ""
+
+ # "30% quicker cooldown times for all ship skills for 10 h."
+ ITEM_ABOUT_CD_B02:0 ""
+
+ # "This essential module is required for building a Battle Station, provides its hull strength, and can be used to upgrade the HP as well."
+ ITEM_ABOUT_CBS_HULL_1:0 ""
+
+ # "This crucial module is required for building a Battle Station and provides an invulnerable deflector, whilst active. Get it now!"
+ ITEM_ABOUT_CBS_DEF_1:0 ""
+
+ # "Repairs Battle Stations over time"
+ ITEM_ABOUT_CBS_REP_1:0 ""
+
+ # "All Clan members receive more honour points"
+ ITEM_ABOUT_CBS_HONM_1:1 ""
+
+ # "Increases damage from weapon modules"
+ ITEM_ABOUT_CBS_DMGM_1:0 ""
+
+ # "This valuable module increases the experience gained by your clan members. The best of both worlds!"
+ ITEM_ABOUT_CBS_EPM_1:0 ""
+
+ # "Laser Module with limited range"
+ ITEM_ABOUT_CBS_LRM_1:0 ""
+
+ # "Laser Module with average range"
+ ITEM_ABOUT_CBS_MRM_1:0 ""
+
+ # "Laser Module with greater range"
+ ITEM_ABOUT_CBS_HRM_1:0 ""
+
+ # "Rocket Module with limited precision"
+ ITEM_ABOUT_CBS_LAM_1:0 ""
+
+ # "Rocket Module with average precision"
+ ITEM_ABOUT_CBS_MAM_1:0 ""
+
+ # "Havoc and Hercules combined. Each one: +1% damage to its drone and +1% hit points. A full set: +10% damage and +10% shields to every drone, and +15% hit points."
+ ITEM_ABOUT_SPARTAN_DESIGN:0 ""
+
+ # "A sleek red visual design for your P.E.T."
+ ITEM_ABOUT_RED_P_E_T_DESIGN:0 ""
+
+ # "A raw material found on lower maps. Can be refined or sold."
+ ITEM_ABOUT_PROMETIUM:0 ""
+
+ # "Refined alloy of Prometium and Endurium. Can upgrade lasers/shields."
+ ITEM_ABOUT_PROMETID:0 ""
+
+ # "Refined alloy of Endurium and Terbium. Can upgrade generators."
+ ITEM_ABOUT_DURANIUM:0 ""
+
+ # "Rare material required for Insta-Shields, EMPs, and Promerium refinement."
+ ITEM_ABOUT_XENOMIT:0 ""
+
+ # "Highly refined ore. Increases firepower by 30% or speed by 20%."
+ ITEM_ABOUT_PROMERIUM:0 ""
+
+ # "The ultimate power ore. Increases laser/rocket damage by 60% or shield by 40%."
+ ITEM_ABOUT_SEPROM:0 ""
+
+ # "Used to research Pilot Bio skills and upgrade the P.E.T."
+ ITEM_ABOUT_LOG_DISK:0 ""
+
+ # "Crafting material recovered from destroyed Saimon and Mordon."
+ ITEM_ABOUT_SCRAP:0 ""
+
+ # "Crafting material recovered from Lordakia and Sibelonit."
+ ITEM_ABOUT_MUCOSUM:0 ""
+
+ # "Crafting material recovered from Devolarium and Sibelon."
+ ITEM_ABOUT_PLASMIDE:0 ""
+
+ # "Rare crafting material recovered from Kristallon and Kristallin."
+ ITEM_ABOUT_PRISMATIUM:0 ""
+
+ # "Rare material dropped by Pirate NPCs (Interceptor, Barracuda, etc.)."
+ ITEM_ABOUT_AURUS:0 ""
+
+ # "A rare ore dropped by Cubikon and Boss NPCs."
+ ITEM_ABOUT_BIFENON:0 ""
+
+ # "Material used in advanced crafting recipes."
+ ITEM_ABOUT_TETRATHRIN:0 ""
+
+ # "A highly volatile crystal found in Galaxy Gates, used for Spartans."
+ ITEM_ABOUT_SCHISM_CRYSTAL:0 ""
+
+ # "Obtained from Black Light aliens. Used to craft Prometheus lasers."
+ ITEM_ABOUT_RINUSK:0 ""
+
+ # "Dropped by the Mindfire Behemoth. Highly valuable."
+ ITEM_ABOUT_MINDFIRE_CEREBRUM:0 ""
+
+ # "Material obtained from the Black Light maps."
+ ITEM_ABOUT_BLACK_LIGHT_TRACE:0 ""
+
+ # "An event material used in Assembly recipes."
+ ITEM_ABOUT_CHROMIN:0 ""
+
+ # "A dark shard used for advanced module crafting."
+ ITEM_ABOUT_BLACK_LIGHT_SHARD:0 ""
+
+ # "A high-tech component used in Assembly."
+ ITEM_ABOUT_PRISMATIC_SOCKET:0 ""
+
+ # "Currency dropped by Pirate Booty."
+ ITEM_ABOUT_DARKSILVER_COIN:0 ""
+
+ # "Used to upgrade gear past level 16."
+ ITEM_ABOUT_AXION_BEAM_REGULATOR:0 ""
+
+ # "Extremely rare oil used to craft Cyborg, Mimesis, and Hammerclaw."
+ ITEM_ABOUT_INDOCTRINE_OIL:0 ""
+
+ # "Used to stabilise Indoctrine Oil reactions."
+ ITEM_ABOUT_INDOCTRINE_ACCELERATOR:1 ""
+
+ # "The Hybrid Alloy is strange, as if affected by some strange unknown forces. It can be used to create an Immunizer CPU, which will allow you to enter the Quarantine Zone!"
+ ITEM_ABOUT_HYBRID_ALLOY:0 ""
+
+ # "A specialised resource for chronal modifications."
+ ITEM_ABOUT_ISOCHRONATE:1 ""
+
+ # "Opens the Eternal Black Light Gate, with one life. Use it from the action bar or the Eternal Black Light window."
+ ITEM_ABOUT_ETERNAL_CPU:0 ""
+
+ # "Opens the Black Light Crypt, which holds unstable ship modules. A booty key."
+ ITEM_ABOUT_BLACK_LIGHT_DECODER:0 ""
+
+ # "Opens the hidden gate at the top of 5-2 for one jump into 5-4, or a Silver Booty Box there. A booty key."
+ ITEM_ABOUT_SILVER_KEY:0 ""
+
+ # "Opens a Black Light Cache -- on the Black Light maps, or from your Unboxing stash -- for one of the Centurion's designs at random. A design you have already pays 10,000 Uridium instead."
+ ITEM_ABOUT_BLACK_LIGHT_CIPHER:0 ""
+
+ # "Used to craft the Eternal Black Light CPU."
+ ITEM_ABOUT_ETERNAL_FRAGMENT:0 ""
+
+ # "Standard battery: x1 damage. Costs Credits."
+ ITEM_ABOUT_LCB_10:0 ""
+
+ # "Enhanced battery: x2 damage."
+ ITEM_ABOUT_MCB_25:0 ""
+
+ # "Elite battery: x3 damage."
+ ITEM_ABOUT_MCB_50:0 ""
+
+ # "White laser: x4 damage. Only obtained from Galaxy Gates."
+ ITEM_ABOUT_UCB_100:0 ""
+
+ # "Shield absorbing battery: x2 damage to shields, restores your own."
+ ITEM_ABOUT_SAB_50:0 ""
+
+ # "Rapid Fire laser: x6 damage. 3-second cooldown."
+ ITEM_ABOUT_RSB_75:0 ""
+
+ # "Combo battery: x3 damage and absorbs shields."
+ ITEM_ABOUT_CBO_100:0 ""
+
+ # "Jack-O-Battery: x3.5 damage against aliens, x2 against players."
+ ITEM_ABOUT_JOB_100:0 ""
+
+ # "Infection ammo: x4 damage, applies infection effect."
+ ITEM_ABOUT_PIB_100:0 ""
+
+ # "This special-order ammo developed from rare Radiatium packs a wallop: 4 times stronger than conventional lasers when used on anything but Demaner hulls, against which it deals 8-fold damage!"
+ ITEM_ABOUT_RB_214:1 ""
+
+ # "Event ammunition."
+ ITEM_ABOUT_CC_A:0 ""
+
+ # "Event battery: x7 damage. Built only during Chromin Rush."
+ ITEM_ABOUT_RCB_140:0 ""
+
+ # "Black Light battery: x4 damage, x8 against the Invoke XVI and the Mindfire Behemoth."
+ ITEM_ABOUT_A_BL:0 ""
+
+ # "Short-range rocket: up to 1,000 damage."
+ ITEM_ABOUT_R_310:0 ""
+
+ # "Medium-range rocket: up to 2,000 damage."
+ ITEM_ABOUT_PLT_2026:0 ""
+
+ # "Long-range elite rocket: up to 4,000 damage."
+ ITEM_ABOUT_PLT_2021:0 ""
+
+ # "Heavy elite rocket: up to 6,000 damage but lower accuracy."
+ ITEM_ABOUT_PLT_3030:0 ""
+
+ # "Plasma disruptor: Reduces target's accuracy by 40% for 5 seconds."
+ ITEM_ABOUT_PLD_8:0 ""
+
+ # "Decelerator rocket: Slows down the target by 30%."
+ ITEM_ABOUT_DCR_250:0 ""
+
+ # "Wizard rocket: changes the visual appearance of the target."
+ ITEM_ABOUT_WIZ_X:0 ""
+
+ # "Birthday rocket: Deals massive damage to NPCs."
+ ITEM_ABOUT_BDR_1211:0 ""
+
+ # "Ice rocket: Freezes the target for 2 seconds."
+ ITEM_ABOUT_R_IC3:0 ""
+
+ # "Shield-leech rocket: drains ~80,000 of the target's shield, half of it into yours; slows you by 25% for 3 seconds."
+ ITEM_ABOUT_SR_5:0 ""
+
+ # "Hellstorm rocket: 2,000 damage each. Multi-fire."
+ ITEM_ABOUT_ECO_10:0 ""
+
+ # "Elite Hellstorm: 4,000 damage each."
+ ITEM_ABOUT_HSTRM_01:0 ""
+
+ # "Uber Hellstorm: 7,500 damage each. Min 80% accuracy."
+ ITEM_ABOUT_UBR_100:0 ""
+
+ # "Shield absorbing Hellstorm (Credit variant)."
+ ITEM_ABOUT_SAR_01:0 ""
+
+ # "Elite shield absorbing Hellstorm."
+ ITEM_ABOUT_SAR_02:0 ""
+
+ # "Combo Hellstorm rocket."
+ ITEM_ABOUT_CBR:0 ""
+
+ # "Breaks locks and decloaks nearby enemies."
+ ITEM_ABOUT_EMP_01:0 ""
+
+ # "Small Firework."
+ ITEM_ABOUT_FWX_S:0 ""
+
+ # "Medium Firework."
+ ITEM_ABOUT_FWX_M:0 ""
+
+ # "Large Firework."
+ ITEM_ABOUT_FWX_L:0 ""
+
+ # "Combo Firework."
+ ITEM_ABOUT_FWX_COM:0 ""
+
+ # "Special Firework."
+ ITEM_ABOUT_FWX_RZ:0 ""
+
+ # "Craft the Immunizer CPU in the Assembly using the Hybrid Alloy you can gather from the Blighted Gygerthrall."
+ ITEM_ABOUT_IMMUNIZER_CPU:0 ""
+
+ # "Standard proximity mine. Deals 20% area damage."
+ ITEM_ABOUT_ACM_1:0 ""
+
+ # "Direct Damage mine."
+ ITEM_ABOUT_DD_M01:0 ""
+
+ # "Shield Absorbing mine. Deals 50% shield damage."
+ ITEM_ABOUT_SAB_M01:0 ""
+
+ # "EMP mine. Breaks locks within radius."
+ ITEM_ABOUT_EMP_M01:0 ""
+
+ # "Slowing mine. Reduces enemy speed."
+ ITEM_ABOUT_SL_M01:0 ""
+
+ # "Infection mine."
+ ITEM_ABOUT_IM_01:0 ""
+
+ # "Converts 10% of the laser damage dealt (any ammo but LCB-10) directly into ship HP. Lasts 15 mins."
+ ITEM_ABOUT_ENERGY_LEECH:0 ""
+
+ # "Jumps between up to 7 targets, dealing 10,000 damage to each."
+ ITEM_ABOUT_CHAIN_PULSE:0 ""
+
+ # "Increases rocket accuracy to 100%. Lasts 1 hour."
+ ITEM_ABOUT_PRECISION_TARGETER:0 ""
+
+ # "Instantly restores 75,000 shield power."
+ ITEM_ABOUT_BACKUP_SHIELD:0 ""
+
+ # "Repairs 10,000 HP per second for 15 seconds, even while in combat."
+ ITEM_ABOUT_BATTLE_REPAIR_BOT:0 ""
+
+ # "Upgrade your account to Premium status to take advantage of these incredible perks:\n\n- 7 days duration\n- Free ship repairs anywhere!\n- Free P.E.T. repairs!\n- 50% off drone repairs!\n- 50% shorter rocket reload time!\n- 5% off all Uridium items!\n- 5-second logout!\n- +100% repair robot efficiency!\n- Automatic resource refining!\n- Access to all radar CPU advantages!\n- 500 extra units of cargo space!\n- 2 additional Action Bars!"
+ ITEM_ABOUT_PREM_BRZ:0 ""
+
+ # "Upgrade your account to Premium status to take advantage of these incredible perks:\n\n- 14 days duration\n- Free ship repairs anywhere!\n- Free P.E.T. repairs!\n- 50% off drone repairs!\n- 50% shorter rocket reload time!\n- 5% off all Uridium items!\n- 5-second logout!\n- +100% repair robot efficiency!\n- Automatic resource refining!\n- Access to all radar CPU advantages!\n- 500 extra units of cargo space!\n- 2 additional Action Bars!"
+ ITEM_ABOUT_PREM_SIL:0 ""
+
+ # "Upgrade your account to Premium status to take advantage of these incredible perks:\n\n- 30 days duration\n- Free ship repairs anywhere!\n- Free P.E.T. repairs!\n- 50% off drone repairs!\n- 50% shorter rocket reload time!\n- 5% off all Uridium items!\n- 5-second logout!\n- +100% repair robot efficiency!\n- Automatic resource refining!\n- Access to all radar CPU advantages!\n- 500 extra units of cargo space!\n- 2 additional Action Bars!"
+ ITEM_ABOUT_PREM_GLD:0 ""
+
+ # "For 2 weeks, receive all the benefits of Rebate, Doubler, Weekly Uridium and Premium!"
+ ITEM_ABOUT_PREM_ADV_PACK:0 ""
+
+ # "Get double the fun out of DarkOrbit with the Doubler Advantage! For 1 week, double the contents of every Bonus Box you open!"
+ ITEM_ABOUT_PREM_DBLR:0 ""
+
+ # "For the savvy buyer: the Rebate Advantage knocks 25% off the price of every Uridium purchase you make in the game shop!"
+ ITEM_ABOUT_PREM_RBTE:1 ""
+
+ # "Loyalty grants you a weekly transfer of 10,000 Uridium. Stop fretting about your Uridium stocks, and just enjoy the game!"
+ ITEM_ABOUT_PREM_UAP:0 ""
+
+ # "Get double the fun out of DarkOrbit with the Doubler Advantage! For 1 month, double the contents of every Bonus Box you open every week!"
+ ITEM_ABOUT_PREM_XL_DBLR:1 ""
+
+ # "For the savvy buyer: for 1 month, the XL Rebate Advantage knocks 25% off the price of every Uridium purchase you make in the game shop!"
+ ITEM_ABOUT_PREM_XL_RBTE:0 ""
+
+ # "For 1 month, loyalty grants you a weekly transfer of 10,000 Uridium. Stop fretting about your Uridium stocks, and just enjoy the game!"
+ ITEM_ABOUT_PREM_XL_UAP:0 ""
+
+ # "Uridium is a premium currency which can purchase the best ships, ammunition, and weapons in the game. Top up your Uridium account to best equip yourself today! Happy hour, Mega Happy Hour, or other bonuses do not apply!"
+ ITEM_ABOUT_URI_PACK_1:0 ""
+
+ # "Unique offer!\nBuy this pack now and get the most versatile starter ship, it doubles your rockets' damage and has 160,000 hull points in your company's maps! Be the paladin of your company!\nYou will also get 300 Extra Energy to use in the Gate Materializer and 139 log files to develop your pilot skills from your pilot sheet.\n\nLeonov starship, 6 LF-3 Lasers,\n4 SG3N-B02 shields, 4 G3N-7900 speed generators,\nrepair bot REP-4, repair bot auto CPU (NC-RRB),\nrocket turbo (ROK-TO1), rocket auto CPU (AROL-X),\nrocket launcher CPU (RL-LB1), Rocket Launcher (HST-2),\nslot CPU S03-CPU, 300 Extra Energy,\n139 Log Files"
+ ITEM_ABOUT_STARTER_PACK_1:1 ""
+
+ # "Unique offer!\nBuy this pack now and get the fastest Starfighter fully equipped with the best gear in the market! Become a bolt of destruction!\nYou will also get 300 Extra Energy to use in the Gate Materializer and 139 log files to develop your pilot skills from your pilot sheet.\n10 LF-3 Lasers, 7 SG3N-B02 shields,\n7 G3N-7900 speed generators, repair bot REP-4,\nrepair bot auto CPU (NC-RRB), rocket turbo (ROK-TO1),\nrocket auto CPU (AROL-X), rocket launcher CPU (RL-LB1),\nRocket Launcher (HST-2), slot CPU S03-CPU,\n300 Extra Energy, 139 Log Files"
+ ITEM_ABOUT_STARTER_PACK_2:1 ""
+
+ # "Unique offer!\nBuy this pack now and get the strongest battle cruiser fully equipped with the best gear in the market! Get ready to rock!\nYou will also get 300 Extra Energy to use in the Gate Materializer and 139 log files to develop your pilot skills from your pilot sheet.\n\n15 LF-3 Lasers, 10 SG3N-B02 shields,\n10 G3N-7900 speed generators, repair bot REP-4,\nrepair bot auto CPU (NC-RRB), rocket turbo (ROK-TO1),\nrocket auto CPU (AROL-X), rocket launcher CPU (RL-LB1),\nRocket Launcher (HST-2), slot CPU S03-CPU,\n300 Extra Energy, 139 Log Files"
+ ITEM_ABOUT_STARTER_PACK_3:1 ""
+
+ # "Arm yourself with 5 LF-3 top laser cannons, including a Level 5 upgrade. You'll save 54% off the regular price!"
+ ITEM_ABOUT_LASER_PACK_1:0 ""
+
+ # "Arm yourself with 10 LF-3 top laser cannons, including a Level 5 upgrade. You'll save 54% off the regular price!"
+ ITEM_ABOUT_LASER_PACK_2:0 ""
+
+ # "Arm yourself with 10 LF-3 top laser cannons, including a Level 5 upgrade, and get an SG3N-B02 shield generator with the same upgrades for free! You'll save 59% off the regular price!"
+ ITEM_ABOUT_LASER_PACK_3:1 ""
+
+ # "Arm yourself with 5 SG3N-B02 shield generators, including a Level 5 upgrade. You'll save 54% off the regular price!"
+ ITEM_ABOUT_SHIELD_PACK_1:1 ""
+
+ # "Arm yourself with 10 SG3N-B02 shield generators, including a Level 5 upgrade. You'll save 54% off the regular price!"
+ ITEM_ABOUT_SHIELD_PACK_2:1 ""
+
+ # "Arm yourself with 10 SG3N-B02 shield generators, including a Level 5 upgrade, and get an LF-3 top laser cannon with the same upgrades for free! You'll save 59% off the regular price!"
+ ITEM_ABOUT_SHIELD_PACK_3:1 ""
+
+ # "Red or Blue Booty Key"
+ ITEM_RED_OR_BLUE_BOOTY_KEY:0 ""
+
+ # "Red or Blue Booty Keys"
+ ITEM_RED_OR_BLUE_BOOTY_KEYS:0 ""
+
+ # "Keys"
+ ITEM_KEYS:0 ""
+
+ # "Log Disks"
+ ITEM_LOG_DISKS:0 ""
+
+ # "Indoctrine Accelerators"
+ ITEM_INDOCTRINE_ACCELERATORS:0 ""
+
+ # "Odysseus laser"
+ ITEM_ODYSSEUS_LASER:0 ""
+
+ # "CC ammunition x1,000, its type drawn"
+ ITEM_CC_AMMUNITION_X1_000_ITS_TYPE_DRAWN:0 ""
+
+ # "Kronos Part"
+ ITEM_KRONOS_PART:0 ""
+
+ # "Kyhalon, Tetrathrin, Bifenon"
+ ITEM_KYHALON_TETRATHRIN_BIFENON:0 ""
+
+ # "LF-2 Laser"
+ ITEM_LF_2_LASER:0 ""
+
+ # "Aegis, Citadel or Spearhead Elite"
+ ITEM_AEGIS_CITADEL_OR_SPEARHEAD_ELITE:0 ""
+
+ # "Ship Design: $DESIGN$"
+ ITEM_SHIP_DESIGN_OF:0 ""
+
+ # "Drone Design: $DESIGN$"
+ ITEM_DRONE_DESIGN_OF:0 ""

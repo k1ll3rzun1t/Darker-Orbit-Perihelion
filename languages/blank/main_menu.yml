@@ -1,12 +1,8 @@
 l_language:
-
  # main-menu.html
 
  # "The game cannot be opened until it is back. This page finds it again by itself."
  MENU_SERVER_AWAY:0 ""
-
- # "DLCs"
- MENU_DLCS:0 ""
 
  # "Settings"
  MENU_SETTINGS:0 ""
@@ -68,6 +64,9 @@ l_language:
  # "Close the game? Your pilot is saved already."
  MENU_QUIT_ASK:0 ""
 
+ # "DLCs"
+ MENU_DLCS:0 ""
+
  # "Checking server…"
  MENU_CHECKING_SERVER:0 ""
 
@@ -76,6 +75,115 @@ l_language:
 
  # "Esc to go back"
  MENU_ESC_TO_GO_BACK:0 ""
+
+ # browser-check.html
+
+ # "Darker Orbit: Perihelion -- browser check"
+ CHECK_TITLE:0 ""
+
+ # "Getting ready"
+ CHECK_GETTING_READY:0 ""
+
+ # "Keep this window in front. It takes about 25 seconds."
+ CHECK_ABOUT_25_SECONDS:0 ""
+
+ # "Browser check"
+ CHECK_BROWSER_CHECK:0 ""
+
+ # "See how well this browser would run the game on this computer."
+ CHECK_ABOUT:0 ""
+
+ # "It draws three of the game's recorded fights with the game's own drawing, and measures the frame rate. Close other games and videos first."
+ CHECK_ABOUT_MORE:0 ""
+
+ # "Start the check"
+ CHECK_START:0 ""
+
+ # browser-check.js
+
+ # "Quiet space"
+ CHECK_QUIET_SPACE:0 ""
+
+ # "A fight"
+ CHECK_A_FIGHT:0 ""
+
+ # "A fight of 110 ships"
+ CHECK_A_FIGHT_OF_110_SHIPS:0 ""
+
+ # "The game's own window"
+ CHECK_THE_GAMES_OWN_WINDOW:0 ""
+
+ # "This browser"
+ CHECK_THIS_BROWSER:0 ""
+
+ # "Hull"
+ CHECK_HULL:0 ""
+
+ # "Shield"
+ CHECK_SHIELD:0 ""
+
+ # "Position"
+ CHECK_POSITION:0 ""
+
+ # "Paused. Bring this window to the front."
+ CHECK_PAUSED:0 ""
+
+ # "Keep this window in front."
+ CHECK_KEEP_THIS_WINDOW_IN_FRONT:0 ""
+
+ # "The window has to be in front, where you can see it, while it is checked."
+ CHECK_THE_WINDOW_HAS_TO_BE_IN_FRONT:0 ""
+
+ # "Bring this window to the front."
+ CHECK_BRING_THIS_WINDOW_TO_THE_FRONT:0 ""
+
+ # "Your screen"
+ CHECK_YOUR_SCREEN:0 ""
+
+ # "The ships of the test fight do not show in this browser."
+ CHECK_THE_SHIPS_DO_NOT_SHOW:0 ""
+
+ # "How much more it could take"
+ CHECK_HOW_MUCH_MORE_IT_COULD_TAKE:0 ""
+
+ # "This browser draws without your graphics card, so the game is much slower. Turn on \"hardware acceleration\" (or \"graphics acceleration\") in its settings, restart it, and check again."
+ CHECK_WITHOUT_YOUR_GRAPHICS_CARD:0 ""
+
+ # "Browser"
+ CHECK_BROWSER:0 ""
+
+ # "110 ships"
+ CHECK_110_SHIPS:0 ""
+
+ # "Room to spare"
+ CHECK_ROOM_TO_SPARE:0 ""
+
+ # "Expect"
+ CHECK_EXPECT:0 ""
+
+ # "$FPS$ FPS"
+ CHECK_FPS:0 ""
+
+ # "over $TIMES$x"
+ CHECK_OVER_TIMES:0 ""
+
+ # "(best here)"
+ CHECK_BEST_HERE:0 ""
+
+ # "A projection from recorded fights, not the game itself. \"Room to spare\" is how many of the biggest fight it could draw at once and still show 60 frames a second. Chrome, Edge, Opera, Brave and Vivaldi share one engine, so one you have not checked should do about the same as the others."
+ CHECK_A_PROJECTION:0 ""
+
+ # "Check again"
+ CHECK_AGAIN:0 ""
+
+ # "You can close this window."
+ CHECK_YOU_CAN_CLOSE_THIS_WINDOW:0 ""
+
+ # "Not checked: the window was not in front."
+ CHECK_NOT_CHECKED:0 ""
+
+ # "This browser could not finish the check, so it is unlikely to run the game."
+ CHECK_COULD_NOT_FINISH:0 ""
 
  # credits-page.js
 
@@ -138,17 +246,17 @@ l_language:
 
  # dlc-page.js
 
- # "Not in this copy of the game"
- DLC_NOT_IN_THIS_COPY_OF_THE:0 ""
-
  # "Choose the DLCs you play with. When one is off, your own worlds run without it. What you have from it is kept for when you turn it on again."
  DLC_CHOOSE_THE_DLCS_YOU_PLAY_WITH:0 ""
 
- # "Your DLCs could not be read. The game server is not answering."
- DLC_YOUR_DLCS_COULD_NOT_BE_READ:0 ""
-
  # "Some servers and profiles need a DLC. You are told before you join or play."
  DLC_SOME_SERVERS_AND_PROFILES_NEED_A:0 ""
+
+ # "Not in this copy of the game"
+ DLC_NOT_IN_THIS_COPY_OF_THE:0 ""
+
+ # "Your DLCs could not be read. The game server is not answering."
+ DLC_YOUR_DLCS_COULD_NOT_BE_READ:0 ""
 
  # "Your choice could not be saved. The game server is not answering."
  DLC_YOUR_CHOICE_COULD_NOT_BE_SAVED:0 ""
@@ -161,14 +269,20 @@ l_language:
  # "The original"
  LANGUAGES_THE_ORIGINAL:0 ""
 
- # "$PERCENT$% translated"
- LANGUAGES_PERCENT:0 ""
-
- # "by $NAMES$"
- LANGUAGES_BY:0 ""
+ # "The original, in its own spelling"
+ LANGUAGES_SPELLING:0 ""
 
  # "with your own files"
  LANGUAGES_OWN:0 ""
+
+ # "$PERCENT$% translated"
+ LANGUAGES_PERCENT:0 ""
+
+ # "the AI pilots' chat $PERCENT$%"
+ LANGUAGES_CHAT_PERCENT:0 ""
+
+ # "by $NAMES$"
+ LANGUAGES_BY:0 ""
 
  # "The language of the menu and the game. What is not translated yet is shown in English."
  LANGUAGES_ABOUT:0 ""
@@ -670,6 +784,9 @@ l_language:
 
  # "Bots allowed"
  SERVERS_BOTS_ALLOWED:0 ""
+
+ # "Chat in $LANGUAGE$"
+ SERVERS_CHAT_IN:0 ""
 
  # "Needs $DLC$"
  SERVERS_NEEDS:0 ""

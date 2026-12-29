@@ -53,7 +53,7 @@ http://localhost:3717/admin
 
 The first time, choose a username and a password for it. They have nothing to do with your game account. It locks after half an hour without use, unless you tick **Stay logged in on this computer**.
 
-- **Overview:** how the server is doing and what needs a look. Save the world, restart it, stop the server, or send everybody a message. A restart can wait 1 to 60 minutes, and players are told.
+- **Overview:** how the server is doing and what needs a look. Save the world, restart it, or stop the server. A restart can wait 1 to 60 minutes: every player then sees a countdown, with your reason if you write one. Under **Say to everyone** you send everybody a message, or an announcement: an event, maintenance or a warning, shown for a moment, until you take it down, or with a countdown.
 - **Players:** who is here, and their reports. You can kick, mute or ban somebody, and say who may join.
 - **World settings:** the world's rates and rules.
 - **Server settings:** the server itself. To let a friend help, add their username to **Admins from elsewhere**, under **Admins and accounts**. They need an authenticator on their account.

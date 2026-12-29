@@ -1,0 +1,2686 @@
+l_language:
+ # login.html
+
+ # "Darker Orbit: Perihelion server dashboard"
+ DASH_TITLE:0 ""
+
+ # "Server dashboard"
+ DASH_SERVER_DASHBOARD:0 ""
+
+ # "Server"
+ DASH_SERVER:0 ""
+
+ # "Connect"
+ DASH_CONNECT:0 ""
+
+ # "One moment..."
+ DASH_ONE_MOMENT:0 ""
+
+ # "Light"
+ DASH_LIGHT:0 ""
+
+ # "Dark"
+ DASH_DARK:0 ""
+
+ # "Auto"
+ DASH_AUTO:0 ""
+
+ # "The server's address"
+ DASH_THE_SERVERS_ADDRESS:0 ""
+
+ # "192.168.1.20 or play.example.org"
+ DASH_ADDRESS_HINT:0 ""
+
+ # "Theme"
+ DASH_THEME:0 ""
+
+ # admin.html
+
+ # "Create your world"
+ DASH_CREATE_YOUR_WORLD:0 ""
+
+ # "Overview"
+ DASH_OVERVIEW:0 ""
+
+ # "Players"
+ DASH_PLAYERS:0 ""
+
+ # "Live map"
+ DASH_LIVE_MAP:0 ""
+
+ # "Change"
+ DASH_CHANGE:0 ""
+
+ # "World settings"
+ DASH_WORLD_SETTINGS:0 ""
+
+ # "Server settings"
+ DASH_SERVER_SETTINGS:0 ""
+
+ # "Backups and reset"
+ DASH_BACKUPS_AND_RESET:0 ""
+
+ # "Look closer"
+ DASH_LOOK_CLOSER:0 ""
+
+ # "Performance"
+ DASH_PERFORMANCE:0 ""
+
+ # "Log"
+ DASH_LOG:0 ""
+
+ # "Console"
+ DASH_CONSOLE:0 ""
+
+ # "Testing"
+ DASH_TESTING:0 ""
+
+ # "Accounts"
+ DASH_ACCOUNTS:0 ""
+
+ # "Logged in as"
+ DASH_LOGGED_IN_AS:0 ""
+
+ # "Change login"
+ DASH_CHANGE_LOGIN:0 ""
+
+ # "Log out"
+ DASH_LOG_OUT:0 ""
+
+ # "Needs a look"
+ DASH_NEEDS_A_LOOK:0 ""
+
+ # "Controls"
+ DASH_CONTROLS:0 ""
+
+ # "Say to everyone"
+ DASH_SAY_TO_EVERYONE:0 ""
+
+ # "Minutes"
+ DASH_MINUTES:0 ""
+
+ # "This server"
+ DASH_THIS_SERVER:0 ""
+
+ # "Players of this world"
+ DASH_PLAYERS_OF_THIS_WORLD:0 ""
+
+ # "Pilot"
+ DASH_PILOT:0 ""
+
+ # "Company"
+ DASH_COMPANY:0 ""
+
+ # "Level"
+ DASH_LEVEL:0 ""
+
+ # "Where"
+ DASH_WHERE:0 ""
+
+ # "First joined"
+ DASH_FIRST_JOINED:0 ""
+
+ # "Reports from players"
+ DASH_REPORTS_FROM_PLAYERS:0 ""
+
+ # "Player"
+ DASH_PLAYER:0 ""
+
+ # "For"
+ DASH_COL_FOR:0 ""
+
+ # "What was said"
+ DASH_WHAT_WAS_SAID:0 ""
+
+ # "By"
+ DASH_BY:0 ""
+
+ # "When"
+ DASH_COL_WHEN:0 ""
+
+ # "Noted"
+ DASH_NOTED:0 ""
+
+ # "What the server's own checks and the anti-cheat saw of a player. A poor connection can look like this now and then; many entries are worth a look. Nothing is done to anybody for it, except for bots if you chose so (Server settings, Rules for players)."
+ DASH_NOTED_ABOUT:0 ""
+
+ # "What"
+ DASH_WHAT:0 ""
+
+ # "Times"
+ DASH_TIMES:0 ""
+
+ # "Last"
+ DASH_LAST:0 ""
+
+ # "Latest"
+ DASH_LATEST:0 ""
+
+ # "Banned"
+ DASH_BANNED:0 ""
+
+ # "A ban is on this server only. The player's account shows it as a yellow alert with this server's name."
+ DASH_BANNED_ABOUT:0 ""
+
+ # "Ban a player by name"
+ DASH_BAN_A_PLAYER_BY_NAME:0 ""
+
+ # "Muted"
+ DASH_MUTED:0 ""
+
+ # "Who may join"
+ DASH_WHO_MAY_JOIN:0 ""
+
+ # "Invited players"
+ DASH_INVITED_PLAYERS:0 ""
+
+ # "Invite"
+ DASH_INVITE:0 ""
+
+ # "Maps"
+ DASH_MAPS:0 ""
+
+ # "Map"
+ DASH_MAP:0 ""
+
+ # "Aliens"
+ DASH_ALIENS:0 ""
+
+ # "AI pilots"
+ DASH_AI_PILOTS:0 ""
+
+ # "Thread"
+ DASH_THREAD:0 ""
+
+ # "Choose a map to watch it"
+ DASH_CHOOSE_A_MAP:0 ""
+
+ # "Alien"
+ DASH_ALIEN:0 ""
+
+ # "Attacking"
+ DASH_ATTACKING:0 ""
+
+ # "Dead"
+ DASH_DEAD:0 ""
+
+ # "Ore"
+ DASH_ORE:0 ""
+
+ # "Bonus or booty box"
+ DASH_BONUS_OR_BOOTY_BOX:0 ""
+
+ # "Cargo box"
+ DASH_CARGO_BOX:0 ""
+
+ # "Gate"
+ DASH_GATE:0 ""
+
+ # "Galaxy gate"
+ DASH_GALAXY_GATE:0 ""
+
+ # "Event gate"
+ DASH_EVENT_GATE:0 ""
+
+ # "Home base"
+ DASH_HOME_BASE:0 ""
+
+ # "Wheel to zoom, drag to move, double-click to see it all."
+ DASH_ZOOM_HELP:0 ""
+
+ # "Save changes"
+ DASH_SAVE_CHANGES:0 ""
+
+ # "Undo changes"
+ DASH_UNDO_CHANGES:0 ""
+
+ # "Profile"
+ DASH_PROFILE:0 ""
+
+ # "Restart the world"
+ DASH_RESTART_THE_WORLD:0 ""
+
+ # "Backups"
+ DASH_BACKUPS:0 ""
+
+ # "Back up now"
+ DASH_BACK_UP_NOW:0 ""
+
+ # "Go back to an earlier world"
+ DASH_GO_BACK_TO_AN_EARLIER_WORLD:0 ""
+
+ # "Puts the world back to how it was then. The world of now is kept, and you can go back to it here too."
+ DASH_GO_BACK_ABOUT:0 ""
+
+ # "From"
+ DASH_COL_FROM_TIME:0 ""
+
+ # "What it is"
+ DASH_WHAT_IT_IS:0 ""
+
+ # "Size"
+ DASH_SIZE:0 ""
+
+ # "Correct the AI pilots"
+ DASH_CORRECT_THE_AI_PILOTS:0 ""
+
+ # "This world was made before 28 December 2026. Its AI pilots have experience, honour and Galaxy Gates that do not match their gear. This puts that right, once. Your players' own pilots stay as they are."
+ DASH_CORRECT_ABOUT:0 ""
+
+ # "Reset the world"
+ DASH_RESET_THE_WORLD:0 ""
+
+ # "Puts this world away and starts a new one. You choose how it is made, as you did the first time."
+ DASH_RESET_ABOUT_LONG:0 ""
+
+ # "World threads"
+ DASH_WORLD_THREADS:0 ""
+
+ # "The world's work is shared between threads. Each works at the same time as the others, on a processor core of its own. The world runs at full speed while each keeps its number of steps a second."
+ DASH_THREADS_ABOUT:0 ""
+
+ # "Busy"
+ DASH_BUSY:0 ""
+
+ # "Steps a second"
+ DASH_STEPS_A_SECOND:0 ""
+
+ # "Time a step, ms"
+ DASH_TIME_A_STEP_MS:0 ""
+
+ # "Slow ones"
+ DASH_SLOW_ONES:0 ""
+
+ # "Slowest"
+ DASH_SLOWEST:0 ""
+
+ # "Ships"
+ DASH_SHIPS:0 ""
+
+ # "Memory, MB"
+ DASH_MEMORY_MB:0 ""
+
+ # "Connections"
+ DASH_CONNECTIONS:0 ""
+
+ # "Number"
+ DASH_NUMBER:0 ""
+
+ # "From"
+ DASH_COL_FROM_ADDRESS:0 ""
+
+ # "Connected"
+ DASH_CONNECTED:0 ""
+
+ # "Received, KB"
+ DASH_RECEIVED_KB:0 ""
+
+ # "Sent, KB"
+ DASH_SENT_KB:0 ""
+
+ # "On map"
+ DASH_COL_ON_MAP:0 ""
+
+ # "KB a second"
+ DASH_KB_A_SECOND:0 ""
+
+ # "Days"
+ DASH_DAYS:0 ""
+
+ # "Day"
+ DASH_DAY:0 ""
+
+ # "Up"
+ DASH_UP:0 ""
+
+ # "Errors"
+ DASH_ERRORS:0 ""
+
+ # "What happened"
+ DASH_WHAT_HAPPENED:0 ""
+
+ # "Start"
+ DASH_COL_RUN:0 ""
+
+ # "At"
+ DASH_AT:0 ""
+
+ # "Took"
+ DASH_TOOK:0 ""
+
+ # "Ended"
+ DASH_ENDED:0 ""
+
+ # "How"
+ DASH_HOW:0 ""
+
+ # "Why"
+ DASH_WHY:0 ""
+
+ # "Logins"
+ DASH_LOGINS:0 ""
+
+ # "In space"
+ DASH_IN_SPACE:0 ""
+
+ # "Aliens"
+ DASH_COL_ALIENS:0 ""
+
+ # "Pilots"
+ DASH_COL_PILOTS:0 ""
+
+ # "Deaths"
+ DASH_DEATHS:0 ""
+
+ # "The server that day"
+ DASH_THE_SERVER_THAT_DAY:0 ""
+
+ # "what the server last said"
+ DASH_LAST_SAID_SMALL:0 ""
+
+ # "Only errors"
+ DASH_ONLY_ERRORS:0 ""
+
+ # "Copy it all"
+ DASH_COPY_IT_ALL:0 ""
+
+ # "From the command line"
+ DASH_FROM_THE_COMMAND_LINE:0 ""
+
+ # "Test pilots"
+ DASH_TEST_PILOTS:0 ""
+
+ # "Another player in the world with nobody at the controls: a pilot and a thread of its own, as anyone who joins has. It takes damage, comes back 10 seconds after it is destroyed, and leaves nothing behind when removed."
+ DASH_TEST_PILOTS_ABOUT:0 ""
+
+ # "Hull"
+ DASH_HULL:0 ""
+
+ # "Shield"
+ DASH_SHIELD:0 ""
+
+ # "Hits taken"
+ DASH_HITS_TAKEN:0 ""
+
+ # "Shots"
+ DASH_SHOTS:0 ""
+
+ # "Circles the owner's ship"
+ DASH_CIRCLES_THE_OWNERS_SHIP:0 ""
+
+ # "Stays still"
+ DASH_STAYS_STILL:0 ""
+
+ # "An enemy company"
+ DASH_AN_ENEMY_COMPANY:0 ""
+
+ # "Shoots at them"
+ DASH_SHOOTS_AT_THEM:0 ""
+
+ # "Flies a copy of their ship"
+ DASH_FLIES_A_COPY_OF_THEIR_SHIP:0 ""
+
+ # "Add a test pilot"
+ DASH_ADD_A_TEST_PILOT:0 ""
+
+ # "Slow connections"
+ DASH_SLOW_CONNECTIONS:0 ""
+
+ # "Makes a connection behave as if it came from far away: every message later by this much each way, and by up to the spread more. Zero and zero leaves it as it is."
+ DASH_SLOW_ABOUT:0 ""
+
+ # "Later, ms"
+ DASH_LATER_MS:0 ""
+
+ # "Spread, ms"
+ DASH_SPREAD_MS:0 ""
+
+ # "Pages"
+ DASH_PAGES:0 ""
+
+ # "Type"
+ DASH_TYPE:0 ""
+
+ # "Shown"
+ DASH_SHOWN:0 ""
+
+ # "A message to every player"
+ DASH_A_MESSAGE_TO_EVERY_PLAYER:0 ""
+
+ # "Username to ban"
+ DASH_USERNAME_TO_BAN:0 ""
+
+ # "Username to invite"
+ DASH_USERNAME_TO_INVITE:0 ""
+
+ # "Difficulty"
+ DASH_DIFFICULTY:0 ""
+
+ # "Settings"
+ DASH_SETTINGS:0 ""
+
+ # "What the server last said"
+ DASH_LAST_SAID:0 ""
+
+ # "How it flies"
+ DASH_HOW_IT_FLIES:0 ""
+
+ # admin-common.js
+
+ # "That server is not answering."
+ DASH_THAT_SERVER_NOT_ANSWERING:0 ""
+
+ # "Copied"
+ DASH_COPIED:0 ""
+
+ # "Select it instead"
+ DASH_SELECT_IT_INSTEAD:0 ""
+
+ # "Type **$WORD$** to go on"
+ DASH_TYPE_THE_WORD:0 ""
+
+ # "$N$ wrong tries since the last login"
+ DASH_WRONG_TRIES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_WRONG_TRIES_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_WRONG_TRIES_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_WRONG_TRIES_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_WRONG_TRIES_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_WRONG_TRIES_other:0 ""   # every other number
+
+ # "Change your login"
+ DASH_CHANGE_YOUR_LOGIN:0 ""
+
+ # "Every other computer and browser is logged out."
+ DASH_OTHERS_LOGGED_OUT:0 ""
+
+ # "Change it"
+ DASH_CHANGE_IT:0 ""
+
+ # "Current password"
+ DASH_CURRENT_PASSWORD:0 ""
+
+ # "New password"
+ DASH_NEW_PASSWORD:0 ""
+
+ # "Confirm new password"
+ DASH_CONFIRM_NEW_PASSWORD:0 ""
+
+ # "Passwords do not match."
+ DASH_PASSWORDS_DO_NOT_MATCH:0 ""
+
+ # "Your login is changed"
+ DASH_YOUR_LOGIN_IS_CHANGED:0 ""
+
+ # "$WHY$ You can try again in $N$ seconds."
+ DASH_TRY_AGAIN_IN_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_TRY_AGAIN_IN_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_TRY_AGAIN_IN_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_TRY_AGAIN_IN_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_TRY_AGAIN_IN_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_TRY_AGAIN_IN_other:0 ""   # every other number
+
+ # "Too many wrong tries."
+ DASH_TOO_MANY_WRONG_TRIES:0 ""
+
+ # "$N$ seconds"
+ DASH_SECONDS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SECONDS_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SECONDS_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SECONDS_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SECONDS_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SECONDS_other:0 ""   # every other number
+
+ # "$HOURS$ h $MINUTES$ min"
+ DASH_HOURS_MINUTES:0 ""
+
+ # "$DAYS$ days $HOURS$ h"
+ DASH_DAYS_HOURS:0 ""
+
+ # "Running"
+ DASH_RUNNING:0 ""
+
+ # "Starting"
+ DASH_STARTING:0 ""
+
+ # "Stopping"
+ DASH_STOPPING:0 ""
+
+ # "Not running"
+ DASH_NOT_RUNNING:0 ""
+
+ # "No world here"
+ DASH_NO_WORLD_HERE:0 ""
+
+ # "Not answering"
+ DASH_NOT_ANSWERING:0 ""
+
+ # "The server is not answering. This page goes on trying."
+ DASH_NOT_ANSWERING_TRYING:0 ""
+
+ # "Locked by the anti-cheat"
+ DASH_LOCKED_BY_THE_ANTI_CHEAT:0 ""
+
+ # "No world yet"
+ DASH_NO_WORLD_YET:0 ""
+
+ # "Making the world"
+ DASH_MAKING_THE_WORLD:0 ""
+
+ # "for $TIME$"
+ DASH_UP_FOR:0 ""
+
+ # "Build $BUILD$"
+ DASH_BUILD:0 ""
+
+ # "This computer"
+ DASH_THIS_COMPUTER:0 ""
+
+ # "Another server"
+ DASH_ANOTHER_SERVER:0 ""
+
+ # "Another server..."
+ DASH_ANOTHER_SERVER_:0 ""
+
+ # "as $NAME$"
+ DASH_AS_NAME:0 ""
+
+ # "Your game account does not open that dashboard"
+ DASH_ACCOUNT_DOES_NOT_OPEN_IT:0 ""
+
+ # "It gave no reason."
+ DASH_NO_REASON:0 ""
+
+ # "If the server is yours, log in with its own username and password."
+ DASH_IF_THE_SERVER_IS_YOURS:0 ""
+
+ # "Log in with its own"
+ DASH_LOG_IN_WITH_ITS_OWN:0 ""
+
+ # admin-home.js
+
+ # "$COUNT$ players"
+ DASH_N_PLAYERS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_PLAYERS_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_PLAYERS_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_PLAYERS_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_PLAYERS_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_PLAYERS_other:0 ""   # every other number
+
+ # "$COUNT$ AI pilots"
+ DASH_N_AI_PILOTS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_AI_PILOTS_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_AI_PILOTS_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_AI_PILOTS_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_AI_PILOTS_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_AI_PILOTS_other:0 ""   # every other number
+
+ # "When"
+ DASH_WHEN:0 ""
+
+ # "Now"
+ DASH_NOW:0 ""
+
+ # "In $N$ minutes"
+ DASH_IN_MINUTES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_IN_MINUTES_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_IN_MINUTES_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_IN_MINUTES_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_IN_MINUTES_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_IN_MINUTES_other:0 ""   # every other number
+
+ # "In an hour"
+ DASH_IN_AN_HOUR:0 ""
+
+ # "If you give them time, a countdown stands on every player's screen, with your reason if you write one."
+ DASH_IF_YOU_GIVE_TIME:1 ""
+
+ # "For the players to read (optional)"
+ DASH_WHY_HINT:0 ""
+
+ # "$N$ players are on the server now."
+ DASH_PLAYERS_ON_NOW_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_PLAYERS_ON_NOW_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_PLAYERS_ON_NOW_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_PLAYERS_ON_NOW_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_PLAYERS_ON_NOW_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_PLAYERS_ON_NOW_other:0 ""   # every other number
+
+ # "Nobody is playing right now."
+ DASH_NOBODY_IS_PLAYING:0 ""
+
+ # "Save the world"
+ DASH_SAVE_THE_WORLD:0 ""
+
+ # "Save now"
+ DASH_SAVE_NOW:0 ""
+
+ # "It saves itself all the time. Do it by hand to be sure, before anything risky."
+ DASH_SAVE_ABOUT:0 ""
+
+ # "Restart"
+ DASH_RESTART:0 ""
+
+ # "Loads the world settings you changed. Players are out for about a minute."
+ DASH_RESTART_WORLD_ABOUT:0 ""
+
+ # "Restart the server"
+ DASH_RESTART_THE_SERVER:0 ""
+
+ # "Loads the server settings you changed, and an update. Players are out for about a minute."
+ DASH_RESTART_SERVER_ABOUT:0 ""
+
+ # "Stop the server"
+ DASH_STOP_THE_SERVER:0 ""
+
+ # "Stop"
+ DASH_STOP:0 ""
+
+ # "Saves the world, then closes the server. It cannot be started from here again."
+ DASH_STOP_ABOUT:0 ""
+
+ # "Make a backup"
+ DASH_MAKE_A_BACKUP:0 ""
+
+ # "A copy of the world and the settings, to go back to."
+ DASH_BACKUP_ABOUT:0 ""
+
+ # "Reset"
+ DASH_RESET:0 ""
+
+ # "Puts this world away and starts a new one."
+ DASH_RESET_ABOUT:0 ""
+
+ # "Restart the world?"
+ DASH_ASK_RESTART_WORLD:0 ""
+
+ # "The world is saved first. Players can join again in about a minute."
+ DASH_SAVED_FIRST_WORLD:0 ""
+
+ # "Restart the server?"
+ DASH_ASK_RESTART_SERVER:0 ""
+
+ # "The world is saved first. Players can join again in about a minute. This page comes back by itself."
+ DASH_SAVED_FIRST_SERVER:0 ""
+
+ # "Stop the server?"
+ DASH_ASK_STOP:0 ""
+
+ # "The world is saved first. Nobody can play until you start the server again. This page cannot do that:"
+ DASH_SAVED_FIRST_STOP:0 ""
+
+ # "Reset the world?"
+ DASH_ASK_RESET:0 ""
+
+ # "**What goes:** this world, with $PLAYERS$ and $PILOTS$. Everybody starts again with a new pilot."
+ DASH_RESET_GOES:0 ""
+
+ # "$COUNT$ players' pilots"
+ DASH_N_PLAYERS_PILOTS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_PLAYERS_PILOTS_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_PLAYERS_PILOTS_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_PLAYERS_PILOTS_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_PLAYERS_PILOTS_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_PLAYERS_PILOTS_other:0 ""   # every other number
+
+ # "**What stays:** players' accounts, this server's settings, name and password, and its bans."
+ DASH_RESET_STAYS:0 ""
+
+ # "The old world is not deleted. You can go back to it on the Backups page."
+ DASH_OLD_WORLD_STAYS:0 ""
+
+ # "Correct the AI pilots?"
+ DASH_ASK_CORRECT:0 ""
+
+ # "Correct them"
+ DASH_CORRECT_THEM:0 ""
+
+ # "**What changes:** the experience, level, honour, kills, missions and Galaxy Gates of $PILOTS$, to match their gear. Gates they have cleared are paid out. The ranks are counted again, so your players' ranks can move too."
+ DASH_CORRECT_CHANGES:0 ""
+
+ # "**What stays:** your players' own pilots, and what each AI pilot flies, wears and owns."
+ DASH_CORRECT_STAYS:0 ""
+
+ # "The server restarts for this, which takes a little longer than usual. The world as it is now is kept, and you can go back to it."
+ DASH_CORRECT_RESTARTS:0 ""
+
+ # "Go back to this world?"
+ DASH_ASK_GO_BACK:0 ""
+
+ # "Go back to it"
+ DASH_GO_BACK_TO_IT:0 ""
+
+ # "The world becomes what it was on **$TIME$**. What players did since then is not in it."
+ DASH_BACK_BECOMES:0 ""
+
+ # "The world of now is kept, and you can go back to it too. Settings, accounts and bans stay as they are."
+ DASH_WORLD_OF_NOW_KEPT:0 ""
+
+ # "This server has no world yet."
+ DASH_HAS_NO_WORLD_YET:0 ""
+
+ # "The world that runs is one of the game's own profiles. Delete it, or make another, in the game's menu."
+ DASH_GAMES_OWN_PROFILE:0 ""
+
+ # "This world is your own save, with your pilot $NAME$ in it, so it is not reset here. For a new one, use New Profile in the game's menu."
+ DASH_YOUR_OWN_SAVE:0 ""
+
+ # "Saving..."
+ DASH_SAVING:0 ""
+
+ # "The world is saved."
+ DASH_THE_WORLD_IS_SAVED:0 ""
+
+ # "Save or undo your changes first."
+ DASH_SAVE_OR_UNDO_FIRST:0 ""
+
+ # "Planned. Players have been told."
+ DASH_PLANNED_PLAYERS_HAVE_BEEN_TOLD:0 ""
+
+ # "The world is restarting."
+ DASH_THE_WORLD_IS_RESTARTING:0 ""
+
+ # "Copy"
+ DASH_COPY:0 ""
+
+ # "Open the game again to start it."
+ DASH_OPEN_THE_GAME_AGAIN:0 ""
+
+ # "The AI pilots are being corrected"
+ DASH_THE_AI_PILOTS_ARE_BEING_CORRECTED:0 ""
+
+ # "The server restarts with it. This page comes back by itself, usually in less than a minute."
+ DASH_RESTARTS_WITH_IT:0 ""
+
+ # "The server is restarting"
+ DASH_THE_SERVER_IS_RESTARTING:0 ""
+
+ # "This page comes back by itself, usually in less than a minute."
+ DASH_PAGE_COMES_BACK:0 ""
+
+ # "The world is being put back"
+ DASH_THE_WORLD_IS_BEING_PUT_BACK:0 ""
+
+ # "The world is being put away"
+ DASH_THE_WORLD_IS_BEING_PUT_AWAY:0 ""
+
+ # "The server restarts, then asks how the new world is made. This page comes back by itself."
+ DASH_RESTARTS_THEN_ASKS:0 ""
+
+ # "The server is stopping"
+ DASH_THE_SERVER_IS_STOPPING:0 ""
+
+ # "Its world is being saved."
+ DASH_ITS_WORLD_IS_BEING_SAVED:0 ""
+
+ # "The server has stopped"
+ DASH_THE_SERVER_HAS_STOPPED:0 ""
+
+ # "Its world is saved. To start it again:"
+ DASH_ITS_WORLD_IS_SAVED_TO_START:0 ""
+
+ # "This page comes back by itself when it is there."
+ DASH_COMES_BACK_WHEN_THERE:0 ""
+
+ # "The server is not back yet"
+ DASH_THE_SERVER_IS_NOT_BACK_YET:0 ""
+
+ # "It should have been by now. Look at it on its own machine:"
+ DASH_IT_SHOULD_HAVE_BEEN_BY_NOW:0 ""
+
+ # "The world restarts in $TIME$. Planned by $NAME$."
+ DASH_PLAN_WORLD:0 ""
+
+ # "The server restarts in $TIME$. Planned by $NAME$."
+ DASH_PLAN_SERVER:0 ""
+
+ # "The server stops in $TIME$. Planned by $NAME$."
+ DASH_PLAN_STOP:0 ""
+
+ # "The world is reset in $TIME$. Planned by $NAME$."
+ DASH_PLAN_RESET:0 ""
+
+ # "The world goes back to an earlier one in $TIME$. Planned by $NAME$."
+ DASH_PLAN_BACK:0 ""
+
+ # "The server restarts and corrects its AI pilots in $TIME$. Planned by $NAME$."
+ DASH_PLAN_CORRECT:0 ""
+
+ # "Do it now"
+ DASH_DO_IT_NOW:0 ""
+
+ # "Call it off"
+ DASH_CALL_IT_OFF:0 ""
+
+ # "$PROGRAM$ is running on the server's machine. The anti-cheat keeps the world stopped until it is closed."
+ DASH_LOCKED_BY_PROGRAM:0 ""
+
+ # "Called off. Players have been told."
+ DASH_CALLED_OFF:0 ""
+
+ # "Message"
+ DASH_SAY_MESSAGE:0 ""
+
+ # "Announcement"
+ DASH_SAY_ANNOUNCEMENT:0 ""
+
+ # "Event"
+ DASH_SAY_EVENT:0 ""
+
+ # "Maintenance"
+ DASH_SAY_MAINTENANCE:0 ""
+
+ # "Warning"
+ DASH_SAY_WARNING:0 ""
+
+ # "For a moment"
+ DASH_SAY_ONCE:0 ""
+
+ # "Until I take it down"
+ DASH_SAY_STAY:0 ""
+
+ # "With a countdown"
+ DASH_SAY_COUNT:0 ""
+
+ # "A line over the map for a few seconds, and in the log and the chat."
+ DASH_SAY_MESSAGE_ABOUT:0 ""
+
+ # "A card at the top of every player's screen for 20 seconds, and a line in the log and the chat."
+ DASH_SAY_ONCE_ABOUT:0 ""
+
+ # "A card at the top of every player's screen. After 20 seconds it waits in their status bar. Players who join later see it too."
+ DASH_SAY_STAY_ABOUT:0 ""
+
+ # "A card with a clock. It waits in the status bar and comes back for the last minute. Nothing happens at its end: plan a restart under Controls."
+ DASH_SAY_COUNT_ABOUT:0 ""
+
+ # "$TIME$ left"
+ DASH_TIME_LEFT:0 ""
+
+ # "Take down"
+ DASH_TAKE_DOWN:0 ""
+
+ # "This server has no world yet"
+ DASH_NEEDS_NO_WORLD_YET:0 ""
+
+ # "Players who find it see that it is under construction."
+ DASH_NEEDS_NO_WORLD_WHY:0 ""
+
+ # "The AI pilots were not corrected"
+ DASH_NOT_CORRECTED:0 ""
+
+ # "The world was not put back"
+ DASH_NOT_PUT_BACK:0 ""
+
+ # "The world was not reset"
+ DASH_NOT_RESET:0 ""
+
+ # "What was planned could not be done"
+ DASH_PLAN_FAILED:0 ""
+
+ # "The world is not running"
+ DASH_WORLD_NOT_RUNNING:0 ""
+
+ # "The log says why."
+ DASH_THE_LOG_SAYS_WHY:0 ""
+
+ # "A world thread had a fault"
+ DASH_A_WORLD_THREAD_HAD_A_FAULT:0 ""
+
+ # "Open the log"
+ DASH_OPEN_THE_LOG:0 ""
+
+ # "Players cannot join"
+ DASH_PLAYERS_CANNOT_JOIN:0 ""
+
+ # "Only $SIZE$ free on the disk"
+ DASH_LITTLE_DISK:0 ""
+
+ # "The world cannot be saved on a full disk."
+ DASH_DISK_FULL_WHY:0 ""
+
+ # "Only $SIZE$ of memory free on this machine"
+ DASH_LITTLE_MEMORY:0 ""
+
+ # "Other programs share it. Low memory is a setting, under World."
+ DASH_MEMORY_WHY:0 ""
+
+ # "The last backup could not be made"
+ DASH_LAST_BACKUP_FAILED:0 ""
+
+ # "$N$ reports from players"
+ DASH_N_REPORTS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_REPORTS_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_REPORTS_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_REPORTS_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_REPORTS_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_REPORTS_other:0 ""   # every other number
+
+ # "Read them"
+ DASH_READ_THEM:0 ""
+
+ # "Changed settings wait for the world's next start"
+ DASH_SETTINGS_WAIT_WORLD:0 ""
+
+ # "$N$ changed settings wait for the server's next start"
+ DASH_SETTINGS_WAIT_SERVER_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SETTINGS_WAIT_SERVER_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SETTINGS_WAIT_SERVER_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SETTINGS_WAIT_SERVER_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SETTINGS_WAIT_SERVER_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SETTINGS_WAIT_SERVER_other:0 ""   # every other number
+
+ # "$N$ files of the program changed since it started"
+ DASH_FILES_CHANGED_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_FILES_CHANGED_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_FILES_CHANGED_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_FILES_CHANGED_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_FILES_CHANGED_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_FILES_CHANGED_other:0 ""   # every other number
+
+ # "They count from its next start."
+ DASH_FILES_CHANGED_WHY:0 ""
+
+ # "$COUNT$ errors today"
+ DASH_ERRORS_TODAY_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_ERRORS_TODAY_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_ERRORS_TODAY_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_ERRORS_TODAY_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_ERRORS_TODAY_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_ERRORS_TODAY_other:0 ""   # every other number
+
+ # "of $TOTAL$"
+ DASH_OF_TOTAL:0 ""
+
+ # "Nobody can join yet"
+ DASH_NOBODY_CAN_JOIN_YET:0 ""
+
+ # "Others can join"
+ DASH_OTHERS_CAN_JOIN:0 ""
+
+ # "Others cannot join right now"
+ DASH_OTHERS_CANNOT_JOIN_RIGHT_NOW:0 ""
+
+ # "Closed to others"
+ DASH_CLOSED_TO_OTHERS:0 ""
+
+ # "AI pilots online"
+ DASH_AI_PILOTS_ONLINE:0 ""
+
+ # "World speed"
+ DASH_WORLD_SPEED:0 ""
+
+ # "Slower than it should be"
+ DASH_SLOWER_THAN_IT_SHOULD_BE:0 ""
+
+ # "Full speed, on $N$ threads"
+ DASH_FULL_SPEED_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_FULL_SPEED_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_FULL_SPEED_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_FULL_SPEED_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_FULL_SPEED_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_FULL_SPEED_other:0 ""   # every other number
+
+ # "Processor"
+ DASH_PROCESSOR:0 ""
+
+ # "of $N$ cores"
+ DASH_OF_CORES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_OF_CORES_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_OF_CORES_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_OF_CORES_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_OF_CORES_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_OF_CORES_other:0 ""   # every other number
+
+ # "What this server uses"
+ DASH_WHAT_THIS_SERVER_USES:0 ""
+
+ # "Memory"
+ DASH_MEMORY:0 ""
+
+ # "All programs together: $USED$ of $TOTAL$"
+ DASH_ALL_PROGRAMS:0 ""
+
+ # "Disk"
+ DASH_DISK:0 ""
+
+ # "free"
+ DASH_FREE:0 ""
+
+ # "Port $PORT$"
+ DASH_PORT_N:0 ""
+
+ # "Players join at"
+ DASH_PLAYERS_JOIN_AT:0 ""
+
+ # "Port $PORT$ (closed now)"
+ DASH_PORT_CLOSED_NOW:0 ""
+
+ # "Behind Cloudflare"
+ DASH_BEHIND_CLOUDFLARE:0 ""
+
+ # "Nobody else may join"
+ DASH_NOBODY_ELSE_MAY_JOIN:0 ""
+
+ # "This page"
+ DASH_THIS_PAGE:0 ""
+
+ # "For this machine only. Never open it in your router."
+ DASH_THIS_MACHINE_ONLY:0 ""
+
+ # "Running for"
+ DASH_RUNNING_FOR:0 ""
+
+ # "Started by"
+ DASH_STARTED_BY:0 ""
+
+ # "The service $NAME$"
+ DASH_THE_SERVICE:0 ""
+
+ # "Starts with the machine"
+ DASH_STARTS_WITH_MACHINE:0 ""
+
+ # "Does not start with the machine"
+ DASH_STARTS_NOT_WITH_MACHINE:0 ""
+
+ # "The game's window"
+ DASH_THE_GAMES_WINDOW:0 ""
+
+ # "The game, in your browser"
+ DASH_THE_GAME_IN_YOUR_BROWSER:0 ""
+
+ # "A command line"
+ DASH_A_COMMAND_LINE:0 ""
+
+ # "Key"
+ DASH_KEY:0 ""
+
+ # "Shown when you log in to this dashboard from another computer"
+ DASH_KEY_ABOUT:0 ""
+
+ # "Last backup"
+ DASH_LAST_BACKUP:0 ""
+
+ # "None yet"
+ DASH_NONE_YET:0 ""
+
+ # "Backups are off"
+ DASH_BACKUPS_ARE_OFF:0 ""
+
+ # "Data"
+ DASH_DATA:0 ""
+
+ # "$USED$ in use, $BACKUPS$ of backups, $OLD$ of worlds put away"
+ DASH_DATA_SIZES:0 ""
+
+ # "Machine"
+ DASH_MACHINE:0 ""
+
+ # "$PROCESSOR$, Node $VERSION$"
+ DASH_PROCESSOR_AND_NODE:0 ""
+
+ # "A backup"
+ DASH_A_BACKUP:0 ""
+
+ # "The world before a reset"
+ DASH_THE_WORLD_BEFORE_A_RESET:0 ""
+
+ # "The world before going back to another"
+ DASH_WORLD_BEFORE_ANOTHER:0 ""
+
+ # "The world before its AI pilots were corrected"
+ DASH_WORLD_BEFORE_CORRECTION:0 ""
+
+ # "One is made every day. The last $N$ are kept."
+ DASH_BACKUPS_ON_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_BACKUPS_ON_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_BACKUPS_ON_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_BACKUPS_ON_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_BACKUPS_ON_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_BACKUPS_ON_other:0 ""   # every other number
+
+ # "They are off. Turn them on under Server settings, Backups."
+ DASH_BACKUPS_OFF:0 ""
+
+ # "The last one could not be made: $WHY$"
+ DASH_BACKUP_FAILED:0 ""
+
+ # "Kept in $PLACE$"
+ DASH_KEPT_IN:0 ""
+
+ # "$PLAYERS$ and $PILOTS$"
+ DASH_PLAYERS_AND_AI:0 ""
+
+ # "None yet. The first backup is made ten minutes after the server starts."
+ DASH_NO_BACKUP_YET:0 ""
+
+ # "The backup is being made..."
+ DASH_THE_BACKUP_IS_BEING_MADE:0 ""
+
+ # "The backup is made."
+ DASH_THE_BACKUP_IS_MADE:0 ""
+
+ # "Nothing"
+ DASH_NOTHING:0 ""
+
+ # "Start the server, after it was stopped"
+ DASH_CMD_START:0 ""
+
+ # "See whether it runs"
+ DASH_CMD_STATUS:0 ""
+
+ # "Follow what it says"
+ DASH_CMD_FOLLOW:0 ""
+
+ # "What it said yesterday"
+ DASH_CMD_YESTERDAY:0 ""
+
+ # "Start it with the machine"
+ DASH_CMD_ENABLE:0 ""
+
+ # "Do not start it with the machine any more"
+ DASH_CMD_DISABLE:0 ""
+
+ # "For the machine the server is on. Everything else has a button on this page."
+ DASH_CMDS_ABOUT:0 ""
+
+ # "Nothing to type here: the game starts this server, and closing the game stops it."
+ DASH_NO_CMDS:0 ""
+
+ # admin-language.js
+
+ # "Language"
+ DASH_LANGUAGE:0 ""
+
+ # admin-log.js
+
+ # "$MINUTES$ min"
+ DASH_MIN:0 ""
+
+ # "running"
+ DASH_RUN_RUNNING:0 ""
+
+ # "booting"
+ DASH_RUN_BOOTING:0 ""
+
+ # "stopped"
+ DASH_RUN_STOPPED:0 ""
+
+ # "killed"
+ DASH_RUN_KILLED:0 ""
+
+ # "crashed"
+ DASH_RUN_CRASHED:0 ""
+
+ # "failed boot"
+ DASH_RUN_FAILED:0 ""
+
+ # "The log cannot be written: $WHY$"
+ DASH_LOG_CANNOT_BE_WRITTEN:0 ""
+
+ # "today"
+ DASH_TODAY_SMALL:0 ""
+
+ # "No day kept yet"
+ DASH_NO_DAY_KEPT:0 ""
+
+ # "Aliens destroyed"
+ DASH_ALIENS_DESTROYED:0 ""
+
+ # "When, up to ten"
+ DASH_WHEN_UP_TO_TEN:0 ""
+
+ # "Gates cleared"
+ DASH_GATES_CLEARED:0 ""
+
+ # "Earned"
+ DASH_EARNED:0 ""
+
+ # "Spent or lost"
+ DASH_SPENT_OR_LOST:0 ""
+
+ # "Cargo gained"
+ DASH_CARGO_GAINED:0 ""
+
+ # "Materials gained"
+ DASH_MATERIALS_GAINED:0 ""
+
+ # "Purchases"
+ DASH_PURCHASES:0 ""
+
+ # "Jackpot"
+ DASH_JACKPOT:0 ""
+
+ # "destroyed"
+ DASH_TIP_DESTROYED:0 ""
+
+ # "died"
+ DASH_DIED:0 ""
+
+ # "This day's record cannot be read"
+ DASH_RECORD_UNREADABLE:0 ""
+
+ # "Pilots destroyed, and own deaths"
+ DASH_FIGHTS_TITLE:0 ""
+
+ # "Time"
+ DASH_TIME:0 ""
+
+ # "Who"
+ DASH_WHO:0 ""
+
+ # "Ship"
+ DASH_SHIP:0 ""
+
+ # "Honour"
+ DASH_HONOUR:0 ""
+
+ # "Download the day's text file"
+ DASH_DOWNLOAD_THE_DAYS_TEXT_FILE:0 ""
+
+ # "Its text file is gone (kept 30 days)"
+ DASH_TEXT_FILE_GONE:0 ""
+
+ # "Most players at once"
+ DASH_MOST_PLAYERS_AT_ONCE:0 ""
+
+ # "Average step"
+ DASH_AVERAGE_STEP:0 ""
+
+ # "Slowest step"
+ DASH_SLOWEST_STEP:0 ""
+
+ # "Most memory"
+ DASH_MOST_MEMORY:0 ""
+
+ # "Sent"
+ DASH_SENT:0 ""
+
+ # "Received"
+ DASH_RECEIVED:0 ""
+
+ # "Crashes"
+ DASH_CRASHES:0 ""
+
+ # "Failed starts"
+ DASH_FAILED_STARTS:0 ""
+
+ # "World's failed starts"
+ DASH_WORLDS_FAILED_STARTS:0 ""
+
+ # "World stops"
+ DASH_WORLD_STOPS:0 ""
+
+ # "World hangs"
+ DASH_WORLD_HANGS:0 ""
+
+ # "World restarts"
+ DASH_WORLD_RESTARTS:0 ""
+
+ # "Errors not kept"
+ DASH_ERRORS_NOT_KEPT:0 ""
+
+ # "Nobody connected"
+ DASH_NOBODY_DID_CONNECT:0 ""
+
+ # "Nobody played"
+ DASH_NOBODY_PLAYED:0 ""
+
+ # "All"
+ DASH_ALL:0 ""
+
+ # "World"
+ DASH_WORLD:0 ""
+
+ # "page"
+ DASH_SIDE_PAGE:0 ""
+
+ # "server"
+ DASH_SIDE_SERVER:0 ""
+
+ # "world"
+ DASH_SIDE_WORLD:0 ""
+
+ # "$COUNT$ in all; first $FIRST$, last $LAST$"
+ DASH_ERROR_COUNTS:0 ""
+
+ # "No errors"
+ DASH_NO_ERRORS:0 ""
+
+ # admin-setup.js
+
+ # "This server has no world yet. Choose how it is made, then press Create. Until then, players who find this server see that it is under construction."
+ DASH_CREATE_YOUR_WORLD_ABOUT:0 ""
+
+ # "Your server"
+ DASH_YOUR_SERVER:0 ""
+
+ # "Name"
+ DASH_NAME:0 ""
+
+ # "What players see in their list of servers."
+ DASH_NAME_ABOUT:0 ""
+
+ # "About"
+ DASH_ABOUT:0 ""
+
+ # "A line under the name. It can stay empty."
+ DASH_ABOUT_ABOUT:0 ""
+
+ # "Most players"
+ DASH_MOST_PLAYERS:0 ""
+
+ # "At once, up to $MOST$. Each takes about 60 MB of memory and a share of the processor."
+ DASH_MOST_PLAYERS_ABOUT:0 ""
+
+ # "It has one from before. Type a new one to change it."
+ DASH_PASSWORD_FROM_BEFORE:0 ""
+
+ # "Remove it"
+ DASH_REMOVE_IT:0 ""
+
+ # "Kept"
+ DASH_KEPT:0 ""
+
+ # "Left empty, nobody is asked for one."
+ DASH_PASSWORD_EMPTY:0 ""
+
+ # "Everyone"
+ DASH_EVERYONE:0 ""
+
+ # "Only players I invite"
+ DASH_ONLY_PLAYERS_I_INVITE:0 ""
+
+ # "Their usernames, with commas between them. More can be invited later."
+ DASH_INVITED_ABOUT:0 ""
+
+ # "Public list"
+ DASH_PUBLIC_LIST:0 ""
+
+ # "Not listed: players add the address themselves"
+ DASH_NOT_LISTED:0 ""
+
+ # "On every player's server list"
+ DASH_ON_EVERY_LIST:0 ""
+
+ # "Everybody can then see the address of this server."
+ DASH_ADDRESS_IS_SEEN:0 ""
+
+ # "Address"
+ DASH_ADDRESS:0 ""
+
+ # "Where the internet reaches it. Left empty, it is the address of your connection."
+ DASH_ADDRESS_ABOUT:0 ""
+
+ # "$N$ settings changed under World settings."
+ DASH_N_SETTINGS_CHANGED_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_SETTINGS_CHANGED_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_SETTINGS_CHANGED_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_SETTINGS_CHANGED_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_SETTINGS_CHANGED_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_SETTINGS_CHANGED_other:0 ""   # every other number
+
+ # "New players start with"
+ DASH_NEW_PLAYERS_START_WITH:0 ""
+
+ # "Server age"
+ DASH_SERVER_AGE:0 ""
+
+ # "Pilots"
+ DASH_PILOTS:0 ""
+
+ # "Premade clans"
+ DASH_PREMADE_CLANS:0 ""
+
+ # "All off"
+ DASH_ALL_OFF:0 ""
+
+ # "All on"
+ DASH_ALL_ON:0 ""
+
+ # "Players must have $DLC$"
+ DASH_PLAYERS_MUST_HAVE:0 ""
+
+ # "Off: players without it can join too."
+ DASH_WITHOUT_IT_TOO:0 ""
+
+ # "Create the world"
+ DASH_CREATE_THE_WORLD:0 ""
+
+ # "Every other setting"
+ DASH_EVERY_OTHER_SETTING:0 ""
+
+ # "The server's age and its premade clans are settled now. Everything else can be changed later."
+ DASH_SETTLED_NOW:0 ""
+
+ # "Making your world. This can take up to a minute."
+ DASH_MAKING_YOUR_WORLD:0 ""
+
+ # "The world could not be started. The Log and Console pages say why."
+ DASH_WORLD_NOT_STARTED:0 ""
+
+ # "Try again"
+ DASH_TRY_AGAIN:0 ""
+
+ # "Your world is ready"
+ DASH_YOUR_WORLD_IS_READY:0 ""
+
+ # "$NAME$ is running."
+ DASH_NAME_IS_RUNNING:0 ""
+
+ # "It is running."
+ DASH_IT_IS_RUNNING:0 ""
+
+ # "Players can join it on port $PORT$. For players outside your home, your router must pass that port on to this machine."
+ DASH_CAN_JOIN_ON_PORT:0 ""
+
+ # "Players cannot join it yet: $WHY$"
+ DASH_CANNOT_JOIN_YET:0 ""
+
+ # "its door is closed."
+ DASH_ITS_DOOR_IS_CLOSED:0 ""
+
+ # "Open the overview"
+ DASH_OPEN_THE_OVERVIEW:0 ""
+
+ # "See it live"
+ DASH_SEE_IT_LIVE:0 ""
+
+ # admin-tools.js
+
+ # "Press again"
+ DASH_PRESS_AGAIN:0 ""
+
+ # "Others may join"
+ DASH_OTHERS_MAY_JOIN:0 ""
+
+ # "Only players I invited"
+ DASH_ONLY_PLAYERS_I_INVITED:0 ""
+
+ # "On the public list"
+ DASH_ON_THE_PUBLIC_LIST:0 ""
+
+ # "Public address"
+ DASH_PUBLIC_ADDRESS:0 ""
+
+ # "All players"
+ DASH_ALL_PLAYERS:0 ""
+
+ # "Reports"
+ DASH_REPORTS:0 ""
+
+ # "Banned and muted"
+ DASH_BANNED_AND_MUTED:0 ""
+
+ # "This server does not run a world."
+ DASH_RUNS_NO_WORLD:0 ""
+
+ # "(this world's owner)"
+ DASH_THIS_WORLDS_OWNER:0 ""
+
+ # "banned"
+ DASH_IS_BANNED:0 ""
+
+ # "muted"
+ DASH_IS_MUTED:0 ""
+
+ # "Plays with a bot: $SIGNS$"
+ DASH_PLAYS_WITH_A_BOT:0 ""
+
+ # "One sign of a bot: $SIGNS$"
+ DASH_ONE_SIGN_OF_A_BOT:0 ""
+
+ # "On $MAP$"
+ DASH_ON_MAP:0 ""
+
+ # "Joining"
+ DASH_JOINING:0 ""
+
+ # "Leaving space"
+ DASH_LEAVING_SPACE:0 ""
+
+ # "Away"
+ DASH_AWAY:0 ""
+
+ # "Kick"
+ DASH_KICK:0 ""
+
+ # "Unmute"
+ DASH_UNMUTE:0 ""
+
+ # "Mute"
+ DASH_MUTE:0 ""
+
+ # "Ban"
+ DASH_BAN:0 ""
+
+ # "Nobody yet"
+ DASH_NOBODY_YET:0 ""
+
+ # "No reason given"
+ DASH_NO_REASON_GIVEN:0 ""
+
+ # "Until $TIME$"
+ DASH_UNTIL:0 ""
+
+ # "For good"
+ DASH_FOR_GOOD:0 ""
+
+ # "by $NAME$"
+ DASH_BY_NAME:0 ""
+
+ # "Allow again"
+ DASH_ALLOW_AGAIN:0 ""
+
+ # "Nobody"
+ DASH_NOBODY:0 ""
+
+ # "$NAME$ says: $TEXT$"
+ DASH_NAME_SAYS:0 ""
+
+ # "(new here)"
+ DASH_NEW_HERE:0 ""
+
+ # "Done with it"
+ DASH_DONE_WITH_IT:0 ""
+
+ # "None. A report shows up here when a player sends one from the chat."
+ DASH_NO_REPORTS:0 ""
+
+ # "Open"
+ DASH_IS_OPEN:0 ""
+
+ # "behind Cloudflare"
+ DASH_IS_BEHIND_CLOUDFLARE:0 ""
+
+ # "behind Cloudflare, nobody has come that way yet"
+ DASH_IS_BEHIND_CLOUDFLARE_UNSEEN:0 ""
+
+ # "$COUNT$ logging in, $QUEUE$ in the queue"
+ DASH_LOGGING_IN:0 ""
+
+ # "Closed"
+ DASH_CLOSED:0 ""
+
+ # "Only these players can join, and you."
+ DASH_ONLY_THESE_CAN_JOIN:0 ""
+
+ # "Everyone can join right now. This list counts once \"Only players I invited\" is on."
+ DASH_EVERYONE_CAN_JOIN:0 ""
+
+ # "Take $NAME$ off the list"
+ DASH_TAKE_OFF_THE_LIST:0 ""
+
+ # "The anti-cheat is off"
+ DASH_THE_ANTI_CHEAT_IS_OFF:0 ""
+
+ # "Has one: type a new one to change it"
+ DASH_HAS_A_PASSWORD:0 ""
+
+ # "this player"
+ DASH_THIS_PLAYER:0 ""
+
+ # "What they did"
+ DASH_WHAT_THEY_DID:0 ""
+
+ # "Reason"
+ DASH_REASON:0 ""
+
+ # "Shown to them. It can stay empty."
+ DASH_REASON_HINT:0 ""
+
+ # "For"
+ DASH_FOR_HOW_LONG:0 ""
+
+ # "$FIELD$ days, 0 is for good"
+ DASH_DAYS_FIELD:0 ""
+
+ # "$FIELD$ minutes"
+ DASH_MINUTES_FIELD:0 ""
+
+ # "Ban $NAME$?"
+ DASH_ASK_BAN:0 ""
+
+ # "Ban them"
+ DASH_BAN_THEM:0 ""
+
+ # "They are put out at once, and cannot join this server again until the ban ends. It counts on this server only."
+ DASH_BAN_ABOUT:0 ""
+
+ # "$NAME$ is banned."
+ DASH_NAME_IS_BANNED:0 ""
+
+ # "Kick $NAME$?"
+ DASH_ASK_KICK:0 ""
+
+ # "Kick them"
+ DASH_KICK_THEM:0 ""
+
+ # "They are put out of the server. They can join again at once."
+ DASH_KICK_ABOUT:0 ""
+
+ # "$NAME$ is out."
+ DASH_NAME_IS_OUT:0 ""
+
+ # "Mute $NAME$?"
+ DASH_ASK_MUTE:0 ""
+
+ # "Mute them"
+ DASH_MUTE_THEM:0 ""
+
+ # "They can go on playing, but cannot write in the chat until it ends."
+ DASH_MUTE_ABOUT:0 ""
+
+ # "$NAME$ is muted."
+ DASH_NAME_IS_MUTED:0 ""
+
+ # "They may write again."
+ DASH_THEY_MAY_WRITE_AGAIN:0 ""
+
+ # "Done."
+ DASH_DONE:0 ""
+
+ # "$NAME$ may join again."
+ DASH_NAME_MAY_JOIN_AGAIN:0 ""
+
+ # "Invited."
+ DASH_INVITED:0 ""
+
+ # "$NAME$ is off the list."
+ DASH_NAME_OFF_THE_LIST:0 ""
+
+ # "No password is asked for now."
+ DASH_NO_PASSWORD_NOW:0 ""
+
+ # "Saved."
+ DASH_SAVED:0 ""
+
+ # "Told $N$ players."
+ DASH_TOLD_PLAYERS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_TOLD_PLAYERS_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_TOLD_PLAYERS_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_TOLD_PLAYERS_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_TOLD_PLAYERS_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_TOLD_PLAYERS_other:0 ""   # every other number
+
+ # "Taken down."
+ DASH_TAKEN_DOWN:0 ""
+
+ # "Still $VALUE$ until the world's next start"
+ DASH_STILL_UNTIL_WORLD:0 ""
+
+ # "Still $VALUE$ until the server's next start"
+ DASH_STILL_UNTIL_SERVER:0 ""
+
+ # "Still $VALUE$ until its next start"
+ DASH_STILL_UNTIL:0 ""
+
+ # "Usernames, with commas"
+ DASH_USERNAMES_WITH_COMMAS:0 ""
+
+ # "example.exe, with commas"
+ DASH_PROGRAMS_WITH_COMMAS:0 ""
+
+ # "Beside the world"
+ DASH_BESIDE_THE_WORLD:0 ""
+
+ # "none"
+ DASH_NONE_SMALL:0 ""
+
+ # "nobody"
+ DASH_NOBODY_SMALL:0 ""
+
+ # "on"
+ DASH_ON_SMALL:0 ""
+
+ # "off"
+ DASH_OFF_SMALL:0 ""
+
+ # "beside the world"
+ DASH_BESIDE_THE_WORLD_SMALL:0 ""
+
+ # "$N$ changes not saved yet"
+ DASH_CHANGES_NOT_SAVED_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_CHANGES_NOT_SAVED_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_CHANGES_NOT_SAVED_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_CHANGES_NOT_SAVED_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_CHANGES_NOT_SAVED_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_CHANGES_NOT_SAVED_other:0 ""   # every other number
+
+ # "Saved. $N$ wait for the server's next start."
+ DASH_SAVED_WAIT_SERVER_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SAVED_WAIT_SERVER_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SAVED_WAIT_SERVER_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SAVED_WAIT_SERVER_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SAVED_WAIT_SERVER_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SAVED_WAIT_SERVER_other:0 ""   # every other number
+
+ # "Saved. $N$ wait for the world's next start."
+ DASH_SAVED_WAIT_WORLD_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SAVED_WAIT_WORLD_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SAVED_WAIT_WORLD_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SAVED_WAIT_WORLD_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SAVED_WAIT_WORLD_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_SAVED_WAIT_WORLD_other:0 ""   # every other number
+
+ # "Normally $VALUE$, from $LEAST$ to $MOST$"
+ DASH_NORMALLY_FROM_TO:0 ""
+
+ # "Normally $VALUE$"
+ DASH_NORMALLY:0 ""
+
+ # "Only on the server's own machine"
+ DASH_ONLY_ON_ITS_MACHINE:0 ""
+
+ # "coming"
+ DASH_COMING:0 ""
+
+ # "Circle"
+ DASH_CIRCLE:0 ""
+
+ # "Stay still"
+ DASH_STAY_STILL:0 ""
+
+ # "Cease fire"
+ DASH_CEASE_FIRE:0 ""
+
+ # "Shoot"
+ DASH_SHOOT:0 ""
+
+ # "number $NUMBER$"
+ DASH_NUMBER_N:0 ""
+
+ # "Later by"
+ DASH_LATER_BY:0 ""
+
+ # "Spread"
+ DASH_SPREAD:0 ""
+
+ # "Set"
+ DASH_SET:0 ""
+
+ # "Cut the line"
+ DASH_CUT_THE_LINE:0 ""
+
+ # "Nobody is connected"
+ DASH_NOBODY_CONNECTED:0 ""
+
+ # "Coming: its thread takes a few seconds."
+ DASH_TEST_COMING:0 ""
+
+ # "In the world."
+ DASH_IN_THE_WORLD:0 ""
+
+ # "Gone, and nothing of it kept."
+ DASH_TEST_GONE:0 ""
+
+ # "Set."
+ DASH_LINE_IS_SET:0 ""
+
+ # "As it is again."
+ DASH_LINE_AS_IT_IS:0 ""
+
+ # "Cut: its page connects again by itself."
+ DASH_LINE_IS_CUT:0 ""
+
+ # admin-world.js
+
+ # "Raised, more come at the next start. Lowered, none are taken out."
+ DASH_RAISED_MORE_COME:0 ""
+
+ # "Not saved yet"
+ DASH_NOT_SAVED_YET:0 ""
+
+ # "Saved. They wait for the world's next start."
+ DASH_SAVED_THEY_WAIT:0 ""
+
+ # "Changes count from the world's next start."
+ DASH_COUNT_FROM_NEXT_START:0 ""
+
+ # "This world is not running. They count when it is next played."
+ DASH_THIS_WORLD_NOT_RUNNING:0 ""
+
+ # "All to normal"
+ DASH_ALL_TO_NORMAL:0 ""
+
+ # "$LEAST$ to $MOST$, normally $NORMAL$."
+ DASH_RANGE_NORMALLY:0 ""
+
+ # "$DLC$ is off in this world."
+ DASH_DLC_OFF_HERE:0 ""
+
+ # "It was turned off in the game's menu, under DLCs. What is set here counts once it is turned on there and the world is played again."
+ DASH_DLC_OFF_HERE_WHY:0 ""
+
+ # "Settled when the world was made."
+ DASH_SETTLED_WHEN_MADE:0 ""
+
+ # "$NAME$ (running)"
+ DASH_NAME_RUNNING:0 ""
+
+ # "No name"
+ DASH_NO_NAME:0 ""
+
+ # "Every setting of the world you are about to create. Go back to Create your world when you are done."
+ DASH_EVERY_SETTING_OF_NEW_WORLD:0 ""
+
+ # admin.js
+
+ # "Battle station: $PLACES$"
+ DASH_BATTLE_STATION_AT:0 ""
+
+ # "unclaimed"
+ DASH_UNCLAIMED:0 ""
+
+ # "leads"
+ DASH_LEADS:0 ""
+
+ # "The threads are evened out every $N$ seconds."
+ DASH_THREADS_EVENED_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_THREADS_EVENED_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_THREADS_EVENED_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_THREADS_EVENED_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_THREADS_EVENED_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_THREADS_EVENED_other:0 ""   # every other number
+
+ # "Since the world started, $ADDED$ added and $TAKEN$ taken away."
+ DASH_THREADS_SINCE:0 ""
+
+ # "Maps moved last: $MAPS$."
+ DASH_MAPS_MOVED:0 ""
+
+ # "$MINUTES$ min $SECONDS$ s"
+ DASH_MINUTES_SECONDS:0 ""
+
+ # "home base"
+ DASH_HOME_BASE_SMALL:0 ""
+
+ # "repair"
+ DASH_REPAIR_SMALL:0 ""
+
+ # "battle station (unclaimed)"
+ DASH_STATION_UNCLAIMED:0 ""
+
+ # "$N$ aliens"
+ DASH_N_ALIENS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_ALIENS_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_ALIENS_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_ALIENS_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_ALIENS_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_ALIENS_other:0 ""   # every other number
+
+ # "$N$ ships"
+ DASH_N_SHIPS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_SHIPS_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_SHIPS_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_SHIPS_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_SHIPS_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_SHIPS_other:0 ""   # every other number
+
+ # "$N$ boxes"
+ DASH_N_BOXES_zero:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_BOXES_one:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_BOXES_two:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_BOXES_few:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_BOXES_many:0 ""   # leave it empty if your language has no form of its own for this
+ DASH_N_BOXES_other:0 ""   # every other number
+
+ # "alien: $NAME$"
+ DASH_TIP_ALIEN:0 ""
+
+ # "player: $NAME$"
+ DASH_TIP_PLAYER:0 ""
+
+ # "box: $NAME$"
+ DASH_TIP_BOX:0 ""
+
+ # "AI pilot: $NAME$"
+ DASH_TIP_AI_PILOT:0 ""
+
+ # "$NAME$'s, not free yet"
+ DASH_TIP_WHOSE_NOT_FREE:0 ""
+
+ # "$NAME$'s"
+ DASH_TIP_WHOSE:0 ""
+
+ # "hull $HULL$%, shield $SHIELD$%"
+ DASH_TIP_HEALTH:0 ""
+
+ # "dead"
+ DASH_TIP_DEAD:0 ""
+
+ # login.js
+
+ # "Stay logged in on this computer for 30 days"
+ DASH_STAY_LOGGED_IN:0 ""
+
+ # "On the server, delete the file $FILE$ in the folder its world is kept in. Then connect again: it asks for a new login. Nothing else is lost."
+ DASH_LOST_LOGIN_FAR:0 ""
+
+ # "On the server, delete this file. Then reload this page: it asks for a new login. Nothing else is lost."
+ DASH_LOST_LOGIN_HERE:0 ""
+
+ # "Set-up code"
+ DASH_SET_UP_CODE:0 ""
+
+ # "Only somebody with access to the server can read it."
+ DASH_ONLY_WITH_ACCESS:0 ""
+
+ # "It is in the file $FILE$, in the folder the server's world is kept in, and in what the server said when it started."
+ DASH_CODE_IS_FAR:0 ""
+
+ # "It is in this file on the server:"
+ DASH_CODE_IS_HERE:0 ""
+
+ # "at $ADDRESS$"
+ DASH_AT_ADDRESS:0 ""
+
+ # "You have not connected to this server from this computer before. Its key is $KEY$. If you want to be sure that it is yours, compare it with the one in the server's own log or on its Overview page."
+ DASH_FIRST_TIME_KEY:0 ""
+
+ # "Create your login"
+ DASH_CREATE_YOUR_LOGIN:0 ""
+
+ # "This dashboard controls the server. Choose a login for it now. It has nothing to do with your game account."
+ DASH_CREATE_LOGIN_ABOUT:0 ""
+
+ # "At least 10 characters."
+ DASH_AT_LEAST_10_CHARACTERS:0 ""
+
+ # "Confirm password"
+ DASH_CONFIRM_PASSWORD:0 ""
+
+ # "Create login"
+ DASH_CREATE_LOGIN:0 ""
+
+ # "Log in"
+ DASH_LOG_IN:0 ""
+
+ # "I forgot my login"
+ DASH_I_FORGOT_MY_LOGIN:0 ""
+
+ # "I am an admin with a game account"
+ DASH_I_AM_AN_ADMIN:0 ""
+
+ # "This login is the owner's. Choose \"This computer\" above and log in, then pick the server at the top right of the dashboard. Your game account needs an authenticator."
+ DASH_I_AM_AN_ADMIN_HOW:0 ""
+
+ # "The login could not be read"
+ DASH_LOGIN_UNREADABLE:0 ""
+
+ # "The server is not answering"
+ DASH_NOT_ANSWERING_TITLE:0 ""
+
+ # "This page goes on trying."
+ DASH_GOES_ON_TRYING:0 ""
+
+ # "Connecting..."
+ DASH_CONNECTING:0 ""
+
+ # "Another key than before"
+ DASH_ANOTHER_KEY_TITLE:0 ""
+
+ # "The server at $ADDRESS$ does not have the key this computer remembers. If you have set the server up anew, that is how it should be. If not, somebody may be posing as it: do not log in."
+ DASH_ANOTHER_KEY_ABOUT:0 ""
+
+ # "I set it up anew"
+ DASH_SET_UP_ANEW:0 ""
+
+ # "Another address..."
+ DASH_ANOTHER_ADDRESS:0 ""
+
+ # "The server could not do that. Its console says why."
+ SAID_THE_SERVER_COULD_NOT_DO_THAT_ITS_CONSOLE:0 ""
+
+ # "That one is changed on the server's own machine only."
+ SAID_THAT_ONE_IS_CHANGED_ON_THE_SERVERS_OWN:0 ""
+
+ # "This server has no AI chat."
+ SAID_THIS_SERVER_HAS_NO_AI_CHAT:0 ""
+
+ # "Keys and addresses are changed on the server's own machine only."
+ SAID_KEYS_AND_ADDRESSES_ARE_CHANGED_ON_THE_SERVERS:0 ""
+
+ # "The world is not running."
+ SAID_THE_WORLD_IS_NOT_RUNNING:0 ""
+
+ # "Not all of the world answered in time. Please try again."
+ SAID_NOT_ALL_OF_THE_WORLD_ANSWERED_IN_TIME:0 ""
+
+ # "This server does not run a world."
+ SAID_THIS_SERVER_DOES_NOT_RUN_A_WORLD:0 ""
+
+ # "Nothing to say."
+ SAID_NOTHING_TO_SAY:0 ""
+
+ # "There is no such player."
+ SAID_THERE_IS_NO_SUCH_PLAYER:0 ""
+
+ # "$NAME$ is not on the server."
+ SAID_IS_NOT_ON_THE_SERVER:0 ""
+
+ # "That is not a username."
+ SAID_THAT_IS_NOT_A_USERNAME:0 ""
+
+ # "$NAME$ is not on the list."
+ SAID_IS_NOT_ON_THE_LIST:0 ""
+
+ # "$NAME$ is on the list already."
+ SAID_IS_ON_THE_LIST_ALREADY:0 ""
+
+ # "There is no such note."
+ SAID_THERE_IS_NO_SUCH_NOTE:0 ""
+
+ # "That connection is gone."
+ SAID_THAT_CONNECTION_IS_GONE:0 ""
+
+ # "That world is not there any more."
+ SAID_THAT_WORLD_IS_NOT_THERE_ANY_MORE:0 ""
+
+ # "Something is planned already. Call it off first."
+ SAID_SOMETHING_IS_PLANNED_ALREADY_CALL_IT_OFF_FIRST:0 ""
+
+ # "At most $MOST$ minutes ahead."
+ SAID_AT_MOST_MINUTES_AHEAD:0 ""
+
+ # "Nothing is planned."
+ SAID_NOTHING_IS_PLANNED:0 ""
+
+ # "That was planned on the server's own machine, and is changed only there."
+ SAID_THAT_WAS_PLANNED_ON_THE_SERVERS_OWN_MACHINE:0 ""
+
+ # "The world that runs is one of the game's own profiles. Delete it, or make another, in the game's menu."
+ SAID_THE_WORLD_THAT_RUNS_IS_ONE_OF_THE:0 ""
+
+ # "This server has no world yet."
+ SAID_THIS_SERVER_HAS_NO_WORLD_YET:0 ""
+
+ # "The world is being made. Please try again in a minute."
+ SAID_THE_WORLD_IS_BEING_MADE_PLEASE_TRY_AGAIN:0 ""
+
+ # "This world is your own save, with your pilot $PILOT$ in it, so it is not reset here. For a new one, use New Profile in the game's menu."
+ SAID_THIS_WORLD_IS_YOUR_OWN_SAVE_WITH_YOUR:0 ""
+
+ # "Type $WORD$ to confirm."
+ SAID_TYPE_TO_CONFIRM:0 ""
+
+ # "There are only $VALUE$ GB free on the disk."
+ SAID_THERE_ARE_ONLY_GB_FREE_ON_THE_DISK:0 ""
+
+ # "There is nothing to correct: the AI pilots match their gear."
+ SAID_THERE_IS_NOTHING_TO_CORRECT_THE_AI_PILOTS:0 ""
+
+ # "The clock can run from 1 to $MINUTES$ minutes."
+ SAID_THE_CLOCK_CAN_RUN_FROM_1_TO_MINUTES:0 ""
+
+ # "There are $MOST$ announcements already. Take one down first."
+ SAID_THERE_ARE_ANNOUNCEMENTS_ALREADY_TAKE_ONE_DOWN_FIRS:0 ""
+
+ # "That announcement is not there any more."
+ SAID_THAT_ANNOUNCEMENT_IS_NOT_THERE_ANY_MORE:0 ""
+
+ # "Password is too weak. Use a wider mix of characters, and not your username."
+ SAID_PASSWORD_IS_TOO_WEAK_USE_A_WIDER_MIX_2:0 ""
+
+ # "The login could not be read. On the server, delete $FILE$, beside its world."
+ SAID_THE_LOGIN_COULD_NOT_BE_READ_ON_THE:0 ""
+
+ # "The login could not be read. On the server, delete this file, then reload this page: $FILE$"
+ SAID_THE_LOGIN_COULD_NOT_BE_READ_ON_THE_2:0 ""
+
+ # "Too many wrong tries. Please wait."
+ SAID_TOO_MANY_WRONG_TRIES_PLEASE_WAIT:0 ""
+
+ # "There is no login yet. Reload this page."
+ SAID_THERE_IS_NO_LOGIN_YET_RELOAD_THIS_PAGE:0 ""
+
+ # "There is a login already. Reload this page."
+ SAID_THERE_IS_A_LOGIN_ALREADY_RELOAD_THIS_PAGE:0 ""
+
+ # "The server could not keep a set-up code. Can it write to the folder of its world?"
+ SAID_THE_SERVER_COULD_NOT_KEEP_A_SET_UP:0 ""
+
+ # "Set-up code is incorrect."
+ SAID_SET_UP_CODE_IS_INCORRECT:0 ""
+
+ # "Your current password is incorrect."
+ SAID_YOUR_CURRENT_PASSWORD_IS_INCORRECT:0 ""
+
+ # "$NAME$ is banned already, until $DATE$. Allow them again first to change it."
+ SAID_IS_BANNED_ALREADY_UNTIL_ALLOW_THEM_AGAIN_FIRST:0 ""
+
+ # "$NAME$ is banned already. Allow them again first to change it."
+ SAID_IS_BANNED_ALREADY_ALLOW_THEM_AGAIN_FIRST_TO:0 ""
+
+ # "There is no such ban."
+ SAID_THERE_IS_NO_SUCH_BAN:0 ""
+
+ # "They are not muted."
+ SAID_THEY_ARE_NOT_MUTED:0 ""
+
+ # "There is no such report."
+ SAID_THERE_IS_NO_SUCH_REPORT:0 ""
+
+ # "This server's dashboard is not opened from here. On the server itself, see Server settings, Admins and accounts: \"Open this dashboard from\"."
+ SAID_THIS_SERVERS_DASHBOARD_IS_NOT_OPENED_FROM_HERE:0 ""
+
+ # "Your account is not an admin of this server."
+ SAID_YOUR_ACCOUNT_IS_NOT_AN_ADMIN_OF_THIS:0 ""
+
+ # "An admin needs an authenticator on their account. Turn one on in the game's menu, under Account."
+ SAID_AN_ADMIN_NEEDS_AN_AUTHENTICATOR_ON_THEIR_ACCOUNT:0 ""
+
+ # "Not from another machine."
+ SAID_NOT_FROM_ANOTHER_MACHINE:0 ""
+
+ # "That is not something it does."
+ SAID_THAT_IS_NOT_SOMETHING_IT_DOES:0 ""
+
+ # "The world is being made already."
+ SAID_THE_WORLD_IS_BEING_MADE_ALREADY:0 ""
+
+ # "$WHAT$ is running on the server's machine: the anti-cheat keeps the world stopped."
+ SAID_IS_RUNNING_ON_THE_SERVERS_MACHINE_THE_ANTI:0 ""
+
+ # "This server has no world yet. Create it on its admin page."
+ SAID_THIS_SERVER_HAS_NO_WORLD_YET_CREATE_IT:0 ""
+
+ # "The world is starting."
+ SAID_THE_WORLD_IS_STARTING:0 ""
+
+ # "There are $MOST$ already."
+ SAID_THERE_ARE_ALREADY:0 ""
+
+ # "This world has no pilot of its own yet."
+ SAID_THIS_WORLD_HAS_NO_PILOT_OF_ITS_OWN:0 ""
+
+ # "No such test pilot."
+ SAID_NO_SUCH_TEST_PILOT:0 ""
+
+ # "This world has no AI pilots yet."
+ SAID_THIS_WORLD_HAS_NO_AI_PILOTS_YET:0 ""
+
+ # "$COUNT$ pilots would have had a figure that is no number. Nothing was changed."
+ SAID_PILOTS_WOULD_HAVE_HAD_A_FIGURE_THAT_IS:0 ""
+
+ # "There is no setting \"$TEXT$\"."
+ SAID_THERE_IS_NO_SETTING:0 ""
+
+ # "$FILE$ cannot be read. Put it right by hand, or delete it to start from the defaults."
+ SAID_CANNOT_BE_READ_PUT_IT_RIGHT_BY_HAND:0 ""
+
+ # "World"
+ SAID_WORLD:0 ""
+
+ # "Joining"
+ SAID_JOINING:0 ""
+
+ # "Rules for players"
+ SAID_RULES_FOR_PLAYERS:0 ""
+
+ # "Backups"
+ SAID_BACKUPS:0 ""
+
+ # "Admins and accounts"
+ SAID_ADMINS_AND_ACCOUNTS:0 ""
+
+ # "Far from players"
+ SAID_FAR_FROM_PLAYERS:0 ""
+
+ # "Run the world on this server"
+ SAID_RUN_THE_WORLD_ON_THIS_SERVER:0 ""
+
+ # "Off, this server only keeps saves and connections."
+ SAID_OFF_THIS_SERVER_ONLY_KEEPS_SAVES_AND_CONNECTIONS:0 ""
+
+ # "Wait for me to create the world"
+ SAID_WAIT_FOR_ME_TO_CREATE_THE_WORLD:0 ""
+
+ # "With no world yet, the server asks you on this page how to make one. Off, it makes a normal one by itself."
+ SAID_WITH_NO_WORLD_YET_THE_SERVER_ASKS_YOU:0 ""
+
+ # "World threads"
+ SAID_WORLD_THREADS:0 ""
+
+ # "How many processor cores the world may use. Auto takes more when the world needs them. Each takes about 150 MB of memory."
+ SAID_HOW_MANY_PROCESSOR_CORES_THE_WORLD_MAY_USE:0 ""
+
+ # "Low memory"
+ SAID_LOW_MEMORY:0 ""
+
+ # "For a machine that is short of memory. Big fights cost the processor a little more. The game plays the same."
+ SAID_FOR_A_MACHINE_THAT_IS_SHORT_OF_MEMORY:0 ""
+
+ # "Players on one thread"
+ SAID_PLAYERS_ON_ONE_THREAD:0 ""
+
+ # "players"
+ SAID_PLAYERS:0 ""
+
+ # "More saves memory. Fewer keeps players from holding each other up for a moment when somebody joins. 0 is the server's choice, 8."
+ SAID_MORE_SAVES_MEMORY_FEWER_KEEPS_PLAYERS_FROM_HOLDING:0 ""
+
+ # "Even out the threads every"
+ SAID_EVEN_OUT_THE_THREADS_EVERY:0 ""
+
+ # "seconds"
+ SAID_SECONDS_2:0 ""
+
+ # "Moves maps from the busiest thread to the lightest. 0 turns it off."
+ SAID_MOVES_MAPS_FROM_THE_BUSIEST_THREAD_TO_THE:0 ""
+
+ # "Add a thread above"
+ SAID_ADD_A_THREAD_ABOVE:0 ""
+
+ # "ms a step"
+ SAID_MS_A_STEP:0 ""
+
+ # "With threads on auto. A step at 30 a second has 33 ms."
+ SAID_WITH_THREADS_ON_AUTO_A_STEP_AT_30:0 ""
+
+ # "Take a thread away below"
+ SAID_TAKE_A_THREAD_AWAY_BELOW:0 ""
+
+ # "With threads on auto. 0 turns it off."
+ SAID_WITH_THREADS_ON_AUTO_0_TURNS_IT_OFF:0 ""
+
+ # "World steps"
+ SAID_WORLD_STEPS:0 ""
+
+ # "a second"
+ SAID_A_SECOND:0 ""
+
+ # "How often the world moves on. More is finer, and costs more."
+ SAID_HOW_OFTEN_THE_WORLD_MOVES_ON_MORE_IS:0 ""
+
+ # "Updates to each player"
+ SAID_UPDATES_TO_EACH_PLAYER:0 ""
+
+ # "Fewer saves upload, but movement is less even. Never more than the world's steps."
+ SAID_FEWER_SAVES_UPLOAD_BUT_MOVEMENT_IS_LESS_EVEN:0 ""
+
+ # "Time for AI pilots nobody is near"
+ SAID_TIME_FOR_AI_PILOTS_NOBODY_IS_NEAR:0 ""
+
+ # "At most this much of each step. The rest wait for the next one. 0 is no limit."
+ SAID_AT_MOST_THIS_MUCH_OF_EACH_STEP_THE:0 ""
+
+ # "Port for players"
+ SAID_PORT_FOR_PLAYERS:0 ""
+
+ # "Players on other machines join here. For players outside your home, your router must pass it on to this machine."
+ SAID_PLAYERS_ON_OTHER_MACHINES_JOIN_HERE_FOR_PLAYERS:0 ""
+
+ # "Behind Cloudflare"
+ SAID_BEHIND_CLOUDFLARE:0 ""
+
+ # "Players reach this server through a Cloudflare tunnel, which hides your home's address. They can then join that way only. HOSTING.md says how to set it up."
+ SAID_PLAYERS_REACH_THIS_SERVER_THROUGH_A_CLOUDFLARE_TUN:0 ""
+
+ # "Your internet connection"
+ SAID_YOUR_INTERNET_CONNECTION:0 ""
+
+ # "Sets how fast logins are sent and how many log in at once, so that nobody who is playing has to wait for them."
+ SAID_SETS_HOW_FAST_LOGINS_ARE_SENT_AND_HOW:0 ""
+
+ # "Speed of one login"
+ SAID_SPEED_OF_ONE_LOGIN:0 ""
+
+ # "KB a second"
+ SAID_KB_A_SECOND:0 ""
+
+ # "0 is what your connection above says."
+ SAID_0_IS_WHAT_YOUR_CONNECTION_ABOVE_SAYS:0 ""
+
+ # "Logins at once"
+ SAID_LOGINS_AT_ONCE:0 ""
+
+ # "The others wait in a queue. 0 is what your connection above says."
+ SAID_THE_OTHERS_WAIT_IN_A_QUEUE_0_IS:0 ""
+
+ # "Anti-cheat"
+ SAID_ANTI_CHEAT:0 ""
+
+ # "Closes the game when developer tools or a cheating program is open. It guards this server's machine too. Players who join have the same on theirs."
+ SAID_CLOSES_THE_GAME_WHEN_DEVELOPER_TOOLS_OR_A:0 ""
+
+ # "More programs to look for"
+ SAID_MORE_PROGRAMS_TO_LOOK_FOR:0 ""
+
+ # "File names as the Task Manager shows them, with commas between them."
+ SAID_FILE_NAMES_AS_THE_TASK_MANAGER_SHOWS_THEM:0 ""
+
+ # "Programs that are fine"
+ SAID_PROGRAMS_THAT_ARE_FINE:0 ""
+
+ # "For a recorder or an antivirus that is taken for a cheat. The cheating programs it knows by name stay forbidden."
+ SAID_FOR_A_RECORDER_OR_AN_ANTIVIRUS_THAT_IS:0 ""
+
+ # "Bots and macros"
+ SAID_BOTS_AND_MACROS:0 ""
+
+ # "What happens once the server is sure that a program plays for somebody. The server list tells players if they are allowed. The anti-cheat must be on."
+ SAID_WHAT_HAPPENS_ONCE_THE_SERVER_IS_SURE_THAT:0 ""
+
+ # "A ban for a bot lasts"
+ SAID_A_BAN_FOR_A_BOT_LASTS:0 ""
+
+ # "days"
+ SAID_DAYS:0 ""
+
+ # "0 is for good."
+ SAID_0_IS_FOR_GOOD:0 ""
+
+ # "Reports that mute a player"
+ SAID_REPORTS_THAT_MUTE_A_PLAYER:0 ""
+
+ # "So many different players must report what somebody wrote within a day. Only those who first joined a day ago or more count. 0 turns it off."
+ SAID_SO_MANY_DIFFERENT_PLAYERS_MUST_REPORT_WHAT_SOMEBOD:0 ""
+
+ # "Such a mute lasts"
+ SAID_SUCH_A_MUTE_LASTS:0 ""
+
+ # "minutes"
+ SAID_MINUTES_2:0 ""
+
+ # "Mutes before a ban"
+ SAID_MUTES_BEFORE_A_BAN:0 ""
+
+ # "mutes"
+ SAID_MUTES:0 ""
+
+ # "After so many of them within 30 days, the next one is a ban. 0 turns it off."
+ SAID_AFTER_SO_MANY_OF_THEM_WITHIN_30_DAYS:0 ""
+
+ # "Such a ban lasts"
+ SAID_SUCH_A_BAN_LASTS:0 ""
+
+ # "Make a backup every day"
+ SAID_MAKE_A_BACKUP_EVERY_DAY:0 ""
+
+ # "Every world, the settings and, where they are kept here, the players' accounts. The game runs on meanwhile."
+ SAID_EVERY_WORLD_THE_SETTINGS_AND_WHERE_THEY_ARE:0 ""
+
+ # "Backups to keep"
+ SAID_BACKUPS_TO_KEEP:0 ""
+
+ # "backups"
+ SAID_BACKUPS_2:0 ""
+
+ # "The oldest goes when a new one is made."
+ SAID_THE_OLDEST_GOES_WHEN_A_NEW_ONE_IS:0 ""
+
+ # "Folder for backups"
+ SAID_FOLDER_FOR_BACKUPS:0 ""
+
+ # "The full path, best on another disk than the game's. Empty is a folder beside the world."
+ SAID_THE_FULL_PATH_BEST_ON_ANOTHER_DISK_THAN:0 ""
+
+ # "Admins from elsewhere"
+ SAID_ADMINS_FROM_ELSEWHERE:0 ""
+
+ # "Usernames of those who may open this page from another machine. They need an authenticator on their account."
+ SAID_USERNAMES_OF_THOSE_WHO_MAY_OPEN_THIS_PAGE:0 ""
+
+ # "Open this dashboard from"
+ SAID_OPEN_THIS_DASHBOARD_FROM:0 ""
+
+ # "With this dashboard's own username and password, on another computer's dashboard page. \"Anywhere\" leaves only that password between the internet and your server: choose a long one."
+ SAID_WITH_THIS_DASHBOARDS_OWN_USERNAME_AND_PASSWORD_ON:0 ""
+
+ # "Fights nobody watches"
+ SAID_FIGHTS_NOBODY_WATCHES:0 ""
+
+ # "steps a second"
+ SAID_STEPS_A_SECOND:0 ""
+
+ # "On maps without a player."
+ SAID_ON_MAPS_WITHOUT_A_PLAYER:0 ""
+
+ # "Time for those fights"
+ SAID_TIME_FOR_THOSE_FIGHTS:0 ""
+
+ # "ms a pass"
+ SAID_MS_A_PASS:0 ""
+
+ # "At most. The maps not reached wait for the next pass."
+ SAID_AT_MOST_THE_MAPS_NOT_REACHED_WAIT_FOR:0 ""
+
+ # "Novice AI pilots nobody is near"
+ SAID_NOVICE_AI_PILOTS_NOBODY_IS_NEAR:0 ""
+
+ # "decisions a second"
+ SAID_DECISIONS_A_SECOND:0 ""
+
+ # "Standard AI pilots nobody is near"
+ SAID_STANDARD_AI_PILOTS_NOBODY_IS_NEAR:0 ""
+
+ # "Expert AI pilots nobody is near"
+ SAID_EXPERT_AI_PILOTS_NOBODY_IS_NEAR:0 ""
+
+ # "Share of those decisions"
+ SAID_SHARE_OF_THOSE_DECISIONS:0 ""
+
+ # "1 is all of them, 0.5 is half. AI pilots in a gate always make all of theirs."
+ SAID_1_IS_ALL_OF_THEM_0_5_IS:0 ""
+
+ # "This computer only"
+ SAID_THIS_COMPUTER_ONLY:0 ""
+
+ # "My home network too"
+ SAID_MY_HOME_NETWORK_TOO:0 ""
+
+ # "Anywhere"
+ SAID_ANYWHERE:0 ""
+
+ # "Part fibre"
+ SAID_PART_FIBRE:0 ""
+
+ # "Full fibre"
+ SAID_FULL_FIBRE:0 ""
+
+ # "No limit"
+ SAID_NO_LIMIT:0 ""
+
+ # "Allowed"
+ SAID_ALLOWED:0 ""
+
+ # "Not allowed: note it"
+ SAID_NOT_ALLOWED_NOTE_IT:0 ""
+
+ # "Not allowed: put them out"
+ SAID_NOT_ALLOWED_PUT_THEM_OUT:0 ""
+
+ # "Not allowed: ban them"
+ SAID_NOT_ALLOWED_BAN_THEM:0 ""
+
+ # "$VALUE$ hours of flying without a $NUMBER$-minute pause"
+ SAID_HOURS_OF_FLYING_WITHOUT_A_MINUTE_PAUSE:0 ""
+
+ # "the same $NUMBER$ places, to the pixel, $TIMES$ times over ($NAMES$)"
+ SAID_THE_SAME_PLACES_TO_THE_PIXEL_TIMES_OVER:0 ""
+
+ # "$VALUE$ clicks or keys in a minute made by a program in the page"
+ SAID_CLICKS_OR_KEYS_IN_A_MINUTE_MADE_BY:0 ""
+
+ # "$VALUE$ clicks far apart, the mouse never moved from one to the next"
+ SAID_CLICKS_FAR_APART_THE_MOUSE_NEVER_MOVED_FROM:0 ""
+
+ # "$WHAT$ every $VALUE$ s, $NUMBER$ in a row within $SPREAD$ ms"
+ SAID_EVERY_S_IN_A_ROW_WITHIN_MS:0 ""
+
+ # "a key"
+ SAID_A_KEY:0 ""
+
+ # "$NUMBER$ px across $MAP$ in $SECONDS$ s; its ship flies $MOST$ a second at most"
+ SAID_PX_ACROSS_IN_S_ITS_SHIP_FLIES_A:0 ""
+
+ # "$NUMBER$ px in $SECONDS$ s on $MAP$; its ship flies $MOST$ a second at most"
+ SAID_PX_IN_S_ON_ITS_SHIP_FLIES_A:0 ""
+
+ # "P.E.T. lasers"
+ SAID_P_E_T_LASERS:0 ""
+
+ # "a hit"
+ SAID_A_HIT:0 ""
+
+ # "$WHAT$ for $NUMBER$; the strongest it fires is $MOST$"
+ SAID_FOR_THE_STRONGEST_IT_FIRES_IS:0 ""
+
+ # "$WHAT$: $NUMBER$ hits in $SECONDS$ s; one every $VALUE$ s is what it fires"
+ SAID_HITS_IN_S_ONE_EVERY_S_IS_WHAT:0 ""
+
+ # "$WHAT$ from $NUMBER$ px away; it reaches $MOST$"
+ SAID_FROM_PX_AWAY_IT_REACHES:0 ""
+
+ # "$NUMBER$ $WHAT$ more in its saves than the server gave"
+ SAID_MORE_IN_ITS_SAVES_THAN_THE_SERVER_GAVE:0 ""
+
+ # "Developer tools opened"
+ SAID_DEVELOPER_TOOLS_OPENED:0 ""
+
+ # "A program that reads memory"
+ SAID_A_PROGRAM_THAT_READS_MEMORY:0 ""
+
+ # "More than the server paid out"
+ SAID_MORE_THAN_THE_SERVER_PAID_OUT:0 ""
+
+ # "A shot stronger than the ship fires"
+ SAID_A_SHOT_STRONGER_THAN_THE_SHIP_FIRES:0 ""
+
+ # "Shots faster than the weapon fires"
+ SAID_SHOTS_FASTER_THAN_THE_WEAPON_FIRES:0 ""
+
+ # "A hit from out of range"
+ SAID_A_HIT_FROM_OUT_OF_RANGE:0 ""
+
+ # "Faster than the ship flies"
+ SAID_FASTER_THAN_THE_SHIP_FLIES:0 ""
+
+ # "Where the ship could not have got to"
+ SAID_WHERE_THE_SHIP_COULD_NOT_HAVE_GOT_TO:0 ""
+
+ # "Plays like a program does"
+ SAID_PLAYS_LIKE_A_PROGRAM_DOES:0 ""
+
+ # "$SETTING$: $TEXT$ is not a list of $WHAT$ -- $GIVEN$"
+ SAID_IS_NOT_A_LIST_OF:0 ""
+
+ # "$SETTING$: $TEXT$ is not a list of $WHAT$."
+ SAID_IS_NOT_A_LIST_OF_2:0 ""
+
+ # "$SETTING$: $GIVEN$ is not true or false -- $TO$"
+ SAID_IS_NOT_TRUE_OR_FALSE:0 ""
+
+ # "$SETTING$: $GIVEN$ is not true or false."
+ SAID_IS_NOT_TRUE_OR_FALSE_2:0 ""
+
+ # "$SETTING$: $TEXT$ is not a folder's full path -- $TO$"
+ SAID_IS_NOT_A_FOLDERS_FULL_PATH:0 ""
+
+ # "$SETTING$: $TEXT$ is not a folder's full path."
+ SAID_IS_NOT_A_FOLDERS_FULL_PATH_2:0 ""
+
+ # "$SETTING$: $TEXT$ is none of $NAMES$ -- $TO$"
+ SAID_IS_NONE_OF:0 ""
+
+ # "$SETTING$: $TEXT$ is none of $NAMES$."
+ SAID_IS_NONE_OF_2:0 ""
+
+ # "$SETTING$: $NUMBER$ is more than this machine's $CORES$ cores -- $CORES$"
+ SAID_IS_MORE_THAN_THIS_MACHINES_CORES:0 ""
+
+ # "$SETTING$: $NUMBER$ is more than this machine's $CORES$ cores."
+ SAID_IS_MORE_THAN_THIS_MACHINES_CORES_2:0 ""
+
+ # "$SETTING$: $GIVEN$ is neither 'auto' nor a whole number from 1 -- 'auto'"
+ SAID_IS_NEITHER_AUTO_NOR_A_WHOLE_NUMBER_FROM:0 ""
+
+ # "$SETTING$: $GIVEN$ is neither 'auto' nor a whole number from 1."
+ SAID_IS_NEITHER_AUTO_NOR_A_WHOLE_NUMBER_FROM_2:0 ""
+
+ # "$SETTING$: $GIVEN$ is not a number -- $TO$"
+ SAID_IS_NOT_A_NUMBER:0 ""
+
+ # "$SETTING$: $GIVEN$ is not a number."
+ SAID_IS_NOT_A_NUMBER_2:0 ""
+
+ # "$SETTING$: $NUMBER$ is not a whole number -- $TO$"
+ SAID_IS_NOT_A_WHOLE_NUMBER:0 ""
+
+ # "$SETTING$: $NUMBER$ is not a whole number."
+ SAID_IS_NOT_A_WHOLE_NUMBER_2:0 ""
+
+ # "$SETTING$: $NUMBER$ is outside $MIN$-$MAX$ -- $TO$"
+ SAID_IS_OUTSIDE:0 ""
+
+ # "$SETTING$: $NUMBER$ is outside $MIN$-$MAX$."
+ SAID_IS_OUTSIDE_2:0 ""
+
+ # "world.snapshotHz: $NUMBER$ is more than world.tickHz -- $TO$"
+ SAID_WORLD_SNAPSHOTHZ_IS_MORE_THAN_WORLD_TICKHZ:0 ""
+
+ # "world.snapshotHz: $NUMBER$ is more than world.tickHz."
+ SAID_WORLD_SNAPSHOTHZ_IS_MORE_THAN_WORLD_TICKHZ_2:0 ""
+
+ # "$SETTING$: not a setting -- ignored"
+ SAID_NOT_A_SETTING_IGNORED:0 ""
+
+ # "$SETTING$: not a setting."
+ SAID_NOT_A_SETTING:0 ""
+
+ # "The daily backup could not be made: $WHY$"
+ SAID_THE_DAILY_BACKUP_COULD_NOT_BE_MADE:0 ""
+
+ # "clicks"
+ SAID_CLICKS:0 ""
+
+ # "usernames"
+ SAID_USERNAMES:0 ""
+
+ # "program names"
+ SAID_PROGRAM_NAMES:0 ""
+
+ # "credits"
+ SAID_CREDITS:0 ""
+
+ # "experience"
+ SAID_EXPERIENCE:0 ""
+
+ # "honour"
+ SAID_HONOUR:0 ""
+
+ # "Jackpot dollars"
+ SAID_JACKPOT_DOLLARS:0 ""
+
+ # "the server's owner"
+ SAID_THE_SERVERS_OWNER:0 ""
+
+ # "the server's owner, from another computer"
+ SAID_THE_SERVERS_OWNER_FROM_ANOTHER_COMPUTER:0 ""
+
+ # "the reports"
+ SAID_THE_REPORTS:0 ""
+
+ # "the bot check"
+ SAID_THE_BOT_CHECK:0 ""
+
+ # "This server"
+ SAID_THIS_SERVER:0 ""
+
+ # "started again from its admin page"
+ SAID_STARTED_AGAIN_FROM_ITS_ADMIN_PAGE:0 ""
+
+ # "stopped from its admin page"
+ SAID_STOPPED_FROM_ITS_ADMIN_PAGE:0 ""
+
+ # "the game was closed"
+ SAID_THE_GAME_WAS_CLOSED:0 ""
+
+ # "the game's window is gone"
+ SAID_THE_GAMES_WINDOW_IS_GONE:0 ""
+
+ # "nobody is at the game"
+ SAID_NOBODY_IS_AT_THE_GAME:0 ""
+
+ # "it ended without a word"
+ SAID_IT_ENDED_WITHOUT_A_WORD:0 ""

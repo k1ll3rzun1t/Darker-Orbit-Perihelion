@@ -1,0 +1,695 @@
+l_language:
+ # SAY_POOL_...: words that are drawn into a line, one of them each time: "hi|hey|hello". One that is there twice comes twice as often. _MORNING, _EVENING, _NIGHT: only said at that time of day.
+ # SAY_SHORT_FORMS: how the lazy ones write a word: "you:u|your:ur". Leave it empty if your language has none.
+ # HEAR_...: what a player may write for it, in small letters: "help|need help|help*". help* is every word that begins so. Put in as many as you know, slang and typing slips too: this is how the pilots understand what they are asked.
+ # A word that is one of the English ones in particular says which: "promethium:prometium|endurium:endurium". The names of items, aliens and ships are known by your translation of them already.
+
+ # Words that are drawn into a line
+
+ # "gg|gg|gg wp|ggs|good game|g g|gg wp"
+ SAY_POOL_GG:0 ""
+
+ # "lol|lol|lmao|haha|hahaha|rofl|xD"
+ SAY_POOL_LOL:0 ""
+
+ # "hi|hey|hello|yo|sup|hiya|heya|o/"
+ SAY_POOL_HI:0 ""
+
+ # "hi all|hey all|hello everyone|yo|hey guys|hi everyone|sup all"
+ SAY_POOL_HIALL:0 ""
+
+ # "evening all"
+ SAY_POOL_HIALL_EVENING:0 ""
+
+ # "bye|cya|later|see ya|bye all|cya all|peace"
+ SAY_POOL_BYE:0 ""
+
+ # "thanks|thx|ty|cheers|thank you|tyvm|thanks a lot"
+ SAY_POOL_THX:0 ""
+
+ # "gz|gratz|congrats|grats|gz!|nice one|well done"
+ SAY_POOL_GZ:0 ""
+
+ # "noob|nub|newb|scrub|noob"
+ SAY_POOL_NOOB:0 ""
+
+ # "omw|on my way|coming|coming!|omw!|be right there|heading over"
+ SAY_POOL_OMW:0 ""
+
+ # "np|no problem|np!|anytime|no worries|any time"
+ SAY_POOL_NP:0 ""
+
+ # "wb|welcome back|wb!|hey|o/"
+ SAY_POOL_WB:0 ""
+
+ # "night|gn|good night|nn|sleep well|night night"
+ SAY_POOL_NIGHT:0 ""
+
+ # "ugh|ffs|omg|argh|sigh|jeez"
+ SAY_POOL_UGH:0 ""
+
+ # "wtf|what the hell|what the fuck|wtf??|seriously"
+ SAY_POOL_WTF:0 ""
+
+ # "damn|dammit|shit|crap|dang"
+ SAY_POOL_DAMN:0 ""
+
+ # "nice|sweet|awesome|nice!|sick|woo"
+ SAY_POOL_NICE:0 ""
+
+ # "idk|no idea|dunno|no clue|not sure|idk tbh"
+ SAY_POOL_IDK:0 ""
+
+ # "ok|k|okay|kk|sure|roger|copy"
+ SAY_POOL_OK:0 ""
+
+ # "yeah|yep|ye|yea|true|fr|facts|for real"
+ SAY_POOL_YEAH:0 ""
+
+ # "same|same here|me too|relatable|felt that|same tbh|mood"
+ SAY_POOL_SAME:0 ""
+
+ # Short forms
+
+ # "you:u|your:ur|you're:ur|please:pls|thanks:thx|okay:ok|people:ppl|because:cuz|though:tho|really:rly|probably:prob|tomorrow:tmrw|minutes:mins|something:smth|don't:dont|can't:cant|I'm:im|that's:thats|it's:its"
+ SAY_SHORT_FORMS:0 ""
+
+ # Understood: what a line is about
+
+ # "help|anyone|any1|someone|need|pls|plz|please|assist|backup|come"
+ HEAR_HELP:0 ""
+
+ # "attack|attacked|attacking|killing me|kill me|chasing|chasing me|chased|camping|camped|ganking|ganked|hunting me|shooting me|under attack|pk|pking|enemy|enemies|enemys"
+ HEAR_ATTACKED:0 ""
+
+ # "bbk|bbks|boss kristallon|boss kristallons|boss|bosses|uber|cubikon|cubikons|cubi|cubis|protegit|protegits|kristallon|kristallons|sibelon|sibelons|emperor|emperors"
+ HEAR_BOSS:0 ""
+
+ # "kill|killing|farm|farming|help|come|anyone|need|group|pls|please|join"
+ HEAR_KILL:0 ""
+
+ # "prometium|endurium|terbium|prometid|duranium|promerium|seprom|xenomit|palladium|ore|ores|mats|materials|resources|minerals"
+ HEAR_ORE:0 ""
+
+ # "help|need|collect|collecting|get|find|where|anyone|farm|pls|please|give"
+ HEAR_COLLECT:0 ""
+
+ # "booster|boosters|b02|dmg-b02|ep-b02|hon-b02|shd-b02|rep-b02|hp-b02|sreg-b02|res-b02"
+ HEAR_BOOSTER:0 ""
+
+ # "pop|use|activate|anyone|someone|can|pls|please|have|got"
+ HEAR_USE:0 ""
+
+ # "clan bank|bank|treasury"
+ HEAR_BANK:0 ""
+
+ # "give me|gimme|give|lend|spare|donate|can i have|can i get|send me|need"
+ HEAR_BEG:0 ""
+
+ # "credits|creds|uri|uridium|money|cash|ammo|items|stuff|lf4|lf-4"
+ HEAR_MONEY:0 ""
+
+ # "mission|missions|quest|quests"
+ HEAR_MISSION:0 ""
+
+ # "what did you get|what did u get|what did ya get|any drops|get any drops|get anything|got anything good|how many kills|how's the farming|hows the farming|hows farming|how's farming|how was your day|what have you been up to|what u been up to|what you been doing|any luck|how did it go|anything good today"
+ HEAR_YOULATELY:0 ""
+
+ # "leaderboard|leaderboards|top pilot|top pilots|top clan|top clans|number one|number 1|who is top|who's top|whos top|ranking|rankings|standings|best pilot|best clan"
+ HEAR_TOP:0 ""
+
+ # "cbs|battle station|battlestation|battle stations|station|stations|deflector|deflectors"
+ HEAR_CBS:0 ""
+
+ # "build|builds|setup|loadout|best lasers|best laser|best gear|best equipment|best gens|best generators|what lasers|what gens|what should i buy|what should i get|best design|best designs"
+ HEAR_BUILD:0 ""
+
+ # "palladium|pall|extra energy|palla"
+ HEAR_PALLADIUM:0 ""
+
+ # "what mission|what missions|which mission|which missions|what quest|what quests|your mission|your missions|ur mission|ur missions|post your mission|post ur mission|post a mission|post your missions|link your mission|link ur mission|what you doing for missions|any missions|on a mission|doing a mission"
+ HEAR_YOUMISSION:0 ""
+
+ # "auction|auctions|auc|bid|bids|bidding|outbid|instant buy|hourly|daily auction|weekly auction"
+ HEAR_AUCTION:0 ""
+
+ # "bid on|bid for|go for|grab|snipe|should bid|should get|worth a bid|worth bidding|get the|buy the|recommend"
+ HEAR_BIDON:0 ""
+
+ # "fe|full elite|full-elite|fully elite|fe status"
+ HEAR_FE:0 ""
+
+ # "gg|ggs|gz|gratz|grats|congrats|congratulations|well done|nice one|nicely done"
+ HEAR_PRAISE:0 ""
+
+ # "win|wins|won|winning|grabbed|bought|snagged"
+ HEAR_WON:0 ""
+
+ # "lfg|lf group|lf grp|lf gr|looking for group|looking for a group|need group|need a group|any group|anyone group|join group|lfm|group up|invite me|inv me|grp|inv|invite|inv pls|inv plz|can i join|party|group?|duo|team up"
+ HEAR_LFG:0 ""
+
+ # "attacking|attacked|attack|shooting|hitting|camping|ganking|sieging|raiding|chasing|bombing"
+ HEAR_ATTACKING:0 ""
+
+ # "me|my|mine|us|our|my base|my cbs|our cbs|our base"
+ HEAR_MINE:0 ""
+
+ # "nme|nmes|enemy|enemies|enemys|reds|hostiles|hostile|pkers|gankers|campers|enemy players"
+ HEAR_ENEMY:0 ""
+
+ # "sitrep|status|status report|report|any news|anything happening|what's happening|whats happening|what's going on|whats going on|how's everyone|hows everyone|how is everyone|how are we|update|updates|all good?|everyone ok|everyone good|how's it looking|hows it looking"
+ HEAR_SITREP:0 ""
+
+ # "1v1|1 v 1|1vs1|duel|fight me|come fight|come at me"
+ HEAR_DUEL:0 ""
+
+ # "join my clan|join our clan|join us|recruiting|apply to|looking for members|clan invite|invite to clan"
+ HEAR_RECRUIT:0 ""
+
+ # "ship|ships|goliath|goli|vengeance|veng|piranha|nostromo|leonov|bigboy|big boy|aegis|citadel|spearhead|phoenix|yamato|defcom|liberator|design"
+ HEAR_SHIP:0 ""
+
+ # "drone|drones|iris|flax|havoc|hercules|formation"
+ HEAR_DRONES:0 ""
+
+ # "laser|lasers|lf3|lf-3|lf4|lf-4|shield|shields|config|configs|gens|generator|generators|sg3n|rockets"
+ HEAR_CONFIG:0 ""
+
+ # "clan|clans"
+ HEAR_CLAN:0 ""
+
+ # "gate|gates|galaxy gate|alpha|beta|gamma|delta|epsilon|zeta|kappa|lambda|kuiper|hades|kronos|lord of war"
+ HEAR_GATES:0 ""
+
+ # "pet|p.e.t|p.e.t.|gear|gears"
+ HEAR_PET:0 ""
+
+ # "level|levels|lvl|level up|ep|exp|xp|experience|rank|honor|honour"
+ HEAR_LEVEL:0 ""
+
+ # "credits|money|uri|uridium|rich|cash"
+ HEAR_RICH:0 ""
+
+ # "where|how do i get to|how to get to|get to|which map|what map"
+ HEAR_WHERE:0 ""
+
+ # "hi|hello|hey|yo|sup|o/|hiya|heya|evening|morning|gm|howdy|hi all|hey all|hello all|hey guys|hi guys|wassup|whats up|what's up|good afternoon|afternoon|good morning|good evening|good day|greetings|ello|hey everyone|hi everyone|hello everyone|evening all|morning all|afternoon all|hey hey|oi oi"
+ HEAR_GREET:0 ""
+
+ # "bye|cya|gn|good night|goodnight|night all|see ya|see you|later all|logging off|log off|off to bed|gtg|g2g|got to go"
+ HEAR_BYE:0 ""
+
+ # "ty|thx|thanks|thank you|cheers|tyvm|tysm|thank u|thnx"
+ HEAR_THANKS:0 ""
+
+ # "gg|ggs|good game|wp|gg wp|well played|nice fight"
+ HEAR_GG:0 ""
+
+ # "sorry|sry|my bad|soz|apologies|mb|oops"
+ HEAR_SORRY:0 ""
+
+ # "noob|noobs|nub|newb|ez|easy|trash|garbage|rekt|loser|losers|scrub|cry|crying|tears|stfu|shut up|fuck you|fuck off|fu|suck|sucks|idiot|moron|clown|clowns|bot|bots|coward|cowards|git gud|get good|owned|pwned|l2p|learn to play"
+ HEAR_TAUNT:0 ""
+
+ # "lag|laggy|lagging|grind|grinding|boring|unfair|hate|annoying|why do i keep|died again|killed me|camped again|ugh|so slow|broke|broken|rigged|tired|lost"
+ HEAR_MOAN:0 ""
+
+ # "handled|got it handled|got this handled|got it covered|got this|on it|leave it to me|i got it|i'll handle it|ill handle it|i will handle it|under control|all good i got"
+ HEAR_HANDLED:0 ""
+
+ # "got|just got|finally got|finally|dropped|drop|level up|lvl up|leveled|levelled|ranked up|new ship|bought|built|upgraded|killed|solo|soloed"
+ HEAR_BRAG:0 ""
+
+ # "anyone here|anyone on|anyone online|anyone alive|dead chat|chat is dead|chat dead|so quiet|where is everyone|is anyone|hello?|hellooo"
+ HEAR_DEAD:0 ""
+
+ # "lol|lmao|haha|hahaha|xd|rofl|lmfao|kek"
+ HEAR_LAUGH:0 ""
+
+ # "how are you|how r u|how are u|how r you|how's it going|hows it going|how is it going|you?|u?|wbu|hbu|and you|and u|how about you|what about you|hru|how you doing|how u doing|how's things|hows things|you good|u good|all good?"
+ HEAR_HOWRU:0 ""
+
+ # "where are you|where r u|where are u|where r you|where u at|where you at|wru|where ru|where are ya|what map are you|what map r u|what map are u|which map are you|which map r u|what map you on|what map u on|which map you on|ur coords|your coords|ur location|your location|whereabouts are you|where are you at|where are you now|where you farming|where u farming|where are you farming|where r u farming|ur pos|your pos"
+ HEAR_YOUWHERE:0 ""
+
+ # "what level are you|what lvl are you|what lvl r u|what level r u|what lvl are u|what level are u|what lvl u|ur level|your level|ur lvl|your lvl|what level you|what lvl you|which level are you|how high are you|what level u"
+ HEAR_YOULEVEL:0 ""
+
+ # "what rank are you|what rank r u|what rank u|what rank you|ur rank|your rank|which rank are you|how many rp|how much rp|ur rp|your rp|your rank points|ur rank points"
+ HEAR_YOURANK:0 ""
+
+ # "your title|ur title|what title are you|what title r u|what title do you have|what title do u have|what title you got|what title u got|which title do you have|what title are you wearing|whats that title|what's that title|do you have a title|do u have a title|you got a title|u got a title|do you wear a title"
+ HEAR_YOUTITLE:0 ""
+
+ # "how many ap do you have|how many ap do u have|how much ap do you have|how much ap do u have|how many ap you got|how many ap u got|your ap|ur ap|your accolade points|ur accolade points|how many accolade points|how many accolades|whats your ap|what's your ap|whats ur ap"
+ HEAR_YOUAP:0 ""
+
+ # "how many achievements do you have|how many achievements do u have|how many achievements you got|how many achis|your achievements|ur achievements|what achievements do you have|what achievements you got|your last achievement|ur last achievement|any new achievements|got any achievements"
+ HEAR_YOUACH:0 ""
+
+ # "title|titles"
+ HEAR_TITLE:0 ""
+
+ # "achievement|achievements|achi|achis|achiev|accolade|accolades|accolade points"
+ HEAR_ACHIEVEMENT:0 ""
+
+ # "what ship are you|what ship r u|what ship u|what ship you|what are you flying|what r u flying|what u flying|what you flying|what do you fly|what do u fly|ur ship|your ship|which ship are you|what ship do you|what ship do u|what are you in|what r u in|what u in|ur hull|your hull"
+ HEAR_YOUSHIP:0 ""
+
+ # "what clan are you|which clan are you|what clan r u|what clan u|you in a clan|u in a clan|are you in a clan|r u in a clan|ur clan|your clan|got a clan|have a clan|which clan r u|what clan you"
+ HEAR_YOUCLAN:0 ""
+
+ # "what are you doing|what r u doing|what u doing|wyd|what you doing|what are you up to|what r u up to|what u up to|whatcha doing|wat u doing|what you up to|u busy|you busy|are you busy|r u busy|what are u doing|watcha doing"
+ HEAR_YOUDOING:0 ""
+
+ # "streuner|streuners|lordakia|lordakias|saimon|saimons|mordon|mordons|devolarium|devolariums|devo|devos|sibelon|sibelons|sibelonit|sibelonits|lordakium|lordakiums|kristallin|kristallins|kristallon|kristallons|cubikon|cubikons|cubi|cubis|protegit|protegits|interceptor|interceptors|barracuda|barracudas|saboteur|saboteurs|annihilator|annihilators|battleray|battlerays|mindfire|mindfires|impulse|impulses|invoke|invokes"
+ HEAR_ALIEN:0 ""
+
+ # "where|which map|what map|what maps|which maps|find|spawn|spawns|located"
+ HEAR_FINDWHERE:0 ""
+
+ # "what's on|whats on|what is on|what's in|whats in|what is in|what spawns on|what spawns in|what aliens are on|what aliens on|what lives on|what's at|whats at|what is at|anything on|worth farming|what's good on|whats good on|what to farm on|what can i farm on|what's there|whats there"
+ HEAR_MAPWHAT:0 ""
+
+ # "event|events|calendar|ep day|exp day|xp day|honour day|honor day|hon day|upgrade friday|zeus day|lf4 day|lf-4 day|kronos day|chromin|chromin rush|double gg|x2 gg|gg weekend|double rewards|x2 weekend|x2 today|any x2|double ep|double exp|double honour|double honor|4-4 battle|battle event|super booster|super boosters|super booster day|sbp|sbp-01|sbp day|ctb|capture the beacon|beacon event|tdm|team deathmatch|team death match|deathmatch|death match|invasion|invasion gate|inv gate|ice meteoroid|ice meteoroids|ice event|crazy cubikon|crazy cubes|crazy cube|cube event|spaceball|space ball|football|ball event|freighter|demaner freighter|freighter event|demaner event|sector control|sectorcontrol|control points|control point|sc event"
+ HEAR_EVENT:0 ""
+
+ # "ammo|ammunition|x1|x2|x3|x4|x6|lcb|lcb-10|mcb|mcb-25|mcb-50|ucb|ucb-100|rsb|rsb-75|sab|sab-50|a-bl|abl|cc-a|rcb|rcb-140|rocket|rockets|r-310|plt|plt-2026|plt-2021|plt-3030|hellstorm|hellstorms|launcher|launchers|mines|smart mine|pld-8|dcr-250|r-ic3"
+ HEAR_AMMO:0 ""
+
+ # "tech|techs|energy leech|leech|precision targeter|targeter|battle repair robot|battle repair|backup shield|backup shields|chain pulse|chain impulse"
+ HEAR_TECH:0 ""
+
+ # "ability|abilities|ship skill|ship skills|ult|ultimate|weaken shields|fortress|nano-cluster|nano cluster|prismatic|singularity|draw fire|fortify|ultimate cloak|ultimate cloaking|jamx|target marker|recon|repair pod|hp repair|shield repair|scramble|phase out"
+ HEAR_ABILITY:0 ""
+
+ # "module|modules|restabilize|restabilise|restabilizing|reroll|rerolls|re-roll|unstable shard|unstable shards|crypt|crypts|decoder|decoders"
+ HEAR_MODULES:0 ""
+
+ # "eternal|eternal gate|black light gate|strokelight|eternal cpu|eternal cpus"
+ HEAR_ETERNAL:0 ""
+
+ # "qz|quarantine|quarantine zone|overlord|gygerim|gygerim overlord|immunizer|immunizer cpu|immunizer cpus|i-oil|i oil|ioil|indoctrine oil|oils|hybrid alloy|alloy|alloys|blighted|blighted kristallon|blighted kristallons|viral kristallon|viral kristallons|gygerthrall|gygerthralls|death ray|plague rocket|plague rockets|prc|prc-b00|prc-b01|prc-b02|probability booster|special probability booster"
+ HEAR_QZ:0 ""
+
+ # "lfm|lf1m|lf2m|lf3m|lf4m|lf5m|lfg|lf group|up for|down for|in for|who wants|wanna|want to|who's in|whos in|anyone in|inv|invite|group|grp|party|run|runs|running|go|going|doing|do a|join|x for"
+ HEAR_QZCALL:0 ""
+
+ # "how|what|why|where|tips|tip|works|work|worth|drop|drops|hard|explain"
+ HEAR_QZHOW:0 ""
+
+ # "event voucher|event vouchers|voucher|vouchers|voucher shop|vouchers shop|event shop|ev shop|name effect|name effects|odysseus|odysseus laser|odysseus lasers|crit set|crit sets"
+ HEAR_VOUCHERS:0 ""
+
+ # "repair voucher|repair vouchers|rep voucher|rep vouchers|jump voucher|jump vouchers"
+ HEAR_EVNOT:0 ""
+
+ # "upgrade|upgrades|upgrading|upgraded|refine|refining|refinery|refined|assembly|craft|crafting|recipe|recipes|xenomit|prometid|duranium|promerium|seprom|skylab"
+ HEAR_UPGRADE:0 ""
+
+ # "premium|prem|bronze premium|silver premium|gold premium"
+ HEAR_PREMIUM:0 ""
+
+ # "jackpot|jp|jackpot dollars"
+ HEAR_JACKPOT:0 ""
+
+ # "how much jackpot|how much jp|how many j|how much j |your jackpot|ur jackpot|jackpot do you have|jackpot do u have|jp do you have|jp do u have|jackpot you got|jackpot u got|jp you got|jp u got|jackpot have you|show your jackpot|show me your jackpot|whats your jackpot|what's your jackpot"
+ HEAR_YOUJACKPOT:0 ""
+
+ # "repair|repairs|repairing|repair bot|rep bot|repbot|fix my ship|heal my ship|repair credit|repair credits"
+ HEAR_REPAIR:0 ""
+
+ # "radiation|rad zone|radiation zone|map edge|edge of the map|at the edge|outside the map|off the map"
+ HEAR_RADIATION:0 ""
+
+ # "cloak|cloaks|cloaked|cloaking|invisible|invis|cl04k|cl04k-cpu|cloak cpu"
+ HEAR_CLOAK:0 ""
+
+ # "company|companies|faction|factions|mmo or eic|eic or mmo|mmo or vru|vru or mmo|eic or vru|vru or eic|best company|switch company|change company|switch sides|swap company"
+ HEAR_COMPANY:0 ""
+
+ # "jump|jumping|jump cpu|jump chip|jump chips|jp01|jp02|ajp01|advanced jump|warp|teleport"
+ HEAR_JUMP:0 ""
+
+ # "x-1|x1 map|x1 maps|1-1|2-1|3-1|home map|starter map|first map"
+ HEAR_X1MAP:0 ""
+
+ # "no rewards|no reward|nothing drops|no drops|getting nothing|get nothing|got nothing|giving nothing|less rewards|reduced rewards|rewards cut|cut rewards|no ep|no exp|no credits|zero rewards|0 rewards|pays nothing|less ep|less credits|not getting anything"
+ HEAR_NOREWARDS:0 ""
+
+ # "ks|kill steal|kill stealing|killsteal|killstealer|stole my|steal my|stealing my|took my box|took my boxes|my box|my boxes|my kill|my cargo|ninja loot|ninja looted|ninja looting|box thief|loot thief|that was mine"
+ HEAR_KS:0 ""
+
+ # "hack|hacks|hacker|hackers|hacking|cheat|cheats|cheater|cheaters|cheating|speedhack|speed hack|aimbot|exploit|exploiting|exploiter"
+ HEAR_HACK:0 ""
+
+ # "bug|bugs|bugged|buggy|glitch|glitched|glitchy|glitching|stuck|not working|doesn't work|doesnt work|wont work|won't work"
+ HEAR_BUG:0 ""
+
+ # "trade|trading|trades|wts|wtb|wtt|want to sell|want to buy|selling my|buy your|sell you|buy from you|swap items"
+ HEAR_TRADE:0 ""
+
+ # "are you a bot|r u a bot|are u a bot|u a bot|you a bot|ur a bot|you're a bot|youre a bot|such a bot|are you real|r u real|are u real|are you human|r u human|are u human|u human|you human|are you an ai|r u an ai|are u an ai|u an ai|you an ai|are you ai|r u ai|is this a bot|bot or human|real person|real player|are you an npc|r u an npc|u an npc|you an npc|are you a npc|chatgpt|chat gpt"
+ HEAR_YOUBOT:0 ""
+
+ # "where are you from|where r u from|where are u from|where u from|where you from|where ya from|what country|which country|how old are you|how old r u|how old are u|how old u|ur age|your age|asl|what time is it there|what time is it for you|what time is it for u|time is it there|at work|at school|in school|your job|ur job|do you work|do u work|what do you do for work|what do you do irl|in real life|irl|what music|listening to|married|girlfriend|boyfriend|any kids|got kids"
+ HEAR_YOUIRL:0 ""
+
+ # "brb|afk|be right back|back in 5|back in 10|back soon|back in a bit|back in a sec|gonna be afk|going afk|bio break"
+ HEAR_BRB:0 ""
+
+ # "how long have you been playing|how long have u been playing|how long you been playing|how long u been playing|how long have you played|how long have u played|how long you played|when did you start|when did u start|been playing long|are you new|r u new|are u new|you new here|u new here|new to the game|how long you been here|how long u been here|started playing"
+ HEAR_YOUSINCE:0 ""
+
+ # "im new|i'm new|i am new|im a new player|i'm a new player|new player here|new pilot here|newbie here|noob here|im a noob|i'm a noob|im a newbie|i'm a newbie|just started playing|just started the game|just started this game|im just starting|i'm just starting|just starting out|just joined the game|my first day|first day playing|i started today|started playing today|how do i play|how to play this|how do you play this|how does this game work|how does the game work|where do i start|where should i start|how do i start|how do i get started|what do i do first|what should i do first|tips for new players|tips for a new player|tips for beginners|beginner tips|newbie tips|noob tips|any tips for a noob|any tips for a newbie|any tips for a beginner|new to this game"
+ HEAR_IMNEW:0 ""
+
+ # "favourite|favorite|fav|fave|favourites|favorites|like best|love most"
+ HEAR_FAV:0 ""
+
+ # "keybind|keybinds|key bind|key binds|hotkey|hotkeys|shortcut|shortcuts|rebind|change keys|change my keys|which key|what key|what button|which button|controls|pro bar|action bar|quickslot|quick slot|quickslots|how do i shoot|how do i fire|how to shoot|how to fire|how do i attack|how do i lock|how do i select"
+ HEAR_CONTROLS:0 ""
+
+ # "loot split|split loot|share loot|group share|group split|reward split|split rewards|kill split|how does the split|split work|less in group|less in a group|less in the group|less in groups|group rewards|share in group"
+ HEAR_GROUPSPLIT:0 ""
+
+ # "rank up|ranking up|rank faster|next rank|higher rank|get rank|get ranked|rank points|more rp|get rp|gain rp|earn rp|promotion|promoted|how do ranks work|how ranks work"
+ HEAR_RANKUP:0 ""
+
+ # "omw|on my way|coming|otw|be there|heading over|heading there|heading your way|coming over|gimme a sec|one sec|be right there|en route|on the way"
+ HEAR_OMW:0 ""
+
+ # "how much|how many|what do you need|what do u need|what u need|what you need|what for|need what|what with|help with what|with what"
+ HEAR_HOWMUCH:0 ""
+
+ # "come to me|come here|join me|come over|meet me|come to|follow me|come find me|come with me"
+ HEAR_COMEHERE:0 ""
+
+ # "coffers|coffer|clan vault|clan vaults"
+ HEAR_COFFERS:0 ""
+
+ # Understood: common words
+
+ # "how|how's"
+ HEAR_WORD_HOW:1 ""
+
+ # "what|what's|whats"
+ HEAR_WORD_WHAT:1 ""
+
+ # "where"
+ HEAR_WORD_WHERE:0 ""
+
+ # "who"
+ HEAR_WORD_WHO:0 ""
+
+ # "when"
+ HEAR_WORD_WHEN:0 ""
+
+ # "why"
+ HEAR_WORD_WHY:0 ""
+
+ # "which"
+ HEAR_WORD_WHICH:0 ""
+
+ # "how much|how many"
+ HEAR_WORD_HOW_MUCH:0 ""
+
+ # "is|are|does|do|can|could|should"
+ HEAR_WORD_IS:0 ""
+
+ # "anyone|anybody|someone"
+ HEAR_WORD_ANYONE:0 ""
+
+ # "everyone|everybody|all of you|you guys"
+ HEAR_WORD_EVERYONE:0 ""
+
+ # "any|some"
+ HEAR_WORD_ANY:0 ""
+
+ # "let's|lets"
+ HEAR_WORD_LETS:0 ""
+
+ # "together"
+ HEAR_WORD_TOGETHER:0 ""
+
+ # "carry"
+ HEAR_WORD_CARRY:0 ""
+
+ # "back|i'm back"
+ HEAR_WORD_BACK:0 ""
+
+ # "i"
+ HEAR_WORD_I:0 ""
+
+ # "me"
+ HEAR_WORD_ME:0 ""
+
+ # "my"
+ HEAR_WORD_MY:0 ""
+
+ # "you"
+ HEAR_WORD_YOU:0 ""
+
+ # "your"
+ HEAR_WORD_YOUR:0 ""
+
+ # "we"
+ HEAR_WORD_WE:0 ""
+
+ # "our"
+ HEAR_WORD_OUR:0 ""
+
+ # "him|her|them"
+ HEAR_WORD_HIM:0 ""
+
+ # "need|needs|needing"
+ HEAR_WORD_NEED:1 ""
+
+ # "want|wants"
+ HEAR_WORD_WANT:0 ""
+
+ # "have|has|got|own"
+ HEAR_WORD_HAVE:0 ""
+
+ # "fly|flying|use|using"
+ HEAR_WORD_FLY:0 ""
+
+ # "i can|i will|let me|happy to"
+ HEAR_WORD_I_CAN:0 ""
+
+ # "free|giving away"
+ HEAR_WORD_FREE:0 ""
+
+ # "yes|yeah|sure|ok|of course|fine|sounds good|go ahead|do it"
+ HEAR_WORD_YES:0 ""
+
+ # "no|nope|not really|never"
+ HEAR_WORD_NO:0 ""
+
+ # "no problem|no worries"
+ HEAR_WORD_NO_PROBLEM:0 ""
+
+ # "not yet|maybe later"
+ HEAR_WORD_NOT_YET:0 ""
+
+ # "never mind|someone else"
+ HEAR_WORD_NEVER_MIND:0 ""
+
+ # "both"
+ HEAR_WORD_BOTH:0 ""
+
+ # "here|my map"
+ HEAR_WORD_HERE:0 ""
+
+ # "accept|approved|let him in"
+ HEAR_WORD_ACCEPT:0 ""
+
+ # "decline|reject"
+ HEAR_WORD_DECLINE:0 ""
+
+ # "pvp|fight|fighting|war"
+ HEAR_WORD_FIGHT:0 ""
+
+ # "farm|farming|grind"
+ HEAR_WORD_FARM:0 ""
+
+ # "take|get|grab|equip|start|pick up"
+ HEAR_WORD_TAKE:0 ""
+
+ # "buy|purchase"
+ HEAR_WORD_BUY:0 ""
+
+ # "activate|use"
+ HEAR_WORD_ACTIVATE:0 ""
+
+ # "send|give|pass|hand"
+ HEAR_WORD_SEND:0 ""
+
+ # "invite|send an invite"
+ HEAR_WORD_INVITE:0 ""
+
+ # "check|look"
+ HEAR_WORD_CHECK:0 ""
+
+ # "keep bidding|whatever it takes"
+ HEAR_WORD_KEEP_BIDDING:0 ""
+
+ # "please"
+ HEAR_WORD_PLEASE:0 ""
+
+ # "million"
+ HEAR_WORD_MILLION:0 ""
+
+ # "and"
+ HEAR_WORD_AND:0 ""
+
+ # "or less|or lower|or worse|or weaker"
+ HEAR_WORD_OR_LESS:1 ""
+
+ # "or more|or higher|or better"
+ HEAR_WORD_OR_MORE:0 ""
+
+ # "below|under|less than"
+ HEAR_WORD_BELOW:0 ""
+
+ # "above|over|better than"
+ HEAR_WORD_ABOVE:0 ""
+
+ # "weak|small|bad|cheap"
+ HEAR_WORD_WEAK:0 ""
+
+ # "newbie|beginner|new player"
+ HEAR_WORD_BEGINNER:0 ""
+
+ # "poor|broke|no credits"
+ HEAR_WORD_POOR:0 ""
+
+ # "clanless|no clan|looking for a clan"
+ HEAR_WORD_CLANLESS:0 ""
+
+ # "morning|good morning"
+ HEAR_WORD_MORNING:0 ""
+
+ # "evening|good evening"
+ HEAR_WORD_EVENING:0 ""
+
+ # "night|good night|sleep"
+ HEAR_WORD_NIGHT:0 ""
+
+ # "another|again|one more"
+ HEAR_WORD_ANOTHER:0 ""
+
+ # "build|spin"
+ HEAR_WORD_BUILD_GATE:0 ""
+
+ # "what ships are you all flying|everyone's ship"
+ HEAR_WORD_ASK_SHIPS:0 ""
+
+ # "what level is everyone|everyone's level"
+ HEAR_WORD_ASK_LEVELS:0 ""
+
+ # "who is on"
+ HEAR_WORD_ASK_ONLINE:0 ""
+
+ # "what titles do you all have"
+ HEAR_WORD_ASK_TITLES:0 ""
+
+ # "how many accolade points does everyone have"
+ HEAR_WORD_ASK_POINTS:0 ""
+
+ # "bomb|sticky"
+ HEAR_WORD_BOMB:0 ""
+
+ # "charge|plus|minus|opposite"
+ HEAR_WORD_CHARGE:0 ""
+
+ # "mine|mines"
+ HEAR_WORD_MINES:0 ""
+
+ # "move|away|spread|watch out"
+ HEAR_WORD_MOVE:0 ""
+
+ # "stole|thief|took my box"
+ HEAR_WORD_STOLE:0 ""
+
+ # "revenge|payback|you killed me"
+ HEAR_WORD_REVENGE:0 ""
+
+ # "our station|attacked our station"
+ HEAR_WORD_OUR_STATION:0 ""
+
+ # "stole our member|poached"
+ HEAR_WORD_POACHED:0 ""
+
+ # "you started it|you shot first|self defence"
+ HEAR_WORD_YOU_STARTED:0 ""
+
+ # "at war|enemy clan"
+ HEAR_WORD_ENEMY_CLAN:0 ""
+
+ # "accident|mistake|my bad|didn't mean"
+ HEAR_WORD_ACCIDENT:0 ""
+
+ # "spare"
+ HEAR_WORD_SPARE:0 ""
+
+ # "clan vault|coffers"
+ HEAR_WORD_VAULT:0 ""
+
+ # Understood of a clan that is spoken of
+
+ # "coming for|going down|you're dead|youre dead|ur dead|wipe|wiping|you're next|youre next|ur next|watch out|watch your back|gonna kill|will kill|gonna get|get you|raid|raiding|payback|revenge|declare war|war on|destroy|end you|hunt you|hunting you"
+ HEAR_OF_CLAN_THREAT:0 ""
+
+ # "camp|camping|campers|camped|gank|ganking|gankers|ganked|spawn kill|spawn killing|botting|bot|bots|cheat|cheating|cheaters|hack|hacking|hackers|zerg|zerging|outnumber|always in groups|can't 1v1|cant 1v1|third party|kill steal|ks|stealing|steal"
+ HEAR_OF_CLAN_ACCUSE:0 ""
+
+ # "noob|noobs|nub|newb|ez|easy|trash|garbage|loser|losers|scrub|scrubs|stfu|shut up|fuck|suck|sucks|idiot|idiots|moron|morons|clown|clowns|coward|cowards|bad|weak|worst|joke|pathetic|lame|dead clan|cringe|useless|overrated|washed|toxic|shit|crap|mid|kids|scum|cry|crying|tears|owned|pwned|l2p"
+ HEAR_OF_CLAN_INSULT:0 ""
+
+ # "good|strong|best|respect|nice|well played|wp|beast|beasts|legend|legends|op|top|impressive|solid|great|love|awesome|goat|pros|pro|gg|gz|grats|congrats|thanks|ty"
+ HEAR_OF_CLAN_PRAISE:0 ""
+
+ # "join|joining|recruiting|recruit|taking members|taking apps|apply|application|app|room for|space for|spot|spots|need members|looking for members|let me in|accepting|accept me|invite me"
+ HEAR_OF_CLAN_JOIN:0 ""
+
+ # "allied|ally|allies|alliance|nap|peace|treaty|at war|war with|enemies|friends with|diplo|diplomacy|friendly"
+ HEAR_OF_CLAN_RELATION:0 ""
+
+ # "online|anyone on|any1 on|ne1 on|anybody on|awake|alive|around|here"
+ HEAR_OF_CLAN_ONLINE:0 ""
+
+ # "where|which map|what map|located|farming where"
+ HEAR_OF_CLAN_WHERE:0 ""
+
+ # "leader|leads|lead|boss|owner|in charge|runs|founder"
+ HEAR_OF_CLAN_LEADER:0 ""
+
+ # "how many|members|size|how big|big"
+ HEAR_OF_CLAN_SIZE:0 ""
+
+ # "tax|taxes"
+ HEAR_OF_CLAN_TAX:0 ""
+
+ # "cbs|station|stations|battle station|battlestation"
+ HEAR_OF_CLAN_STATIONS:0 ""
+
+ # "active|activity|dead"
+ HEAR_OF_CLAN_ACTIVE:0 ""
+
+ # Understood of a pilot that is asked about
+
+ # "where|wheres|which map|what map|located|doing|up to|wyd|busy"
+ HEAR_OF_PILOT_WHERE:0 ""
+
+ # "online|on|offline|off|logged|log on|log in|login|playing|play|plays|around|active|awake|seen|see|quit|still"
+ HEAR_OF_PILOT_ONLINE:0 ""
+
+ # "ship|fly|flies|flying|flown|hull|design"
+ HEAR_OF_PILOT_SHIP:0 ""
+
+ # "level|lvl|lv|rank|strong|how good|any good"
+ HEAR_OF_PILOT_LEVEL:0 ""
+
+ # "know|knew|who|whos|heard|friend|friends|clan|like|trust|think of|legit"
+ HEAR_OF_PILOT_KNOW:0 ""

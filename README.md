@@ -32,13 +32,14 @@ Everybody who plays together needs the same version. The game tells you when the
 
 ## Languages
 
-English is the original. Every other language is translated by the community.
+English (UK) is the original, and English (US) is made from it by a word list. Every other language is translated by the community.
 
-| Language | Translated | State | By |
-|---|---|---|---|
-| English | 100% | The original | Kxawzitan |
+| Language | The game | The AI pilots' chat | State | By |
+|---|---|---|---|---|
+| English (UK) | 100% | 100% | The original | Kxawzitan |
+| English (US) | 100% | 100% | The original, in American spelling | Made from it by a word list |
 
-The percentage is of the 1,390 texts that can be translated so far: the main menu, accounts, new profiles, the world settings, the server list, traits and ranks. The game's own windows, items and messages, the Help wiki and the AI pilots' chat are still to come. No translation has been started yet.
+The first percentage is of the game's 13,660 texts, its Help and the server dashboard among them. The second is of the 8,753 lines and words the AI pilots talk with. No translation has been started yet.
 
 **Would you like to help?** [Translating the game](docs/LANGUAGES.md) says how. You need a text editor and nothing else.
 
