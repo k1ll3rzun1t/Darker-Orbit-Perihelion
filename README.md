@@ -38,7 +38,9 @@ English is the original. Every other language is translated by the community.
 |---|---|---|---|
 | English | 100% | The original | Kxawzitan |
 
-No translation has been started yet. The game's text is being moved into files that anybody can translate. Once they are here, this table shows for each language how much is done, whether somebody is working on it, and who.
+The percentage is of the 1,390 texts that can be translated so far: the main menu, accounts, new profiles, the world settings, the server list, traits and ranks. The game's own windows, items and messages, the Help wiki and the AI pilots' chat are still to come. No translation has been started yet.
+
+**Would you like to help?** [Translating the game](docs/LANGUAGES.md) says how. You need a text editor and nothing else.
 
 ## Faults and questions
 

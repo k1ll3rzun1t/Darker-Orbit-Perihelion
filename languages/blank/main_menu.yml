@@ -1,0 +1,776 @@
+l_language:
+
+ # main-menu.html
+
+ # "The game cannot be opened until it is back. This page finds it again by itself."
+ MENU_SERVER_AWAY:0 ""
+
+ # "DLCs"
+ MENU_DLCS:0 ""
+
+ # "Settings"
+ MENU_SETTINGS:0 ""
+
+ # "Languages"
+ MENU_LANGUAGES:0 ""
+
+ # "Credits"
+ MENU_CREDITS_PAGE:0 ""
+
+ # "Quit"
+ MENU_QUIT:0 ""
+
+ # "Loading profiles…"
+ MENU_LOADING_PROFILES:0 ""
+
+ # "New Profile"
+ MENU_NEW_PROFILE:0 ""
+
+ # "Rules and terms"
+ MENU_RULES_AND_TERMS:0 ""
+
+ # "Music Volume"
+ MENU_MUSIC_VOLUME:0 ""
+
+ # "Sound Effects"
+ MENU_SOUND_EFFECTS:0 ""
+
+ # "Menu music"
+ MENU_MUSIC:0 ""
+
+ # "Plays while you are in the menu, at the music volume above."
+ MENU_MUSIC_ABOUT:0 ""
+
+ # "Battles behind the menu"
+ MENU_BATTLES:0 ""
+
+ # "Fights from the game's own maps. Off leaves a still picture."
+ MENU_BATTLES_ABOUT:0 ""
+
+ # "It is off because Windows' animation effects are off on this computer."
+ MENU_OFF_BY_WINDOWS:0 ""
+
+ # "Moving logo"
+ MENU_LOGO:0 ""
+
+ # "Fire, ice, lightning and more come off the logo now and then, here and on the loading screen."
+ MENU_LOGO_ABOUT:0 ""
+
+ # "Test Sound"
+ MENU_TEST_SOUND:0 ""
+
+ # "Restore Defaults"
+ MENU_RESTORE_DEFAULTS:0 ""
+
+ # "Kept on this computer, for every profile. The game uses the same volumes."
+ MENU_SETTINGS_KEPT:0 ""
+
+ # "Close the game? Your pilot is saved already."
+ MENU_QUIT_ASK:0 ""
+
+ # "Checking server…"
+ MENU_CHECKING_SERVER:0 ""
+
+ # "Build …"
+ MENU_BUILD_WAIT:0 ""
+
+ # "Esc to go back"
+ MENU_ESC_TO_GO_BACK:0 ""
+
+ # credits-page.js
+
+ # "Darker Orbit: Perihelion"
+ CREDITS_DARKER_ORBIT_PERIHELION:0 ""
+
+ # "Design and development"
+ CREDITS_DESIGN_AND_DEVELOPMENT:0 ""
+
+ # "The game this one is based on"
+ CREDITS_THE_GAME_THIS_ONE_IS_BASED:0 ""
+
+ # "DarkOrbit, its name and its original art, sounds and music belong to their owners. This game is made by a fan and is free. It is not made, approved or supported by Bigpoint, the company behind DarkOrbit."
+ CREDITS_DARKORBIT_ITS_NAME_AND_ITS_ORIGINAL:0 ""
+
+ # "AI assistance"
+ CREDITS_AI_ASSISTANCE:0 ""
+
+ # "Claude, Gemini and ChatGPT"
+ CREDITS_CLAUDE_GEMINI_AND_CHATGPT:0 ""
+
+ # "Large language models (LLMs) by Anthropic, Google and OpenAI. All three have assisted in making this game."
+ CREDITS_LARGE_LANGUAGE_MODELS_LLMS_BY_ANTHROPIC:0 ""
+
+ # "Music"
+ CREDITS_MUSIC:0 ""
+
+ # "By Ivan Torrent. Plays in the menu."
+ CREDITS_BY_IVAN_TORRENT_PLAYS_IN_THE:0 ""
+
+ # "Fonts"
+ CREDITS_FONTS:0 ""
+
+ # "By Lukasz Dziedzic, tyPoland. SIL Open Font License."
+ CREDITS_BY_LUKASZ_DZIEDZIC_TYPOLAND_SIL_OPEN:0 ""
+
+ # "By Red Hat and Google. SIL Open Font License."
+ CREDITS_BY_RED_HAT_AND_GOOGLE_SIL:0 ""
+
+ # "Software"
+ CREDITS_SOFTWARE:0 ""
+
+ # "The game's own window. MIT License, BSD License and others."
+ CREDITS_THE_GAMES_OWN_WINDOW_MIT_LICENSE:0 ""
+
+ # "Runs the game server. MIT License."
+ CREDITS_RUNS_THE_GAME_SERVER_MIT_LICENSE:0 ""
+
+ # "MIT License."
+ CREDITS_MIT_LICENSE:0 ""
+
+ # "Keep the worlds and the pilots. Public domain, and BSD 3-Clause License."
+ CREDITS_KEEP_THE_WORLDS_AND_THE_PILOTS:0 ""
+
+ # "For the AI pilots' chat, where it is set up. Apache License 2.0."
+ CREDITS_FOR_THE_AI_PILOTS_CHAT_WHERE:0 ""
+
+ # "Credits"
+ CREDITS_CREDITS:0 ""
+
+ # dlc-page.js
+
+ # "Not in this copy of the game"
+ DLC_NOT_IN_THIS_COPY_OF_THE:0 ""
+
+ # "Choose the DLCs you play with. When one is off, your own worlds run without it. What you have from it is kept for when you turn it on again."
+ DLC_CHOOSE_THE_DLCS_YOU_PLAY_WITH:0 ""
+
+ # "Your DLCs could not be read. The game server is not answering."
+ DLC_YOUR_DLCS_COULD_NOT_BE_READ:0 ""
+
+ # "Some servers and profiles need a DLC. You are told before you join or play."
+ DLC_SOME_SERVERS_AND_PROFILES_NEED_A:0 ""
+
+ # "Your choice could not be saved. The game server is not answering."
+ DLC_YOUR_CHOICE_COULD_NOT_BE_SAVED:0 ""
+
+ # "Your choice could not be saved."
+ DLC_CHOICE_NOT_SAVED:0 ""
+
+ # language-page.js
+
+ # "The original"
+ LANGUAGES_THE_ORIGINAL:0 ""
+
+ # "$PERCENT$% translated"
+ LANGUAGES_PERCENT:0 ""
+
+ # "by $NAMES$"
+ LANGUAGES_BY:0 ""
+
+ # "with your own files"
+ LANGUAGES_OWN:0 ""
+
+ # "The language of the menu and the game. What is not translated yet is shown in English."
+ LANGUAGES_ABOUT:0 ""
+
+ # "Translations are made by players. To help with one, or to start a new one, see:"
+ LANGUAGES_COMMUNITY:0 ""
+
+ # "To try your own translation, put its folder in:"
+ LANGUAGES_TRY:0 ""
+
+ # main-menu.js
+
+ # "Server online"
+ MENU_SERVER_ONLINE:0 ""
+
+ # "Server offline"
+ MENU_SERVER_OFFLINE:0 ""
+
+ # "Server error $STATUS$"
+ MENU_SERVER_ERROR:0 ""
+
+ # "Build $BUILD$"
+ MENU_BUILD:0 ""
+
+ # "unknown"
+ MENU_BUILD_UNKNOWN:0 ""
+
+ # "Server not responding"
+ MENU_SERVER_NOT_RESPONDING:0 ""
+
+ # "Rank $RANK$"
+ MENU_RANK:0 ""
+
+ # "Not played yet"
+ MENU_NOT_PLAYED_YET:0 ""
+
+ # "Played just now"
+ MENU_PLAYED_JUST_NOW:0 ""
+
+ # "Played $N$ minutes ago"
+ MENU_PLAYED_MINUTES_AGO_zero:0 ""   # leave it empty if your language has no form of its own for this
+ MENU_PLAYED_MINUTES_AGO_one:0 ""   # leave it empty if your language has no form of its own for this
+ MENU_PLAYED_MINUTES_AGO_two:0 ""   # leave it empty if your language has no form of its own for this
+ MENU_PLAYED_MINUTES_AGO_few:0 ""   # leave it empty if your language has no form of its own for this
+ MENU_PLAYED_MINUTES_AGO_many:0 ""   # leave it empty if your language has no form of its own for this
+ MENU_PLAYED_MINUTES_AGO_other:0 ""   # every other number
+
+ # "Played today"
+ MENU_PLAYED_TODAY:0 ""
+
+ # "Played $N$ hours ago"
+ MENU_PLAYED_HOURS_AGO_zero:0 ""   # leave it empty if your language has no form of its own for this
+ MENU_PLAYED_HOURS_AGO_one:0 ""   # leave it empty if your language has no form of its own for this
+ MENU_PLAYED_HOURS_AGO_two:0 ""   # leave it empty if your language has no form of its own for this
+ MENU_PLAYED_HOURS_AGO_few:0 ""   # leave it empty if your language has no form of its own for this
+ MENU_PLAYED_HOURS_AGO_many:0 ""   # leave it empty if your language has no form of its own for this
+ MENU_PLAYED_HOURS_AGO_other:0 ""   # every other number
+
+ # "Played yesterday"
+ MENU_PLAYED_YESTERDAY:0 ""
+
+ # "Played $N$ days ago"
+ MENU_PLAYED_DAYS_AGO_zero:0 ""   # leave it empty if your language has no form of its own for this
+ MENU_PLAYED_DAYS_AGO_one:0 ""   # leave it empty if your language has no form of its own for this
+ MENU_PLAYED_DAYS_AGO_two:0 ""   # leave it empty if your language has no form of its own for this
+ MENU_PLAYED_DAYS_AGO_few:0 ""   # leave it empty if your language has no form of its own for this
+ MENU_PLAYED_DAYS_AGO_many:0 ""   # leave it empty if your language has no form of its own for this
+ MENU_PLAYED_DAYS_AGO_other:0 ""   # every other number
+
+ # "Make your first pilot"
+ MENU_MAKE_YOUR_FIRST_PILOT:0 ""
+
+ # "Unnamed pilot"
+ MENU_UNNAMED_PILOT:0 ""
+
+ # "Level $LEVEL$"
+ MENU_LEVEL:0 ""
+
+ # "Your profiles"
+ MENU_YOUR_PROFILES:0 ""
+
+ # "Continue as $NAME$"
+ MENU_CONTINUE_AS:0 ""
+
+ # "this pilot"
+ MENU_THIS_PILOT:0 ""
+
+ # "Profile"
+ MENU_PROFILE:0 ""
+
+ # "Its database could not be read."
+ MENU_ITS_DATABASE_COULD_NOT_BE_READ:0 ""
+
+ # "Played without $DLC$, which is not in this copy of the game."
+ MENU_DLC_WITHOUT_ABSENT:0 ""
+
+ # "Played without $DLC$, which you have turned off."
+ MENU_DLC_WITHOUT_OFF:0 ""
+
+ # "Plays with $DLC$, which is not in this copy of the game."
+ MENU_DLC_WITH_ABSENT:0 ""
+
+ # "Plays with $DLC$, which you have turned off."
+ MENU_DLC_WITH_OFF:0 ""
+
+ # "Credits"
+ MENU_CREDITS:0 ""
+
+ # "Uridium"
+ MENU_URIDIUM:0 ""
+
+ # "Honour"
+ MENU_HONOUR:0 ""
+
+ # "Last sector"
+ MENU_LAST_SECTOR:0 ""
+
+ # "unknown"
+ MENU_SECTOR_UNKNOWN:0 ""
+
+ # "This profile plays with $DLC$, which is not in this copy of the game. You can play it without: what you have from it is kept for when you turn it on again."
+ MENU_DLC_ASK_ABSENT:0 ""
+
+ # "This profile plays with $DLC$, which you have turned off. You can play it without: what you have from it is kept for when you turn it on again."
+ MENU_DLC_ASK_OFF:0 ""
+
+ # "Turn on and play"
+ MENU_TURN_ON_AND_PLAY:0 ""
+
+ # "Play without"
+ MENU_PLAY_WITHOUT:0 ""
+
+ # "Opening…"
+ MENU_OPENING:0 ""
+
+ # "Export"
+ MENU_EXPORT:0 ""
+
+ # "No profiles yet. Make one to begin."
+ MENU_NO_PROFILES_YET_MAKE_ONE_TO:0 ""
+
+ # "Could not reach the server, so there is nothing to list."
+ MENU_COULD_NOT_REACH_THE_SERVER_SO:0 ""
+
+ # "The server could not open that profile."
+ MENU_THE_SERVER_COULD_NOT_OPEN_THAT:0 ""
+
+ # "$ERROR$ Press Play again to go ahead."
+ MENU_PRESS_PLAY_AGAIN_TO_GO_AHEAD:0 ""
+
+ # "That profile could not be exported: $MESSAGE$"
+ MENU_THAT_PROFILE_COULD_NOT_BE_EXPORTED:0 ""
+
+ # "Erase for good?"
+ MENU_ERASE_FOR_GOOD:0 ""
+
+ # "Really delete?"
+ MENU_REALLY_DELETE:0 ""
+
+ # "Deleting…"
+ MENU_DELETING:0 ""
+
+ # "That profile was not deleted. $MESSAGE$"
+ MENU_THAT_PROFILE_WAS_NOT_DELETED:0 ""
+
+ # "this world"
+ MENU_THIS_WORLD:0 ""
+
+ # "Your browser does not let a page close its own tab. Please close this tab or window yourself: everything is saved."
+ MENU_YOUR_BROWSER_DOES_NOT_LET_A:0 ""
+
+ # new-profile.js
+
+ # "Pilot"
+ NP_PILOT:0 ""
+
+ # "Character"
+ NP_CHARACTER:0 ""
+
+ # "World"
+ NP_WORLD:0 ""
+
+ # "Advanced"
+ NP_ADVANCED:0 ""
+
+ # "Company"
+ NP_COMPANY:0 ""
+
+ # "Choose a username."
+ NP_CHOOSE_A_USERNAME:0 ""
+
+ # "A username is 3 to 20 letters, digits, dots, dashes or underscores."
+ NP_A_USERNAME_IS_3_TO_20:0 ""
+
+ # "$N$ attribute points left to spend."
+ NP_ATTRIBUTE_POINTS_LEFT_TO_SPEND_zero:0 ""   # leave it empty if your language has no form of its own for this
+ NP_ATTRIBUTE_POINTS_LEFT_TO_SPEND_one:0 ""   # leave it empty if your language has no form of its own for this
+ NP_ATTRIBUTE_POINTS_LEFT_TO_SPEND_two:0 ""   # leave it empty if your language has no form of its own for this
+ NP_ATTRIBUTE_POINTS_LEFT_TO_SPEND_few:0 ""   # leave it empty if your language has no form of its own for this
+ NP_ATTRIBUTE_POINTS_LEFT_TO_SPEND_many:0 ""   # leave it empty if your language has no form of its own for this
+ NP_ATTRIBUTE_POINTS_LEFT_TO_SPEND_other:0 ""   # every other number
+
+ # "Pick at least one trait."
+ NP_PICK_AT_LEAST_ONE_TRAIT:0 ""
+
+ # "Choose a company."
+ NP_CHOOSE_A_COMPANY:0 ""
+
+ # "Picture"
+ NP_PICTURE:0 ""
+
+ # "Picture $NUMBER$"
+ NP_PICTURE_NUMBER:0 ""
+
+ # "Attributes"
+ NP_ATTRIBUTES:0 ""
+
+ # "$N$ points left"
+ NP_POINTS_LEFT_zero:0 ""   # leave it empty if your language has no form of its own for this
+ NP_POINTS_LEFT_one:0 ""   # leave it empty if your language has no form of its own for this
+ NP_POINTS_LEFT_two:0 ""   # leave it empty if your language has no form of its own for this
+ NP_POINTS_LEFT_few:0 ""   # leave it empty if your language has no form of its own for this
+ NP_POINTS_LEFT_many:0 ""   # leave it empty if your language has no form of its own for this
+ NP_POINTS_LEFT_other:0 ""   # every other number
+
+ # "Less $NAME$"
+ NP_LESS_OF:0 ""
+
+ # "$POINTS$ of $MAX$"
+ NP_POINTS_OF:0 ""
+
+ # "More $NAME$"
+ NP_MORE_OF:0 ""
+
+ # "Traits"
+ NP_TRAITS:0 ""
+
+ # "$PICKED$ of $MAX$"
+ NP_TRAITS_PICKED:0 ""
+
+ # "Difficulty"
+ NP_DIFFICULTY:0 ""
+
+ # "Set by hand on the Advanced page."
+ NP_SET_BY_HAND_ON_THE_ADVANCED:0 ""
+
+ # "Starts with: $NAME$"
+ NP_STARTS_WITH:0 ""
+
+ # "Server age"
+ NP_SERVER_AGE:0 ""
+
+ # "Premade clans"
+ NP_PREMADE_CLANS:0 ""
+
+ # "All off"
+ NP_ALL_OFF:0 ""
+
+ # "All on"
+ NP_ALL_ON:0 ""
+
+ # "DLC"
+ NP_DLC:0 ""
+
+ # "$NAME$ to normal"
+ NP_TO_NORMAL:0 ""
+
+ # "All to normal"
+ NP_ALL_TO_NORMAL:0 ""
+
+ # "Settings"
+ NP_SETTINGS:0 ""
+
+ # "$MOVED$ changed"
+ NP_CHANGED:0 ""
+
+ # "You begin at its home base, on $HOME$."
+ NP_YOU_BEGIN_AT_ITS_HOME_BASE:0 ""
+
+ # "Starter ship"
+ NP_STARTER_SHIP:0 ""
+
+ # "$NAME$'s own"
+ NP_S_OWN:0 ""
+
+ # "$NAME$ difficulty"
+ NP_SUM_DIFFICULTY:0 ""
+
+ # "Custom"
+ NP_CUSTOM:0 ""
+
+ # "$AGE$ server"
+ NP_SUM_AGE:0 ""
+
+ # "$COUNT$ AI pilots"
+ NP_SUM_PILOTS:0 ""
+
+ # "open to $N$ other players"
+ NP_SUM_OPEN_zero:0 ""   # leave it empty if your language has no form of its own for this
+ NP_SUM_OPEN_one:0 ""   # leave it empty if your language has no form of its own for this
+ NP_SUM_OPEN_two:0 ""   # leave it empty if your language has no form of its own for this
+ NP_SUM_OPEN_few:0 ""   # leave it empty if your language has no form of its own for this
+ NP_SUM_OPEN_many:0 ""   # leave it empty if your language has no form of its own for this
+ NP_SUM_OPEN_other:0 ""   # every other number
+
+ # "$N$ settings changed"
+ NP_SETTINGS_CHANGED_zero:0 ""   # leave it empty if your language has no form of its own for this
+ NP_SETTINGS_CHANGED_one:0 ""   # leave it empty if your language has no form of its own for this
+ NP_SETTINGS_CHANGED_two:0 ""   # leave it empty if your language has no form of its own for this
+ NP_SETTINGS_CHANGED_few:0 ""   # leave it empty if your language has no form of its own for this
+ NP_SETTINGS_CHANGED_many:0 ""   # leave it empty if your language has no form of its own for this
+ NP_SETTINGS_CHANGED_other:0 ""   # every other number
+
+ # "Point at a trait to see what it does."
+ NP_POINT_AT_A_TRAIT_TO_SEE:0 ""
+
+ # "You have turned it off in your DLCs. Creating this profile turns it on again."
+ NP_DLC_OFF_CREATE:0 ""
+
+ # "You have turned it off in your DLCs. Tick it to play this profile with it."
+ NP_DLC_OFF_TICK:0 ""
+
+ # "$ON$ of its $OF$ parts are on: they are picked on the Advanced page."
+ NP_OF_ITS_PARTS_ARE_ON_THEY:0 ""
+
+ # "Nothing"
+ NP_NOTHING:0 ""
+
+ # "Steps"
+ NP_STEPS:0 ""
+
+ # "Making your profile"
+ NP_MAKING_YOUR_PROFILE:0 ""
+
+ # "The server is not answering. Your choices are kept here: try again."
+ NP_THE_SERVER_IS_NOT_ANSWERING_YOUR:0 ""
+
+ # "The profile could not be made."
+ NP_THE_PROFILE_COULD_NOT_BE_MADE:0 ""
+
+ # "Making your world. This can take up to a minute."
+ NP_MAKING_YOUR_WORLD_THIS_CAN_TAKE:0 ""
+
+ # "$ERROR$ Your new profile is on the list."
+ NP_YOUR_NEW_PROFILE_IS_ON_THE:0 ""
+
+ # server-form.js
+
+ # "Let other players join"
+ SF_LET_OTHER_PLAYERS_JOIN:0 ""
+
+ # "They come in with their own account while this world runs on your computer."
+ SF_THEY_COME_IN_WITH_THEIR_OWN:0 ""
+
+ # "Name"
+ SF_NAME:0 ""
+
+ # "What players see. Left empty, it has yours."
+ SF_WHAT_PLAYERS_SEE_LEFT_EMPTY_IT:0 ""
+
+ # "About"
+ SF_ABOUT:0 ""
+
+ # "Most players"
+ SF_MOST_PLAYERS:0 ""
+
+ # "At once, you among them. Each takes about 60 MB of this computer's memory and a share of its processor: past 64, it should be a strong one."
+ SF_AT_ONCE_YOU_AMONG_THEM_EACH:0 ""
+
+ # "Left empty, nobody is asked for one."
+ SF_LEFT_EMPTY_NOBODY_IS_ASKED_FOR:0 ""
+
+ # "Invited players only"
+ SF_INVITED_PLAYERS_ONLY:0 ""
+
+ # "Only the usernames on your list may join."
+ SF_ONLY_THE_USERNAMES_ON_YOUR_LIST:0 ""
+
+ # "Public"
+ SF_PUBLIC:0 ""
+
+ # "On every player's server list, by the name you gave it at Cloudflare."
+ SF_ON_EVERY_PLAYERS_SERVER_LIST_BY:0 ""
+
+ # "On every player's server list. Your internet address is on it."
+ SF_ON_EVERY_PLAYERS_SERVER_LIST_YOUR:0 ""
+
+ # "Who may join"
+ SF_WHO_MAY_JOIN:0 ""
+
+ # "Usernames, with commas between them."
+ SF_USERNAMES_WITH_COMMAS_BETWEEN_THEM:0 ""
+
+ # "Address"
+ SF_ADDRESS:0 ""
+
+ # "The name your server has at Cloudflare. It is needed, so that your home address stays hidden."
+ SF_THE_NAME_YOUR_SERVER_HAS_AT:0 ""
+
+ # "Where the internet reaches your server. Left empty, it is the address of your connection."
+ SF_WHERE_THE_INTERNET_REACHES_YOUR_SERVER:0 ""
+
+ # "Players must have"
+ SF_PLAYERS_MUST_HAVE:0 ""
+
+ # "**This game does not run its worlds for other players yet,** so nobody can join. On this computer, open the admin page (/admin on this address), turn on world.run under Settings, save, and start the game server again."
+ SF_SHUT:0 ""
+
+ # "Open to players, behind Cloudflare."
+ SF_OPEN_BEHIND_CLOUDFLARE:0 ""
+
+ # "Open to players on port $PORT$."
+ SF_OPEN_ON_PORT:0 ""
+
+ # "Playing now: $JOIN$."
+ SF_PLAYING_NOW:0 ""
+
+ # "Nobody has joined yet."
+ SF_NOBODY_HAS_JOINED_YET:0 ""
+
+ # "On the public list as $LISTED$."
+ SF_ON_THE_PUBLIC_LIST_AS:0 ""
+
+ # "For players outside your home, your router must pass that port on to this computer."
+ SF_FOR_PLAYERS_OUTSIDE_YOUR_HOME_YOUR:0 ""
+
+ # "Your tunnel works."
+ SF_YOUR_TUNNEL_WORKS:0 ""
+
+ # "Nobody has come by your tunnel yet: at Cloudflare, it must lead to http://127.0.0.1:$PORT$."
+ SF_NOBODY_HAS_COME_BY_YOUR_TUNNEL:0 ""
+
+ # "Not on the public list: $SAID$"
+ SF_NOT_ON_THE_PUBLIC_LIST:0 ""
+
+ # "This world is running: it opens when you save."
+ SF_THIS_WORLD_IS_RUNNING_IT_OPENS:0 ""
+
+ # "It opens when you play this world, and closes when you play another."
+ SF_IT_OPENS_WHEN_YOU_PLAY_THIS:0 ""
+
+ # "Multiplayer: $NAME$"
+ SF_TITLE:0 ""
+
+ # "Its settings could not be read."
+ SF_ITS_SETTINGS_COULD_NOT_BE_READ:0 ""
+
+ # "Saved."
+ SF_SAVED:0 ""
+
+ # "It could not be saved: $ERROR$"
+ SF_IT_COULD_NOT_BE_SAVED:0 ""
+
+ # "It could not be saved: the game server is not answering."
+ SF_IT_COULD_NOT_BE_SAVED_THE:0 ""
+
+ # server-list.js
+
+ # "Another server answers at this address: its certificate is not the one you know. If its owner says it is new, remove it here and add it again."
+ SERVERS_ANOTHER_SERVER_ANSWERS_AT_THIS_ADDRESS:0 ""
+
+ # "Not answering"
+ SERVERS_NOT_ANSWERING:0 ""
+
+ # "Under construction: its world is not made yet."
+ SERVERS_UNDER_CONSTRUCTION_ITS_WORLD_IS_NOT:0 ""
+
+ # "Runs a newer version of the game than yours"
+ SERVERS_NEWER:0 ""
+
+ # "Runs an older version of the game than yours"
+ SERVERS_OLDER:0 ""
+
+ # "$NAMES$ is not in this copy of the game."
+ SERVERS_IS_NOT_IN_THIS_COPY_OF:0 ""
+
+ # "You have turned $NAMES$ off."
+ SERVERS_YOU_HAVE_TURNED_OFF:0 ""
+
+ # "You have turned $NAMES$ off, but it is on for everyone on this server."
+ SERVERS_YOU_HAVE_TURNED_OFF_BUT_IT:0 ""
+
+ # "Not quite the same copy of the game as yours (theirs is build $BUILD$): some things may look or behave differently."
+ SERVERS_NOT_QUITE_THE_SAME_COPY_OF:0 ""
+
+ # "$PLAYERS$/$MAX$ players"
+ SERVERS_PLAYERS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SERVERS_PLAYERS_one:0 ""   # leave it empty if your language has no form of its own for this
+ SERVERS_PLAYERS_two:0 ""   # leave it empty if your language has no form of its own for this
+ SERVERS_PLAYERS_few:0 ""   # leave it empty if your language has no form of its own for this
+ SERVERS_PLAYERS_many:0 ""   # leave it empty if your language has no form of its own for this
+ SERVERS_PLAYERS_other:0 ""   # every other number
+
+ # "$PILOTS$ AI pilots"
+ SERVERS_AI_PILOTS:0 ""
+
+ # "Invited players only"
+ SERVERS_INVITED_PLAYERS_ONLY:0 ""
+
+ # "Bots allowed"
+ SERVERS_BOTS_ALLOWED:0 ""
+
+ # "Needs $DLC$"
+ SERVERS_NEEDS:0 ""
+
+ # "Plays with $DLC$"
+ SERVERS_PLAYS_WITH:0 ""
+
+ # "Remove $NAME$"
+ SERVERS_REMOVE:0 ""
+
+ # "Waiting…"
+ SERVERS_WAITING:0 ""
+
+ # "Joining…"
+ SERVERS_JOINING:0 ""
+
+ # "Full"
+ SERVERS_FULL:0 ""
+
+ # "Join"
+ SERVERS_JOIN:0 ""
+
+ # "You are number $PLACE$ of $OF$ in the queue."
+ SERVERS_QUEUE_PLACE:0 ""
+
+ # "You are next in the queue."
+ SERVERS_QUEUE_NEXT:0 ""
+
+ # "You join by yourself when it is your turn."
+ SERVERS_QUEUE_TURN:0 ""
+
+ # "You can join once $NAMES$ is on. It is then on for your own profiles too."
+ SERVERS_YOU_CAN_JOIN_ONCE_IS_ON:0 ""
+
+ # "Turn on and join"
+ SERVERS_TURN_ON_AND_JOIN:0 ""
+
+ # "Your first visit to this server: a new pilot is made for you here. Which company do you fly for?"
+ SERVERS_YOUR_FIRST_VISIT_TO_THIS_SERVER:0 ""
+
+ # "You begin at its home base, on $HOME$."
+ SERVERS_YOU_BEGIN_AT_ITS_HOME_BASE:0 ""
+
+ # "This server requires a password."
+ SERVERS_THIS_SERVER_REQUIRES_A_PASSWORD:0 ""
+
+ # "Log out the other one"
+ SERVERS_LOG_OUT_THE_OTHER_ONE:0 ""
+
+ # "Looking for servers…"
+ SERVERS_LOOKING_FOR_SERVERS:0 ""
+
+ # "Refreshing…"
+ SERVERS_REFRESHING:0 ""
+
+ # "Refresh"
+ SERVERS_REFRESH:0 ""
+
+ # "Public servers"
+ SERVERS_PUBLIC_SERVERS:0 ""
+
+ # "None at the moment."
+ SERVERS_NONE_AT_THE_MOMENT:0 ""
+
+ # "Your servers"
+ SERVERS_YOUR_SERVERS:0 ""
+
+ # "None yet. Add a friend's below, by the address they give you."
+ SERVERS_NONE_YET_ADD_A_FRIENDS_BELOW:0 ""
+
+ # "Add a server"
+ SERVERS_ADD_A_SERVER:0 ""
+
+ # "play.example.org"
+ SERVERS_PLAY_EXAMPLE_ORG:0 ""
+
+ # "Looking…"
+ SERVERS_LOOKING:0 ""
+
+ # "The list could not be read."
+ SERVERS_THE_LIST_COULD_NOT_BE_READ:0 ""
+
+ # "The server did not let you in."
+ SERVERS_THE_SERVER_DID_NOT_LET_YOU:0 ""
+
+ # "It could not be removed."
+ SERVERS_IT_COULD_NOT_BE_REMOVED:0 ""
+
+ # "$AT$ is off your list."
+ SERVERS_IS_OFF_YOUR_LIST:0 ""
+
+ # "Added. It is not answering at the moment."
+ SERVERS_ADDED_IT_IS_NOT_ANSWERING_AT:0 ""
+
+ # terms-page.js
+
+ # "Quit"
+ TERMS_QUIT:0 ""
+
+ # "I have read the rules, and I agree to the terms"
+ TERMS_I_HAVE_READ_THE_RULES_AND:0 ""
+
+ # "Version $VERSION$, $DATE$"
+ TERMS_VERSION:0 ""

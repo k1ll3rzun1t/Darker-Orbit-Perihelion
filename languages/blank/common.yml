@@ -1,0 +1,70 @@
+l_language:
+
+ # "Play"
+ COMMON_PLAY:0 ""
+
+ # "Singleplayer"
+ COMMON_SINGLEPLAYER:0 ""
+
+ # "The game server is not answering."
+ COMMON_GAME_SERVER_NOT_ANSWERING:0 ""
+
+ # "Multiplayer"
+ COMMON_MULTIPLAYER:0 ""
+
+ # "Back"
+ COMMON_BACK:0 ""
+
+ # "Close"
+ COMMON_CLOSE:0 ""
+
+ # "Cancel"
+ COMMON_CANCEL:0 ""
+
+ # "Send"
+ COMMON_SEND:0 ""
+
+ # "Password"
+ COMMON_PASSWORD:0 ""
+
+ # "Username"
+ COMMON_USERNAME:0 ""
+
+ # "Create"
+ COMMON_CREATE:0 ""
+
+ # "Remove"
+ COMMON_REMOVE:0 ""
+
+ # "On"
+ COMMON_ON:0 ""
+
+ # "Delete"
+ COMMON_DELETE:0 ""
+
+ # " and "
+ COMMON_AND:0 ""
+
+ # "Off"
+ COMMON_OFF:0 ""
+
+ # "Custom"
+ COMMON_CUSTOM:0 ""
+
+ # "The server is not answering."
+ COMMON_SERVER_NOT_ANSWERING:0 ""
+
+ # "Not in this copy of the game."
+ COMMON_NOT_IN_THIS_COPY:0 ""
+
+ # "Next"
+ COMMON_NEXT:0 ""
+
+ # "Save"
+ COMMON_SAVE:0 ""
+
+ # "Add"
+ COMMON_ADD:0 ""
+
+ # "None"
+ COMMON_NONE:0 ""
