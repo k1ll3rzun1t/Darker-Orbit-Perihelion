@@ -642,21 +642,6 @@ l_language:
  # "Click any part of it, or its name above, to see what it is and what you can change. Changes wait for Save, as on the other tabs; a P.E.T.'s new name is bought at once."
  COS_CLICK_ANY_PART_OF_IT_OR:0 ""
 
- # "Type a name first."
- COS_TYPE_A_NAME_FIRST:0 ""
-
- # "At most $MAX_LEN$ characters."
- COS_AT_MOST_CHARACTERS:0 ""
-
- # "Letters, numbers, spaces and . _ ' - only."
- COS_LETTERS_NUMBERS_SPACES_AND_ONLY:0 ""
-
- # "That name is not allowed."
- COS_THAT_NAME_IS_NOT_ALLOWED:0 ""
-
- # "That is its name already."
- COS_THAT_IS_ITS_NAME_ALREADY:0 ""
-
  # "Not enough Uridium: it costs $COS_FIG$, you have $COS_FIG2$."
  COS_NOT_ENOUGH_URIDIUM_IT_COSTS_YOU:0 ""
 
@@ -668,15 +653,6 @@ l_language:
 
  # "Rename your P.E.T. from \"$OLD$\" to \"$NAME$\" for $COS_FIG$ Uridium?"
  COS_RENAME_YOUR_P_E_T_FROM:0 ""
-
- # "The price is $COS_FIG$ Uridium now: rename again to pay it."
- COS_THE_PRICE_IS_URIDIUM_NOW_RENAME:0 ""
-
- # "Not enough Uridium."
- COS_NOT_ENOUGH_URIDIUM:0 ""
-
- # "Your P.E.T. is now called $NAME$ ($COS_FIG$ Uridium)."
- COS_YOUR_P_E_T_IS_NOW:0 ""
 
  # "Renamed to $NAME$."
  COS_RENAMED_TO:0 ""

@@ -63,15 +63,6 @@ l_language:
  # "over"
  CALENDAR_OVER:0 ""
 
- # "Won by $COMPANY$: $PRIZE$ for $HOURS$ h"
- EVENT_WON_BY:0 ""
-
- # "No company won it"
- EVENT_NO_COMPANY_WON:0 ""
-
- # "Prize: +$PERCENT$% Credits, Uridium or EP for $HOURS$ h to the winning company"
- EVENT_PRIZE:0 ""
-
  # "No daily events today."
  EVENT_NO_DAILY_TODAY:0 ""
 
@@ -386,8 +377,16 @@ l_language:
  # "No matches yet this event."
  TDM_NO_MATCHES_YET:0 ""
 
- # "the company that wins the most matches takes its prize for 24 hours"
- TDM_MOST_MATCHES_TAKES:0 ""
+ # "the company that wins the most matches takes its prize for $N$ hours"
+ TDM_MOST_MATCHES_TAKES_HOURS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_MOST_MATCHES_TAKES_HOURS_one:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_MOST_MATCHES_TAKES_HOURS_two:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_MOST_MATCHES_TAKES_HOURS_few:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_MOST_MATCHES_TAKES_HOURS_many:0 ""   # leave it empty if your language has no form of its own for this
+ TDM_MOST_MATCHES_TAKES_HOURS_other:0 ""   # every other number
+
+ # "the company that wins the most matches wins it"
+ TDM_MOST_MATCHES_WINS:0 ""
 
  # "Wins $COUNT$"
  TDM_WINS:0 ""
@@ -401,6 +400,11 @@ l_language:
  # "Points: 1 for each pilot a company has in a match, 10 for each match it wins. With them its prize moves from EP to Credits, then on to Uridium: no EP at 100 points, Credits and Uridium even at 200, Uridium 75% from 500."
  TDM_POINTS_NOTE:0 ""
 
+ # alien-hunt.js
+
+ # "$ALIEN$ x$N$ on each of these maps: $MAPS$. They wear a star after their name."
+ EVENT_HUNT_ABOUT:0 ""
+
  # ctb.js
 
  # "Capture the Beacon, round $ROUND$ of $ALL$, begins: $MINUTES$ minutes. The beacons are back in their zones."
@@ -409,17 +413,27 @@ l_language:
  # "Capture the Beacon, round $ROUND$ of $ALL$, is on: $MINUTES$ minutes left."
  CTB_ROUND_IS_ON:0 ""
 
- # "the prize"
- EVENT_THE_PRIZE:0 ""
-
  # "Capture the Beacon, round $ROUND$ of $ALL$, is over: no company won it ($SCORE$)."
  CTB_ROUND_OVER_NO_WINNER:0 ""
 
- # "Capture the Beacon, round $ROUND$ of $ALL$, is over: $COMPANY$ wins ($SCORE$)! Its $PRIZE$ runs 24 hours longer for every $COMPANY$ pilot."
- CTB_ROUND_OVER_LONGER:0 ""
+ # "Capture the Beacon, round $ROUND$ of $ALL$, is over: $COMPANY$ wins ($SCORE$)!"
+ CTB_ROUND_OVER_WON:0 ""
 
- # "Capture the Beacon, round $ROUND$ of $ALL$, is over: $COMPANY$ wins ($SCORE$)! Every $COMPANY$ pilot earns $PRIZE$ for 24 hours."
- CTB_ROUND_OVER_WINS:0 ""
+ # "Capture the Beacon, round $ROUND$ of $ALL$, is over: $COMPANY$ wins ($SCORE$)! Its $PRIZE$ runs $N$ hours longer for every $COMPANY$ pilot."
+ CTB_ROUND_OVER_LONGER_zero:0 ""   # leave it empty if your language has no form of its own for this
+ CTB_ROUND_OVER_LONGER_one:0 ""   # leave it empty if your language has no form of its own for this
+ CTB_ROUND_OVER_LONGER_two:0 ""   # leave it empty if your language has no form of its own for this
+ CTB_ROUND_OVER_LONGER_few:0 ""   # leave it empty if your language has no form of its own for this
+ CTB_ROUND_OVER_LONGER_many:0 ""   # leave it empty if your language has no form of its own for this
+ CTB_ROUND_OVER_LONGER_other:0 ""   # every other number
+
+ # "Capture the Beacon, round $ROUND$ of $ALL$, is over: $COMPANY$ wins ($SCORE$)! Every $COMPANY$ pilot earns $PRIZE$ for $N$ hours."
+ CTB_ROUND_OVER_WINS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ CTB_ROUND_OVER_WINS_one:0 ""   # leave it empty if your language has no form of its own for this
+ CTB_ROUND_OVER_WINS_two:0 ""   # leave it empty if your language has no form of its own for this
+ CTB_ROUND_OVER_WINS_few:0 ""   # leave it empty if your language has no form of its own for this
+ CTB_ROUND_OVER_WINS_many:0 ""   # leave it empty if your language has no form of its own for this
+ CTB_ROUND_OVER_WINS_other:0 ""   # every other number
 
  # "Jump failed: you cannot jump while carrying a beacon."
  CTB_NO_JUMP:0 ""
@@ -489,8 +503,36 @@ l_language:
  # "+$PERCENT$% $WHAT$"
  EVENT_PRIZE_KIND:0 ""
 
- # "The winning company earns +$PERCENT$% Credits, Uridium or EP for $HOURS$ hours."
- EVENT_WINNING_COMPANY_EARNS:0 ""
+ # "The winning company earns $PRIZE$ for $N$ hours."
+ EVENT_WINNING_COMPANY_EARNS_THIS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_WINNING_COMPANY_EARNS_THIS_one:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_WINNING_COMPANY_EARNS_THIS_two:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_WINNING_COMPANY_EARNS_THIS_few:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_WINNING_COMPANY_EARNS_THIS_many:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_WINNING_COMPANY_EARNS_THIS_other:0 ""   # every other number
+
+ # "The winning company earns +$PERCENT$% Credits, Uridium or EP for $N$ hours."
+ EVENT_WINNING_COMPANY_EARNS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_WINNING_COMPANY_EARNS_one:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_WINNING_COMPANY_EARNS_two:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_WINNING_COMPANY_EARNS_few:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_WINNING_COMPANY_EARNS_many:0 ""   # leave it empty if your language has no form of its own for this
+ EVENT_WINNING_COMPANY_EARNS_other:0 ""   # every other number
+
+ # "No company won"
+ EVENT_NO_COMPANY_WON:1 ""
+
+ # "Won by $COMPANY$"
+ EVENT_WON_BY_ALONE:0 ""
+
+ # "Won by $COMPANY$: $PRIZE$ for $HOURS$ h"
+ EVENT_WON_BY:0 ""
+
+ # "Prize: $PRIZE$ for $HOURS$ h to the winning company"
+ EVENT_PRIZE_THIS:0 ""
+
+ # "Prize: +$PERCENT$% Credits, Uridium or EP for $HOURS$ h to the winning company"
+ EVENT_PRIZE:0 ""
 
  # "$EVENT$ begins in $N$ minutes and runs until $TIME$."
  EVENT_BEGINS_IN_zero:0 ""   # leave it empty if your language has no form of its own for this
@@ -511,6 +553,9 @@ l_language:
 
  # "$EVENT$ is over: no company won it."
  EVENT_IS_OVER_NO_WINNER:0 ""
+
+ # "$EVENT$ is over: $COMPANY$ wins!"
+ EVENT_IS_OVER_WON:0 ""
 
  # "$EVENT$ is over: $COMPANY$ wins! Its $PRIZE$ runs $HOURS$ hours longer for every $COMPANY$ pilot."
  EVENT_IS_OVER_PRIZE_LONGER:0 ""
@@ -627,6 +672,19 @@ l_language:
  DF_FIRST_COMES_IN_few:0 ""   # leave it empty if your language has no form of its own for this
  DF_FIRST_COMES_IN_many:0 ""   # leave it empty if your language has no form of its own for this
  DF_FIRST_COMES_IN_other:0 ""   # every other number
+
+ # event-gifts.js
+
+ # "$EVENT$: a gift for you!"
+ EVENT_GIFT_RECEIVED:0 ""
+
+ # event-options.js
+
+ # "$N$ min"
+ EVENT_UNIT_MINUTES:0 ""
+
+ # "$N$ s"
+ EVENT_UNIT_SECONDS:0 ""
 
  # event-schedule.js
 
@@ -1005,6 +1063,29 @@ l_language:
 
  # "Tickets bleeding x5"
  SC_BLEEDING_5:0 ""
+
+ # server-events.js
+
+ # "$LIST$ for $COMPANY$ pilots"
+ EVENT_FOR_ONE_COMPANY:0 ""
+
+ # "While it runs: $LIST$."
+ EVENT_WHILE_IT_RUNS:0 ""
+
+ # "A gift for everybody who plays: $LIST$."
+ EVENT_GIFT_TO_ALL:0 ""
+
+ # "This time: $LIST$."
+ EVENT_THIS_TIME:0 ""
+
+ # "$EVENT$ begins at $TIME$."
+ EVENT_CARD_SOON:0 ""
+
+ # "$EVENT$ has begun! It runs until $END$."
+ EVENT_CARD_BEGUN:0 ""
+
+ # "$EVENT$ has begun!"
+ EVENT_CARD_BEGUN_LONG:0 ""
 
  # spaceball.js
 
@@ -1658,6 +1739,12 @@ l_language:
  # "Double GG Rewards"
  EVENT_NAME_DOUBLE_GG_REWARDS:0 ""
 
+ # "Bonus Event"
+ EVENT_NAME_BONUS_EVENT:0 ""
+
+ # "Alien Hunt"
+ EVENT_NAME_ALIEN_HUNT:0 ""
+
  # "Red and Blue Box Days"
  EVENT_NAME_RED_AND_BLUE_BOX_DAYS:0 ""
 
@@ -1717,6 +1804,12 @@ l_language:
 
  # "SC"
  EVENT_TAG_SECTOR_CONTROL:0 ""
+
+ # "BONUS"
+ EVENT_TAG_BONUS:0 ""
+
+ # "HUNT"
+ EVENT_TAG_HUNT:0 ""
 
  # "R+B"
  EVENT_TAG_BOX_RED_BLUE:0 ""
@@ -1781,6 +1874,12 @@ l_language:
  # "Three companies fight over four control points in an arena, from the beacon on every X-1: levels 8-17 and 18 up, 15 a company at most. The company that wins the most matches wins."
  EVENT_ABOUT_SECTOR_CONTROL:0 ""
 
+ # "More is earned while it runs."
+ EVENT_ABOUT_BONUS:0 ""
+
+ # "More of one alien on some maps while it runs."
+ EVENT_ABOUT_HUNT:0 ""
+
  # "Red and Blue Boxes on every map from X-2 to X-8 and 4-1 to 4-3: P.E.T. designs and supplies inside. A Red Box takes a Red Booty Key, a Blue Box a Blue Booty Key -- crafted in the Assembly or bought for Jackpot, these days only."
  EVENT_ABOUT_BOX_RED_BLUE:1 ""
 
@@ -1789,6 +1888,216 @@ l_language:
 
  # "Apocalypse Boxes on every map from X-2 to X-8 and 4-1 to 4-3: drone designs and supplies inside. Opened with Apocalypse Keys -- crafted in the Assembly or bought for Jackpot, these days only."
  EVENT_ABOUT_BOX_APOCALYPSE:1 ""
+
+ # "Length of a round"
+ EVENT_SET_LENGTH_OF_A_ROUND:0 ""
+
+ # "60, 90 or 120 minutes, drawn"
+ EVENT_SET_60_90_OR_120_MINUTES_DRAWN:0 ""
+
+ # "30 minutes"
+ EVENT_SET_30_MINUTES:0 ""
+
+ # "60 minutes"
+ EVENT_SET_60_MINUTES:0 ""
+
+ # "90 minutes"
+ EVENT_SET_90_MINUTES:0 ""
+
+ # "120 minutes"
+ EVENT_SET_120_MINUTES:0 ""
+
+ # "One round for the whole event"
+ EVENT_SET_ONE_ROUND_FOR_THE_WHOLE_EVENT:0 ""
+
+ # "Least level"
+ EVENT_SET_LEAST_LEVEL:0 ""
+
+ # "Speed with a beacon"
+ EVENT_SET_SPEED_WITH_A_BEACON:0 ""
+
+ # "A dropped beacon goes home after"
+ EVENT_SET_A_DROPPED_BEACON_GOES_HOME_AFTER:0 ""
+
+ # "Honour for a beacon"
+ EVENT_SET_HONOUR_FOR_A_BEACON:0 ""
+
+ # "Uridium for a beacon"
+ EVENT_SET_URIDIUM_FOR_A_BEACON:0 ""
+
+ # "Ice Meteoroids come back after"
+ EVENT_SET_ICE_METEOROIDS_COME_BACK_AFTER:0 ""
+
+ # "The first Super Ice Meteoroids after"
+ EVENT_SET_THE_FIRST_SUPER_ICE_METEOROIDS_AFTER:0 ""
+
+ # "Super Ice Meteoroids come back after"
+ EVENT_SET_SUPER_ICE_METEOROIDS_COME_BACK_AFTER:0 ""
+
+ # "Strength and pay"
+ EVENT_SET_STRENGTH_AND_PAY:0 ""
+
+ # "Pilots who get an Ice Box"
+ EVENT_SET_PILOTS_WHO_GET_AN_ICE_BOX:0 ""
+
+ # "Greatest speed of the ball"
+ EVENT_SET_GREATEST_SPEED_OF_THE_BALL:0 ""
+
+ # "Size of a goal"
+ EVENT_SET_SIZE_OF_A_GOAL:0 ""
+
+ # "The ball is back after"
+ EVENT_SET_THE_BALL_IS_BACK_AFTER:0 ""
+
+ # "Boxes for a goal"
+ EVENT_SET_BOXES_FOR_A_GOAL:0 ""
+
+ # "Kind of match"
+ EVENT_SET_KIND_OF_MATCH:0 ""
+
+ # "Drawn for each match"
+ EVENT_SET_DRAWN_FOR_EACH_MATCH:0 ""
+
+ # "Closing zone"
+ EVENT_SET_CLOSING_ZONE:0 ""
+
+ # "Length of a match"
+ EVENT_SET_LENGTH_OF_A_MATCH:0 ""
+
+ # "Least pilots on a side"
+ EVENT_SET_LEAST_PILOTS_ON_A_SIDE:0 ""
+
+ # "Lives in Score"
+ EVENT_SET_LIVES_IN_SCORE:0 ""
+
+ # "Points to win in Score"
+ EVENT_SET_POINTS_TO_WIN_IN_SCORE:0 ""
+
+ # "Lives in Classic"
+ EVENT_SET_LIVES_IN_CLASSIC:0 ""
+
+ # "Lives in Closing zone"
+ EVENT_SET_LIVES_IN_CLOSING_ZONE:0 ""
+
+ # "Back in a match after"
+ EVENT_SET_BACK_IN_A_MATCH_AFTER:0 ""
+
+ # "Honour for a kill"
+ EVENT_SET_HONOUR_FOR_A_KILL:0 ""
+
+ # "Uridium for a kill"
+ EVENT_SET_URIDIUM_FOR_A_KILL:0 ""
+
+ # "Honour for a win"
+ EVENT_SET_HONOUR_FOR_A_WIN:0 ""
+
+ # "Uridium for a win"
+ EVENT_SET_URIDIUM_FOR_A_WIN:0 ""
+
+ # "Aliens in a wave"
+ EVENT_SET_ALIENS_IN_A_WAVE:0 ""
+
+ # "Hull, shield and pay of the aliens"
+ EVENT_SET_HULL_SHIELD_AND_PAY_OF_THE_ALIENS:0 ""
+
+ # "Damage of the aliens"
+ EVENT_SET_DAMAGE_OF_THE_ALIENS:0 ""
+
+ # "Time between two waves"
+ EVENT_SET_TIME_BETWEEN_TWO_WAVES:0 ""
+
+ # "Protegits at once"
+ EVENT_SET_PROTEGITS_AT_ONCE:0 ""
+
+ # "Time between two launches"
+ EVENT_SET_TIME_BETWEEN_TWO_LAUNCHES:0 ""
+
+ # "Most Protegits for each Cubikon"
+ EVENT_SET_MOST_PROTEGITS_FOR_EACH_CUBIKON:0 ""
+
+ # "The first Freighter after"
+ EVENT_SET_THE_FIRST_FREIGHTER_AFTER:0 ""
+
+ # "The next Freighter after"
+ EVENT_SET_THE_NEXT_FREIGHTER_AFTER:0 ""
+
+ # "Times round its maps"
+ EVENT_SET_TIMES_ROUND_ITS_MAPS:0 ""
+
+ # "Escorts"
+ EVENT_SET_ESCORTS:0 ""
+
+ # "Hull and shield"
+ EVENT_SET_HULL_AND_SHIELD:0 ""
+
+ # "Tickets of each company"
+ EVENT_SET_TICKETS_OF_EACH_COMPANY:0 ""
+
+ # "A pilot alone takes a point in"
+ EVENT_SET_A_PILOT_ALONE_TAKES_A_POINT_IN:0 ""
+
+ # "Pilots for a match to begin"
+ EVENT_SET_PILOTS_FOR_A_MATCH_TO_BEGIN:0 ""
+
+ # "Most pilots of a company"
+ EVENT_SET_MOST_PILOTS_OF_A_COMPANY:0 ""
+
+ # "Countdown before a match"
+ EVENT_SET_COUNTDOWN_BEFORE_A_MATCH:0 ""
+
+ # "Longest a match can last"
+ EVENT_SET_LONGEST_A_MATCH_CAN_LAST:0 ""
+
+ # "Companies"
+ EVENT_SET_COMPANIES:0 ""
+
+ # "Hours of booster for 5,000 Uridium"
+ EVENT_SET_HOURS_OF_BOOSTER_FOR_5_000_URIDIUM:0 ""
+
+ # "Most hours for each pilot"
+ EVENT_SET_MOST_HOURS_FOR_EACH_PILOT:0 ""
+
+ # "Uridium of the usual cost"
+ EVENT_SET_URIDIUM_OF_THE_USUAL_COST:0 ""
+
+ # "Time of the usual"
+ EVENT_SET_TIME_OF_THE_USUAL:0 ""
+
+ # "Chance of an LF-4"
+ EVENT_SET_CHANCE_OF_AN_LF_4:0 ""
+
+ # "Chance in a gate without one"
+ EVENT_SET_CHANCE_IN_A_GATE_WITHOUT_ONE:0 ""
+
+ # "Kronos pieces"
+ EVENT_SET_KRONOS_PIECES:0 ""
+
+ # "Gate rewards"
+ EVENT_SET_GATE_REWARDS:0 ""
+
+ # "Hull of an alien for each Chromin"
+ EVENT_SET_HULL_OF_AN_ALIEN_FOR_EACH_CHROMIN:0 ""
+
+ # "Most Chromin for each pilot"
+ EVENT_SET_MOST_CHROMIN_FOR_EACH_PILOT:0 ""
+
+ # "Honour for each Chromin left over"
+ EVENT_SET_HONOUR_FOR_EACH_CHROMIN_LEFT_OVER:0 ""
+
+ # "Aliens on each map"
+ EVENT_SET_ALIENS_ON_EACH_MAP:0 ""
+
+ # "A destroyed one is back after"
+ EVENT_SET_A_DESTROYED_ONE_IS_BACK_AFTER:0 ""
+
+ # "Who is paid"
+ EVENT_SET_WHO_IS_PAID:0 ""
+
+ # "Whoever it belongs to"
+ EVENT_SET_WHOEVER_IT_BELONGS_TO:0 ""
+
+ # "Everybody who hit it, by damage"
+ EVENT_SET_EVERYBODY_WHO_HIT_IT_BY_DAMAGE:0 ""
 
  # "the Invasion"
  EVENT_INSIDE_THE_INVASION:0 ""

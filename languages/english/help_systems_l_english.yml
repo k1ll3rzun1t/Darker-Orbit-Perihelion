@@ -620,6 +620,7 @@ l_english:
  HELP_NOTHING:0 "Nothing"
  HELP_THE_EVENTS_ARE_NOT_LOADED:0 "The events are not loaded."
  HELP_SOMETHING_IS_ON_MOST_DAYS_THE:0 "Something is on most days. The Event Calendar shows the weeks ahead, and a list of what is running now. Every time is your own clock's."
+ HELP_A_SERVER_CAN_HAVE_EVENTS_OF:0 "A server can have events of its own as well, started or changed by who runs it. They are in the calendar with the others, and what is different about them is said there."
  HELP_WHEN:0 "When"
  HELP_THE_DAILY_EVENTS:0 "The daily events"
  HELP_IN_THIS_WORLD_THEY_KEEP_A:0 "In this world they keep a timetable, the same every week: every pilot has the same day."

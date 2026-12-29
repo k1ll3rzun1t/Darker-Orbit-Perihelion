@@ -37,7 +37,7 @@ l_english:
  ACCOUNT_WHAT_SHOULD_WE_KNOW:0 "What should we know?"
  ACCOUNT_YOU_CAN_ASK_ONCE_FOR_EACH:0 "You can ask once for each decision."
  ACCOUNT_AUTHENTICATOR_CODE:0 "Authenticator code"
- ACCOUNT_THE_SIX_DIGITS_YOUR_AUTHENTICATOR_APP:0 "The six digits your authenticator app shows for DarkerOrbit."
+ ACCOUNT_THE_SIX_DIGITS_YOUR_AUTHENTICATOR_APP:1 "The six digits your authenticator app shows for Darker Orbit."
  ACCOUNT_BACKUP_CODE:0 "Backup code"
  ACCOUNT_ONE_OF_THE_TEN_CODES_YOU:0 "One of the ten codes you saved. Each works once."
  ACCOUNT_EMAILED_CODE:0 "Emailed code"

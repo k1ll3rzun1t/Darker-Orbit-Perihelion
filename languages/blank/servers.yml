@@ -269,6 +269,9 @@ l_language:
  # "This server has no room for another player right now."
  SAID_THIS_SERVER_HAS_NO_ROOM_FOR_ANOTHER_PLAYER:0 ""
 
+ # "The world is still starting. Try again in a moment."
+ SAID_THE_WORLD_IS_STILL_STARTING_TRY_AGAIN_IN:0 ""
+
  # "You are banned from this server until $DATE$. The reason given: $WHY$"
  SAID_YOU_ARE_BANNED_FROM_THIS_SERVER_UNTIL_THE:0 ""
 
@@ -383,6 +386,24 @@ l_language:
 
  # "Password is incorrect."
  SAID_PASSWORD_IS_INCORRECT:0 ""
+
+ # "The password of your account was changed."
+ SAID_THE_PASSWORD_OF_YOUR_ACCOUNT_WAS_CHANGED:0 ""
+
+ # "If this was not you, press \"Forgot password?\" in the game's login now and set a new one. It logs everybody else out."
+ SAID_IF_THIS_WAS_NOT_YOU_PRESS_FORGOT_PASSWORD:0 ""
+
+ # "The email of your account was changed to another address. Nothing more is sent to this one."
+ SAID_THE_EMAIL_OF_YOUR_ACCOUNT_WAS_CHANGED_TO:0 ""
+
+ # "If this was not you, somebody knows your password."
+ SAID_IF_THIS_WAS_NOT_YOU_SOMEBODY_KNOWS_YOUR:0 ""
+
+ # "Your account no longer asks for an authenticator code."
+ SAID_YOUR_ACCOUNT_NO_LONGER_ASKS_FOR_AN_AUTHENTICATOR:0 ""
+
+ # "If this was not you, press \"Forgot password?\" in the game's login now and set a new password."
+ SAID_IF_THIS_WAS_NOT_YOU_PRESS_FORGOT_PASSWORD_2:0 ""
 
  # "Please enter the email address of your account."
  SAID_PLEASE_ENTER_THE_EMAIL_ADDRESS_OF_YOUR_ACCOUNT:0 ""

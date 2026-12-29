@@ -2063,6 +2063,9 @@ l_language:
  # "It never stops for anyone: it flies its course and jumps, its escort warping in about it on every map. Every few seconds it fires a laser and a slowing orb at up to three pilots near it, picked at random. Its pay is shared by damage among everyone who hit it, wherever they are when it dies, and its top 10 damage dealers each get a Freighter Booty Box, its top 8 a Freighter Cargo Box besides."
  HELP_ABOUT_ALIEN_DEMANER_FREIGHTER_BEHAVIOUR:0 ""
 
+ # "It never moves. A cloaked ship within 2,750 px of it draws a pulse out of it that breaks every cloak it reaches, and another can follow 5 seconds later. Only a Spearhead's Ultimate Cloak withstands it."
+ HELP_ABOUT_ALIEN_BLACKLIGHT_MINDFIRE_BEHAVIOUR:0 ""
+
  # "It never fires unless it is attacked. Until then it escorts the Strokelight's seeker rockets, running across them again and again, or with no rocket up it follows the pilot. Hit, it fights like any gate alien. Any left vanish when the Strokelight dies."
  HELP_ABOUT_ALIEN_BLACKLIGHT_ABIDE_BEHAVIOUR:0 ""
 

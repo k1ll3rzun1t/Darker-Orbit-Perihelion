@@ -836,6 +836,22 @@ l_language:
  # "Plays with $DLC$"
  SERVERS_PLAYS_WITH:0 ""
 
+ # "Closes in $N$ minutes"
+ SERVERS_CLOSES_IN_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SERVERS_CLOSES_IN_one:0 ""   # leave it empty if your language has no form of its own for this
+ SERVERS_CLOSES_IN_two:0 ""   # leave it empty if your language has no form of its own for this
+ SERVERS_CLOSES_IN_few:0 ""   # leave it empty if your language has no form of its own for this
+ SERVERS_CLOSES_IN_many:0 ""   # leave it empty if your language has no form of its own for this
+ SERVERS_CLOSES_IN_other:0 ""   # every other number
+
+ # "Restarts in $N$ minutes"
+ SERVERS_RESTARTS_IN_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SERVERS_RESTARTS_IN_one:0 ""   # leave it empty if your language has no form of its own for this
+ SERVERS_RESTARTS_IN_two:0 ""   # leave it empty if your language has no form of its own for this
+ SERVERS_RESTARTS_IN_few:0 ""   # leave it empty if your language has no form of its own for this
+ SERVERS_RESTARTS_IN_many:0 ""   # leave it empty if your language has no form of its own for this
+ SERVERS_RESTARTS_IN_other:0 ""   # every other number
+
  # "Remove $NAME$"
  SERVERS_REMOVE:0 ""
 

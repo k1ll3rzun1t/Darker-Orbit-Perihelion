@@ -110,8 +110,8 @@ l_language:
  # "Authenticator code"
  ACCOUNT_AUTHENTICATOR_CODE:0 ""
 
- # "The six digits your authenticator app shows for DarkerOrbit."
- ACCOUNT_THE_SIX_DIGITS_YOUR_AUTHENTICATOR_APP:0 ""
+ # "The six digits your authenticator app shows for Darker Orbit."
+ ACCOUNT_THE_SIX_DIGITS_YOUR_AUTHENTICATOR_APP:1 ""
 
  # "Backup code"
  ACCOUNT_BACKUP_CODE:0 ""

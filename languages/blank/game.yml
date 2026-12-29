@@ -1395,6 +1395,9 @@ l_language:
  # "Cloaking deactivated!"
  CLOAK_OFF:0 ""
 
+ # "The Mindfire Behemoth's pulse broke your cloak!"
+ CLOAK_PULSE_BROKE:0 ""
+
  # "P.E.T. out of laser ammunition!"
  PET_NO_AMMO:0 ""
 

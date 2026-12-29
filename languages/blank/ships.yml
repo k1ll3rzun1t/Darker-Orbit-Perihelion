@@ -1023,6 +1023,12 @@ l_language:
  # "leads"
  INV_LEADS:0 ""
 
+ # "There is no company prize this time."
+ EVENT_NO_PRIZE:0 ""
+
+ # "The company with the most points over its three instances wins $PRIZE$ for $HOURS$ h."
+ INV_COMPANY_WINS_THIS:0 ""
+
  # "The company with the most points over its three instances wins +$PERCENT$% Credits, Uridium or EP for $HOURS$ h."
  INV_COMPANY_WINS:0 ""
 
@@ -1558,6 +1564,30 @@ l_language:
 
  # "1,000 units of P.E.T. Fuel purchased."
  PET_FUEL_BOUGHT:0 ""
+
+ # "Type a name first."
+ COS_TYPE_A_NAME_FIRST:0 ""
+
+ # "At most $MAX_LEN$ characters."
+ COS_AT_MOST_CHARACTERS:0 ""
+
+ # "Letters, numbers, spaces and . _ ' - only."
+ COS_LETTERS_NUMBERS_SPACES_AND_ONLY:0 ""
+
+ # "That name is not allowed."
+ COS_THAT_NAME_IS_NOT_ALLOWED:0 ""
+
+ # "That is its name already."
+ COS_THAT_IS_ITS_NAME_ALREADY:0 ""
+
+ # "The price is $COS_FIG$ Uridium now: rename again to pay it."
+ COS_THE_PRICE_IS_URIDIUM_NOW_RENAME:0 ""
+
+ # "Not enough Uridium."
+ COS_NOT_ENOUGH_URIDIUM:0 ""
+
+ # "Your P.E.T. is now called $NAME$ ($COS_FIG$ Uridium)."
+ COS_YOUR_P_E_T_IS_NOW:0 ""
 
  # "P.E.T. Quick-Command: $GEAR$"
  PET_QUICK_COMMAND:0 ""

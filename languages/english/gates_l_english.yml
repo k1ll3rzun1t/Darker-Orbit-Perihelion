@@ -299,6 +299,7 @@ l_english:
  GG_EMERGENCY:0 "Emergency extraction from $GATE$. You are back at base."
  GG_ALREADY_YOURS:0 "$DESIGN$ is already yours: $AMOUNT$ $WHAT$ instead."
  GG_WEEKEND_DOUBLED:0 "Weekend bonus: gate rewards doubled (Uridium excluded)."
+ GG_EVENT_TIMES:0 "Event: gate rewards x$N$ (Uridium excluded)."
  GG_INITIALIZING:1 "Galaxy Gate initialising: $GATE$"
  GG_GATE_COMPLETED:0 "GALAXY GATE COMPLETED: $GATE$!"
  GG_ALREADY_CLEARED:0 "$GATE$ was already cleared - settling your reward."

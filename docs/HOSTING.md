@@ -93,6 +93,7 @@ Log in with `ssh you@192.168.0.50`. The dashboard has a button for nearly all of
 | Not start it with the machine, or do so again | `sudo systemctl disable dorr`, `sudo systemctl enable dorr` |
 | See which version runs | `curl -s http://localhost:3300/api/ping` |
 | Tell the players something (on the page under **Overview**, **Say to everyone**, it can also be an announcement that stays, or one with a countdown) | `curl -s -X POST -H "Authorization: Bearer $(cat ~/dorr-data/dashboard-token)" -H 'Content-Type: application/json' -d '{"text":"Restart in five minutes"}' http://localhost:3300/api/admin/say` |
+| Start, plan, change or end an event | On the page under **Events** |
 | Forgot the dashboard's login | `rm ~/dorr-data/dashboard-login.json`, then open the page: it asks for a new one |
 | See the room its data takes | `du -sh ~/dorr-data` |
 

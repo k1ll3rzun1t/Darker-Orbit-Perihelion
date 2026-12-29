@@ -2,7 +2,7 @@
 
 English (UK) is the original, and English (US) is made from it by a word list. Every other language is made by players, and anybody can help. You need a text editor and nothing else.
 
-All of the game's text is in these files: **22,460 texts**, the Help window's articles and the AI pilots' chat among them. You don't have to do them all, and a part that is done helps at once. [The files](#the-files) says where to begin.
+All of the game's text is in these files: **22,691 texts**, the Help window's articles and the AI pilots' chat among them. You don't have to do them all, and a part that is done helps at once. [The files](#the-files) says where to begin.
 
 ## Start a language
 
@@ -61,27 +61,27 @@ Begin at the top. What is done shows in the game at once, and the rest stays in 
 
 | File | What is in it | Texts |
 |---|---|---|
-| `main_menu` | The main menu | 291 |
+| `main_menu` | The main menu | 293 |
 | `common` | Words that every page has | 30 |
 | `starting` | The loading screen, and the connection to a server | 110 |
 | `account` | Accounts: logging in, the account page | 180 |
-| `servers` | What the servers answer | 276 |
-| `game` | The small windows of the game, its log and its messages | 938 |
-| `settings` | The Settings window: its pages, its explanations, the keys, Cosmetics | 409 |
+| `servers` | What the servers answer | 283 |
+| `game` | The small windows of the game, its log and its messages | 939 |
+| `settings` | The Settings window: its pages, its explanations, the keys, Cosmetics | 401 |
 | `pilots` | Ranks, companies, traits and attributes | 181 |
 | `pilot_windows` | The windows about pilots: Pilot Info, Pilot Sheet, Contacts, their moods and names | 650 |
 | `items` | Items, ammunition, gear, abilities, formations and jumpgates: their tooltips, the action bar | 1,320 |
-| `ships` | The shipyard, ship builds, Ship Warp, the P.E.T., the Skylab, refining and the Assembly | 1,030 |
+| `ships` | The shipyard, ship builds, Ship Warp, the P.E.T., the Skylab, refining and the Assembly | 1,040 |
 | `shop` | The shop and the auction | 171 |
 | `boxes` | Boxes: bonus, booty, cargo and event boxes, their keys and prizes, the Unboxing window | 236 |
 | `missions` | Missions: their names, what they ask for, their stories | 672 |
 | `clans` | Clans: their window, battle stations, relations | 776 |
-| `gates` | The Galaxy Gates and the other gates, and the maps with rules of their own | 463 |
-| `events` | Events: daily, weekly and monthly ones, the calendar, the daily login | 645 |
+| `gates` | The Galaxy Gates and the other gates, and the maps with rules of their own | 464 |
+| `events` | Events: daily, weekly and monthly ones, the calendar, the daily login | 737 |
 | `achievements` | Achievements and titles: their names, what they ask for, their colours | 833 |
 | `world_settings` | A world's settings: New Profile, its Advanced page | 604 |
-| `help_articles` | Help: the window, and the articles about ships, aliens, items, maps and gates | 679 |
-| `help_systems` | Help: the articles about the game's systems, its events and the DLCs | 1,317 |
+| `help_articles` | Help: the window, and the articles about ships, aliens, items, maps and gates | 680 |
+| `help_systems` | Help: the articles about the game's systems, its events and the DLCs | 1,318 |
 | `help_pilots` | Help: the articles about the AI pilots | 679 |
 | `help_planner` | Help: the Build Planner | 361 |
 | `chat_words` | The AI pilots' own words, and what they understand | 226 |
@@ -92,7 +92,7 @@ Begin at the top. What is done shows in the game at once, and the rest stays in 
 | `chat_groups` | What the AI pilots say in groups, on orders and at the gates | 1,577 |
 | `chat_events` | What the AI pilots say at events | 823 |
 | `chat_characters` | What the pilots with a character of their own say: each keeps their own way of talking | 608 |
-| `dashboard` | The server dashboard: its pages, its login, and what a server answers there | 856 |
+| `dashboard` | The server dashboard: its pages, its login, and what a server answers there | 980 |
 
 ## The AI pilots' chat
 

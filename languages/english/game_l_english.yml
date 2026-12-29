@@ -480,6 +480,7 @@ l_english:
  CLOAK_ULTIMATE_ENDED:0 "Ultimate Cloak ended: cloaking mechanism engaged."
  CLOAK_ON:0 "Cloaking mechanism engaged."
  CLOAK_OFF:0 "Cloaking deactivated!"
+ CLOAK_PULSE_BROKE:0 "The Mindfire Behemoth's pulse broke your cloak!"
  PET_NO_AMMO:0 "P.E.T. out of laser ammunition!"
 
  # combat-ai.js

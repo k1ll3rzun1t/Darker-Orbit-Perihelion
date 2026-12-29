@@ -880,6 +880,9 @@ l_language:
  # "Weekend bonus: gate rewards doubled (Uridium excluded)."
  GG_WEEKEND_DOUBLED:0 ""
 
+ # "Event: gate rewards x$N$ (Uridium excluded)."
+ GG_EVENT_TIMES:0 ""
+
  # "Galaxy Gate initialising: $GATE$"
  GG_INITIALIZING:1 ""
 

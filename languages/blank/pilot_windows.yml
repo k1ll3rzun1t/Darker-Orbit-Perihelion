@@ -1318,8 +1318,13 @@ l_language:
  # "No winner."
  LB_NO_WINNER:0 ""
 
- # "$PRIZE$ for 24 hours."
- LB_PRIZE_FOR_24_HOURS:0 ""
+ # "$PRIZE$ for $N$ hours."
+ LB_PRIZE_FOR_HOURS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ LB_PRIZE_FOR_HOURS_one:0 ""   # leave it empty if your language has no form of its own for this
+ LB_PRIZE_FOR_HOURS_two:0 ""   # leave it empty if your language has no form of its own for this
+ LB_PRIZE_FOR_HOURS_few:0 ""   # leave it empty if your language has no form of its own for this
+ LB_PRIZE_FOR_HOURS_many:0 ""   # leave it empty if your language has no form of its own for this
+ LB_PRIZE_FOR_HOURS_other:0 ""   # every other number
 
  # "(test)"
  LB_TEST:0 ""
@@ -1336,8 +1341,13 @@ l_language:
  # "No company won it."
  LB_NO_COMPANY_WON_IT:0 ""
 
- # "Won by $COMPANY$: $PRIZE$ for 24 hours."
- LB_WON_BY_PRIZE_FOR_24_HOURS:0 ""
+ # "Won by $COMPANY$: $PRIZE$ for $N$ hours."
+ LB_WON_BY_PRIZE_FOR_HOURS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ LB_WON_BY_PRIZE_FOR_HOURS_one:0 ""   # leave it empty if your language has no form of its own for this
+ LB_WON_BY_PRIZE_FOR_HOURS_two:0 ""   # leave it empty if your language has no form of its own for this
+ LB_WON_BY_PRIZE_FOR_HOURS_few:0 ""   # leave it empty if your language has no form of its own for this
+ LB_WON_BY_PRIZE_FOR_HOURS_many:0 ""   # leave it empty if your language has no form of its own for this
+ LB_WON_BY_PRIZE_FOR_HOURS_other:0 ""   # every other number
 
  # "Matches won"
  LB_MATCHES_WON:0 ""
@@ -1348,8 +1358,13 @@ l_language:
  # "its prize"
  LB_ITS_PRIZE:0 ""
 
- # "Prize, 24 hours"
- LB_PRIZE_24_HOURS:0 ""
+ # "Prize, $N$ hours"
+ LB_PRIZE_HOURS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ LB_PRIZE_HOURS_one:0 ""   # leave it empty if your language has no form of its own for this
+ LB_PRIZE_HOURS_two:0 ""   # leave it empty if your language has no form of its own for this
+ LB_PRIZE_HOURS_few:0 ""   # leave it empty if your language has no form of its own for this
+ LB_PRIZE_HOURS_many:0 ""   # leave it empty if your language has no form of its own for this
+ LB_PRIZE_HOURS_other:0 ""   # every other number
 
  # "none"
  LB_NONE:0 ""
