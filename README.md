@@ -1,0 +1,58 @@
+![Darker Orbit: Perihelion](docs/banner.png)
+
+# Darker Orbit: Perihelion
+
+A free, fan-made space game based on DarkOrbit as it was in 2019. Play it alone in a world full of AI pilots, or with others on a server.
+
+- **A living world.** Hundreds of AI pilots hunt, trade, chat, join clans, fight over battle stations and grow stronger beside you.
+- **Alone or together.** Your own worlds stay on your PC and need no account. To play with others, join a server or [host one](docs/PRIVATE-SERVER.md) from the game itself.
+- **Your rules.** Each world has its own difficulty, its own age and its own rates.
+- **DLCs are a choice.** Turn each one on or off in the main menu. A server tells you before you join if it needs one.
+
+This is a beta (v0.9). It can have faults, and it can change.
+
+## Download
+
+**There is nothing to download yet.** The first version is being made ready. It will be under [Releases](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases), in separate parts:
+
+| Part | What it is | For |
+|---|---|---|
+| Client | The game | Windows 10 and 11, and Linux, 64-bit. About 1.1 GB. |
+| Server | A server that is always on, without pictures or sound | Ubuntu, 64-bit |
+| DLC: Expansion | Unboxing, Module Upgrades, Coffers, Accolades, the IDB-125 battery and the PRC boosters | The client and the server |
+
+Everybody who plays together needs the same version. The game tells you when there is a newer one.
+
+## Host a server
+
+| I want to | Guide |
+|---|---|
+| Play with friends, from my own PC | [Private server](docs/PRIVATE-SERVER.md) |
+| Run a server that is always on, or hide my home address | [Hosting](docs/HOSTING.md) |
+
+## Languages
+
+English is the original. Every other language is translated by the community.
+
+| Language | Translated | State | By |
+|---|---|---|---|
+| English | 100% | The original | Kxawzitan |
+
+No translation has been started yet. The game's text is being moved into files that anybody can translate. Once they are here, this table shows for each language how much is done, whether somebody is working on it, and who.
+
+## Faults and questions
+
+Open an [issue](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/issues) and say what happened, what you expected, and the version shown at the bottom of the main menu.
+
+- **A fault that gives an advantage, or anything about your account:** do not post it here. Write to the address in the game, under **Rules and terms**, **About**.
+- **Something that happened on a server:** ask that server's owner.
+
+## Who made it
+
+Designed and developed by Kxawzitan.
+
+**AI was used.** Large language models have assisted in making this game: Claude by Anthropic, Gemini by Google and ChatGPT by OpenAI. In the game, some of what the AI pilots write in chat can be made by AI too. A robot icon marks their lines.
+
+**A fan project.** This game is not made, approved or supported by Bigpoint, the company behind DarkOrbit. DarkOrbit, its name and its original art, sounds and music belong to their owners. The game is free, and nobody may sell it.
+
+This page holds the downloads and their guides, not the source code.
