@@ -217,6 +217,7 @@ l_english:
  COS_RENAME_U:0 "Rename ($PRICE$ U.)"
  COS_YOUR_SHIP_AS_OTHERS_SEE_IT:0 "Your ship as others see it"
  COS_CLICK_ANY_PART_OF_IT_OR:0 "Click any part of it, or its name above, to see what it is and what you can change. Changes wait for Save, as on the other tabs; a P.E.T.'s new name is bought at once."
+ COS_YOUR_SHIP:0 "Your ship"
  COS_NOT_ENOUGH_URIDIUM_IT_COSTS_YOU:0 "Not enough Uridium: it costs $COS_FIG$, you have $COS_FIG2$."
  COS_RENAME_P_E_T:0 "Rename P.E.T."
  COS_RENAME:0 "Rename"

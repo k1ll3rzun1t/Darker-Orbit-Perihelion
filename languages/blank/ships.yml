@@ -1131,9 +1131,6 @@ l_language:
  # "Assembly - Restabilize - Upgrade"
  MUP_TITLE:0 ""
 
- # "Uridium"
- STAT_URIDIUM:0 ""
-
  # "I-Acc"
  MUP_I_ACC:0 ""
 
@@ -1266,9 +1263,6 @@ l_language:
 
  # "Assembly: $NAME$ unlocked - a new recipe can be built."
  ASSEMBLY_UNLOCKED:0 ""
-
- # "Credits"
- STAT_CREDITS:0 ""
 
  # "Green Booty Key"
  ASSEMBLY_GREEN_KEY:0 ""
@@ -2981,9 +2975,6 @@ l_language:
 
  # "Borealis"
  DESIGN_THEME_BOREALIS:0 ""
-
- # "Violet"
- DESIGN_THEME_VIOLET:0 ""
 
  # "Epion"
  DESIGN_THEME_EPION:0 ""

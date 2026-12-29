@@ -384,7 +384,6 @@ l_english:
 
  # module-upgrades-window.js
  MUP_TITLE:0 "Assembly - Restabilize - Upgrade"
- STAT_URIDIUM:0 "Uridium"
  MUP_I_ACC:0 "I-Acc"
  MUP_MAX:0 "MAX"
  MUP_MAIN_STAT:0 "The main stat: $LEAST$% to $MOST$%."
@@ -432,7 +431,6 @@ l_english:
  ITEM_EPHON_1_BLUEPRINT:0 "EPHON-1 Blueprint"
  ASSEMBLY_MISSION_EDGES:0 "the mission \"Edges of Reality\""
  ASSEMBLY_UNLOCKED:0 "Assembly: $NAME$ unlocked - a new recipe can be built."
- STAT_CREDITS:0 "Credits"
  ASSEMBLY_GREEN_KEY:0 "Green Booty Key"
  ASSEMBLY_APIS_PART:0 "Apis Part"
  ASSEMBLY_ZEUS_PART:0 "Zeus Part"
@@ -1009,7 +1007,6 @@ l_english:
  DESIGN_THEME_ARGON:0 "Argon"
  DESIGN_THEME_DUSKLIGHT:0 "Dusklight"
  DESIGN_THEME_BOREALIS:0 "Borealis"
- DESIGN_THEME_VIOLET:0 "Violet"
  DESIGN_THEME_EPION:0 "Epion"
  DESIGN_THEME_OSIRIS:0 "Osiris"
  DESIGN_THEME_SMITE:0 "Smite"

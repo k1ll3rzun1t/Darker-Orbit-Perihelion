@@ -1304,32 +1304,11 @@ l_language:
  # "Magenta"
  TITLE_COLOUR_MAGENTA:0 ""
 
- # "Painite"
- TITLE_COLOUR_PAINITE:0 ""
-
  # "with $TITLE$ (wave 200 of the Eternal Gate event)"
  TITLE_LOOK_NEEDS_LOOP:0 ""
 
- # "Planckanium"
- TITLE_COLOUR_PLANCKANIUM:0 ""
-
- # "Bronze"
- TITLE_COLOUR_BRONZE:0 ""
-
- # "Silver"
- TITLE_COLOUR_SILVER:0 ""
-
- # "Gold"
- TITLE_COLOUR_GOLD:0 ""
-
- # "Vibranium"
- TITLE_COLOUR_VIBRANIUM:0 ""
-
  # "Orange"
  TITLE_COLOUR_ORANGE:0 ""
-
- # "Green"
- TITLE_COLOUR_GREEN:0 ""
 
  # "Mint"
  TITLE_COLOUR_MINT:0 ""
@@ -1337,14 +1316,8 @@ l_language:
  # "White"
  TITLE_COLOUR_WHITE:0 ""
 
- # "Platinum"
- TITLE_COLOUR_PLATINUM:0 ""
-
  # "with a General's title in the Monthly Ranking ($MONTH$ or $HUMANKIND$), kept for good"
  TITLE_LOOK_NEEDS_GENERAL:0 ""
-
- # "Diamond"
- TITLE_COLOUR_DIAMOND:0 ""
 
  # "Metastable"
  TITLE_EFFECT_METASTABLE:0 ""

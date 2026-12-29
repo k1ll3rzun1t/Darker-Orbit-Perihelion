@@ -520,8 +520,8 @@ l_language:
  # "Expansion"
  WR_DLC_EXPANSION:0 ""
 
- # "Boxes to open, module upgrades, clan coffers, accolade rewards, the IDB-125 battery and the PRC boosters."
- WR_DLC_EXPANSION_ABOUT:0 ""
+ # "Boxes to open, module upgrades, clan coffers, accolade rewards, the IDB-125 battery, the PRC boosters, and an inventory window with item rarities."
+ WR_DLC_EXPANSION_ABOUT:1 ""
 
  # "Capture the Beacon"
  WR_DAILY_CTB:0 ""
@@ -1560,6 +1560,12 @@ l_language:
 
  # "Boxes go to a stash, to open in a window of their own."
  WR_DLC_UNBOXING_ABOUT:0 ""
+
+ # "Inventory"
+ WR_DLC_INVENTORY:0 ""
+
+ # "A window with everything a pilot owns, and how rare each item is. Items have a tooltip of their own."
+ WR_DLC_INVENTORY_ABOUT:0 ""
 
  # "Module Upgrades"
  WR_DLC_MODULE_UPGRADES:0 ""

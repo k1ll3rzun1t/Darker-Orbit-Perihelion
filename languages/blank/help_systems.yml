@@ -247,6 +247,86 @@ l_language:
  # "Nothing hands it out yet."
  HELP_NOTHING_HANDS_IT_OUT_YET:0 ""
 
+ # inventory-help.js
+
+ # "Everything you own in one window, how rare each item is, and the borders of the tooltips."
+ HELP_INVENTORY_SUMMARY:0 ""
+
+ # "Window"
+ HELP_WINDOW:0 ""
+
+ # "Inventory, on the menu bar"
+ HELP_INVENTORY_ON_THE_MENU_BAR:0 ""
+
+ # "Key"
+ HELP_KEY:0 ""
+
+ # "Tooltip borders"
+ HELP_TOOLTIP_BORDERS:0 ""
+
+ # "Settings > Cosmetics"
+ HELP_SETTINGS_COSMETICS:0 ""
+
+ # "What you start with and soon replace"
+ HELP_RARITY_JUNK:0 ""
+
+ # "Cheap equipment, bought with Credits"
+ HELP_RARITY_COMMON:0 ""
+
+ # "Better equipment, still for Credits"
+ HELP_RARITY_UNCOMMON:0 ""
+
+ # "The most expensive Credit items, and the rarer materials"
+ HELP_RARITY_RARE:0 ""
+
+ # "Bought with Uridium or Jackpot Dollars"
+ HELP_RARITY_VERY_RARE:0 ""
+
+ # "The most expensive Uridium items, and most of what no shop sells"
+ HELP_RARITY_ULTRA_RARE:0 ""
+
+ # "The best of its kind"
+ HELP_RARITY_EPIC:0 ""
+
+ # "The window shows what you own. Equipment is still fitted and sold in the hangar."
+ HELP_INVENTORY_INTRO:0 ""
+
+ # "**Equipment:** the same items share a tile, with their number and upgrade level. A green dot means some of them are installed."
+ HELP_INVENTORY_EQUIPMENT:0 ""
+
+ # "**The search** looks at the name, what an item is and does, its rarity, its design set and the ship it is on. Several words narrow it down."
+ HELP_INVENTORY_SEARCH:0 ""
+
+ # "**Materials:** ores, materials, ammunition, mines and techs."
+ HELP_INVENTORY_MATERIALS:0 ""
+
+ # "**Currencies and keys:** also your stashed boxes, and the boosters and Premium time still running."
+ HELP_INVENTORY_CURRENCIES:0 ""
+
+ # "Rarities"
+ HELP_RARITIES:0 ""
+
+ # "An item's rarity gives its name and its border their colour. It changes nothing about what the item does."
+ HELP_RARITIES_TEXT:0 ""
+
+ # "Rarity"
+ HELP_RARITY:0 ""
+
+ # "In Settings > Cosmetics, Item tooltips can wear a border of your own. Every corner, side and centrepiece is chosen by itself and takes the item's colour. Basic tooltips has the border of all the others."
+ HELP_TOOLTIP_BORDERS_TEXT:0 ""
+
+ # "**A design set's border** is yours once you own every ship, drone and P.E.T. design of the set. The set's designs then wear it by themselves."
+ HELP_BORDERS_FROM_SETS:0 ""
+
+ # "**A rarity's border** is opened by an achievement:"
+ HELP_BORDERS_FROM_RARITIES:0 ""
+
+ # "Achievement"
+ HELP_ACHIEVEMENT:0 ""
+
+ # "From the start"
+ HELP_FROM_THE_START:0 ""
+
  # module-upgrades-help.js
 
  # "Module Upgrades"
@@ -331,9 +411,6 @@ l_language:
  # "Stash the boxes you beam in, then open them in the Unboxing window: their odds, rarity tiers and an animation."
  HELP_STASH_THE_BOXES_YOU_BEAM_IN:0 ""
 
- # "Window"
- HELP_WINDOW:0 ""
-
  # "Unboxing, on the menu bar"
  HELP_UNBOXING_ON_THE_MENU_BAR:0 ""
 
@@ -382,8 +459,8 @@ l_language:
  # "Tier"
  HELP_TIER:0 ""
 
- # "The ultra rares, under 1%"
- HELP_THE_ULTRA_RARES_UNDER_1:0 ""
+ # "The rarest prizes, under 1%"
+ HELP_THE_RAREST_PRIZES_UNDER_1:0 ""
 
  # "Prize"
  HELP_PRIZE:0 ""
@@ -574,9 +651,6 @@ l_language:
 
  # "Action"
  HELP_ACTION:0 ""
-
- # "Key"
- HELP_KEY:0 ""
 
  # "The status bar"
  HELP_THE_STATUS_BAR:0 ""

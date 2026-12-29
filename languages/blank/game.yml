@@ -193,6 +193,9 @@ l_language:
  # "Group Cmds"
  CHAT_GROUP_CMDS:0 ""
 
+ # "Inventory"
+ INVW_INVENTORY:0 ""
+
  # "Lord of War"
  LOW_LORD_OF_WAR:0 ""
 
@@ -1284,6 +1287,523 @@ l_language:
 
  # "Type: $TYPE$"
  TIP_TYPE:0 ""
+
+ # inventory-window.js
+
+ # "Lasers"
+ INVW_LASERS:0 ""
+
+ # "Launchers"
+ INVW_LAUNCHERS:0 ""
+
+ # "Shields"
+ INVW_SHIELDS:0 ""
+
+ # "Engines"
+ INVW_ENGINES:0 ""
+
+ # "Extras and CPUs"
+ INVW_EXTRAS:0 ""
+
+ # "Ship modules"
+ INVW_MODULES:0 ""
+
+ # "P.E.T. gear"
+ INVW_PET_GEAR:0 ""
+
+ # "P.E.T. protocols"
+ INVW_PET_PROTOCOLS:0 ""
+
+ # "Formations"
+ INVW_FORMATIONS:0 ""
+
+ # "Drone designs"
+ INVW_DRONE_DESIGNS:0 ""
+
+ # "Ship designs"
+ INVW_SHIP_DESIGNS:0 ""
+
+ # "P.E.T. designs"
+ INVW_PET_DESIGNS:0 ""
+
+ # "Drones"
+ INVW_ON_DRONES:0 ""
+
+ # "Everything"
+ INVW_EVERYTHING:0 ""
+
+ # "**$COUNT$** items, **$ON$** installed"
+ INVW_COUNT_zero:0 ""   # leave it empty if your language has no form of its own for this
+ INVW_COUNT_one:0 ""   # leave it empty if your language has no form of its own for this
+ INVW_COUNT_two:0 ""   # leave it empty if your language has no form of its own for this
+ INVW_COUNT_few:0 ""   # leave it empty if your language has no form of its own for this
+ INVW_COUNT_many:0 ""   # leave it empty if your language has no form of its own for this
+ INVW_COUNT_other:0 ""   # every other number
+
+ # "Sells for **$CREDITS$** Credits"
+ INVW_WORTH:0 ""
+
+ # "Nothing here matches your search."
+ INVW_NOTHING_FOUND:0 ""
+
+ # "Nothing here."
+ INVW_NOTHING_HERE:0 ""
+
+ # "In the hold"
+ INVW_IN_THE_HOLD:0 ""
+
+ # "Materials"
+ INVW_MATERIALS:0 ""
+
+ # "In the Skylab"
+ INVW_IN_THE_SKYLAB:0 ""
+
+ # "Laser ammunition"
+ INVW_LASER_AMMO:0 ""
+
+ # "Rockets"
+ INVW_ROCKETS:0 ""
+
+ # "Hellstorm rockets"
+ INVW_HELLSTORM:0 ""
+
+ # "Mines and consumables"
+ INVW_CONSUMABLES:0 ""
+
+ # "Techs"
+ INVW_TECHS:0 ""
+
+ # "Credits"
+ STAT_CREDITS:0 ""
+
+ # "From aliens, missions and boxes. The auction takes bids in them."
+ INVW_ABOUT_CREDITS:0 ""
+
+ # "Uridium"
+ STAT_URIDIUM:0 ""
+
+ # "From aliens, missions and boxes. The shop's best equipment costs it."
+ INVW_ABOUT_URIDIUM:0 ""
+
+ # "Jackpot"
+ STAT_JACKPOT:0 ""
+
+ # "What the premium shop takes."
+ INVW_ABOUT_JACKPOT:0 ""
+
+ # "Extra Energy"
+ INVW_EXTRA_ENERGY:0 ""
+
+ # "Each one is a spin for a Galaxy Gate part."
+ INVW_ABOUT_EXTRA_ENERGY:0 ""
+
+ # "Jump Credits"
+ STAT_JUMP_CREDITS:0 ""
+
+ # "One pays for an advanced jump or a ship warp, in place of Uridium."
+ INVW_ABOUT_JUMP_CREDITS:0 ""
+
+ # "Repair Credits"
+ INVW_REPAIR_CREDITS:0 ""
+
+ # "They pay for your ship's repair after it is destroyed, in place of Uridium."
+ INVW_ABOUT_REPAIR_CREDITS:0 ""
+
+ # "Event Vouchers"
+ INVW_EVENT_VOUCHERS:0 ""
+
+ # "From the daily events, for the shop in the Daily Events window."
+ INVW_ABOUT_EVENT_VOUCHERS:0 ""
+
+ # "Champion Tokens"
+ INVW_CHAMPION_TOKENS:0 ""
+
+ # "Won by a place in the Monthly Ranking."
+ INVW_ABOUT_CHAMPION_TOKENS:0 ""
+
+ # "Green Booty Key"
+ ITEM_GREEN_BOOTY_KEY:0 ""
+
+ # "In your stash. Open it in the Unboxing window."
+ INVW_ABOUT_BOX:0 ""
+
+ # "Premium"
+ INVW_PREMIUM:0 ""
+
+ # "How long your Premium status still runs."
+ INVW_ABOUT_PREMIUM:0 ""
+
+ # "Rebate"
+ INVW_REBATE:0 ""
+
+ # "How long the discount on Uridium prices still runs."
+ INVW_ABOUT_REBATE:0 ""
+
+ # "Currencies"
+ INVW_CURRENCIES:0 ""
+
+ # "Keys"
+ INVW_KEYS:0 ""
+
+ # "Boxes"
+ INVW_BOXES:0 ""
+
+ # "Boosters running"
+ INVW_BOOSTERS:0 ""
+
+ # "Equipment"
+ INVW_EQUIPMENT:0 ""
+
+ # "Currencies and keys"
+ INVW_CURRENCIES_AND_KEYS:0 ""
+
+ # "Hotkey: $KEY$"
+ TIP_HOTKEY:0 ""
+
+ # "Search, for example: shield, blaze, epic"
+ INVW_SEARCH_EQUIPMENT:1 ""
+
+ # "Search by name or word"
+ INVW_SEARCH:0 ""
+
+ # "All"
+ INVW_ALL:0 ""
+
+ # "Installed"
+ INVW_INSTALLED:0 ""
+
+ # "Not installed"
+ INVW_NOT_INSTALLED:0 ""
+
+ # "What I have"
+ INVW_WHAT_I_HAVE:0 ""
+
+ # item-tooltip.js
+
+ # "Bronze"
+ TITLE_COLOUR_BRONZE:0 ""
+
+ # "Silver"
+ TITLE_COLOUR_SILVER:0 ""
+
+ # "Gold"
+ TITLE_COLOUR_GOLD:0 ""
+
+ # "Platinum"
+ TITLE_COLOUR_PLATINUM:0 ""
+
+ # "Diamond"
+ TITLE_COLOUR_DIAMOND:0 ""
+
+ # "Painite"
+ TITLE_COLOUR_PAINITE:0 ""
+
+ # "Vibranium"
+ TITLE_COLOUR_VIBRANIUM:0 ""
+
+ # "Planckanium"
+ TITLE_COLOUR_PLANCKANIUM:0 ""
+
+ # "Accolade Points"
+ ITIP_ACCOLADE_POINTS:0 ""
+
+ # "Achievement"
+ ITIP_ACHIEVEMENT:0 ""
+
+ # "Earned"
+ ITIP_EARNED:0 ""
+
+ # "Progress"
+ ITIP_PROGRESS:0 ""
+
+ # "$PRICE$ Credits"
+ HELP_PRICE_CREDITS:0 ""
+
+ # "Palladium"
+ ITEM_PALLADIUM:0 ""
+
+ # "A pirate ore from 5-3. The pirate bay on 5-2 gives Extra Energy for it."
+ ITIP_ABOUT_PALLADIUM:0 ""
+
+ # "Osmium"
+ ITEM_OSMIUM:0 ""
+
+ # "A rare ore. Loaded in the Refinery, it boosts lasers, rockets and shields."
+ ITIP_ABOUT_OSMIUM:0 ""
+
+ # "Apis Parts"
+ ITEM_APIS_PARTS:0 ""
+
+ # "Collected to build an Apis drone at the Assembly."
+ ITIP_ABOUT_APIS_PARTS:0 ""
+
+ # "Zeus Parts"
+ ITEM_ZEUS_PARTS:0 ""
+
+ # "Collected to build a Zeus drone at the Assembly."
+ ITIP_ABOUT_ZEUS_PARTS:0 ""
+
+ # "Only for the $SHIPS$."
+ ITIP_ONLY_FOR:0 ""
+
+ # "Works up to"
+ ITIP_WORKS_UP_TO:0 ""
+
+ # "level $LEVEL$"
+ ITIP_LEVEL:0 ""
+
+ # "Level"
+ ITIP_LEVEL_LABEL:0 ""
+
+ # "$LEVEL$ of $MOST$"
+ ITIP_LEVEL_OF:0 ""
+
+ # "Bonus"
+ HELP_BONUS:0 ""
+
+ # "Upgraded to level $LEVEL$ of $MOST$"
+ ITIP_UPGRADED_TO:0 ""
+
+ # "$PERCENT$ shield"
+ ITIP_PLUS_SHIELD:0 ""
+
+ # "$PERCENT$ damage"
+ ITIP_PLUS_DAMAGE:0 ""
+
+ # "Charges left"
+ ITIP_CHARGES:0 ""
+
+ # "$HAVE$ of $MOST$"
+ ITIP_OF:0 ""
+
+ # "Installed"
+ ITIP_INSTALLED:0 ""
+
+ # "$ON$ of $HAVE$"
+ ITIP_ON_OF_HAVE:0 ""
+
+ # "Where"
+ ITIP_INSTALLED_WHERE:0 ""
+
+ # "You have"
+ ITIP_YOU_HAVE:0 ""
+
+ # "$HAVE$ ($ON$ installed)"
+ ITIP_HAVE_INSTALLED:0 ""
+
+ # "Shop price each"
+ ITIP_SHOP_PRICE_EACH:0 ""
+
+ # "Shop price"
+ HELP_SHOP_PRICE:0 ""
+
+ # "Auctions, on average"
+ ITIP_AUCTION_AVERAGE:0 ""
+
+ # "Recycles for"
+ ITIP_RECYCLES_FOR:0 ""
+
+ # "$SHARDS$ Unstable Shards"
+ ITIP_SHARDS:0 ""
+
+ # "Sells for"
+ HELP_SELLS_FOR:0 ""
+
+ # "Cannot be sold"
+ ITIP_CANNOT_BE_SOLD:0 ""
+
+ # "Material"
+ ITIP_MATERIAL:0 ""
+
+ # "Own all $COUNT$ designs of this set for its own border and effect: you have $HAVE$."
+ ITIP_SET_LOOK_zero:0 ""   # leave it empty if your language has no form of its own for this
+ ITIP_SET_LOOK_one:0 ""   # leave it empty if your language has no form of its own for this
+ ITIP_SET_LOOK_two:0 ""   # leave it empty if your language has no form of its own for this
+ ITIP_SET_LOOK_few:0 ""   # leave it empty if your language has no form of its own for this
+ ITIP_SET_LOOK_many:0 ""   # leave it empty if your language has no form of its own for this
+ ITIP_SET_LOOK_other:0 ""   # every other number
+
+ # tooltip-cosmetics.js
+
+ # "Whole border"
+ TIPS_WHOLE_BORDER:0 ""
+
+ # "All corners"
+ TIPS_ALL_CORNERS:0 ""
+
+ # "All sides"
+ TIPS_ALL_SIDES:0 ""
+
+ # "All centrepieces"
+ TIPS_ALL_CENTREPIECES:0 ""
+
+ # "Border effect"
+ TIPS_BORDER_EFFECT:0 ""
+
+ # "Top left corner"
+ TIPS_TOP_LEFT_CORNER:0 ""
+
+ # "Top right corner"
+ TIPS_TOP_RIGHT_CORNER:0 ""
+
+ # "Bottom left corner"
+ TIPS_BOTTOM_LEFT_CORNER:0 ""
+
+ # "Bottom right corner"
+ TIPS_BOTTOM_RIGHT_CORNER:0 ""
+
+ # "Top side"
+ TIPS_TOP_SIDE:0 ""
+
+ # "Bottom side"
+ TIPS_BOTTOM_SIDE:0 ""
+
+ # "Left side"
+ TIPS_LEFT_SIDE:0 ""
+
+ # "Right side"
+ TIPS_RIGHT_SIDE:0 ""
+
+ # "Top centrepiece"
+ TIPS_TOP_CENTREPIECE:0 ""
+
+ # "Bottom centrepiece"
+ TIPS_BOTTOM_CENTREPIECE:0 ""
+
+ # "Left centrepiece"
+ TIPS_LEFT_CENTREPIECE:0 ""
+
+ # "Right centrepiece"
+ TIPS_RIGHT_CENTREPIECE:0 ""
+
+ # "Plain"
+ TIPS_FRAME_PLAIN:0 ""
+
+ # "Double"
+ TIPS_FRAME_DOUBLE:0 ""
+
+ # "Cut corners"
+ TIPS_FRAME_CUT:0 ""
+
+ # "Brackets"
+ TIPS_FRAME_BRACKETS:0 ""
+
+ # "Glow"
+ TIPS_FRAME_GLOW:0 ""
+
+ # "Classic"
+ TIPS_COLOUR_CLASSIC:0 ""
+
+ # "Your company's"
+ TIPS_COLOUR_COMPANY:0 ""
+
+ # "Green"
+ TITLE_COLOUR_GREEN:0 ""
+
+ # "Violet"
+ TIPS_COLOUR_VIOLET:0 ""
+
+ # "An item of this rarity"
+ TIPS_SAMPLE_KIND:0 ""
+
+ # "What it does, its figures and what it is worth."
+ TIPS_SAMPLE_TEXT:0 ""
+
+ # "Damage"
+ HELP_DAMAGE:0 ""
+
+ # "By rarity"
+ TIPS_BY_RARITY:0 ""
+
+ # "My own"
+ TIPS_MY_OWN:0 ""
+
+ # "Moving"
+ TIPS_MOVING:0 ""
+
+ # "Still"
+ TIPS_STILL:0 ""
+
+ # "Every item wears its rarity's own border. A design whose whole set you own wears the set's."
+ TIPS_BY_RARITY_TEXT:0 ""
+
+ # "As the item's rarity has it."
+ TIPS_ITS_RARITYS_TEXT:0 ""
+
+ # "Its rarity's"
+ TIPS_ITS_RARITYS:0 ""
+
+ # "Auto"
+ TIPS_AUTO:0 ""
+
+ # "Shields"
+ STAT_SHIELDS:0 ""
+
+ # "Shield Penetration: $PERCENT$"
+ TIP_SHIELD_PENETRATION:0 ""
+
+ # "Border"
+ TIPS_BORDER:0 ""
+
+ # "Line under the title"
+ TIPS_LINE_UNDER_THE_TITLE:0 ""
+
+ # "On"
+ TIPS_ON:0 ""
+
+ # "Off"
+ TIPS_OFF:0 ""
+
+ # "For buttons, bars and everything else that is not an item."
+ TIPS_BASIC_TEXT:0 ""
+
+ # "Basic tooltips"
+ TIPS_BASIC_TOOLTIPS:0 ""
+
+ # "Item tooltips"
+ TIPS_ITEM_TOOLTIPS:0 ""
+
+ # tooltip-looks.js
+
+ # "Earn the achievement $NAME$: $WHAT$."
+ TIPS_NEEDS_ACHIEVEMENT:0 ""
+
+ # "Own all $COUNT$ designs of the set: you have $HAVE$."
+ TIPS_NEEDS_SET_zero:0 ""   # leave it empty if your language has no form of its own for this
+ TIPS_NEEDS_SET_one:0 ""   # leave it empty if your language has no form of its own for this
+ TIPS_NEEDS_SET_two:0 ""   # leave it empty if your language has no form of its own for this
+ TIPS_NEEDS_SET_few:0 ""   # leave it empty if your language has no form of its own for this
+ TIPS_NEEDS_SET_many:0 ""   # leave it empty if your language has no form of its own for this
+ TIPS_NEEDS_SET_other:0 ""   # every other number
+
+ # item-rarity.js
+
+ # "Junk"
+ RARITY_JUNK:0 ""
+
+ # "Common"
+ RARITY_COMMON:0 ""
+
+ # "Uncommon"
+ RARITY_UNCOMMON:0 ""
+
+ # "Rare"
+ RARITY_RARE:0 ""
+
+ # "Very Rare"
+ RARITY_VERY_RARE:0 ""
+
+ # "Ultra Rare"
+ RARITY_ULTRA_RARE:0 ""
+
+ # "Epic"
+ RARITY_EPIC:0 ""
+
+ # "Mythical"
+ RARITY_MYTHICAL:0 ""
+
+ # "Legendary"
+ RARITY_LEGENDARY:0 ""
 
  # prc-boosters.js
 

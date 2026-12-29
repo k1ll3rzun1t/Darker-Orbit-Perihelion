@@ -7,9 +7,6 @@ l_language:
  # "$PRICE$ Jackpot Dollars"
  HELP_PRICE_JACKPOT:0 ""
 
- # "$PRICE$ Credits"
- HELP_PRICE_CREDITS:0 ""
-
  # "The premium shop: $PRICE$."
  HELP_FROM_PREMIUM_SHOP:0 ""
 
@@ -258,9 +255,6 @@ l_language:
  # "Design"
  HELP_DESIGN:0 ""
 
- # "Bonus"
- HELP_BONUS:0 ""
-
  # "Looks only"
  HELP_LOOKS_ONLY:0 ""
 
@@ -320,9 +314,6 @@ l_language:
 
  # "$PERCENT$% of each hit"
  HELP_OF_EACH_HIT:0 ""
-
- # "Damage"
- HELP_DAMAGE:0 ""
 
  # "$LEAST$-$MOST$ a shot"
  HELP_DAMAGE_A_SHOT:1 ""
@@ -482,9 +473,6 @@ l_language:
  # "Type"
  HELP_TYPE:0 ""
 
- # "Sells for"
- HELP_SELLS_FOR:0 ""
-
  # "Upgrades"
  HELP_UPGRADES:0 ""
 
@@ -514,6 +502,9 @@ l_language:
 
  # "quest rewards"
  HELP_WORD_QUEST_REWARDS:0 ""
+
+ # "Hybrid Alloy and Indoctrine Oil"
+ HELP_WORD_ALLOY_AND_OIL:0 ""
 
  # "Changes how the target's ship looks"
  HELP_WIZ_EFFECT:1 ""
@@ -700,9 +691,6 @@ l_language:
 
  # "Laser"
  HELP_LASER:0 ""
-
- # "Shop price"
- HELP_SHOP_PRICE:0 ""
 
  # "Generator"
  HELP_GENERATOR:0 ""

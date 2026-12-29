@@ -3,12 +3,16 @@ l_english:
 
  # accolades-boxes.js
  BOX_NAME_RED_BOX:0 "Red Box"
+ BOX_ONE_RED:0 "a Red Box"
  BOXES_RED:0 "Red Boxes"
  BOX_NAME_BLUE_BOX:0 "Blue Box"
+ BOX_ONE_BLUE:0 "a Blue Box"
  BOXES_BLUE:0 "Blue Boxes"
  BOX_NAME_OBSIDIAN_BOX:0 "Obsidian Box"
+ BOX_ONE_OBSIDIAN:0 "an Obsidian Box"
  BOXES_OBSIDIAN:0 "Obsidian Boxes"
  BOX_NAME_APOCALYPSE_BOX:0 "Apocalypse Box"
+ BOX_ONE_APOCALYPSE:0 "an Apocalypse Box"
  BOXES_APOCALYPSE:0 "Apocalypse Boxes"
  ITEM_RED_BOOTY_KEY:0 "Red Booty Key"
  KEY_A_RED:0 "a Red Booty Key"
@@ -24,7 +28,7 @@ l_english:
  KEYS_OBSIDIAN:0 "Obsidian Keys"
  BOX_DUPLICATE:0 "$BOX$: the $ITEM$ again -- $URIDIUM$ Uridium in its place."
  BOX_WORD:0 "Box"
- KEY_OPENS_A_BOX:0 "Opens a $BOX$, on its event's days (the event calendar). A booty key: it opens no other box."
+ KEY_OPENS_A_BOX:1 "Opens $BOX$, on its event's days (the event calendar). A booty key: it opens no other box."
  MODULE_TIP_NAME:0 "Name: $NAME$"
  MODULE_TIP_TYPE:1 "Type: $TYPE$"
  TIP_AMOUNT:0 "Amount: $AMOUNT$"
@@ -93,12 +97,6 @@ l_english:
  UBX_BEST_OF:0 "Best of $COUNT$"
 
  # unboxing.js
- UBX_TIER_COMMON:0 "Common"
- UBX_TIER_UNCOMMON:0 "Uncommon"
- UBX_TIER_RARE:0 "Rare"
- UBX_TIER_EPIC:0 "Epic"
- UBX_TIER_LEGENDARY:0 "Legendary"
- UBX_TIER_MYTHICAL:0 "Mythical"
  BOXES_BONUS:0 "Bonus Boxes"
  BOX_NAME_GREEN_BOOTY_BOX:0 "Green Booty Box"
  BOXES_GREEN_BOOTY:0 "Green Booty Boxes"

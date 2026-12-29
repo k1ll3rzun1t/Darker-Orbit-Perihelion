@@ -122,12 +122,6 @@ l_language:
  # "Hit Points"
  STAT_HIT_POINTS:0 ""
 
- # "Shields"
- STAT_SHIELDS:0 ""
-
- # "Shield Penetration: $PERCENT$"
- TIP_SHIELD_PENETRATION:0 ""
-
  # "Nanohull"
  STAT_NANOHULL:0 ""
 
@@ -142,9 +136,6 @@ l_language:
 
  # "Ship Configuration"
  TIP_SHIP_CONFIGURATION:0 ""
-
- # "Hotkey: $KEY$"
- TIP_HOTKEY:0 ""
 
  # "Experience"
  STAT_EXPERIENCE:0 ""
@@ -163,12 +154,6 @@ l_language:
 
  # "Honour"
  STAT_HONOUR:0 ""
-
- # "Jackpot"
- STAT_JACKPOT:0 ""
-
- # "Jump Credits"
- STAT_JUMP_CREDITS:0 ""
 
  # "Booty Keys"
  TIP_BOOTY_KEYS:0 ""
@@ -1064,9 +1049,6 @@ l_language:
  # "REPAIR ROBOT"
  TYPE_REPAIR_ROBOT:0 ""
 
- # "Green Booty Key"
- ITEM_GREEN_BOOTY_KEY:0 ""
-
  # "BOOTY KEY"
  TYPE_BOOTY_KEY:0 ""
 
@@ -1635,9 +1617,6 @@ l_language:
 
  # "Generator"
  STAT_GENERATOR:0 ""
-
- # "Osmium"
- ITEM_OSMIUM:0 ""
 
  # "Opened by a Silver Key: one jump, then it is hidden again."
  TIP_OPENED_BY_A_SILVER_KEY_ONE:0 ""
@@ -3228,12 +3207,6 @@ l_language:
  # "Blue Robo-bat"
  ITEM_BLUE_ROBO_BAT:0 ""
 
- # "Apis Parts"
- ITEM_APIS_PARTS:0 ""
-
- # "Zeus Parts"
- ITEM_ZEUS_PARTS:0 ""
-
  # "Green Key"
  ITEM_GREEN_KEY:0 ""
 
@@ -3959,9 +3932,6 @@ l_language:
 
  # "Red or Blue Booty Keys"
  ITEM_RED_OR_BLUE_BOOTY_KEYS:0 ""
-
- # "Keys"
- ITEM_KEYS:0 ""
 
  # "Log Disks"
  ITEM_LOG_DISKS:0 ""

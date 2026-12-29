@@ -4,11 +4,17 @@ l_language:
  # "Red Box"
  BOX_NAME_RED_BOX:0 ""
 
+ # "a Red Box"
+ BOX_ONE_RED:0 ""
+
  # "Red Boxes"
  BOXES_RED:0 ""
 
  # "Blue Box"
  BOX_NAME_BLUE_BOX:0 ""
+
+ # "a Blue Box"
+ BOX_ONE_BLUE:0 ""
 
  # "Blue Boxes"
  BOXES_BLUE:0 ""
@@ -16,11 +22,17 @@ l_language:
  # "Obsidian Box"
  BOX_NAME_OBSIDIAN_BOX:0 ""
 
+ # "an Obsidian Box"
+ BOX_ONE_OBSIDIAN:0 ""
+
  # "Obsidian Boxes"
  BOXES_OBSIDIAN:0 ""
 
  # "Apocalypse Box"
  BOX_NAME_APOCALYPSE_BOX:0 ""
+
+ # "an Apocalypse Box"
+ BOX_ONE_APOCALYPSE:0 ""
 
  # "Apocalypse Boxes"
  BOXES_APOCALYPSE:0 ""
@@ -67,8 +79,8 @@ l_language:
  # "Box"
  BOX_WORD:0 ""
 
- # "Opens a $BOX$, on its event's days (the event calendar). A booty key: it opens no other box."
- KEY_OPENS_A_BOX:0 ""
+ # "Opens $BOX$, on its event's days (the event calendar). A booty key: it opens no other box."
+ KEY_OPENS_A_BOX:1 ""
 
  # "Name: $NAME$"
  MODULE_TIP_NAME:0 ""
@@ -271,24 +283,6 @@ l_language:
  UBX_BEST_OF:0 ""
 
  # unboxing.js
-
- # "Common"
- UBX_TIER_COMMON:0 ""
-
- # "Uncommon"
- UBX_TIER_UNCOMMON:0 ""
-
- # "Rare"
- UBX_TIER_RARE:0 ""
-
- # "Epic"
- UBX_TIER_EPIC:0 ""
-
- # "Legendary"
- UBX_TIER_LEGENDARY:0 ""
-
- # "Mythical"
- UBX_TIER_MYTHICAL:0 ""
 
  # "Bonus Boxes"
  BOXES_BONUS:0 ""
