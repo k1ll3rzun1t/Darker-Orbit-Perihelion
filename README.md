@@ -41,7 +41,7 @@ English (UK) is the original, and English (US) is made from it by a word list. E
 | English (UK) | 100% | 100% | The original | Kxawzitan |
 | English (US) | 100% | 100% | The original, in American spelling | Made from it by a word list |
 
-The first percentage is of the game's 14,124 texts, its Help and the server dashboard among them. The second is of the 8,753 lines and words the AI pilots talk with. No translation has been started yet.
+The first percentage is of the game's 14,159 texts, its Help and the server dashboard among them. The second is of the 8,753 lines and words the AI pilots talk with. No translation has been started yet.
 
 **Would you like to help?** [Translating the game](docs/LANGUAGES.md) says how. You need a text editor and nothing else.
 

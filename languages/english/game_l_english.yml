@@ -528,7 +528,8 @@ l_english:
  ITIP_ABOUT_APIS_PARTS:0 "Collected to build an Apis drone at the Assembly."
  ITEM_ZEUS_PARTS:0 "Zeus Parts"
  ITIP_ABOUT_ZEUS_PARTS:0 "Collected to build a Zeus drone at the Assembly."
- ITIP_BOUGHT_ODDS:0 "Its quality is random: $A$ Junk, $B$ Common, $C$ Uncommon."
+ ITIP_ODDS_OF:0 "$PERCENT$% $RARITY$"
+ ITIP_BOUGHT_ODDS:1 "Its quality is random: $ODDS$."
  ITIP_ONLY_FOR:0 "Only for the $SHIPS$."
  ITIP_WORKS_UP_TO:0 "Works up to"
  ITIP_LEVEL:0 "level $LEVEL$"
@@ -563,6 +564,36 @@ l_english:
  QCARD_TIP_TOP:0 "The highest rarity there is."
  QCARD_QUALITY:0 "Quality"
  QCARD_COPY:0 "$RARITY$, quality $QUALITY$"
+
+ # skills-page.js
+ SKPG_STAR_SHUT:0 "Not open yet."
+ SKPG_STAR_NEED:0 "$POINTS$ points"
+ SKPG_BUILD:0 "Build equipment, a module, a ship or a drone"
+ SKPG_BUILD_PART:0 "Build parts, ammunition, a tech or a booster"
+ SKPG_LEVEL:0 "Gain a level in the Upgrade tab"
+ SKPG_AGAIN:0 "Upgrade again at the highest level"
+ SKPG_MODULE:0 "Restabilise a module or upgrade its stats"
+ SKPG_SKYLAB:0 "Finish a Skylab upgrade"
+ SKPG_ORE:0 "Load $COUNT$ ore in the Refinery"
+ SKPG_URIDIUM:0 "Spend $COUNT$ Uridium on items"
+ SKPG_WON:1 "Auction win, $RARITY$"
+ SKPG_WON_GEAR:1 "Auction win, an LF-4 or another top weapon or shield"
+ SKPG_CHAT:0 "Say something in the chat, up to $COUNT$ times a day"
+ SKPG_BUILDER:0 "Builder"
+ SKPG_CHARISMA:0 "Charisma"
+ SKPG_ALL_OPEN:1 "Every open star reached. Points still count."
+ SKPG_TO_NEXT:0 "$HAVE$ of $NEED$ points for the $METAL$ star"
+ SKPG_POINTS_one:0 "$COUNT$ point"
+ SKPG_POINTS_other:0 "$COUNT$ points"
+ SKPG_HOW:0 "How to earn points"
+ SKPG_BUILDER_ABOUT:1 "Better odds of a high rarity for weapons and shields built."
+ SKPG_CHARISMA_ABOUT:1 "Better odds of a high rarity for weapons and shields bought."
+ SKPG_ODDS_BUILT:2 "Odds when built"
+ SKPG_ODDS_BOUGHT:2 "Odds when bought"
+ SKPG_NOW:0 "Now"
+ SKPG_NEXT_STAR:0 "Next star"
+ SKPG_PRIVATE:1 "$NAME$ keeps their skills private."
+ SKPG_SKILLS:0 "Skills"
 
  # tooltip-cosmetics.js
  TIPS_WHOLE_BORDER:0 "Whole border"
@@ -627,6 +658,10 @@ l_english:
  RARITY_EPIC:0 "Epic"
  RARITY_MYTHICAL:0 "Mythical"
  RARITY_LEGENDARY:0 "Legendary"
+
+ # star-skills.js
+ STARS_BUILDER_UP:0 "Builder: star $STAR$ reached!"
+ STARS_CHARISMA_UP:0 "Charisma: star $STAR$ reached!"
 
  # prc-boosters.js
  ITEM_ABOUT_PRC_B01:0 "The Special Probability Booster increases the amount of Hybrid Alloy and Indoctrine Oil you receive by 20% for 10 h."

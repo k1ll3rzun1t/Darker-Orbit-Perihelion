@@ -1543,8 +1543,11 @@ l_language:
  # "Collected to build a Zeus drone at the Assembly."
  ITIP_ABOUT_ZEUS_PARTS:0 ""
 
- # "Its quality is random: $A$ Junk, $B$ Common, $C$ Uncommon."
- ITIP_BOUGHT_ODDS:0 ""
+ # "$PERCENT$% $RARITY$"
+ ITIP_ODDS_OF:0 ""
+
+ # "Its quality is random: $ODDS$."
+ ITIP_BOUGHT_ODDS:1 ""
 
  # "Only for the $SHIPS$."
  ITIP_ONLY_FOR:0 ""
@@ -1645,6 +1648,94 @@ l_language:
 
  # "$RARITY$, quality $QUALITY$"
  QCARD_COPY:0 ""
+
+ # skills-page.js
+
+ # "Not open yet."
+ SKPG_STAR_SHUT:0 ""
+
+ # "$POINTS$ points"
+ SKPG_STAR_NEED:0 ""
+
+ # "Build equipment, a module, a ship or a drone"
+ SKPG_BUILD:0 ""
+
+ # "Build parts, ammunition, a tech or a booster"
+ SKPG_BUILD_PART:0 ""
+
+ # "Gain a level in the Upgrade tab"
+ SKPG_LEVEL:0 ""
+
+ # "Upgrade again at the highest level"
+ SKPG_AGAIN:0 ""
+
+ # "Restabilise a module or upgrade its stats"
+ SKPG_MODULE:0 ""
+
+ # "Finish a Skylab upgrade"
+ SKPG_SKYLAB:0 ""
+
+ # "Load $COUNT$ ore in the Refinery"
+ SKPG_ORE:0 ""
+
+ # "Spend $COUNT$ Uridium on items"
+ SKPG_URIDIUM:0 ""
+
+ # "Auction win, $RARITY$"
+ SKPG_WON:1 ""
+
+ # "Auction win, an LF-4 or another top weapon or shield"
+ SKPG_WON_GEAR:1 ""
+
+ # "Say something in the chat, up to $COUNT$ times a day"
+ SKPG_CHAT:0 ""
+
+ # "Builder"
+ SKPG_BUILDER:0 ""
+
+ # "Charisma"
+ SKPG_CHARISMA:0 ""
+
+ # "Every open star reached. Points still count."
+ SKPG_ALL_OPEN:1 ""
+
+ # "$HAVE$ of $NEED$ points for the $METAL$ star"
+ SKPG_TO_NEXT:0 ""
+
+ # "$COUNT$ points"
+ SKPG_POINTS_zero:0 ""   # leave it empty if your language has no form of its own for this
+ SKPG_POINTS_one:0 ""   # leave it empty if your language has no form of its own for this
+ SKPG_POINTS_two:0 ""   # leave it empty if your language has no form of its own for this
+ SKPG_POINTS_few:0 ""   # leave it empty if your language has no form of its own for this
+ SKPG_POINTS_many:0 ""   # leave it empty if your language has no form of its own for this
+ SKPG_POINTS_other:0 ""   # every other number
+
+ # "How to earn points"
+ SKPG_HOW:0 ""
+
+ # "Better odds of a high rarity for weapons and shields built."
+ SKPG_BUILDER_ABOUT:1 ""
+
+ # "Better odds of a high rarity for weapons and shields bought."
+ SKPG_CHARISMA_ABOUT:1 ""
+
+ # "Odds when built"
+ SKPG_ODDS_BUILT:2 ""
+
+ # "Odds when bought"
+ SKPG_ODDS_BOUGHT:2 ""
+
+ # "Now"
+ SKPG_NOW:0 ""
+
+ # "Next star"
+ SKPG_NEXT_STAR:0 ""
+
+ # "$NAME$ keeps their skills private."
+ SKPG_PRIVATE:1 ""
+
+ # "Skills"
+ SKPG_SKILLS:0 ""
 
  # tooltip-cosmetics.js
 
@@ -1827,6 +1918,14 @@ l_language:
 
  # "Legendary"
  RARITY_LEGENDARY:0 ""
+
+ # star-skills.js
+
+ # "Builder: star $STAR$ reached!"
+ STARS_BUILDER_UP:0 ""
+
+ # "Charisma: star $STAR$ reached!"
+ STARS_CHARISMA_UP:0 ""
 
  # prc-boosters.js
 

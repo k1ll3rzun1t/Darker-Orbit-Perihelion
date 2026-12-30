@@ -152,6 +152,7 @@ l_american:
  SC_BONUS_NAME_NEUTRALISER:0 "Neutralizer"
  SHOP_CUSTOMIZATION:1 "CUSTOMIZATION"
  MAP_AUTOPILOT_CANCELLED:0 "Autopilot Canceled"
+ SKPG_MODULE:0 "Restabilize a module or upgrade its stats"
  TIPS_ALL_CENTREPIECES:0 "All centerpieces"
  TIPS_TOP_CENTREPIECE:0 "Top centerpiece"
  TIPS_BOTTOM_CENTREPIECE:0 "Bottom centerpiece"
