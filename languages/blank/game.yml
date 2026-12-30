@@ -983,6 +983,23 @@ l_language:
  # "No prizes yet."
  PRIZE_NONE_YET:0 ""
 
+ # quest-givers.js
+
+ # "The Ministry"
+ QG_MINISTRY:0 ""
+
+ # "Black Light"
+ QG_BLACK_LIGHT:0 ""
+
+ # "Stop"
+ QG_STOP:0 ""
+
+ # "Hear the briefing"
+ QG_HEAR:0 ""
+
+ # "This computer has no voice for the game's language."
+ QG_NO_VOICE:0 ""
+
  # status-bar.js
 
  # "Frozen"
@@ -1267,6 +1284,85 @@ l_language:
 
  # "Of the updates expected from the server in the last 30 seconds, the share that did not arrive in time."
  BAR_OF_THE_UPDATES_EXPECTED_FROM_THE:0 ""
+
+ # bestiary.js
+
+ # "Small"
+ BEST_SMALL:0 ""
+
+ # "Medium"
+ BEST_MEDIUM:0 ""
+
+ # "Large"
+ BEST_LARGE:0 ""
+
+ # "Superboss"
+ BEST_SUPERBOSS:0 ""
+
+ # bestiary-page.js
+
+ # "Not found yet"
+ BEST_UNKNOWN:0 ""
+
+ # "Choose an alien to see what you know about it."
+ BEST_CHOOSE:0 ""
+
+ # "No. $NUMBER$"
+ BEST_NUMBER:0 ""
+
+ # "You have not destroyed this alien yet."
+ BEST_FIND_IT:0 ""
+
+ # "$HAVE$ of $NEED$ for the next star"
+ BEST_TO_STAR:0 ""
+
+ # "Complete: $POINTS$ points"
+ BEST_COMPLETE:0 ""
+
+ # "No tier yet"
+ BEST_NO_TIER:0 ""
+
+ # "Size"
+ BEST_SIZE:0 ""
+
+ # "Hitpoints"
+ BEST_HULL:0 ""
+
+ # "Shield"
+ BEST_SHIELD:0 ""
+
+ # "Damage"
+ BEST_DAMAGE:0 ""
+
+ # "Speed"
+ BEST_SPEED:0 ""
+
+ # "Credits"
+ BEST_CREDITS:0 ""
+
+ # "Uridium"
+ BEST_URIDIUM:0 ""
+
+ # "Experience"
+ BEST_EP:0 ""
+
+ # "Honour"
+ BEST_HONOUR:0 ""
+
+ # "Where"
+ BEST_WHERE:0 ""
+
+ # "Figures with ~ are guesses until Bronze."
+ BEST_GUESSES:0 ""
+
+ # "All"
+ BEST_ALL:0 ""
+
+ # "Bestiary: $ALIEN$ found."
+ BEST_LOG_FOUND:0 ""
+
+ # "Bestiary: $ALIEN$ reached $TIER$. It pays and drops $PERCENT$ more now."
+ BEST_LOG_TIER:0 ""
 
  # idb-ammo.js
 
@@ -1751,9 +1847,6 @@ l_language:
  # "All centrepieces"
  TIPS_ALL_CENTREPIECES:0 ""
 
- # "Border effect"
- TIPS_BORDER_EFFECT:0 ""
-
  # "Top left corner"
  TIPS_TOP_LEFT_CORNER:0 ""
 
@@ -1856,9 +1949,6 @@ l_language:
  # "Shield Penetration: $PERCENT$"
  TIP_SHIELD_PENETRATION:0 ""
 
- # "Border"
- TIPS_BORDER:0 ""
-
  # "Line under the title"
  TIPS_LINE_UNDER_THE_TITLE:0 ""
 
@@ -1918,6 +2008,133 @@ l_language:
 
  # "Legendary"
  RARITY_LEGENDARY:0 ""
+
+ # looks.js
+
+ # "Amethyst"
+ STONE_AMETHYST:0 ""
+
+ # "Citrine"
+ STONE_CITRINE:0 ""
+
+ # "Garnet"
+ STONE_GARNET:0 ""
+
+ # "Peridot"
+ STONE_PERIDOT:0 ""
+
+ # "Tiger's Eye"
+ STONE_TIGERS_EYE:0 ""
+
+ # "Moonstone"
+ STONE_MOONSTONE:0 ""
+
+ # "Aquamarine"
+ STONE_AQUAMARINE:0 ""
+
+ # "Opal"
+ STONE_OPAL:0 ""
+
+ # "Ruby"
+ STONE_RUBY:0 ""
+
+ # "Sapphire"
+ STONE_SAPPHIRE:0 ""
+
+ # "Emerald"
+ STONE_EMERALD:0 ""
+
+ # "Tanzanite"
+ STONE_TANZANITE:0 ""
+
+ # "Paraiba Tourmaline"
+ STONE_PARAIBA:0 ""
+
+ # "Alexandrite"
+ STONE_ALEXANDRITE:0 ""
+
+ # "Benitoite"
+ STONE_BENITOITE:0 ""
+
+ # "Red Beryl"
+ STONE_RED_BERYL:0 ""
+
+ # "Taaffeite"
+ STONE_TAAFFEITE:0 ""
+
+ # "Poudretteite"
+ STONE_POUDRETTEITE:0 ""
+
+ # "Luminous"
+ TITLE_EFFECT_LUMINOUS:0 ""
+
+ # "Cosmic"
+ TITLE_EFFECT_COSMIC:0 ""
+
+ # "Metastable"
+ TITLE_EFFECT_METASTABLE:0 ""
+
+ # "Transpectral"
+ TITLE_EFFECT_TRANSPECTRAL:0 ""
+
+ # "Quantum Phase"
+ TITLE_EFFECT_QUANTUM:0 ""
+
+ # "Non-Euclidean"
+ TITLE_EFFECT_NONEUCLIDEAN:0 ""
+
+ # "Universal"
+ TITLE_EFFECT_UNIVERSAL:0 ""
+
+ # "Quarantine Zone"
+ ITEM_QUARANTINE_ZONE:0 ""
+
+ # "Lord of War"
+ ITEM_LORD_OF_WAR:0 ""
+
+ # "$NAME$ text effect"
+ LOOK_TEXT_EFFECT_OF:0 ""
+
+ # "$NAME$ border"
+ LOOK_BORDER_OF:0 ""
+
+ # "$NAME$ border effect"
+ LOOK_BORDER_EFFECT_OF:0 ""
+
+ # "New look: $LOOK$! Wear it from Settings > Cosmetics."
+ LOOK_NEW:0 ""
+
+ # "in the gates $GATES$: 1 in $ODDS$ each time you finish one, and as much for each part"
+ LOOK_HOW_GATE_zero:0 ""   # leave it empty if your language has no form of its own for this
+ LOOK_HOW_GATE_one:0 ""   # leave it empty if your language has no form of its own for this
+ LOOK_HOW_GATE_two:0 ""   # leave it empty if your language has no form of its own for this
+ LOOK_HOW_GATE_few:0 ""   # leave it empty if your language has no form of its own for this
+ LOOK_HOW_GATE_many:0 ""   # leave it empty if your language has no form of its own for this
+ LOOK_HOW_GATE_other:0 ""   # every other number
+
+ # "in the Assembly"
+ LOOK_HOW_BUILD:0 ""
+
+ # "in the Event Vouchers' shop, for $WHOLE$, or $PART$ for each part"
+ LOOK_HOW_SHOP_STONE:0 ""
+
+ # "in the Event Vouchers' shop, for $PRICE$"
+ LOOK_HOW_SHOP:0 ""
+
+ # "in any box you open: 1 in $ODDS$"
+ LOOK_HOW_BOX:0 ""
+
+ # "with the achievement $NAME$ ($WHAT$)"
+ LOOK_HOW_ACHIEVEMENT:1 ""
+
+ # "Title effects"
+ EVENT_SHOP_TITLE_EFFECTS:0 ""
+
+ # "Gemstones"
+ EVENT_SHOP_GEMSTONES:0 ""
+
+ # "$STONE$: a border for your item tooltips, its border effect, and a text effect for your title. Yours for good, to wear from Settings > Cosmetics."
+ LOOK_STONE_ABOUT:1 ""
 
  # star-skills.js
 
@@ -3134,6 +3351,9 @@ l_language:
 
  # "skill tree"
  SAVE_SKILL_TREE:0 ""
+
+ # "Bestiary"
+ SAVE_BESTIARY:0 ""
 
  # "box stash"
  SAVE_BOX_STASH:0 ""

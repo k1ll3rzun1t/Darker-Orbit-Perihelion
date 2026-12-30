@@ -171,6 +171,8 @@ A world that plays with a DLC does not start while the server has it not, or has
 
 **Start over with a new world:** on the dashboard, **Backups and reset**, **Reset the world**. Or here: `bash new-world.sh` in `dorr-server`. Then create it as in step 3. The old one is kept in `~/dorr-data/before-new-world`, and the page can go back to it. Accounts and settings stay.
 
+**A world made before 30 December 2026** has AI pilots whose kills do not match its age. If it is from before 28 December, their experience, honour and Galaxy Gates do not match their gear either. To put that right, once: **Backups and reset**, **Correct the AI pilots**. Or here: `bash correct-pilots.sh` in `dorr-server`. The players' own pilots stay as they are. The world as it was is kept in `~/dorr-data/before-correction`, and the page can go back to it.
+
 **Take it off the machine**, its data left where it is:
 
 ```bash

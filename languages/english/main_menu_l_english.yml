@@ -76,6 +76,7 @@ l_english:
  CREDITS_AI_ASSISTANCE:0 "AI assistance"
  CREDITS_CLAUDE_GEMINI_AND_CHATGPT:0 "Claude, Gemini and ChatGPT"
  CREDITS_LARGE_LANGUAGE_MODELS_LLMS_BY_ANTHROPIC:0 "Large language models (LLMs) by Anthropic, Google and OpenAI. All three have assisted in making this game."
+ CREDITS_KOKORO:0 "The quest givers' voices are made with this open voice model, by hexgrad. Apache License 2.0."
  CREDITS_MUSIC:0 "Music"
  CREDITS_BY_IVAN_TORRENT_PLAYS_IN_THE:0 "By Ivan Torrent. Plays in the menu."
  CREDITS_FONTS:0 "Fonts"

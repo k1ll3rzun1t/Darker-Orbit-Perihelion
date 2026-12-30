@@ -513,6 +513,9 @@ l_language:
  # "$EFFECT$ effect"
  COS_NAMED_EFFECT:0 ""
 
+ # "Your title in the stone's own colours and light."
+ COS_TITLE_IN_STONE:0 ""
+
  # "Your title with the $EFFECT$ effect, in its colour."
  COS_TITLE_WITH_EFFECT:0 ""
 

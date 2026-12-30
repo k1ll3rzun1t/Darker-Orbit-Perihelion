@@ -1178,6 +1178,18 @@ l_language:
  # "Destroy every type of alien of the open maps at least once"
  ACH_DO_MISC_DESTROY_NPC_ALL_TYPES_1:0 ""
 
+ # "Have a chance of 1 in 1,000,000 come up: every second you play is a try"
+ ACH_DO_LUCK_UNIVERSAL:0 ""
+
+ # "Have a chance of 1 in 10,000,000 come up: every second you play is a try"
+ ACH_DO_LUCK_OMNIVERSAL:0 ""
+
+ # "Find every alien of the Bestiary: destroy each of them once"
+ ACH_DO_BESTIARY_FOUND:0 ""
+
+ # "Bring every alien of the Bestiary to $TIER$"
+ ACH_DO_BESTIARY_TIER:0 ""
+
  # "Fire every kind of laser ammunition within one minute"
  ACH_DO_MISC_LASERSHOW_1:0 ""
 
@@ -1319,9 +1331,6 @@ l_language:
  # "with a General's title in the Monthly Ranking ($MONTH$ or $HUMANKIND$), kept for good"
  TITLE_LOOK_NEEDS_GENERAL:0 ""
 
- # "Metastable"
- TITLE_EFFECT_METASTABLE:0 ""
-
  # "Shiny"
  TITLE_EFFECT_SHINY:0 ""
 
@@ -1346,6 +1355,9 @@ l_language:
  ACH_PLACE_COLOURS_few:0 ""   # leave it empty if your language has no form of its own for this
  ACH_PLACE_COLOURS_many:0 ""   # leave it empty if your language has no form of its own for this
  ACH_PLACE_COLOURS_other:0 ""   # every other number
+
+ # ", or "
+ COS_OR:0 ""
 
  # "Title earned: $TITLE$ (now worn)"
  ACH_TITLE_EARNED_WORN:0 ""
@@ -2322,6 +2334,39 @@ l_language:
 
  # "Wow, so many different types of aliens"
  ACH_NAME_MISC_DESTROY_NPC_ALL_TYPES_1:0 ""
+
+ # "One in a Million"
+ ACH_NAME_LUCK_UNIVERSAL_1:0 ""
+
+ # "One in Ten Million"
+ ACH_NAME_LUCK_OMNIVERSAL_1:0 ""
+
+ # "Find 'Em All"
+ ACH_NAME_BESTIARY_FOUND_1:0 ""
+
+ # "Naturalist"
+ ACH_NAME_BESTIARY_TIER_1:0 ""
+
+ # "Field Researcher"
+ ACH_NAME_BESTIARY_TIER_2:0 ""
+
+ # "Xenobiologist"
+ ACH_NAME_BESTIARY_TIER_3:0 ""
+
+ # "Taxonomist"
+ ACH_NAME_BESTIARY_TIER_4:0 ""
+
+ # "Curator"
+ ACH_NAME_BESTIARY_TIER_5:0 ""
+
+ # "Professor of Xenology"
+ ACH_NAME_BESTIARY_TIER_6:0 ""
+
+ # "Living Encyclopaedia"
+ ACH_NAME_BESTIARY_TIER_7:0 ""
+
+ # "Nothing Left to Learn"
+ ACH_NAME_BESTIARY_TIER_8:0 ""
 
  # "Laser Show"
  ACH_NAME_MISC_LASERSHOW_1:0 ""

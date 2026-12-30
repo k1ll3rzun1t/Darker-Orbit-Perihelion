@@ -90,6 +90,59 @@ l_language:
  HELP_ACCOLADE_JUMP_CREDITS_many:0 ""   # leave it empty if your language has no form of its own for this
  HELP_ACCOLADE_JUMP_CREDITS_other:0 ""   # every other number
 
+ # bestiary-help.js
+
+ # "Bestiary"
+ BEST_BESTIARY:0 ""
+
+ # "Every alien has an entry. Fill it by destroying them, and that alien pays you more."
+ HELP_BESTIARY_SUMMARY:0 ""
+
+ # "Window"
+ HELP_WINDOW:0 ""
+
+ # "Pilot Sheet, Bestiary"
+ HELP_BESTIARY_IN_THE_SHEET:0 ""
+
+ # "Entries"
+ HELP_BESTIARY_ENTRIES:0 ""
+
+ # "$COUNT$ times as many"
+ HELP_BESTIARY_TIMES:0 ""
+
+ # "As many as there are"
+ HELP_BESTIARY_ONCE:0 ""
+
+ # "Each alien you destroy gives its entry a point. In a group, or when a boss pays several pilots, you get your share of one."
+ HELP_BESTIARY_INTRO:0 ""
+
+ # "**An entry is hidden** until you destroy that alien for the first time."
+ HELP_BESTIARY_HIDDEN:0 ""
+
+ # "**What it says is a guess** until the entry is Bronze. Each star brings the figures closer and shows one more place where the alien lives."
+ HELP_BESTIARY_GUESS:0 ""
+
+ # "**Five stars make a tier.** A star takes as many points as there are of that alien across the server, counting maps, gates, escorts and events. Each tier takes twice as many."
+ HELP_BESTIARY_STARS:0 ""
+
+ # "Tiers"
+ HELP_BESTIARY_TIERS:0 ""
+
+ # "A tier raises everything that one alien gives you: Credits, Uridium, Experience, Honour, cargo and materials."
+ HELP_BESTIARY_BONUS:0 ""
+
+ # "Tier"
+ HELP_BESTIARY_TIER:0 ""
+
+ # "Rewards and drops"
+ HELP_BESTIARY_REWARDS:0 ""
+
+ # "Points for each star"
+ HELP_BESTIARY_PER_STAR:0 ""
+
+ # "There is an achievement for finding every alien, and one for each tier that all of them have reached."
+ HELP_BESTIARY_ACHIEVEMENTS:0 ""
+
  # coffers-help.js
 
  # "Clan Coffers"
@@ -267,8 +320,11 @@ l_language:
  # "**A failed try** raises the quality, and with it the chance of the next try. When the bar is full, the next rarity is certain."
  HELP_QUALITY_FAILED:0 ""
 
- # "**At its highest level** an item can be upgraded again for the price of its last level, and an Ultra Rare one for $CHROMIN$ [[item:chromin|Chromin]] more. That is one more try, and it takes no time."
- HELP_QUALITY_AGAIN:1 ""
+ # "**At its highest level** an item can be upgraded again for the price of its last level. That is one more try, and it takes no time."
+ HELP_QUALITY_AGAIN:2 ""
+
+ # "**Chromin:** each level of an Ultra Rare item also costs $CHROMIN$ [[item:chromin|Chromin]], and each level of an Epic one $EPIC$. It comes from the aliens of Galaxy Gates during a [[topic:events|Chromin Rush]], and you keep what you have left."
+ HELP_QUALITY_CHROMIN:0 ""
 
  # "Rarity"
  HELP_RARITY:0 ""
@@ -297,11 +353,23 @@ l_language:
  # "**Stars** come at $A$, $B$ and $C$ points. The other $COUNT$ are not open yet."
  HELP_STAR_SKILLS_STARS:0 ""
 
+ # "Gemstones"
+ HELP_GEMSTONES:0 ""
+
+ # "A gemstone is three things: a border for your item tooltips, the effect of that border, and a text effect for your title. You can win it whole or a part at a time, and it is yours for good. Wear it from Settings > Cosmetics."
+ HELP_GEMSTONES_TEXT:0 ""
+
+ # "Gemstone"
+ HELP_GEMSTONE:0 ""
+
+ # "Text effects"
+ HELP_TEXT_EFFECTS:0 ""
+
+ # "These go on your title too, in whatever colour it has."
+ HELP_TEXT_EFFECTS_TEXT:0 ""
+
  # "Everything you own in one window, how rare each item is, and the borders of the tooltips."
  HELP_INVENTORY_SUMMARY:0 ""
-
- # "Window"
- HELP_WINDOW:0 ""
 
  # "Inventory, on the menu bar"
  HELP_INVENTORY_ON_THE_MENU_BAR:0 ""
@@ -2031,6 +2099,12 @@ l_language:
 
  # "While it runs, the Assembly exchanges Chromin for one ship ($PRICE$) and one Ullrin design ($PRICE2$), each once a run. Each run draws its own pair: the ship from $SHIPS$, the design from every Ullrin ship design. The Goliath X, the Orcus and the Hecate come no other way."
  HELP_WHILE_IT_RUNS_THE_ASSEMBLY_EXCHANGES:0 ""
+
+ # "The Chromin you have left when it ends is yours to keep."
+ HELP_CHROMIN_KEPT:0 ""
+
+ # "Each Chromin you have left when it ends becomes $HONOUR$ honour."
+ HELP_CHROMIN_HONOUR:0 ""
 
  # "This run: the $SHIP$ and the $DESIGN$."
  HELP_RUSH_THIS_RUN_BOTH:0 ""

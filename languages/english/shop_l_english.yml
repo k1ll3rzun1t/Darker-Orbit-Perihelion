@@ -1,6 +1,25 @@
 l_english:
  # The shop and the auction. (Written from the code of the game: a change made here is lost.)
 
+ # looks-shop.js
+ TIPS_BORDER:0 "Border"
+ TIPS_BORDER_EFFECT:0 "Border effect"
+ LOOK_TEXT_EFFECT:0 "Text effect"
+ DEW_OWNED:0 "Owned"
+ DEW_SURE:0 "Sure?"
+ LOOK_ABOUT_TEXT:0 "A text effect for your title, in the title's own colour. Yours for good."
+ LOOK_ABOUT_STONE:0 "The whole stone, for good: its border for your item tooltips, its border effect, and its text effect for your title."
+ LOOK_ABOUT_BORDER:0 "Its corners, sides and centrepieces, for the border of your item tooltips. Yours for good."
+ LOOK_ABOUT_EFFECT:0 "How its border moves and shines, on any border you wear. Yours for good."
+ LOOK_ABOUT_STONE_TEXT:0 "Your title in the stone's own colours and light. Yours for good."
+ DEW_PRICE:0 "$PRICE$ Event Vouchers."
+ DEW_SHOP_OPEN_WHILE:0 "The shop is open while a daily event runs."
+ DEW_NOT_ENOUGH:0 "Not enough Event Vouchers."
+ LOOK_IS_YOURS:0 "It is yours: wear it from Settings > Cosmetics."
+ LOOK_ON_YOUR_TITLE:0 "on your title"
+ LOOK_ON_TOOLTIPS_AND_TITLE:0 "on your item tooltips and your title"
+ LOOK_WHOLE_STONE:0 "Whole stone"
+
  # chat-auction.js
  CHAT_MINUTES_one:0 "$N$ min"
  CHAT_MINUTES_other:0 "$N$ min"

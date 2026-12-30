@@ -1247,6 +1247,9 @@ l_language:
  # "$EVENT$ has ended."
  EVENT_HAS_ENDED:0 ""
 
+ # "You keep your $LEFT$ $ITEM$."
+ EVENT_LEFTOVER_KEPT:0 ""
+
  # "Your $LEFT$ leftover $ITEM$ became $HONOUR$ honour."
  EVENT_LEFTOVER_BECAME_HONOUR:0 ""
 
@@ -1574,9 +1577,6 @@ l_language:
  # "The Event Vouchers' shop is not available."
  DEW_SHOP_NOT_AVAILABLE:0 ""
 
- # "The shop is open while a daily event runs."
- DEW_SHOP_OPEN_WHILE:0 ""
-
  # "on your name and your P.E.T.'s"
  DEW_ON_YOUR_NAME:0 ""
 
@@ -1586,14 +1586,8 @@ l_language:
  # "Sold out"
  DEW_SOLD_OUT:0 ""
 
- # "Owned"
- DEW_OWNED:0 ""
-
  # "Closed"
  DEW_CLOSED:0 ""
-
- # "Sure?"
- DEW_SURE:0 ""
 
  # "Buy"
  DEW_BUY:0 ""
@@ -1640,14 +1634,8 @@ l_language:
  # "Coming soon."
  DEW_COMING_SOON:0 ""
 
- # "Not enough Event Vouchers."
- DEW_NOT_ENOUGH:0 ""
-
  # "$PRICE$ Event Vouchers, at most $MOST$ a day ($LEFT$ left today)."
  DEW_PRICE_LIMIT:0 ""
-
- # "$PRICE$ Event Vouchers."
- DEW_PRICE:0 ""
 
  # "Today's limit reached."
  DEW_LIMIT_REACHED:0 ""
@@ -1841,8 +1829,8 @@ l_language:
  # "Galaxy Gate rewards are doubled, Uridium excepted."
  EVENT_ABOUT_GG_WEEKEND:0 ""
 
- # "Gate aliens drop Chromin, and the Chromin recipes open in the Assembly -- with one ship and one Ullrin design to exchange for Chromin, a different pair each run. Leftover Chromin becomes honour at the end."
- EVENT_ABOUT_CHROMIN_RUSH:0 ""
+ # "Gate aliens drop Chromin, and the Chromin recipes open in the Assembly -- with one ship and one Ullrin design to exchange for Chromin, a different pair each run."
+ EVENT_ABOUT_CHROMIN_RUSH:1 ""
 
  # "The Super Booster SBP-01 is in the Premium shop today: DMG-B02, SHD-B02 and HP-B02 for 10 hours each, for 0.15 J."
  EVENT_ABOUT_SUPER_BOOSTER:0 ""

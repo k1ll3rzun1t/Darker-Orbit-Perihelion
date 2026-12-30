@@ -273,8 +273,8 @@ l_language:
  # "Correct the AI pilots"
  DASH_CORRECT_THE_AI_PILOTS:0 ""
 
- # "This world was made before 28 December 2026. Its AI pilots have experience, honour and Galaxy Gates that do not match their gear. This puts that right, once. Your players' own pilots stay as they are."
- DASH_CORRECT_ABOUT:0 ""
+ # "The AI pilots of this world were made by an earlier version. Their kills don't match the world's age. If it was made before 28 December 2026, their experience, honour and Galaxy Gates don't match their gear either. This puts that right, once. Your players' own pilots stay as they are."
+ DASH_CORRECT_ABOUT:1 ""
 
  # "Reset the world"
  DASH_RESET_THE_WORLD:0 ""
@@ -1048,6 +1048,9 @@ l_language:
 
  # "Correct them"
  DASH_CORRECT_THEM:0 ""
+
+ # "**What changes:** $PILOTS$ get the kills and play time that match this world's age, and the achievements that come with them."
+ DASH_CORRECT_KILLS:0 ""
 
  # "**What changes:** the experience, level, honour, kills, missions and Galaxy Gates of $PILOTS$, to match their gear. Gates they have cleared are paid out. The ranks are counted again, so your players' ranks can move too."
  DASH_CORRECT_CHANGES:0 ""

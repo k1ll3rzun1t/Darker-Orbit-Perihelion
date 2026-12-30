@@ -5,6 +5,7 @@
 A free, fan-made space game based on DarkOrbit as it was in 2019. Play it alone in a world full of AI pilots, or with others on a server.
 
 - **A living world.** Hundreds of AI pilots hunt, trade, chat, join clans, fight over battle stations and grow stronger beside you.
+- **Missions with a voice.** More than 500 missions, each told by its quest giver and read aloud in English.
 - **Alone or together.** Your own worlds stay on your PC and need no account. To play with others, join a server or [host one](docs/PRIVATE-SERVER.md) from the game itself.
 - **Your rules.** Each world has its own difficulty, its own age and its own rates.
 - **DLCs are a choice.** Turn each one on or off with a click on its icon in the main menu. A server tells you before you join if it needs one.
@@ -19,7 +20,7 @@ This is a beta (v0.9). It can have faults, and it can change.
 |---|---|---|
 | Client | The game | Windows 10 and 11, and Linux, 64-bit. About 1.1 GB. |
 | Server | A server that is always on, without pictures or sound | Ubuntu, 64-bit |
-| DLC: Expansion | Boxes to open, module upgrades, clan coffers, accolade rewards, the IDB-125 battery, the PRC boosters, and an inventory window with item rarities | The client and the server |
+| DLC: Expansion | Boxes to open, module upgrades, clan coffers, accolade rewards, the IDB-125 battery, the PRC boosters, an inventory window with item rarities, and the Bestiary | The client and the server |
 
 ![DLC: Expansion](docs/dlc-expansion.jpg)
 
@@ -41,7 +42,7 @@ English (UK) is the original, and English (US) is made from it by a word list. E
 | English (UK) | 100% | 100% | The original | Kxawzitan |
 | English (US) | 100% | 100% | The original, in American spelling | Made from it by a word list |
 
-The first percentage is of the game's 14,159 texts, its Help and the server dashboard among them. The second is of the 8,753 lines and words the AI pilots talk with. No translation has been started yet.
+The first percentage is of the game's 15,632 texts, its Help and the server dashboard among them. The second is of the 8,753 lines and words the AI pilots talk with. No translation has been started yet.
 
 **Would you like to help?** [Translating the game](docs/LANGUAGES.md) says how. You need a text editor and nothing else.
 
@@ -56,7 +57,7 @@ Open an [issue](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/issues) a
 
 Designed and developed by Kxawzitan.
 
-**AI was used.** Large language models have assisted in making this game: Claude by Anthropic, Gemini by Google and ChatGPT by OpenAI. In the game, some of what the AI pilots write in chat can be made by AI too. A robot icon marks their lines.
+**AI was used.** Large language models have assisted in making this game: Claude by Anthropic, Gemini by Google and ChatGPT by OpenAI. In the game, some of what the AI pilots write in chat can be made by AI too. A robot icon marks their lines. The quest givers' voices are made with Kokoro, an open voice model.
 
 **A fan project.** This game is not made, approved or supported by Bigpoint, the company behind DarkOrbit. DarkOrbit, its name and its original art, sounds and music belong to their owners. The game is free, and nobody may sell it.
 

@@ -736,8 +736,8 @@ l_language:
  # "Its design is picked by what it gains: the Veteran while it levels (more experience), the Exalted for honour, the Champion for the gates and high-honour missions. It buys the Champion with spare uridium if it flies the Goliath, and bids for the Veteran and the Exalted at the auction."
  HELP_ITS_DESIGN_IS_PICKED_BY_WHAT:0 ""
 
- # "A few Full Elite pilots fly the Centurion, the Goliath X and the Orcus. Pilots can build the Centurion in their Assembly, but cannot take part in the Chromin Rush exchange. Every pilot opens Black Light Caches with its Ciphers, as you do, and a Centurion pilot wears the design that suits what it does -- an Ability design counting its abilities."
- HELP_A_FEW_FULL_ELITE_PILOTS_FLY:0 ""
+ # "A few Full Elite pilots fly the Centurion, the Goliath X and the Orcus. Pilots can build the Centurion in their Assembly, and earn Chromin in their gates during a Chromin Rush. Every pilot opens Black Light Caches with its Ciphers, as you do, and a Centurion pilot wears the design that suits what it does -- an Ability design counting its abilities."
+ HELP_A_FEW_FULL_ELITE_PILOTS_FLY:1 ""
 
  # "A pilot that keeps dying to pilots moves one step safer each time: Assassin to Battle to Half-and-half to Tank."
  HELP_A_PILOT_THAT_KEEPS_DYING_TO:0 ""

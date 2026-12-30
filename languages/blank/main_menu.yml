@@ -211,6 +211,9 @@ l_language:
  # "Large language models (LLMs) by Anthropic, Google and OpenAI. All three have assisted in making this game."
  CREDITS_LARGE_LANGUAGE_MODELS_LLMS_BY_ANTHROPIC:0 ""
 
+ # "The quest givers' voices are made with this open voice model, by hexgrad. Apache License 2.0."
+ CREDITS_KOKORO:0 ""
+
  # "Music"
  CREDITS_MUSIC:0 ""
 
