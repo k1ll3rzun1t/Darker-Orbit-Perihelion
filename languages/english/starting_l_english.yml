@@ -114,7 +114,7 @@ l_english:
  SERVER_THE_GAMES_OWN_SERVER_IS_NOT:0 "The game's own server is not running, so the menu cannot open either."
  SERVER_GO_BACK_TO_THE_MAIN_MENU:0 "$WHY$ Go back to the main menu and join again."
  SERVER_YOU_NO_LONGER_HAVE_A_PLACE:0 "You no longer have a place on this server: it may have been started again, or somebody else has joined it from this computer. Go back to the main menu and join it again."
- GATE_NOT_FOR_VISITORS:0 "it is not open to players visiting another player's server yet."
+ GATE_NOT_FOR_VISITORS:1 "it is not open yet to players who join a server."
  SERVER_SAYS:0 "Server: $TEXT$"
 
  # loading-screen.js

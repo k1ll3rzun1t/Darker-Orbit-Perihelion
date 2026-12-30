@@ -2034,8 +2034,8 @@ l_language:
  # "Unknown Clan"
  CLAN_UNKNOWN_CLAN:0 ""
 
- # "Joining a clan is not possible on another player's server yet."
- CLAN_JOIN_NOT_THERE:0 ""
+ # "Clans are not open yet to players who join a server."
+ CLAN_JOIN_NOT_THERE:2 ""
 
  # "Error: Insufficient Credits to submit an application. 1,500 Credits required."
  CLAN_APPLY_NO_CREDITS:0 ""
@@ -2046,8 +2046,8 @@ l_language:
  # "No clans found matching search parameters."
  CLAN_NONE_FOUND:0 ""
 
- # "Founding a clan is not possible on another player's server yet."
- CLAN_FOUND_NOT_THERE:0 ""
+ # "Clans are not open yet to players who join a server."
+ CLAN_FOUND_NOT_THERE:2 ""
 
  # "Clan name must be between 1 and 50 characters."
  CLAN_FOUND_NAME_LENGTH:0 ""

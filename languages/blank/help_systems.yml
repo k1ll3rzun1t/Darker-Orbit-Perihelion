@@ -3684,8 +3684,8 @@ l_language:
  # "**To stop reading somebody:** click their name in the chat and press Block. They are on the Blacklist of your Contacts, where you can let them back."
  HELP_TO_STOP_READING_SOMEBODY_CLICK_THEIR:0 ""
 
- # "**Not for visitors yet:** clans, groups with other players, bidding in the auction, the daily events, the Hades and [[gate:low|Lord of War]] gates, and the Quarantine Zone. The owner has them as always."
- HELP_NOT_FOR_VISITORS_YET_CLANS_GROUPS:0 ""
+ # "**Not open yet on a server you join:** clans, groups with other players, the daily events, the Hades and [[gate:low|Lord of War]] gates, and the Quarantine Zone. The rest is as in your own world, the auction included: everybody on a server bids on the same lots."
+ HELP_NOT_FOR_VISITORS_YET_CLANS_GROUPS:1 ""
 
  # "The Logout button at the top right (or $KEY$) takes $SECONDS$ seconds, $PREMIUM$ with Premium. Stay still and out of combat until it is done."
  HELP_THE_LOGOUT_BUTTON_AT_THE_TOP:0 ""

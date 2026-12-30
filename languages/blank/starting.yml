@@ -311,8 +311,8 @@ l_language:
  # "You no longer have a place on this server: it may have been started again, or somebody else has joined it from this computer. Go back to the main menu and join it again."
  SERVER_YOU_NO_LONGER_HAVE_A_PLACE:0 ""
 
- # "it is not open to players visiting another player's server yet."
- GATE_NOT_FOR_VISITORS:0 ""
+ # "it is not open yet to players who join a server."
+ GATE_NOT_FOR_VISITORS:1 ""
 
  # "Server: $TEXT$"
  SERVER_SAYS:0 ""

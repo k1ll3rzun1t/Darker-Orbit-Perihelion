@@ -376,6 +376,12 @@ l_language:
  # "Bid refused"
  AUCTION_BID_REFUSED:0 ""
 
+ # "$ITEM$ has just been bought outright. Your bid was not placed."
+ AUCTION_LOT_SOLD:0 ""
+
+ # "Insufficient Credits to place this bid! It needs up to $COST$ C.; you have $CREDITS$ C."
+ AUCTION_NO_CREDITS_UP_TO:0 ""
+
  # "Bid too low! The minimum bid on $ITEM$ is $AMOUNT$ C."
  AUCTION_BID_TOO_LOW:0 ""
 
@@ -388,14 +394,8 @@ l_language:
  # "Select a lot to bid on first."
  AUCTION_SELECT_LOT:0 ""
 
- # "Bidding is not open to players visiting another player's server yet. Instant Buy is."
- AUCTION_NOT_FOR_VISITORS:0 ""
-
  # "Insufficient Credits to place this bid! It needs up to $COST$ C.; you have $CREDITS$ C. beside the bid you just placed."
  AUCTION_NO_CREDITS_BESIDE:0 ""
-
- # "Insufficient Credits to place this bid! It needs up to $COST$ C.; you have $CREDITS$ C."
- AUCTION_NO_CREDITS_UP_TO:0 ""
 
  # "Insufficient Credits to place this bid! It needs $COST$ C.; you have $CREDITS$ C."
  AUCTION_NO_CREDITS:0 ""
@@ -411,6 +411,9 @@ l_language:
 
  # "Auction Ended! You won $ITEM$, but it could not engage ($REASON$). $AMOUNT$ Credits refunded."
  AUCTION_WON_NO_CLOAK:0 ""
+
+ # "Auction Ended! You already own $ITEM$. $AMOUNT$ Credits refunded."
+ AUCTION_WON_OWNED:0 ""
 
  # "Auction Ended! You won $ITEM$, but it could not be delivered. $AMOUNT$ Credits refunded."
  AUCTION_WON_NOT_DELIVERED:0 ""
@@ -480,6 +483,11 @@ l_language:
 
  # "WARNING: Company changed. Loyalty Salary reset to Day 1."
  SALARY_COMPANY_CHANGED:0 ""
+
+ # ai-auction.js
+
+ # "You bought $ITEM$ outright, so your bid on it was returned: $AMOUNT$ C."
+ AUCTION_BID_BACK:0 ""
 
  # "Starter drone with one slot."
  SHOP_ABOUT_BD_01_F:0 ""

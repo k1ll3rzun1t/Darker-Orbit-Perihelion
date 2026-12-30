@@ -444,8 +444,8 @@ l_language:
  # "Capture the Beacon is not running."
  CTB_NOT_RUNNING:0 ""
 
- # "Capture the Beacon is not open to players visiting another player's server yet."
- CTB_NOT_FOR_VISITORS:0 ""
+ # "Capture the Beacon is not open yet to players who join a server."
+ CTB_NOT_FOR_VISITORS:1 ""
 
  # "Level $LEVEL$ is needed to take part in Capture the Beacon."
  CTB_LEVEL_NEEDED:0 ""
@@ -877,8 +877,8 @@ l_language:
  # "Sector Control is not running."
  SC_NOT_RUNNING:0 ""
 
- # "Sector Control is not open to players visiting another player's server yet."
- SC_NOT_FOR_VISITORS:0 ""
+ # "Sector Control is not open yet to players who join a server."
+ SC_NOT_FOR_VISITORS:1 ""
 
  # "Level $LEVEL$ is needed for Sector Control."
  SC_LEVEL_NEEDED:0 ""
@@ -1697,8 +1697,8 @@ l_language:
  # "$PERCENT$% hull · next $MAP$ · $SHIPS$ escorts"
  DEW_DF_MINI_HULL:0 ""
 
- # "You are visiting another player's server. Its events are not open to visitors yet."
- DEW_VISITING:0 ""
+ # "This server's events are not open yet to players who join it."
+ DEW_VISITING:1 ""
 
  # "Daily Events"
  DEW_DAILY_EVENTS:0 ""
