@@ -2162,9 +2162,6 @@ l_language:
  # "You have received the $ITEM$."
  LOG_YOU_HAVE_RECEIVED_THE:0 ""
 
- # "The Black Light Cache can be opened now: $AMOUNT$ Black Light Ciphers are added to your booty keys. A Cipher opens a Cache, on the Black Light maps or from your Unboxing stash, for one of the Centurion's designs."
- BL_CACHE_GIFT:0 ""
-
  # "You need a $KEY$ to open the $BOX$."
  BL_BOX_NEEDS_KEY:0 ""
 

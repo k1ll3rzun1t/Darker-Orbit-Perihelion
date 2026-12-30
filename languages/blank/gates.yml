@@ -655,9 +655,6 @@ l_language:
  # "Laser Fire Rate"
  EG_BOOSTER_LASER_FIRE_RATE:0 ""
 
- # "The Eternal Black Light Gate is open to every pilot: $COUNT$ Eternal CPUs are added to your resources. Open the gate from the Eternal Black Light window."
- EG_GIFT:0 ""
-
  # "Your Eternal Black Light Gate is already open: fly to its gate on $MAP$."
  EG_ALREADY_OPEN:0 ""
 

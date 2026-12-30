@@ -2,7 +2,7 @@
 
 English (UK) is the original, and English (US) is made from it by a word list. Every other language is made by players, and anybody can help. You need a text editor and nothing else.
 
-All of the game's text is in these files: **24,432 texts**, the Help window's articles and the AI pilots' chat among them. You don't have to do them all, and a part that is done helps at once. [The files](#the-files) says where to begin.
+All of the game's text is in these files: **24,430 texts**, the Help window's articles and the AI pilots' chat among them. You don't have to do them all, and a part that is done helps at once. [The files](#the-files) says where to begin.
 
 ## Start a language
 
@@ -70,13 +70,13 @@ Begin at the top. What is done shows in the game at once, and the rest stays in 
 | `settings` | The Settings window: its pages, its explanations, the keys, Cosmetics | 410 |
 | `pilots` | Ranks, companies, traits and attributes | 181 |
 | `pilot_windows` | The windows about pilots: Pilot Info, Pilot Sheet, Contacts, their moods and names | 650 |
-| `items` | Items, ammunition, gear, abilities, formations and jumpgates: their tooltips, the action bar | 1,310 |
+| `items` | Items, ammunition, gear, abilities, formations and jumpgates: their tooltips, the action bar | 1,309 |
 | `ships` | The shipyard, ship builds, Ship Warp, the P.E.T., the Skylab, refining and the Assembly | 1,041 |
 | `shop` | The shop and the auction | 190 |
 | `boxes` | Boxes: bonus, booty, cargo and event boxes, their keys and prizes, the Unboxing window | 234 |
 | `missions` | Missions: their names, what they ask for, their stories | 2,019 |
 | `clans` | Clans: their window, battle stations, relations | 776 |
-| `gates` | The Galaxy Gates and the other gates, and the maps with rules of their own | 464 |
+| `gates` | The Galaxy Gates and the other gates, and the maps with rules of their own | 463 |
 | `events` | Events: daily, weekly and monthly ones, the calendar, the daily login | 733 |
 | `achievements` | Achievements and titles: their names, what they ask for, their colours | 839 |
 | `world_settings` | A world's settings: New Profile, its Advanced page | 614 |

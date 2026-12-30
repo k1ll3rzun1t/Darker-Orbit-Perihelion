@@ -226,7 +226,6 @@ l_english:
  EG_BOOSTER_HITPOINTS:0 "Hitpoints"
  EG_BOOSTER_SHIELD:0 "Shield"
  EG_BOOSTER_LASER_FIRE_RATE:0 "Laser Fire Rate"
- EG_GIFT:0 "The Eternal Black Light Gate is open to every pilot: $COUNT$ Eternal CPUs are added to your resources. Open the gate from the Eternal Black Light window."
  EG_ALREADY_OPEN:0 "Your Eternal Black Light Gate is already open: fly to its gate on $MAP$."
  EG_ALREADY_IN:0 "You are already in the Eternal Black Light Gate."
  EG_NEED_CPU:0 "You need an Eternal CPU to open the gate. Craft one at the Assembly."
