@@ -140,6 +140,39 @@ l_language:
  # "Points for each star"
  HELP_BESTIARY_PER_STAR:0 ""
 
+ # "Its frame shows the tier: white at first, then a new one at each tier. The stars light up from the outer ones in."
+ HELP_BESTIARY_FRAMES:0 ""
+
+ # "Looks"
+ HELP_BESTIARY_LOOKS:1 ""
+
+ # "A look is a border for your item tooltips, the effect of that border, and an effect for your title. Wear it from Settings > Cosmetics."
+ HELP_BESTIARY_LOOKS_TEXT:1 ""
+
+ # "**A tier's look** unlocks when every alien in the Bestiary has reached that tier. White unlocks when you have found them all."
+ HELP_BESTIARY_LOOKS_TIERS:0 ""
+
+ # "**An alien's look** ($COUNT$ kinds have one) unlocks when that alien, its Boss, its Uber and its Emperor have all reached the tier below. Not every alien has all four; only those that exist count."
+ HELP_BESTIARY_LOOKS_ALIENS:0 ""
+
+ # "Look"
+ HELP_BESTIARY_LOOK:0 ""
+
+ # "All of its kind at"
+ HELP_BESTIARY_ALL_AT:0 ""
+
+ # "The alien"
+ HELP_BESTIARY_THE_ALIEN:0 ""
+
+ # "Boss"
+ TIPS_FORM_BOSS:0 ""
+
+ # "Uber"
+ TIPS_FORM_UBER:0 ""
+
+ # "Emperor"
+ TIPS_FORM_EMPEROR:0 ""
+
  # "There is an achievement for finding every alien, and one for each tier that all of them have reached."
  HELP_BESTIARY_ACHIEVEMENTS:0 ""
 
@@ -424,6 +457,9 @@ l_language:
 
  # "An item's rarity gives its name and its border their colour. A weapon's or shield generator's can climb (see Quality below)."
  HELP_RARITIES_TEXT:1 ""
+
+ # "An item's rarity gives its name and its border their colour. In this world it says no more than that."
+ HELP_RARITIES_TEXT_FIXED:0 ""
 
  # "In Settings > Cosmetics, Item tooltips can wear a border of your own. Every corner, side and centrepiece is chosen by itself and takes the item's colour. Basic tooltips has the border of all the others."
  HELP_TOOLTIP_BORDERS_TEXT:0 ""

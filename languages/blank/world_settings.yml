@@ -131,6 +131,9 @@ l_language:
 
  # world-rules.js
 
+ # "Needs $NAME$."
+ WR_NEEDS_SWITCH:0 ""
+
  # "$NAME$ ($PERCENT$% of the lines)"
  WR_LANGUAGE_CHOICE:0 ""
 
@@ -514,8 +517,8 @@ l_language:
  # "Event times"
  WR_GROUP_TIMES:0 ""
 
- # "Expansion"
- WR_GROUP_DLC:0 ""
+ # "DLC"
+ WR_GROUP_DLC:1 ""
 
  # "Expansion"
  WR_DLC_EXPANSION:0 ""
@@ -594,6 +597,9 @@ l_language:
 
  # "A timetable of your own"
  WR_HEAD_TIMETABLE:0 ""
+
+ # "Expansion"
+ WR_HEAD_DLC_INVENTORY:0 ""
 
  # "Young"
  WR_AGE_0:0 ""
@@ -1558,8 +1564,23 @@ l_language:
  # "The daily events on the days and at the times you say, every week, in place of the draw above."
  WR_TIMETABLE_ABOUT:0 ""
 
- # "Boxes go to a stash, to open in a window of their own."
- WR_DLC_UNBOXING_ABOUT:0 ""
+ # "Inventory"
+ WR_DLC_INVENTORY:0 ""
+
+ # "A window with everything a pilot owns, tooltips that say what an item is and how rare, gemstones and borders to win."
+ WR_DLC_INVENTORY_ABOUT:2 ""
+
+ # "Item rarities"
+ WR_DLC_ITEM_QUALITY:0 ""
+
+ # "A weapon or shield is new at a random rarity, which its upgrades can raise. A higher one adds damage or shield. Off: a rarity only says how rare an item is."
+ WR_DLC_ITEM_QUALITY_ABOUT:0 ""
+
+ # "Builder and Charisma"
+ WR_DLC_SKILLS:0 ""
+
+ # "Two skills that grow by what a pilot does. Their stars give better rarities when building and buying."
+ WR_DLC_SKILLS_ABOUT:0 ""
 
  # "Bestiary"
  WR_DLC_BESTIARY:0 ""
@@ -1567,11 +1588,8 @@ l_language:
  # "Every alien has an entry, filled by destroying it. Each tier raises what that alien pays and drops, for players and AI pilots."
  WR_DLC_BESTIARY_ABOUT:0 ""
 
- # "Inventory"
- WR_DLC_INVENTORY:0 ""
-
- # "A window with everything a pilot owns, and how rare each item is. A weapon's or shield's rarity can climb with its upgrades."
- WR_DLC_INVENTORY_ABOUT:1 ""
+ # "Boxes go to a stash, to open in a window of their own."
+ WR_DLC_UNBOXING_ABOUT:0 ""
 
  # "Module Upgrades"
  WR_DLC_MODULE_UPGRADES:0 ""

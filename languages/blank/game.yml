@@ -1299,10 +1299,72 @@ l_language:
  # "Superboss"
  BEST_SUPERBOSS:0 ""
 
+ # "Gygerthrall"
+ BEST_SET_GYGERTHRALL:0 ""
+
+ # "$N$ you have not found yet"
+ BEST_SOME_UNKNOWN_zero:0 ""   # leave it empty if your language has no form of its own for this
+ BEST_SOME_UNKNOWN_one:0 ""   # leave it empty if your language has no form of its own for this
+ BEST_SOME_UNKNOWN_two:0 ""   # leave it empty if your language has no form of its own for this
+ BEST_SOME_UNKNOWN_few:0 ""   # leave it empty if your language has no form of its own for this
+ BEST_SOME_UNKNOWN_many:0 ""   # leave it empty if your language has no form of its own for this
+ BEST_SOME_UNKNOWN_other:0 ""   # every other number
+
+ # "at $TIER$ in the Bestiary"
+ BEST_SET_HOW_ONE:1 ""
+
+ # "when all $COUNT$ of its aliens are at $TIER$ in the Bestiary; not yet: $ALIENS$"
+ BEST_SET_HOW:1 ""
+
+ # "Bestiary, $TIER$"
+ BEST_THEME:0 ""
+
+ # "White"
+ BEST_WHITE:0 ""
+
+ # "when every alien in the Bestiary is at $TIER$ ($HAVE$ of $COUNT$ so far)"
+ BEST_THEME_HOW:0 ""
+
+ # "when you have found every alien in the Bestiary ($HAVE$ of $COUNT$ so far)"
+ BEST_THEME_HOW_WHITE:0 ""
+
  # bestiary-page.js
 
  # "Not found yet"
  BEST_UNKNOWN:0 ""
+
+ # "$TIER$, star $NUMBER$"
+ BEST_STAR_OF:0 ""
+
+ # "At $POINTS$ points."
+ BEST_AT_POINTS:0 ""
+
+ # "Its look for your tooltips and title unlocks $HOW$."
+ BEST_THEME_UNLOCKS:0 ""
+
+ # "Five stars: its frame, and $PERCENT$ more from this alien."
+ BEST_TIER_GIVES:0 ""
+
+ # "Level"
+ BEST_LEVEL:0 ""
+
+ # "Where every entry begins."
+ BEST_WHITE_TEXT:0 ""
+
+ # "Its look"
+ BEST_LOOK:0 ""
+
+ # "Yours: a tooltip border, its effect and a title effect. Wear them from Settings > Cosmetics."
+ BEST_LOOK_OPEN:0 ""
+
+ # "A tooltip border, its effect and a title effect. Bring every one of these to $TIER$ ($HAVE$ of $COUNT$ done):"
+ BEST_LOOK_NEEDS:2 ""
+
+ # "A tooltip border, its effect and a title effect, once this alien is at $TIER$."
+ BEST_LOOK_NEEDS_ONE:1 ""
+
+ # "Now"
+ BEST_NOW:0 ""
 
  # "Choose an alien to see what you know about it."
  BEST_CHOOSE:0 ""
@@ -1319,8 +1381,8 @@ l_language:
  # "Complete: $POINTS$ points"
  BEST_COMPLETE:0 ""
 
- # "No tier yet"
- BEST_NO_TIER:0 ""
+ # "Pays and drops"
+ BEST_MORE:0 ""
 
  # "Size"
  BEST_SIZE:0 ""
@@ -1363,6 +1425,9 @@ l_language:
 
  # "Bestiary: $ALIEN$ reached $TIER$. It pays and drops $PERCENT$ more now."
  BEST_LOG_TIER:0 ""
+
+ # "New look: $LOOK$! Wear it from Settings > Cosmetics."
+ LOOK_NEW:0 ""
 
  # idb-ammo.js
 
@@ -1910,6 +1975,9 @@ l_language:
  # "Violet"
  TIPS_COLOUR_VIOLET:0 ""
 
+ # "As it is"
+ TIPS_FORM_PLAIN:0 ""
+
  # "An item of this rarity"
  TIPS_SAMPLE_KIND:0 ""
 
@@ -2100,9 +2168,6 @@ l_language:
 
  # "$NAME$ border effect"
  LOOK_BORDER_EFFECT_OF:0 ""
-
- # "New look: $LOOK$! Wear it from Settings > Cosmetics."
- LOOK_NEW:0 ""
 
  # "in the gates $GATES$: 1 in $ODDS$ each time you finish one, and as much for each part"
  LOOK_HOW_GATE_zero:0 ""   # leave it empty if your language has no form of its own for this

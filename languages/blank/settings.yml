@@ -217,6 +217,12 @@ l_language:
  # "Board Computer volume"
  SET_BOARD_COMPUTER_VOLUME:0 ""
 
+ # "Voiceover volume"
+ SET_VOICEOVER_VOLUME:0 ""
+
+ # "Play a mission's voiceover when selected"
+ SET_PLAY_VOICEOVERS_ON_SELECTING:0 ""
+
  # "Action"
  SET_ACTION:0 ""
 
@@ -518,6 +524,18 @@ l_language:
 
  # "Your title with the $EFFECT$ effect, in its colour."
  COS_TITLE_WITH_EFFECT:0 ""
+
+ # "Your title in this alien's own colours and light."
+ COS_TITLE_AS_ALIEN:0 ""
+
+ # "Your title as the Bestiary writes a name at this tier."
+ COS_TITLE_AS_TIER:0 ""
+
+ # "Bestiary tiers"
+ COS_BESTIARY_TIERS:0 ""
+
+ # "Aliens"
+ COS_ALIENS:0 ""
 
  # "Shown as"
  COS_SHOWN_AS:0 ""
@@ -853,6 +871,9 @@ l_language:
 
  # "With tiered bars on: the colours side by side instead of in layers, each as wide as its share of the maximum. A ship with twice its base hit points is half red, half orange at full health; one at 14,000% is mostly pink, magenta, purple and blue. The bar empties from the right. Hit points and shields only."
  SET_WITH_TIERED_BARS_ON_THE_COLOURS:0 ""
+
+ # "A mission's voiceover starts when you click the mission in Mission Control or in the missions window. Off: it starts with the button on the portrait."
+ SET_VOICEOVER_AUTOPLAY_INFO:0 ""
 
  # "Booster bars fill in colour layers: red to 50%, then a new colour every 50% to light blue at 550%, white at 750%, black at 1,000%. Off: one bar to 100%."
  SET_BOOSTER_BARS_FILL_IN_COLOUR_LAYERS:0 ""
