@@ -39,21 +39,6 @@ l_language:
  # "Dispatch is not in the game yet."
  ACHP_DISPATCH_IS_NOT_IN_THE_GAME:0 ""
 
- # "The Invasion Gate has no achievements of its own yet; its titles are on the Title page."
- ACHP_THE_INVASION_GATE_HAS_NO_ACHIEVEMENTS:0 ""
-
- # "Ice Meteoroids has no achievements of its own yet; its title is on the Title page."
- ACHP_ICE_METEOROIDS_HAS_NO_ACHIEVEMENTS_OF:0 ""
-
- # "Crazy Cubikon has no achievements of its own yet; its titles are on the Title page."
- ACHP_CRAZY_CUBIKON_HAS_NO_ACHIEVEMENTS_OF:0 ""
-
- # "Spaceball has no achievements of its own yet; its titles are on the Title page."
- ACHP_SPACEBALL_HAS_NO_ACHIEVEMENTS_OF_ITS:0 ""
-
- # "Sector Control has no achievements of its own yet; its title is on the Title page."
- ACHP_SECTOR_CONTROL_HAS_NO_ACHIEVEMENTS_OF:0 ""
-
  # "Earned $DATE$"
  ACHP_EARNED:0 ""
 
@@ -320,13 +305,13 @@ l_language:
  # "Base pickup (Plasmide, Scrap, Mucosum, Prismatium, Aurus)"
  ACC_BASE_PICKUP:0 ""
 
- # "Accolades: $N$ free Jump Credits for today."
- ACC_FREE_JUMP_CREDITS_zero:0 ""   # leave it empty if your language has no form of its own for this
- ACC_FREE_JUMP_CREDITS_one:0 ""   # leave it empty if your language has no form of its own for this
- ACC_FREE_JUMP_CREDITS_two:0 ""   # leave it empty if your language has no form of its own for this
- ACC_FREE_JUMP_CREDITS_few:0 ""   # leave it empty if your language has no form of its own for this
- ACC_FREE_JUMP_CREDITS_many:0 ""   # leave it empty if your language has no form of its own for this
- ACC_FREE_JUMP_CREDITS_other:0 ""   # every other number
+ # "You received $N$ Jump Credits (Accolades)"
+ ACC_FREE_JUMP_CREDITS_zero:1 ""   # leave it empty if your language has no form of its own for this
+ ACC_FREE_JUMP_CREDITS_one:1 ""   # leave it empty if your language has no form of its own for this
+ ACC_FREE_JUMP_CREDITS_two:1 ""   # leave it empty if your language has no form of its own for this
+ ACC_FREE_JUMP_CREDITS_few:1 ""   # leave it empty if your language has no form of its own for this
+ ACC_FREE_JUMP_CREDITS_many:1 ""   # leave it empty if your language has no form of its own for this
+ ACC_FREE_JUMP_CREDITS_other:1 ""   # every other number
 
  # "$COUNT$ pts"
  ACC_PTS:0 ""
@@ -1337,30 +1322,30 @@ l_language:
  # "a secret"
  TITLE_LOOK_SECRET:0 ""
 
- # "New title colour: $COLOUR$. Wear it from Settings > Cosmetics."
- ACH_NEW_COLOUR:0 ""
+ # "You received the title colour $COLOUR$"
+ ACH_NEW_COLOUR:1 ""
 
- # "$EVENT$: new title colours for your placing -- $COLOURS$. Wear them from Settings > Cosmetics."
- ACH_PLACE_COLOURS_OF_zero:0 ""   # leave it empty if your language has no form of its own for this
- ACH_PLACE_COLOURS_OF_one:0 ""   # leave it empty if your language has no form of its own for this
- ACH_PLACE_COLOURS_OF_two:0 ""   # leave it empty if your language has no form of its own for this
- ACH_PLACE_COLOURS_OF_few:0 ""   # leave it empty if your language has no form of its own for this
- ACH_PLACE_COLOURS_OF_many:0 ""   # leave it empty if your language has no form of its own for this
- ACH_PLACE_COLOURS_OF_other:0 ""   # every other number
+ # "$EVENT$: you received the title colours $COLOURS$"
+ ACH_PLACE_COLOURS_OF_zero:1 ""   # leave it empty if your language has no form of its own for this
+ ACH_PLACE_COLOURS_OF_one:1 ""   # leave it empty if your language has no form of its own for this
+ ACH_PLACE_COLOURS_OF_two:1 ""   # leave it empty if your language has no form of its own for this
+ ACH_PLACE_COLOURS_OF_few:1 ""   # leave it empty if your language has no form of its own for this
+ ACH_PLACE_COLOURS_OF_many:1 ""   # leave it empty if your language has no form of its own for this
+ ACH_PLACE_COLOURS_OF_other:1 ""   # every other number
 
- # "new title colours for your placing -- $COLOURS$. Wear them from Settings > Cosmetics."
- ACH_PLACE_COLOURS_zero:0 ""   # leave it empty if your language has no form of its own for this
- ACH_PLACE_COLOURS_one:0 ""   # leave it empty if your language has no form of its own for this
- ACH_PLACE_COLOURS_two:0 ""   # leave it empty if your language has no form of its own for this
- ACH_PLACE_COLOURS_few:0 ""   # leave it empty if your language has no form of its own for this
- ACH_PLACE_COLOURS_many:0 ""   # leave it empty if your language has no form of its own for this
- ACH_PLACE_COLOURS_other:0 ""   # every other number
+ # "you received the title colours $COLOURS$"
+ ACH_PLACE_COLOURS_zero:1 ""   # leave it empty if your language has no form of its own for this
+ ACH_PLACE_COLOURS_one:1 ""   # leave it empty if your language has no form of its own for this
+ ACH_PLACE_COLOURS_two:1 ""   # leave it empty if your language has no form of its own for this
+ ACH_PLACE_COLOURS_few:1 ""   # leave it empty if your language has no form of its own for this
+ ACH_PLACE_COLOURS_many:1 ""   # leave it empty if your language has no form of its own for this
+ ACH_PLACE_COLOURS_other:1 ""   # every other number
 
  # ", or "
  COS_OR:0 ""
 
- # "Title earned: $TITLE$ (now worn)"
- ACH_TITLE_EARNED_WORN:0 ""
+ # "Title earned: $TITLE$ (worn)"
+ ACH_TITLE_EARNED_WORN:1 ""
 
  # "Title earned: $TITLE$"
  ACH_TITLE_EARNED:0 ""
@@ -1368,28 +1353,28 @@ l_language:
  # "Achievement unlocked: $NAME$ (+$POINTS$ Accolade Points)"
  ACH_UNLOCKED:0 ""
 
- # "$COUNT$ achievements unlocked from your record (+$POINTS$ Accolade Points)"
- ACH_UNLOCKED_MANY:0 ""
+ # "$COUNT$ achievements unlocked (+$POINTS$ Accolade Points)"
+ ACH_UNLOCKED_MANY:1 ""
 
  # "$COUNT$ titles earned: $TITLES$"
  ACH_TITLES_EARNED:0 ""
 
  # monthly-ranking.js
 
- # "New title colour Platinum and title effect Shiny, yours to keep: wear them on any title from Settings > Cosmetics."
- MONTHLY_NEW_TITLE_COLOUR_PLATINUM_AND_TITLE:0 ""
+ # "You received the title colour Platinum and the title effect Shiny"
+ MONTHLY_NEW_TITLE_COLOUR_PLATINUM_AND_TITLE:1 ""
 
- # "Monthly Ranking, $MONTH$: $NAME$ ($COMPANY$) is General of Humankind; Generals of the Month: $GENERALS$."
- MONTHLY_GENERAL_OF_HUMANKIND_AND_GENERALS:0 ""
+ # "$MONTH$: $NAME$ ($COMPANY$) is General of Humankind. Generals: $GENERALS$."
+ MONTHLY_GENERAL_OF_HUMANKIND_AND_GENERALS:1 ""
 
- # "Monthly Ranking, $MONTH$: $NAME$ ($COMPANY$) is General of Humankind."
- MONTHLY_GENERAL_OF_HUMANKIND:0 ""
+ # "$MONTH$: $NAME$ ($COMPANY$) is General of Humankind."
+ MONTHLY_GENERAL_OF_HUMANKIND:1 ""
 
- # "Monthly Ranking, $MONTH$: nobody gained rank points."
- MONTHLY_NOBODY_GAINED_RANK_POINTS:0 ""
+ # "$MONTH$: nobody gained rank points."
+ MONTHLY_NOBODY_GAINED_RANK_POINTS:1 ""
 
- # "$NAME$ has held $TITLE$ for $MONTHS$ months running, and keeps it for good."
- MONTHLY_HAS_HELD_FOR_MONTHS_RUNNING:0 ""
+ # "$NAME$ keeps $TITLE$ for good: $MONTHS$ months running."
+ MONTHLY_HAS_HELD_FOR_MONTHS_RUNNING:1 ""
 
  # "$PLACE$ ($TITLE$)"
  MONTHLY_PLACE_AND_TITLE:0 ""
@@ -1400,11 +1385,8 @@ l_language:
  # "#$PLACE$ on the server"
  MONTHLY_PLACE_ON_THE_SERVER:0 ""
 
- # "You placed $PLACES$: +$TOKENS$ Champion Tokens."
- MONTHLY_YOU_PLACED_CHAMPION_TOKENS:0 ""
-
- # "The $DESIGN$ design is yours to keep: slot it on your Goliath in the hangar."
- MONTHLY_THE_DESIGN_IS_YOURS_TO_KEEP:0 ""
+ # "$PLACES$: you received $TOKENS$ Champion Tokens"
+ MONTHLY_YOU_PLACED_CHAMPION_TOKENS:1 ""
 
  # "The $DESIGN$ design."
  MONTHLY_THE_DESIGN:0 ""

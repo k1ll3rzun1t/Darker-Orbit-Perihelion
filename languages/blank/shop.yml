@@ -153,8 +153,8 @@ l_language:
  # "$EFFECT$ to keep, $COUNT$ of $ALL$"
  EVENT_FX_TO_KEEP_STEP:0 ""
 
- # "Bought with Event Vouchers: $ITEM$ for $PRICE$ ($LEFT$ left)."
- EVENT_BOUGHT_WITH_VOUCHERS:0 ""
+ # "Purchased $ITEM$ for $PRICE$ ($LEFT$ left)"
+ EVENT_BOUGHT_WITH_VOUCHERS:1 ""
 
  # shop.js
 
@@ -257,11 +257,11 @@ l_language:
  # "Level"
  SHOP_LEVEL:0 ""
 
- # "Purchase Failed: $REASON$"
- SHOP_PURCHASE_FAILED:0 ""
+ # "Purchase failed: $REASON$"
+ SHOP_PURCHASE_FAILED:1 ""
 
- # "Purchase Failed: Your drone bay is full!"
- SHOP_DRONE_BAY_FULL:0 ""
+ # "Purchase failed: your drone bay is full!"
+ SHOP_DRONE_BAY_FULL:1 ""
 
  # "Buy $WHAT$ for $PRICE$?"
  SHOP_BUY_WHAT:0 ""
@@ -272,11 +272,11 @@ l_language:
  # "Contains: $ITEMS$."
  SHOP_CONTAINS:0 ""
 
- # "You already own the $ITEM$: not given again."
- SHOP_OWNED_NOT_GIVEN:0 ""
+ # "You already own the $ITEM$."
+ SHOP_OWNED_NOT_GIVEN:1 ""
 
- # "The $ITEM$ is yours: wear it from the shipyard."
- SHOP_DESIGN_YOURS:0 ""
+ # "You received the $ITEM$"
+ SHOP_DESIGN_YOURS:1 ""
 
  # "Coming Soon!"
  SHOP_COMING_SOON:0 ""
@@ -293,41 +293,41 @@ l_language:
  # "$ITEM$ can only be bought once."
  SHOP_ONLY_ONCE:0 ""
 
- # "The Super Booster is sold on Super Booster Day only - see the event calendar."
- SHOP_SUPER_BOOSTER_DAY_ONLY:0 ""
+ # "The Super Booster is sold on Super Booster Day only."
+ SHOP_SUPER_BOOSTER_DAY_ONLY:1 ""
 
  # "$ITEM$ is not sold today."
  SHOP_NOT_TODAY:0 ""
 
- # "Insufficient Jackpot to purchase $ITEM$!"
- SHOP_NO_JACKPOT:0 ""
+ # "Not enough Jackpot for $ITEM$!"
+ SHOP_NO_JACKPOT:1 ""
 
  # "Buy $WHAT$ for $AMOUNT$ Jackpot?"
  SHOP_BUY_WHAT_JACKPOT:0 ""
 
- # "Successfully purchased $AMOUNT$x $ITEM$ for $COST$"
- SHOP_PURCHASED_SOME:0 ""
+ # "Purchased $AMOUNT$x $ITEM$ for $COST$"
+ SHOP_PURCHASED_SOME:1 ""
 
- # "Premium Package: Premium, Rebate, Doubler and Weekly Uridium active for $WEEKS$ weeks!"
- SHOP_PACKAGE_ACTIVE:0 ""
+ # "Premium Package active for $WEEKS$ weeks!"
+ SHOP_PACKAGE_ACTIVE:1 ""
 
- # "Premium Package: Premium, Rebate, Doubler and Weekly Uridium active for $WEEKS$ weeks! First 10,000 U. deposited."
- SHOP_PACKAGE_ACTIVE_PAID:0 ""
+ # "Premium Package active for $WEEKS$ weeks! You received 10,000 Uridium"
+ SHOP_PACKAGE_ACTIVE_PAID:1 ""
 
- # "Super Booster: DMG-B02, SHD-B02 and HP-B02 for $HOURS$ hours."
- SHOP_SUPER_BOOSTER_ON:0 ""
+ # "Super Booster active for $HOURS$ h."
+ SHOP_SUPER_BOOSTER_ON:1 ""
 
  # "UAP extended."
  SHOP_UAP_EXTENDED:0 ""
 
- # "UAP Activated! 10,000 U. allowance deposited."
- SHOP_UAP_ACTIVATED:0 ""
+ # "UAP active: you received 10,000 Uridium"
+ SHOP_UAP_ACTIVATED:1 ""
 
- # "Purchased $AMOUNT$ Uridium. (x$TIMES$ Event Active!)"
- SHOP_PURCHASED_URIDIUM_EVENT:0 ""
+ # "You received $AMOUNT$ Uridium (x$TIMES$ event)"
+ SHOP_PURCHASED_URIDIUM_EVENT:1 ""
 
- # "Purchased $AMOUNT$ Uridium."
- SHOP_PURCHASED_URIDIUM:0 ""
+ # "You received $AMOUNT$ Uridium"
+ SHOP_PURCHASED_URIDIUM:1 ""
 
  # "Last $N$ auctions"
  AUCTION_LAST_zero:0 ""   # leave it empty if your language has no form of its own for this
@@ -361,14 +361,14 @@ l_language:
  # "(You)"
  AUCTION_YOU:0 ""
 
- # "Hour rolled over! Processing Hourly Auctions..."
- AUCTION_HOUR_OVER:0 ""
+ # "The hourly auctions are over."
+ AUCTION_HOUR_OVER:1 ""
 
- # "Day rolled over! Processing Daily Auctions..."
- AUCTION_DAY_OVER:0 ""
+ # "The daily auctions are over."
+ AUCTION_DAY_OVER:1 ""
 
- # "Week rolled over! Processing Weekly Auctions..."
- AUCTION_WEEK_OVER:0 ""
+ # "The weekly auctions are over."
+ AUCTION_WEEK_OVER:1 ""
 
  # "Bid placed"
  AUCTION_BID_PLACED:0 ""
@@ -376,71 +376,71 @@ l_language:
  # "Bid refused"
  AUCTION_BID_REFUSED:0 ""
 
- # "$ITEM$ has just been bought outright. Your bid was not placed."
- AUCTION_LOT_SOLD:0 ""
+ # "$ITEM$ has just been sold: bid not placed."
+ AUCTION_LOT_SOLD:1 ""
 
- # "Insufficient Credits to place this bid! It needs up to $COST$ C.; you have $CREDITS$ C."
- AUCTION_NO_CREDITS_UP_TO:0 ""
+ # "Not enough Credits: this bid needs up to $COST$ C."
+ AUCTION_NO_CREDITS_UP_TO:1 ""
 
- # "Bid too low! The minimum bid on $ITEM$ is $AMOUNT$ C."
- AUCTION_BID_TOO_LOW:0 ""
+ # "Bid too low: at least $AMOUNT$ C. for $ITEM$."
+ AUCTION_BID_TOO_LOW:1 ""
 
- # "Your bid on $ITEM$ is now $AMOUNT$ C. ($MORE$ C. more). You are still the highest bidder."
- AUCTION_BID_RAISED:0 ""
+ # "Your bid on $ITEM$ is now $AMOUNT$ C."
+ AUCTION_BID_RAISED:1 ""
 
- # "Bid placed on $ITEM$: $AMOUNT$ C. You are the highest bidder."
- AUCTION_BID_PLACED_ON:0 ""
+ # "Bid placed on $ITEM$: $AMOUNT$ C."
+ AUCTION_BID_PLACED_ON:1 ""
 
- # "Select a lot to bid on first."
- AUCTION_SELECT_LOT:0 ""
+ # "Select a lot first."
+ AUCTION_SELECT_LOT:1 ""
 
- # "Insufficient Credits to place this bid! It needs up to $COST$ C.; you have $CREDITS$ C. beside the bid you just placed."
- AUCTION_NO_CREDITS_BESIDE:0 ""
+ # "Not enough Credits: this bid needs up to $COST$ C."
+ AUCTION_NO_CREDITS_BESIDE:1 ""
 
- # "Insufficient Credits to place this bid! It needs $COST$ C.; you have $CREDITS$ C."
- AUCTION_NO_CREDITS:0 ""
+ # "Not enough Credits: this bid needs $COST$ C."
+ AUCTION_NO_CREDITS:1 ""
 
- # "Bid of $AMOUNT$ C. successfully placed on $ITEM$. You are the highest bidder."
- AUCTION_BID_OF:0 ""
+ # "Bid placed on $ITEM$: $AMOUNT$ C."
+ AUCTION_BID_OF:1 ""
 
- # "Insufficient Uridium for Instant Buy!"
- AUCTION_NO_URIDIUM:0 ""
+ # "Not enough Uridium!"
+ AUCTION_NO_URIDIUM:1 ""
 
- # "Successfully purchased $ITEM$ for $COST$"
- AUCTION_PURCHASED:0 ""
+ # "Purchased $ITEM$ for $COST$"
+ AUCTION_PURCHASED:1 ""
 
- # "Auction Ended! You won $ITEM$, but it could not engage ($REASON$). $AMOUNT$ Credits refunded."
- AUCTION_WON_NO_CLOAK:0 ""
+ # "$ITEM$ could not engage ($REASON$): $AMOUNT$ C. refunded."
+ AUCTION_WON_NO_CLOAK:1 ""
 
- # "Auction Ended! You already own $ITEM$. $AMOUNT$ Credits refunded."
- AUCTION_WON_OWNED:0 ""
+ # "$ITEM$ already owned: $AMOUNT$ C. refunded."
+ AUCTION_WON_OWNED:1 ""
 
- # "Auction Ended! You won $ITEM$, but it could not be delivered. $AMOUNT$ Credits refunded."
- AUCTION_WON_NOT_DELIVERED:0 ""
+ # "$ITEM$ could not be delivered: $AMOUNT$ C. refunded."
+ AUCTION_WON_NOT_DELIVERED:1 ""
 
- # "Auction Ended! You won: $ITEM$."
- AUCTION_WON:0 ""
+ # "Auction won: you received $ITEM$"
+ AUCTION_WON:1 ""
 
- # "Cloaking Device purchased and used: your ship was already cloaked."
- CLOAK_BOUGHT_USED:0 ""
+ # "Cloaking Device used: already cloaked."
+ CLOAK_BOUGHT_USED:1 ""
 
- # "Cloaking Device purchased and instantly engaged!"
- CLOAK_BOUGHT:0 ""
+ # "Cloaking Device engaged!"
+ CLOAK_BOUGHT:1 ""
 
- # "Cloaking Device won and used: your ship was already cloaked."
- CLOAK_WON_USED:0 ""
+ # "Cloaking Device used: already cloaked."
+ CLOAK_WON_USED:1 ""
 
- # "Cloaking Device won and instantly engaged!"
- CLOAK_WON:0 ""
+ # "Cloaking Device engaged!"
+ CLOAK_WON:1 ""
 
- # "Cloaking Device delivered and used: your ship was already cloaked."
- CLOAK_DELIVERED_USED:0 ""
+ # "Cloaking Device used: already cloaked."
+ CLOAK_DELIVERED_USED:1 ""
 
- # "Cloaking Device delivered and instantly engaged!"
- CLOAK_DELIVERED:0 ""
+ # "Cloaking Device engaged!"
+ CLOAK_DELIVERED:1 ""
 
- # "Battle station modules go to your clan -- join one before bidding."
- AUCTION_MODULES_NEED_CLAN:0 ""
+ # "Join a clan before bidding on station modules."
+ AUCTION_MODULES_NEED_CLAN:1 ""
 
  # "No free drone bay for the $ITEM$."
  AUCTION_NO_DRONE_BAY:0 ""
@@ -460,8 +460,8 @@ l_language:
  # "$ITEM$ won by $PILOT$ for $COST$"
  AUCTION_WON_BY:0 ""
 
- # "You were outbid on $ITEM$! $AMOUNT$ C. refunded."
- AUCTION_OUTBID:0 ""
+ # "Outbid on $ITEM$: $AMOUNT$ C. refunded."
+ AUCTION_OUTBID:1 ""
 
  # "Filter"
  AUCTION_FILTER:0 ""
@@ -469,25 +469,25 @@ l_language:
  # "All Items"
  AUCTION_ALL_ITEMS:0 ""
 
- # "Your UAP subscription has expired."
- SHOP_UAP_EXPIRED:0 ""
+ # "Your UAP has expired."
+ SHOP_UAP_EXPIRED:1 ""
 
- # "UAP: 10,000 Uridium weekly allowance deposited!"
- SHOP_UAP_PAID:0 ""
+ # "UAP: you received 10,000 Uridium"
+ SHOP_UAP_PAID:1 ""
 
- # "Daily Salary: Received $AMOUNT$ J. (Loyalty: Day $DAY$/28)"
- SALARY_RECEIVED:0 ""
+ # "You received $AMOUNT$ J. (salary, day $DAY$/28)"
+ SALARY_RECEIVED:1 ""
 
- # "Daily Salary: Outlaws (Rank 0) do not receive a company salary!"
- SALARY_OUTLAW:0 ""
+ # "Outlaws receive no company salary."
+ SALARY_OUTLAW:1 ""
 
- # "WARNING: Company changed. Loyalty Salary reset to Day 1."
- SALARY_COMPANY_CHANGED:0 ""
+ # "Company changed: loyalty salary back to day 1."
+ SALARY_COMPANY_CHANGED:1 ""
 
  # ai-auction.js
 
- # "You bought $ITEM$ outright, so your bid on it was returned: $AMOUNT$ C."
- AUCTION_BID_BACK:0 ""
+ # "Your bid on $ITEM$ was returned: $AMOUNT$ C."
+ AUCTION_BID_BACK:1 ""
 
  # "Starter drone with one slot."
  SHOP_ABOUT_BD_01_F:0 ""

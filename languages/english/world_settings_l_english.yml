@@ -536,6 +536,8 @@ l_english:
  WR_DLC_IDB_AMMO_ABOUT:0 "The climbing laser battery."
  WR_DLC_PRC_BOOSTERS:0 "PRC Boosters"
  WR_DLC_PRC_BOOSTERS_ABOUT:0 "The Special Probability Boosters."
+ WR_DLC_SKYLAB_MODULES:0 "Skylab Modules"
+ WR_DLC_SKYLAB_MODULES_ABOUT:0 "The Trade Module sells goods from the Skylab. The Platinoid Sifter makes a little Palladium and Osmium."
  WR_NONE_AI_SPARE:0 "None"
  WR_NONE_FRIEND_PEACE:0 "Off"
  WR_NONE_FRIEND_GIFT_DAYS:0 "Never"

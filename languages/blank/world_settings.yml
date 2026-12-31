@@ -1621,6 +1621,12 @@ l_language:
  # "The Special Probability Boosters."
  WR_DLC_PRC_BOOSTERS_ABOUT:0 ""
 
+ # "Skylab Modules"
+ WR_DLC_SKYLAB_MODULES:0 ""
+
+ # "The Trade Module sells goods from the Skylab. The Platinoid Sifter makes a little Palladium and Osmium."
+ WR_DLC_SKYLAB_MODULES_ABOUT:0 ""
+
  # "None"
  WR_NONE_AI_SPARE:0 ""
 

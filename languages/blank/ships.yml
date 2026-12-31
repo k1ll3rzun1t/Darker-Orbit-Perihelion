@@ -427,8 +427,8 @@ l_language:
  # "Trade Module"
  SKYLAB_TRADE_MODULE:0 ""
 
- # "Plat-Line Sifter"
- SKYLAB_PLAT_LINE_SIFTER:0 ""
+ # "Platinoid Sifter"
+ SKYLAB_PLAT_LINE_SIFTER:1 ""
 
  # "Assembly"
  ASSEMBLY_ASSEMBLY:0 ""
@@ -607,8 +607,8 @@ l_language:
  # "Trade Module:"
  SKYLAB_BUILD_TRADE_MODULE:0 ""
 
- # "Plat-Line Sifter:"
- SKYLAB_BUILD_PLAT_LINE_SIFTER:0 ""
+ # "Platinoid Sifter:"
+ SKYLAB_BUILD_PLAT_LINE_SIFTER:1 ""
 
  # "Xeno Module:"
  SKYLAB_BUILD_XENO_MODULE:0 ""
@@ -798,6 +798,9 @@ l_language:
  # "Left over when it ends: $COUNT$ honour each."
  ASSEMBLY_LEFT_OVER:0 ""
 
+ # "The Eternal Gate."
+ ASSEMBLY_THE_ETERNAL_GATE:0 ""
+
  # "Not yet obtainable."
  ASSEMBLY_NOT_YET_OBTAINABLE:0 ""
 
@@ -924,11 +927,11 @@ l_language:
  # "Assembly"
  WINDOW_ASSEMBLY:0 ""
 
- # "$MODULE$ recycled: $COUNT$ Unstable Shards."
- ASSEMBLY_RECYCLED:0 ""
+ # "You received $COUNT$ Unstable Shards ($MODULE$)"
+ ASSEMBLY_RECYCLED:1 ""
 
- # "$MODULE$ is installed on a ship: uninstall it in the hangar to recycle it."
- ASSEMBLY_IS_INSTALLED:0 ""
+ # "$MODULE$ is installed: uninstall it to recycle it."
+ ASSEMBLY_IS_INSTALLED:1 ""
 
  # inv-status.js
 
@@ -1245,6 +1248,79 @@ l_language:
  MODULE_UPGRADES_GO_many:0 ""   # leave it empty if your language has no form of its own for this
  MODULE_UPGRADES_GO_other:0 ""   # every other number
 
+ # skylab-modules-window.js
+
+ # "Prometium"
+ ITEM_PROMETIUM:0 ""
+
+ # "Endurium"
+ ITEM_ENDURIUM:0 ""
+
+ # "Terbium"
+ ITEM_TERBIUM:0 ""
+
+ # "Prometid"
+ ITEM_PROMETID:0 ""
+
+ # "Duranium"
+ ITEM_DURANIUM:0 ""
+
+ # "Promerium"
+ ITEM_PROMERIUM:0 ""
+
+ # "Seprom"
+ ITEM_SEPROM:0 ""
+
+ # "Left today"
+ SKM_LEFT_TODAY:0 ""
+
+ # "Price"
+ SKM_PRICE:0 ""
+
+ # "All"
+ SKM_ALL:0 ""
+
+ # "Sell"
+ SKM_SELL:0 ""
+
+ # "An hour"
+ SKM_AN_HOUR:0 ""
+
+ # "Palladium ($PERCENT$%)"
+ SKM_PALLADIUM_SHARE:0 ""
+
+ # "Osmium ($PERCENT$%)"
+ SKM_OSMIUM_SHARE:0 ""
+
+ # "The Transport Module ships both to your hold."
+ SKM_SHIP_THEM:0 ""
+
+ # "$COUNT$ Credits"
+ SKM_CREDITS:0 ""
+
+ # "$COUNT$ Palladium"
+ SKM_PALLADIUM:0 ""
+
+ # "What this module can still sell today. Each level adds $COUNT$."
+ SKM_TIP_LEFT:0 ""
+
+ # "$SHARE$% of the trade station's price, with Palladium on top. Once the day's Palladium is earned: $AFTER$%."
+ SKM_TIP_PRICE:0 ""
+
+ # "1 for every $WORTH$ Credits' worth of goods, at most $COUNT$ a day. It goes to the silo."
+ SKM_TIP_PALLADIUM:0 ""
+
+ # skylab-modules.js
+
+ # "The Trade Module cannot sell that much today."
+ SKYLAB_TRADE_NO:0 ""
+
+ # "You received $CREDITS$ Credits and $COUNT$ Palladium"
+ SKYLAB_TRADED_BOTH:0 ""
+
+ # "You received $AMOUNT$ Credits"
+ LOG_RECEIVED_CREDITS:0 ""
+
  # assembly-data.js
 
  # "An elite battle drone assembled from 45 Apis parts. Only one can be owned at a time."
@@ -1267,8 +1343,8 @@ l_language:
  # "the mission \"Edges of Reality\""
  ASSEMBLY_MISSION_EDGES:0 ""
 
- # "Assembly: $NAME$ unlocked - a new recipe can be built."
- ASSEMBLY_UNLOCKED:0 ""
+ # "New Assembly recipe: $NAME$."
+ ASSEMBLY_UNLOCKED:1 ""
 
  # "Green Booty Key"
  ASSEMBLY_GREEN_KEY:0 ""
@@ -1309,8 +1385,8 @@ l_language:
  # "Not enough materials"
  ASSEMBLY_NOT_ENOUGH_MATERIALS:0 ""
 
- # "Assembly: cannot build $NAME$ - $WHY$."
- ASSEMBLY_CANNOT_BUILD:0 ""
+ # "Cannot build $NAME$: $WHY$."
+ ASSEMBLY_CANNOT_BUILD:1 ""
 
  # "not available"
  ASSEMBLY_NOT_AVAILABLE:0 ""
@@ -1321,11 +1397,11 @@ l_language:
  # "$COUNT$x $LASER$ (level $LEVELS$)"
  ASSEMBLY_USED_LASER:0 ""
 
- # "Assembly: building $COUNT$x $NAME$."
- ASSEMBLY_BUILDING_NOW:0 ""
+ # "Building $COUNT$x $NAME$."
+ ASSEMBLY_BUILDING_NOW:1 ""
 
- # "Assembly: used $ITEMS$."
- ASSEMBLY_USED:0 ""
+ # "Used $ITEMS$."
+ ASSEMBLY_USED:1 ""
 
  # "Join a clan to receive station modules"
  ASSEMBLY_JOIN_CLAN:0 ""
@@ -1333,17 +1409,17 @@ l_language:
  # "Battle stations have not loaded yet"
  ASSEMBLY_STATIONS_NOT_LOADED:0 ""
 
- # "Assembly: no room for $COUNT$ more $NAME$ - the materials were returned."
- ASSEMBLY_NO_ROOM:0 ""
+ # "No room for $COUNT$ more $NAME$: materials returned."
+ ASSEMBLY_NO_ROOM:1 ""
 
- # "Assembly: $NAME$ is waiting - $WHY$."
- ASSEMBLY_WAITING:0 ""
+ # "$NAME$ is waiting: $WHY$."
+ ASSEMBLY_WAITING:1 ""
 
- # "Assembly: collected $COUNT$x $NAME$."
- ASSEMBLY_COLLECTED:0 ""
+ # "You received $COUNT$ $NAME$"
+ ASSEMBLY_COLLECTED:1 ""
 
- # "Assembly: cannot upgrade - $WHY$."
- ASSEMBLY_CANNOT_UPGRADE:0 ""
+ # "Cannot upgrade: $WHY$."
+ ASSEMBLY_CANNOT_UPGRADE:1 ""
 
  # "item not found"
  ASSEMBLY_ITEM_NOT_FOUND:0 ""
@@ -1357,23 +1433,23 @@ l_language:
  # "not enough resources"
  ASSEMBLY_NOT_ENOUGH_RESOURCES:0 ""
 
- # "Assembly: upgrading $ITEM$ to level $LEVEL$."
- ASSEMBLY_UPGRADING_TO:0 ""
+ # "Upgrading $ITEM$ to level $LEVEL$."
+ ASSEMBLY_UPGRADING_TO:1 ""
 
- # "Assembly: $ITEM$ is now $RARITY$!"
- ASSEMBLY_NOW_RARITY:0 ""
+ # "$ITEM$ is now $RARITY$!"
+ ASSEMBLY_NOW_RARITY:1 ""
 
  # "it cannot get any better"
  ASSEMBLY_NOTHING_TO_GAIN:0 ""
 
- # "Assembly: the $ITEM$ being upgraded is gone."
- ASSEMBLY_UPGRADED_IS_GONE:0 ""
+ # "The $ITEM$ being upgraded is gone."
+ ASSEMBLY_UPGRADED_IS_GONE:1 ""
 
- # "Assembly: $ITEM$ upgraded to level $LEVEL$."
- ASSEMBLY_UPGRADED:0 ""
+ # "$ITEM$ upgraded to level $LEVEL$."
+ ASSEMBLY_UPGRADED:1 ""
 
- # "Assembly: cannot skip - $WHY$."
- ASSEMBLY_CANNOT_SKIP:0 ""
+ # "Cannot skip: $WHY$."
+ ASSEMBLY_CANNOT_SKIP:1 ""
 
  # "that item is not upgrading"
  ASSEMBLY_THAT_ITEM_IS_NOT_UPGRADING:0 ""
@@ -1381,17 +1457,17 @@ l_language:
  # "not enough Isochronate"
  ASSEMBLY_NOT_ENOUGH_ISOCHRONATE:0 ""
 
- # "Assembly: $ITEM$ level $LEVEL$ finished with $COUNT$ Isochronate - ready to collect."
- ASSEMBLY_FINISHED_WITH:0 ""
+ # "$ITEM$ level $LEVEL$ is ready to collect."
+ ASSEMBLY_FINISHED_WITH:1 ""
 
- # "Assembly: the $ITEM$ upgrade to level $LEVEL$ was lost with $STATION$."
- ASSEMBLY_UPGRADE_LOST:0 ""
+ # "The $ITEM$ upgrade was lost with $STATION$."
+ ASSEMBLY_UPGRADE_LOST:1 ""
 
- # "Assembly: $NAME$ is ready to collect."
- ASSEMBLY_READY:0 ""
+ # "$NAME$ is ready to collect."
+ ASSEMBLY_READY:1 ""
 
- # "Assembly: $ITEM$ level $LEVEL$ is ready to collect."
- ASSEMBLY_LEVEL_READY:0 ""
+ # "$ITEM$ level $LEVEL$ is ready to collect."
+ ASSEMBLY_LEVEL_READY:1 ""
 
  # hangar-configs.js
 
@@ -1422,8 +1498,8 @@ l_language:
  # "Save here"
  BUILDS_SAVE_HERE:0 ""
 
- # "Saved \"$NAME$\" to $SHIP$ slot $SLOT$ ($COUNT$ items)."
- BUILDS_SAVED_TO_SLOT_ITEMS:0 ""
+ # "Saved \"$NAME$\" to $SHIP$ slot $SLOT$."
+ BUILDS_SAVED_TO_SLOT_ITEMS:1 ""
 
  # "Clear"
  BUILDS_CLEAR:0 ""
@@ -1464,8 +1540,8 @@ l_language:
  # "Transfer Equipment"
  BUILDS_TRANSFER_EQUIPMENT:0 ""
 
- # "Transferred $COUNT$ item(s) to the $SHIP$ and made it active."
- BUILDS_TRANSFERRED:0 ""
+ # "Transferred $COUNT$ item(s): the $SHIP$ is active."
+ BUILDS_TRANSFERRED:1 ""
 
  # "$COUNT$ to sell: $CREDITS$ Credits"
  BUILDS_TO_SELL:0 ""
@@ -1479,8 +1555,8 @@ l_language:
  # "Unequip an item before selling it."
  BUILDS_UNEQUIP_AN_ITEM_BEFORE_SELLING_IT:0 ""
 
- # "That item is being upgraded in the Assembly."
- BUILDS_THAT_ITEM_IS_BEING_UPGRADED_IN:0 ""
+ # "That item is being upgraded."
+ BUILDS_THAT_ITEM_IS_BEING_UPGRADED_IN:1 ""
 
  # "Sell"
  BUILDS_SELL:0 ""
@@ -1504,21 +1580,21 @@ l_language:
  # "Total: $SUM$ Credits"
  BUILDS_TOTAL_CREDITS:0 ""
 
- # "Sold $N$ items for $CREDITS$ Credits."
- BUILDS_SOLD_ITEMS_FOR_CREDITS_zero:0 ""   # leave it empty if your language has no form of its own for this
- BUILDS_SOLD_ITEMS_FOR_CREDITS_one:0 ""   # leave it empty if your language has no form of its own for this
- BUILDS_SOLD_ITEMS_FOR_CREDITS_two:0 ""   # leave it empty if your language has no form of its own for this
- BUILDS_SOLD_ITEMS_FOR_CREDITS_few:0 ""   # leave it empty if your language has no form of its own for this
- BUILDS_SOLD_ITEMS_FOR_CREDITS_many:0 ""   # leave it empty if your language has no form of its own for this
- BUILDS_SOLD_ITEMS_FOR_CREDITS_other:0 ""   # every other number
+ # "You received $CREDITS$ Credits for $N$ items"
+ BUILDS_SOLD_ITEMS_FOR_CREDITS_zero:1 ""   # leave it empty if your language has no form of its own for this
+ BUILDS_SOLD_ITEMS_FOR_CREDITS_one:1 ""   # leave it empty if your language has no form of its own for this
+ BUILDS_SOLD_ITEMS_FOR_CREDITS_two:1 ""   # leave it empty if your language has no form of its own for this
+ BUILDS_SOLD_ITEMS_FOR_CREDITS_few:1 ""   # leave it empty if your language has no form of its own for this
+ BUILDS_SOLD_ITEMS_FOR_CREDITS_many:1 ""   # leave it empty if your language has no form of its own for this
+ BUILDS_SOLD_ITEMS_FOR_CREDITS_other:1 ""   # every other number
 
  # pet-ui-mechanics.js
 
- # "P.E.T. Gear active: $GEAR$"
- PET_GEAR_ACTIVE:0 ""
+ # "P.E.T. gear: $GEAR$"
+ PET_GEAR_ACTIVE:1 ""
 
- # "P.E.T. Gear is currently on cooldown!"
- PET_GEAR_COOLING:0 ""
+ # "P.E.T. gear is cooling down!"
+ PET_GEAR_COOLING:1 ""
 
  # "Back"
  BACK:0 ""
@@ -1526,8 +1602,8 @@ l_language:
  # "Locating: $TARGET$"
  PET_LOCATING:0 ""
 
- # "P.E.T. Locator locked on: $TARGET$"
- PET_LOCKED_ON:0 ""
+ # "P.E.T. locked on: $TARGET$"
+ PET_LOCKED_ON:1 ""
 
  # "No aliens here right now"
  PET_NO_ALIENS:0 ""
@@ -1538,38 +1614,38 @@ l_language:
  # "$TARGET$ (none here)"
  PET_NONE_HERE:0 ""
 
- # "Kamikaze Detonated! Dealing up to $DAMAGE$ splash damage!"
- PET_KAMIKAZE_DEALT:0 ""
+ # "Kamikaze: up to $DAMAGE$ splash damage!"
+ PET_KAMIKAZE_DEALT:1 ""
 
- # "Sacrificial Flame: Transferred $SHIELD$ shield energy!"
- PET_FLAME_GAVE:0 ""
+ # "Sacrificial Flame: +$SHIELD$ shield."
+ PET_FLAME_GAVE:1 ""
 
  # "P.E.T. Deactivated."
  PET_DEACTIVATED:0 ""
 
- # "Not enough fuel to launch P.E.T."
- PET_NO_FUEL:0 ""
+ # "Not enough fuel to launch the P.E.T."
+ PET_NO_FUEL:1 ""
 
  # "P.E.T. Activated."
  PET_ACTIVATED:0 ""
 
- # "Insufficient Uridium to repair P.E.T."
- PET_NO_URIDIUM_REPAIR:0 ""
+ # "Not enough Uridium to repair the P.E.T."
+ PET_NO_URIDIUM_REPAIR:1 ""
 
- # "P.E.T. Repaired (Free for Premium)."
- PET_REPAIRED_FREE:0 ""
+ # "P.E.T. repaired (free)."
+ PET_REPAIRED_FREE:1 ""
 
- # "P.E.T. Repaired."
- PET_REPAIRED:0 ""
+ # "P.E.T. repaired."
+ PET_REPAIRED:1 ""
 
- # "Cannot refuel: P.E.T. fuel tank is almost full!"
- PET_TANK_FULL:0 ""
+ # "The P.E.T. fuel tank is almost full!"
+ PET_TANK_FULL:1 ""
 
- # "Insufficient Uridium to purchase fuel."
- PET_NO_URIDIUM_FUEL:0 ""
+ # "Not enough Uridium for fuel."
+ PET_NO_URIDIUM_FUEL:1 ""
 
- # "1,000 units of P.E.T. Fuel purchased."
- PET_FUEL_BOUGHT:0 ""
+ # "You received 1,000 P.E.T. Fuel"
+ PET_FUEL_BOUGHT:1 ""
 
  # "Type a name first."
  COS_TYPE_A_NAME_FIRST:0 ""
@@ -1592,11 +1668,11 @@ l_language:
  # "Not enough Uridium."
  COS_NOT_ENOUGH_URIDIUM:0 ""
 
- # "Your P.E.T. is now called $NAME$ ($COS_FIG$ Uridium)."
- COS_YOUR_P_E_T_IS_NOW:0 ""
+ # "Your P.E.T. is now called $NAME$."
+ COS_YOUR_P_E_T_IS_NOW:1 ""
 
- # "P.E.T. Quick-Command: $GEAR$"
- PET_QUICK_COMMAND:0 ""
+ # "P.E.T. gear: $GEAR$"
+ PET_QUICK_COMMAND:1 ""
 
  # "No P.E.T."
  PET_NONE:0 ""
@@ -1660,11 +1736,11 @@ l_language:
  # "No $ORE$ left in the hold."
  REFINERY_NONE_LEFT:0 ""
 
- # "Upgraded $EQUIPMENT$ with $COUNT$ Minutes of $ORE$."
- REFINERY_UPGRADED_MINUTES:0 ""
+ # "$EQUIPMENT$: $COUNT$ minutes of $ORE$."
+ REFINERY_UPGRADED_MINUTES:1 ""
 
- # "Upgraded $EQUIPMENT$ with $COUNT$ Rounds of $ORE$."
- REFINERY_UPGRADED_ROUNDS:0 ""
+ # "$EQUIPMENT$: $COUNT$ rounds of $ORE$."
+ REFINERY_UPGRADED_ROUNDS:1 ""
 
  # "$COUNT$ Rounds"
  REFINERY_ROUNDS:0 ""
@@ -1672,8 +1748,8 @@ l_language:
  # "$COUNT$ Mins"
  REFINERY_MINS:0 ""
 
- # "$EQUIPMENT$ mineral boost has expired!"
- REFINERY_EXPIRED:0 ""
+ # "$EQUIPMENT$: mineral boost expired!"
+ REFINERY_EXPIRED:1 ""
 
  # "$LIST$ or $LAST$"
  REFINERY_ONE_OF:0 ""
@@ -1681,8 +1757,8 @@ l_language:
  # "nothing"
  REFINERY_NOTHING:0 ""
 
- # "$ORE$ can only be applied to $EQUIPMENT$."
- REFINERY_ONLY_FOR:0 ""
+ # "$ORE$ is for $EQUIPMENT$ only."
+ REFINERY_ONLY_FOR:1 ""
 
  # ship-warp.js
 
@@ -1728,8 +1804,8 @@ l_language:
  # "Not during a jump."
  WARP_NOT_DURING_A_JUMP:0 ""
 
- # "Warp to your $SHIP$ in $SECONDS$ seconds. Please do not move."
- WARP_WARP_TO_YOUR_IN_SECONDS_PLEASE:0 ""
+ # "Warp to your $SHIP$ in $SECONDS$ s: do not move."
+ WARP_WARP_TO_YOUR_IN_SECONDS_PLEASE:1 ""
 
  # "You left the map."
  WARP_YOU_LEFT_THE_MAP:0 ""
@@ -1752,8 +1828,8 @@ l_language:
  # "The server refused it."
  WARP_THE_SERVER_REFUSED_IT:0 ""
 
- # "Warp complete: you are flying your $SHIP$$PRICE$."
- WARP_COMPLETE:0 ""
+ # "You are flying your $SHIP$$PRICE$."
+ WARP_COMPLETE:1 ""
 
  # "1 Jump Credit"
  WARP_1_JUMP_CREDIT:0 ""
@@ -1889,11 +1965,11 @@ l_language:
  # "$AMOUNT$ Uridium"
  PRICE_URIDIUM:0 ""
 
- # "You have received $AMOUNT$ x $ITEM$."
- LOG_YOU_HAVE_RECEIVED_SOME:0 ""
+ # "You received $AMOUNT$ $ITEM$"
+ LOG_YOU_HAVE_RECEIVED_SOME:1 ""
 
- # "You have received $ITEM$."
- LOG_YOU_HAVE_RECEIVED:0 ""
+ # "You received $ITEM$"
+ LOG_YOU_HAVE_RECEIVED:1 ""
 
  # "Delete Configuration"
  SHIP_DELETE_CONFIGURATION:0 ""
@@ -2003,8 +2079,8 @@ l_language:
  # "You can only equip one Slot Expander CPU per configuration."
  SHIP_YOU_CAN_ONLY_EQUIP_ONE_SLOT:0 ""
 
- # "Only Lasers or Generators can be installed in Drone Universal slots."
- SHIP_DRONE_SLOTS_TAKE:0 ""
+ # "Drone slots take Lasers or Generators only."
+ SHIP_DRONE_SLOTS_TAKE:1 ""
 
  # "Only Drone Designs can be installed in these slots."
  SHIP_ONLY_DRONE_DESIGNS_CAN_BE_INSTALLED:0 ""
@@ -2036,8 +2112,8 @@ l_language:
  # "This slot is locked. You must purchase it first."
  SHIP_SLOT_LOCKED:0 ""
 
- # "Configuration $CONFIG$ wiped successfully."
- SHIP_CONFIGURATION_WIPED_SUCCESSFULLY:0 ""
+ # "Configuration $CONFIG$ wiped."
+ SHIP_CONFIGURATION_WIPED_SUCCESSFULLY:1 ""
 
  # "Damage: $PERCENT$% / 100%"
  SHIP_DRONE_DAMAGE_OF:0 ""
@@ -2048,13 +2124,13 @@ l_language:
  # "Drone is healthy."
  SHIP_DRONE_IS_HEALTHY:0 ""
 
- # "$N$ items went back to your inventory: the design closes their slots."
- SHIP_DESIGN_CLOSED_SLOTS_zero:0 ""   # leave it empty if your language has no form of its own for this
- SHIP_DESIGN_CLOSED_SLOTS_one:0 ""   # leave it empty if your language has no form of its own for this
- SHIP_DESIGN_CLOSED_SLOTS_two:0 ""   # leave it empty if your language has no form of its own for this
- SHIP_DESIGN_CLOSED_SLOTS_few:0 ""   # leave it empty if your language has no form of its own for this
- SHIP_DESIGN_CLOSED_SLOTS_many:0 ""   # leave it empty if your language has no form of its own for this
- SHIP_DESIGN_CLOSED_SLOTS_other:0 ""   # every other number
+ # "$N$ items back in your inventory: their slots closed."
+ SHIP_DESIGN_CLOSED_SLOTS_zero:1 ""   # leave it empty if your language has no form of its own for this
+ SHIP_DESIGN_CLOSED_SLOTS_one:1 ""   # leave it empty if your language has no form of its own for this
+ SHIP_DESIGN_CLOSED_SLOTS_two:1 ""   # leave it empty if your language has no form of its own for this
+ SHIP_DESIGN_CLOSED_SLOTS_few:1 ""   # leave it empty if your language has no form of its own for this
+ SHIP_DESIGN_CLOSED_SLOTS_many:1 ""   # leave it empty if your language has no form of its own for this
+ SHIP_DESIGN_CLOSED_SLOTS_other:1 ""   # every other number
 
  # "Standard"
  SHIP_DESIGN_STANDARD:0 ""
@@ -2136,37 +2212,37 @@ l_language:
  # "USE"
  SHIP_USE:0 ""
 
- # "Auto-Buy CPU purchased $AMOUNT$ $AMMO$."
- SHIP_AUTO_BOUGHT:0 ""
+ # "You received $AMOUNT$ $AMMO$ (Auto-Buy CPU)"
+ SHIP_AUTO_BOUGHT:1 ""
 
  # "Slot: $SLOT$"
  SHIP_SLOT_NUMBER:0 ""
 
- # "P.E.T. LASERS Slot $SLOT$ unlocked for $AMOUNT$ Uridium!"
- PET_LASER_SLOT_UNLOCKED:0 ""
+ # "P.E.T. laser slot $SLOT$ unlocked."
+ PET_LASER_SLOT_UNLOCKED:1 ""
 
- # "P.E.T. GENERATORS Slot $SLOT$ unlocked for $AMOUNT$ Uridium!"
- PET_GENERATOR_SLOT_UNLOCKED:0 ""
+ # "P.E.T. generator slot $SLOT$ unlocked."
+ PET_GENERATOR_SLOT_UNLOCKED:1 ""
 
- # "P.E.T. GEAR Slot $SLOT$ unlocked for $AMOUNT$ Uridium!"
- PET_GEAR_SLOT_UNLOCKED:0 ""
+ # "P.E.T. gear slot $SLOT$ unlocked."
+ PET_GEAR_SLOT_UNLOCKED:1 ""
 
- # "P.E.T. PROTOCOLS Slot $SLOT$ unlocked for $AMOUNT$ Uridium!"
- PET_PROTOCOL_SLOT_UNLOCKED:0 ""
+ # "P.E.T. protocol slot $SLOT$ unlocked."
+ PET_PROTOCOL_SLOT_UNLOCKED:1 ""
 
- # "P.E.T. HEAT Slot $SLOT$ unlocked for $AMOUNT$ Uridium!"
- PET_HEAT_SLOT_UNLOCKED:0 ""
+ # "P.E.T. HEAT slot $SLOT$ unlocked."
+ PET_HEAT_SLOT_UNLOCKED:1 ""
 
- # "P.E.T. CUSTOMISATION Slot $SLOT$ unlocked for $AMOUNT$ Uridium!"
- PET_CUSTOM_SLOT_UNLOCKED:1 ""
+ # "P.E.T. customisation slot $SLOT$ unlocked."
+ PET_CUSTOM_SLOT_UNLOCKED:2 ""
 
- # "Insufficient Uridium to purchase this slot."
- SHIP_NO_URIDIUM_FOR_SLOT:0 ""
+ # "Not enough Uridium for this slot."
+ SHIP_NO_URIDIUM_FOR_SLOT:1 ""
 
  # skylab.js
 
- # "Skylab energy $DEMAND$ / $SUPPLY$: the modules run at $PERCENT$%. Upgrade the Solar Module or switch a module off."
- SKYLAB_ENERGY_OVER:0 ""
+ # "Skylab energy $DEMAND$ / $SUPPLY$: the modules run at $PERCENT$%."
+ SKYLAB_ENERGY_OVER:1 ""
 
  # "The Transport Module is permanently locked at Level 1."
  SKYLAB_TRANSPORT_LOCKED:0 ""
@@ -2189,20 +2265,20 @@ l_language:
  # "Energy after upgrade: $DEMAND$ / $SUPPLY$. Every powered module will run at $PERCENT$%."
  SKYLAB_ENERGY_AFTER:0 ""
 
- # "Insufficient Uridium!"
- SKYLAB_NO_URIDIUM:0 ""
+ # "Not enough Uridium!"
+ SKYLAB_NO_URIDIUM:1 ""
 
- # "Upgrade cancelled. Resources lost."
- SKYLAB_CANCELLED:0 ""
+ # "Upgrade cancelled: resources lost."
+ SKYLAB_CANCELLED:1 ""
 
- # "Cannot upgrade! Basic Module must be Level $LEVEL$ first."
- SKYLAB_BASIC_FIRST:0 ""
+ # "The Basic Module must be level $LEVEL$ first."
+ SKYLAB_BASIC_FIRST:1 ""
 
- # "Insufficient resources for upgrade!"
- SKYLAB_NO_RESOURCES:0 ""
+ # "Not enough resources!"
+ SKYLAB_NO_RESOURCES:1 ""
 
- # "$MODULE$ upgrade complete! Level $LEVEL$."
- SKYLAB_UPGRADED:0 ""
+ # "$MODULE$ is now level $LEVEL$."
+ SKYLAB_UPGRADED:1 ""
 
  # "Demand $DEMAND$ is over the supply of $SUPPLY$: every powered module runs at $PERCENT$%. Upgrade the Solar Module or switch a module off."
  SKYLAB_DEMAND_OVER:0 ""
@@ -2210,8 +2286,8 @@ l_language:
  # "The switched-on modules draw $DEMAND$ of the Solar Module's $SUPPLY$. Over the supply, every powered module runs at supply / demand."
  SKYLAB_MODULES_DRAW:0 ""
 
- # "Transport arrived! $COUNT$ ores added to cargo."
- SKYLAB_ARRIVED:0 ""
+ # "You received $COUNT$ ores (Skylab)"
+ SKYLAB_ARRIVED:1 ""
 
  # "$N$ minutes"
  SKYLAB_MINUTES_zero:0 ""   # leave it empty if your language has no form of its own for this
@@ -2224,45 +2300,40 @@ l_language:
  # "$HOURS$ h $MINUTES$ min"
  SKYLAB_HOURS_MINUTES:0 ""
 
- # "Skylab processed $TIME$ of production while you were away."
- SKYLAB_WHILE_AWAY:0 ""
+ # "Skylab: $TIME$ of production while you were away."
+ SKYLAB_WHILE_AWAY:1 ""
 
- # "Instant delivery of $COUNT$ ores complete."
- SKYLAB_DELIVERED:0 ""
+ # "You received $COUNT$ ores (Skylab)"
+ SKYLAB_DELIVERED:1 ""
 
- # "A transport is already in progress!"
- SKYLAB_ALREADY_FLYING:0 ""
+ # "A transport is already on its way!"
+ SKYLAB_ALREADY_FLYING:1 ""
 
  # "The Transport Module is switched off."
  SKYLAB_TRANSPORT_OFF:0 ""
 
- # "The Skylab does not hold that much to send."
- SKYLAB_HOLDS_LESS:0 ""
+ # "The Skylab does not hold that much."
+ SKYLAB_HOLDS_LESS:1 ""
 
- # "Not enough ship cargo space!"
- SKYLAB_NO_CARGO_SPACE:0 ""
+ # "Not enough cargo space!"
+ SKYLAB_NO_CARGO_SPACE:1 ""
 
- # "Transport dispatched. Arriving in $N$ minutes."
- SKYLAB_DISPATCHED_zero:0 ""   # leave it empty if your language has no form of its own for this
- SKYLAB_DISPATCHED_one:0 ""   # leave it empty if your language has no form of its own for this
- SKYLAB_DISPATCHED_two:0 ""   # leave it empty if your language has no form of its own for this
- SKYLAB_DISPATCHED_few:0 ""   # leave it empty if your language has no form of its own for this
- SKYLAB_DISPATCHED_many:0 ""   # leave it empty if your language has no form of its own for this
- SKYLAB_DISPATCHED_other:0 ""   # every other number
+ # "Transport arrives in $N$ min."
+ SKYLAB_DISPATCHED:0 ""
 
  # trade-window.js
 
- # "Palladium can only be exchanged at the pirate bay."
- TRADE_PALLADIUM_AT_BAY:0 ""
+ # "Palladium is exchanged at the pirate bay only."
+ TRADE_PALLADIUM_AT_BAY:1 ""
 
  # "$COUNT$ Palladium trade for 1 Extra Energy."
  TRADE_PALLADIUM_FOR_ONE:0 ""
 
- # "Traded $COUNT$ Palladium for $ENERGY$ Extra Energy."
- TRADE_PALLADIUM_DONE:0 ""
+ # "You received $ENERGY$ Extra Energy for $COUNT$ Palladium"
+ TRADE_PALLADIUM_DONE:1 ""
 
- # "Sold $COUNT$ $ORE$ for $CREDITS$ Credits."
- TRADE_SOLD:0 ""
+ # "You received $CREDITS$ Credits for $COUNT$ $ORE$"
+ TRADE_SOLD:1 ""
 
  # player-ship-stats.js
 
@@ -2272,11 +2343,11 @@ l_language:
  # "Repair interrupted by combat!"
  REPAIR_BY_COMBAT:0 ""
 
- # "Repair impossible: radiation interference."
- REPAIR_IRRADIATED:0 ""
+ # "No repairs in radiation."
+ REPAIR_IRRADIATED:1 ""
 
- # "Your $DRONE$ drone has reached Level $LEVEL$!"
- DRONE_REACHED_LEVEL:0 ""
+ # "Your $DRONE$ drone reached level $LEVEL$!"
+ DRONE_REACHED_LEVEL:1 ""
 
  # "Miss"
  FIGHT_MISS:0 ""
@@ -2290,9 +2361,6 @@ l_language:
  # "You received $AMOUNT$ Uridium"
  LOG_RECEIVED_URIDIUM:0 ""
 
- # "You received $AMOUNT$ Credits"
- LOG_RECEIVED_CREDITS:0 ""
-
  # "You received $AMOUNT$ Experience"
  LOG_RECEIVED_EXPERIENCE:0 ""
 
@@ -2302,8 +2370,8 @@ l_language:
  # "You received $AMOUNT$ $ITEM$"
  LOG_RECEIVED_ITEM:0 ""
 
- # "$SHIP$ lower-map bonus active: +$HP$ HP, $SHIELD$ shield, $LASERS$ laser damage, $ROCKETS$ rocket damage (not Hellstorm), +$SPEED$ speed, +$CARGO$ cargo."
- LOWER_MAPS_BONUS_ON:0 ""
+ # "$SHIP$ lower-map bonus active."
+ LOWER_MAPS_BONUS_ON:1 ""
 
  # "$SHIP$ lower-map bonus lost."
  LOWER_MAPS_BONUS_OFF:0 ""
@@ -2311,8 +2379,8 @@ l_language:
  # "Configuration $NUMBER$ active."
  CONFIG_ACTIVE:0 ""
 
- # "Configuration change ready in $SECONDS$s."
- CONFIG_READY_IN:0 ""
+ # "Configuration change in $SECONDS$ s."
+ CONFIG_READY_IN:1 ""
 
  # ship-registry.js
 

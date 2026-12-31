@@ -208,37 +208,37 @@ l_language:
  # "Requires level $LEVEL$: $MISSION$"
  MISSION_LOG_NEEDS_LEVEL:0 ""
 
- # "Mission Accepted: $MISSION$"
- MISSION_LOG_ACCEPTED:0 ""
+ # "Mission accepted: $MISSION$"
+ MISSION_LOG_ACCEPTED:1 ""
 
- # "Mission Failed: $MISSION$"
- MISSION_LOG_FAILED:0 ""
+ # "Mission failed: $MISSION$"
+ MISSION_LOG_FAILED:1 ""
 
- # "Mission Aborted: $MISSION$"
- MISSION_LOG_ABORTED:0 ""
+ # "Mission aborted: $MISSION$"
+ MISSION_LOG_ABORTED:1 ""
 
  # "Objective complete: $OBJECTIVE$"
  MISSION_LOG_OBJECTIVE:0 ""
 
- # "Received: $AMOUNT$ $ITEM$"
- LOG_RECEIVED:0 ""
+ # "You received $AMOUNT$ $ITEM$"
+ LOG_RECEIVED:1 ""
 
- # "$N$ station modules from missions delivered to your clan."
- MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_zero:0 ""   # leave it empty if your language has no form of its own for this
- MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_one:0 ""   # leave it empty if your language has no form of its own for this
- MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_two:0 ""   # leave it empty if your language has no form of its own for this
- MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_few:0 ""   # leave it empty if your language has no form of its own for this
- MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_many:0 ""   # leave it empty if your language has no form of its own for this
- MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_other:0 ""   # every other number
+ # "Your clan received $N$ station modules"
+ MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_zero:1 ""   # leave it empty if your language has no form of its own for this
+ MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_one:1 ""   # leave it empty if your language has no form of its own for this
+ MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_two:1 ""   # leave it empty if your language has no form of its own for this
+ MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_few:1 ""   # leave it empty if your language has no form of its own for this
+ MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_many:1 ""   # leave it empty if your language has no form of its own for this
+ MISSION_STATION_MODULES_FROM_MISSIONS_DELIVERED_TO_other:1 ""   # every other number
 
- # "No room for another drone: Flax and Iris are limited to eight."
- MISSION_NO_ROOM_FOR_ANOTHER_DRONE_FLAX:0 ""
+ # "No room for another drone (eight at most)."
+ MISSION_NO_ROOM_FOR_ANOTHER_DRONE_FLAX:1 ""
 
  # "Drone bay is full!"
  MISSION_DRONE_BAY_IS_FULL:0 ""
 
- # "$ITEM$ will go to your clan once the battle stations have loaded."
- MISSION_MODULE_ON_ITS_WAY:0 ""
+ # "$ITEM$ goes to your clan once the stations have loaded."
+ MISSION_MODULE_ON_ITS_WAY:1 ""
 
  # "$ITEM$ is kept for you until you found a clan."
  MISSION_MODULE_KEPT:0 ""
@@ -246,8 +246,8 @@ l_language:
  # "Could not deliver $ITEM$ - unknown reward type \"$CATEGORY$\"."
  MISSION_COULD_NOT_DELIVER_UNKNOWN_REWARD_TYPE:0 ""
 
- # "Mission Completed: $MISSION$"
- MISSION_LOG_COMPLETED:0 ""
+ # "Mission completed: $MISSION$"
+ MISSION_LOG_COMPLETED:1 ""
 
  # "A new day: the daily missions and bounties are on offer again."
  MISSION_LOG_NEW_DAY:0 ""

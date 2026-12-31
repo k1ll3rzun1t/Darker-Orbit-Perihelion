@@ -33,7 +33,7 @@ l_english:
  ERR_COULD_NOT_COPY:0 "Could not copy"
 
  # net-client-mode.js
- NET_THIS_WORLDS_SETTINGS_WERE_CHANGED_THE:0 "This world's settings were changed. The page is loading again to play by them."
+ NET_THIS_WORLDS_SETTINGS_WERE_CHANGED_THE:1 "World settings changed: the page is reloading."
 
  # net-client.js
  NET_NOT_CONNECTED_TO_A_SERVER:0 "Not connected to a server"
@@ -67,8 +67,8 @@ l_english:
  REPORT_REASON:0 "Reason"
  REPORT_WHAT_HAPPENED_OPTIONAL:0 "What happened (optional)"
  REPORT_WHAT_HAPPENED:0 "What happened"
- REPORT_YOUR_REPORT_ABOUT_WAS_SENT_TO:0 "Your report about $NAME$ was sent to this server's admins."
- REPORT_YOUR_REPORT_COULD_NOT_BE_SENT:0 "Your report could not be sent. Please try again."
+ REPORT_YOUR_REPORT_ABOUT_WAS_SENT_TO:1 "Your report about $NAME$ was sent."
+ REPORT_YOUR_REPORT_COULD_NOT_BE_SENT:1 "Report not sent: please try again."
  REPORT_HOW:0 "Report another player with /report NAME, or lock their ship and write /report."
  REPORT_THERE_IS_NO_OTHER_PLAYER_CALLED:0 "There is no other player called $NAME$ on this server."
  REPORT_THE_REPORT_COULD_NOT_BE_OPENED:0 "The report could not be opened."
@@ -114,7 +114,6 @@ l_english:
  SERVER_THE_GAMES_OWN_SERVER_IS_NOT:0 "The game's own server is not running, so the menu cannot open either."
  SERVER_GO_BACK_TO_THE_MAIN_MENU:0 "$WHY$ Go back to the main menu and join again."
  SERVER_YOU_NO_LONGER_HAVE_A_PLACE:0 "You no longer have a place on this server: it may have been started again, or somebody else has joined it from this computer. Go back to the main menu and join it again."
- GATE_NOT_FOR_VISITORS:1 "it is not open yet to players who join a server."
  SERVER_SAYS:0 "Server: $TEXT$"
 
  # loading-screen.js

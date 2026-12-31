@@ -555,6 +555,65 @@ l_language:
  # "Raises your Hybrid Alloy and Indoctrine Oil by $PERCENT$% for $HOURS$ hours, and gives $PERCENT2$% to every other member of your group, wherever they are, as the B02 boosters do. Made in the Assembly from Hybrid Alloy, Indoctrine Oil and uridium."
  HELP_RAISES_YOUR_HYBRID_ALLOY_AND_INDOCTRINE:0 ""
 
+ # skylab-modules-help.js
+
+ # "Sells goods straight from the silos, for Credits and a little Palladium."
+ HELP_SKM_TRADE_SHORT:0 ""
+
+ # "Sifts very small amounts of Palladium and, now and then, Osmium."
+ HELP_SKM_SIFTER_SHORT:0 ""
+
+ # "Skylab Modules"
+ HELP_SKYLAB_MODULES:0 ""
+
+ # "Two more modules for the Skylab: one sells goods from the silos, one sifts Palladium and Osmium."
+ HELP_SKM_SUMMARY:0 ""
+
+ # "$PERCENT$% of the price"
+ HELP_SKM_OF_THE_PRICE:0 ""
+
+ # "Palladium a day"
+ HELP_SKM_PALLADIUM_A_DAY:0 ""
+
+ # "up to $COUNT$"
+ HELP_SKM_UP_TO:0 ""
+
+ # "$COUNT$ an hour at most"
+ HELP_SKM_AN_HOUR_AT_MOST:0 ""
+
+ # "Both are built and upgraded as the other modules of [[topic:skylab|the Skylab]] are, up to the Basic Module's level. They draw a fifth of the energy the others do."
+ HELP_SKM_INTRO:1 ""
+
+ # "It sells what is in the silos, without a trip to a trade station, for **$PERCENT$%** of the station's price."
+ HELP_SKM_TRADE_1:0 ""
+
+ # "With it comes **1 Palladium** for every $WORTH$ Credits' worth of goods, up to $COUNT$ a day. It goes to the silo."
+ HELP_SKM_TRADE_2:0 ""
+
+ # "Once the day's Palladium is earned, it pays **$PERCENT$%** of the price for the rest of the day."
+ HELP_SKM_TRADE_3:0 ""
+
+ # "Each level lets it sell $COUNT$ units more a day. A browned-out grid lowers that."
+ HELP_SKM_TRADE_4:0 ""
+
+ # "It needs no ore. It makes a quarter of what a Seprom Refinery of its level makes."
+ HELP_SKM_SIFTER_1:0 ""
+
+ # "Each unit is Palladium, or **1 time in $COUNT$** Osmium."
+ HELP_SKM_SIFTER_2:0 ""
+
+ # "It rests while the Palladium silo is full: ship it to your hold with the Transport Module."
+ HELP_SKM_SIFTER_3:0 ""
+
+ # "Level"
+ HELP_LEVEL:0 ""
+
+ # "Units to sell a day"
+ HELP_SKM_UNITS_TO_SELL:0 ""
+
+ # "Sifted an hour"
+ HELP_SKM_SIFTED:0 ""
+
  # unboxing-help.js
 
  # "Unboxing"
@@ -1460,9 +1519,6 @@ l_language:
  # "Modules"
  ITEM_TYPE_MODULES_SMALL:0 ""
 
- # "12, and 2 to come"
- HELP_12_AND_2_TO_COME:0 ""
-
  # "Basic Module"
  HELP_BASIC_MODULE:0 ""
 
@@ -1480,9 +1536,6 @@ l_language:
 
  # "Module"
  HELP_MODULE:0 ""
-
- # "Not built yet: it comes in a later update."
- HELP_NOT_BUILT_YET_IT_COMES_IN:0 ""
 
  # "Every module that is built and switched on draws energy, the Solar Module excepted, which makes it. When the draw is more than the Solar Module makes, the grid browns out: every module runs at the share it can be given (a draw of twice the supply runs everything at 50%). The collectors and refineries make that share, the Xeno Module covers that share of the Xenomit, and the Transport Module flies that much slower. Switch modules off, or raise the Solar Module, to bring the grid back to 100%."
  HELP_EVERY_MODULE_THAT_IS_BUILT_AND:0 ""
@@ -3678,14 +3731,17 @@ l_language:
  # "Other players fly, fight and are destroyed by the same rules as the other pilots, honour and the outlaw rules included: see [[topic:honour-pvp|Honour and PvP]]."
  HELP_OTHER_PLAYERS_FLY_FIGHT_AND_ARE:0 ""
 
- # "**Chat:** every player on the server reads what you write in **Global**, and those of your company what you write in **Company**. Whispers and the other channels do not reach other players yet. A player's lines have a person at the front, an AI pilot's a robot."
- HELP_CHAT_EVERY_PLAYER_ON_THE_SERVER:0 ""
+ # "**Chat:** every player on the server reads what you write in **Global**, and those of your company what you write in **Company**. What you write in **Clan** reaches the other players in your clan, in **Group** those in your group, and a whisper only the one it is for. A player's lines have a person at the front, an AI pilot's a robot."
+ HELP_CHAT_EVERY_PLAYER_ON_THE_SERVER:2 ""
 
  # "**To stop reading somebody:** click their name in the chat and press Block. They are on the Blacklist of your Contacts, where you can let them back."
  HELP_TO_STOP_READING_SOMEBODY_CLICK_THEIR:0 ""
 
- # "**Not open yet on a server you join:** clans, groups with other players, the daily events, the Hades and [[gate:low|Lord of War]] gates, and the Quarantine Zone. The rest is as in your own world, the auction included: everybody on a server bids on the same lots."
- HELP_NOT_FOR_VISITORS_YET_CLANS_GROUPS:1 ""
+ # "**On a server you join** it is as in your own world. Clans, the auction and the events are shared by everybody there: several players can be in one clan, in one match, in their company's Invasion, and carry beacons in one round. The [[gate:low|Lord of War]], Hades and Quarantine Zone gates are flown by your group: one player of it opens them -- the gate says who -- and the others follow them in. With no other player in your group, the run is yours alone."
+ HELP_ON_A_SERVER_YOU_JOIN_WHAT_IS_OPEN:2 ""
+
+ # "**With another player** you can do what you can with an AI pilot: whisper, add them as a contact, invite them to your group, look at their Pilot Info. They answer in their own time; a contact request waits for them while they are away."
+ HELP_WITH_ANOTHER_PLAYER:0 ""
 
  # "The Logout button at the top right (or $KEY$) takes $SECONDS$ seconds, $PREMIUM$ with Premium. Stay still and out of combat until it is done."
  HELP_THE_LOGOUT_BUTTON_AT_THE_TOP:0 ""

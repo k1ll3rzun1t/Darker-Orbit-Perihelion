@@ -25,8 +25,8 @@ l_language:
  # "Cosmetics"
  SET_COSMETICS:0 ""
 
- # "Toggle 3D version (NYI)"
- SET_TOGGLE_3D_VERSION_NYI:0 ""
+ # "3D version (experimental)"
+ SET_3D_VERSION_EXPERIMENTAL:0 ""
 
  # "Graphics Quality"
  SET_GRAPHICS_QUALITY:0 ""

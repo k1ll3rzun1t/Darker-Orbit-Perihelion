@@ -644,9 +644,6 @@ l_language:
  # "the P.E.T."
  HELP_THE_PET:0 ""
 
- # "Level"
- HELP_LEVEL:0 ""
-
  # "Lowers by"
  HELP_LOWERS_BY:0 ""
 

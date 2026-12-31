@@ -1285,6 +1285,17 @@ l_language:
  # "Of the updates expected from the server in the last 30 seconds, the share that did not arrive in time."
  BAR_OF_THE_UPDATES_EXPECTED_FROM_THE:0 ""
 
+ # view-3d.js
+
+ # "The 3D version could not start."
+ LOG_3D_VIEW_COULD_NOT_START:0 ""
+
+ # "The map in three dimensions: ships, aliens, stations and gates as bodies. Experimental: not everything has one yet, and what has none is drawn as a picture. The mouse wheel comes nearer; at a home base the right button turns the view."
+ SET_3D_VERSION_WHAT:0 ""
+
+ # "The 3D models are not on this computer. They are not part of the game yet."
+ SET_3D_VERSION_NOT_HERE:0 ""
+
  # bestiary.js
 
  # "Small"
@@ -1423,11 +1434,11 @@ l_language:
  # "Bestiary: $ALIEN$ found."
  BEST_LOG_FOUND:0 ""
 
- # "Bestiary: $ALIEN$ reached $TIER$. It pays and drops $PERCENT$ more now."
- BEST_LOG_TIER:0 ""
+ # "Bestiary: $ALIEN$ reached $TIER$ (+$PERCENT$ pay and drops)."
+ BEST_LOG_TIER:1 ""
 
- # "New look: $LOOK$! Wear it from Settings > Cosmetics."
- LOOK_NEW:0 ""
+ # "You received the look $LOOK$"
+ LOOK_NEW:1 ""
 
  # idb-ammo.js
 
@@ -2219,13 +2230,13 @@ l_language:
 
  # aliens.js
 
- # "Battlerays have been sighted in this sector."
- LOG_BATTLERAYS_HERE:0 ""
+ # "Battlerays sighted in this sector."
+ LOG_BATTLERAYS_HERE:1 ""
 
  # combat-mechanics.js
 
- # "WARNING: Infected by PIB-100 spores!"
- STATUS_INFECTED_PIB:0 ""
+ # "Infected by PIB-100!"
+ STATUS_INFECTED_PIB:1 ""
 
  # "$CREDITS$ repair credits, or $URIDIUM$ Uridium: doubled by each repair today, back to normal at midnight."
  REPAIR_PRICE_DOUBLED:0 ""
@@ -2260,8 +2271,8 @@ l_language:
  # "Respawn inside the Hades gate. One of the gate's lives has already been spent."
  REPAIR_HADES:0 ""
 
- # "That repair is available again in $TIME$."
- REPAIR_WAIT:0 ""
+ # "Repair available again in $TIME$."
+ REPAIR_WAIT:1 ""
 
  # "Repair failed: needs $N$ repair credits or $URIDIUM$ Uridium."
  REPAIR_FAILED_zero:0 ""   # leave it empty if your language has no form of its own for this
@@ -2271,11 +2282,11 @@ l_language:
  REPAIR_FAILED_many:0 ""   # leave it empty if your language has no form of its own for this
  REPAIR_FAILED_other:0 ""   # every other number
 
- # "Emergency tow: repaired clear of the radiation zone."
- REPAIR_TOW:0 ""
+ # "Emergency tow: you are clear of the radiation zone."
+ REPAIR_TOW:1 ""
 
- # "Ship repaired. Option used: $OPTION$"
- REPAIR_DONE:0 ""
+ # "Ship repaired."
+ REPAIR_DONE:2 ""
 
  # "FREE"
  REPAIR_USED_FREE:0 ""
@@ -2289,8 +2300,8 @@ l_language:
  # "1 life"
  REPAIR_ONE_LIFE:0 ""
 
- # "Hades: the respawn inside the gate has lapsed - the free repair home is left."
- REPAIR_HADES_LAPSED:0 ""
+ # "Respawn inside lapsed: only the free repair home is left."
+ REPAIR_HADES_LAPSED:1 ""
 
  # "WAIT $SECONDS$S"
  REPAIR_BUTTON_WAIT:0 ""
@@ -2310,25 +2321,25 @@ l_language:
  # "The palladium seam is jamming your cloaking device."
  CLOAK_PALLADIUM:0 ""
 
- # "Ultimate Cloak ended: cloaking mechanism engaged."
- CLOAK_ULTIMATE_ENDED:0 ""
+ # "Ultimate Cloak ended: cloak engaged."
+ CLOAK_ULTIMATE_ENDED:1 ""
 
- # "Cloaking mechanism engaged."
- CLOAK_ON:0 ""
+ # "Cloak engaged."
+ CLOAK_ON:1 ""
 
- # "Cloaking deactivated!"
- CLOAK_OFF:0 ""
+ # "Cloak disengaged!"
+ CLOAK_OFF:1 ""
 
- # "The Mindfire Behemoth's pulse broke your cloak!"
- CLOAK_PULSE_BROKE:0 ""
+ # "The Mindfire Behemoth broke your cloak!"
+ CLOAK_PULSE_BROKE:1 ""
 
  # "P.E.T. out of laser ammunition!"
  PET_NO_AMMO:0 ""
 
  # combat-ai.js
 
- # "$ALIEN$ compromised ship mobility!"
- FIGHT_SLOWED:0 ""
+ # "$ALIEN$ slowed your ship!"
+ FIGHT_SLOWED:1 ""
 
  # combat-core.js
 
@@ -2341,8 +2352,8 @@ l_language:
  # "Laser mineral boost depleted!"
  FIGHT_LASER_BOOST_GONE:0 ""
 
- # "Ammunition Depleted: $ITEM$"
- FIGHT_AMMO_GONE:0 ""
+ # "Out of ammunition: $ITEM$"
+ FIGHT_AMMO_GONE:1 ""
 
  # "Out of ammunition: $ITEM$"
  LOG_OUT_OF_AMMO:0 ""
@@ -2355,50 +2366,50 @@ l_language:
 
  # combat-damage.js
 
- # "$ALIEN$ destroyed: your group took it -- your share of its credits and uridium."
- BOSS_PAY_GROUP:0 ""
+ # "$ALIEN$: your group took it, and you get a share."
+ BOSS_PAY_GROUP:1 ""
 
- # "$ALIEN$ destroyed: you were in its top $COUNT$ damage dealers -- full rewards."
- BOSS_PAY_TOP:0 ""
+ # "$ALIEN$: in its top $COUNT$ damage dealers, full rewards."
+ BOSS_PAY_TOP:1 ""
 
- # "$ALIEN$ destroyed: you were not in its top $COUNT$ damage dealers."
- BOSS_PAY_NOT_TOP:0 ""
+ # "$ALIEN$: not in its top $COUNT$ damage dealers."
+ BOSS_PAY_NOT_TOP:1 ""
 
- # "$ALIEN$ destroyed: your share of the rewards is $SHARE$ ($DAMAGE$ of its damage)."
- BOSS_PAY_SHARE:0 ""
+ # "$ALIEN$: your share is $SHARE$ ($DAMAGE$ of the damage)."
+ BOSS_PAY_SHARE:1 ""
 
- # "$ALIEN$ destroyed: under $PERCENT$% of its damage -- no share of the rewards."
- BOSS_PAY_NONE:0 ""
+ # "$ALIEN$: under $PERCENT$% of the damage, no reward."
+ BOSS_PAY_NONE:1 ""
 
  # "Unknown Hazard"
  DEATH_UNKNOWN_HAZARD:0 ""
 
  # combat-utils.js
 
- # "You received $N$ Silver Keys."
- LOG_SILVER_KEYS_zero:0 ""   # leave it empty if your language has no form of its own for this
- LOG_SILVER_KEYS_one:0 ""   # leave it empty if your language has no form of its own for this
- LOG_SILVER_KEYS_two:0 ""   # leave it empty if your language has no form of its own for this
- LOG_SILVER_KEYS_few:0 ""   # leave it empty if your language has no form of its own for this
- LOG_SILVER_KEYS_many:0 ""   # leave it empty if your language has no form of its own for this
- LOG_SILVER_KEYS_other:0 ""   # every other number
+ # "You received $N$ Silver Keys"
+ LOG_SILVER_KEYS_zero:1 ""   # leave it empty if your language has no form of its own for this
+ LOG_SILVER_KEYS_one:1 ""   # leave it empty if your language has no form of its own for this
+ LOG_SILVER_KEYS_two:1 ""   # leave it empty if your language has no form of its own for this
+ LOG_SILVER_KEYS_few:1 ""   # leave it empty if your language has no form of its own for this
+ LOG_SILVER_KEYS_many:1 ""   # leave it empty if your language has no form of its own for this
+ LOG_SILVER_KEYS_other:1 ""   # every other number
 
- # "You received $AMOUNT$ $ITEM$."
- LOG_YOU_RECEIVED:0 ""
+ # "You received $AMOUNT$ $ITEM$"
+ LOG_YOU_RECEIVED:1 ""
 
- # "WARNING: You dropped $AMOUNT$ cargo upon destruction!"
- LOG_CARGO_DROPPED:0 ""
+ # "You dropped $AMOUNT$ cargo."
+ LOG_CARGO_DROPPED:1 ""
 
  # pvp-rewards.js
 
- # "Pushing: $NAME$ destroyed $COUNT$ times in 24 hours: -$HONOUR$ Honour"
- PVP_PUSHING_COST:1 ""
+ # "Pushing $NAME$ ($COUNT$ in 24 h): -$HONOUR$ Honour"
+ PVP_PUSHING_COST:2 ""
 
- # "$NAME$ destroyed $COUNT$ times in 24 hours: 1/$SHARE$ of the Honour. The next one costs you Honour"
- PVP_PUSHING_LAST:1 ""
+ # "$NAME$ destroyed $COUNT$ times in 24 h: 1/$SHARE$ of the Honour. The next costs you Honour"
+ PVP_PUSHING_LAST:2 ""
 
- # "$NAME$ destroyed $COUNT$ times in 24 hours: 1/$SHARE$ of the Honour"
- PVP_PUSHING_SHARE:1 ""
+ # "$NAME$ destroyed $COUNT$ times in 24 h: 1/$SHARE$ of the Honour"
+ PVP_PUSHING_SHARE:2 ""
 
  # "That pilot"
  PVP_THAT_PILOT:0 ""
@@ -2453,43 +2464,43 @@ l_language:
  # "Sticky bomb: the full $DAMAGE$ on you."
  EMPEROR_BOMB_WHOLE:0 ""
 
- # "A sticky bomb latched onto you - ISH as the ring turns red (the last $SECONDS$ s), or stack up with your group to share the blast!"
- EMPEROR_BOMB_LATCHED:0 ""
+ # "Sticky bomb on you! ISH in the last $SECONDS$ s, or stack up."
+ EMPEROR_BOMB_LATCHED:1 ""
 
- # "Emperor Kristallon's shock wave charged your ship $CHARGE$! Keep $DISTANCE$ px clear of $OTHER_CHARGE$ ships for $SECONDS$ s."
- EMPEROR_CHARGED:0 ""
+ # "Charged $CHARGE$! Stay $DISTANCE$ px from $OTHER_CHARGE$ ships for $SECONDS$ s."
+ EMPEROR_CHARGED:1 ""
 
  # "Emperor Sibelon speeds off for a buff capsule!"
  EMPEROR_CAPSULE_GOES:0 ""
 
- # "it deals $PERCENT$% more and takes $PERCENT$% less until its next capsule"
- EMPEROR_BUFF_DAMAGE:0 ""
+ # "+$PERCENT$% damage, -$PERCENT$% taken"
+ EMPEROR_BUFF_DAMAGE:1 ""
 
  # "+$AMOUNT$ hull"
  EMPEROR_BUFF_HULL:0 ""
 
- # "its hull was already full"
- EMPEROR_BUFF_HULL_FULL:0 ""
+ # "hull already full"
+ EMPEROR_BUFF_HULL_FULL:1 ""
 
  # "+$AMOUNT$ shield"
  EMPEROR_BUFF_SHIELD:0 ""
 
- # "its shield was already full"
- EMPEROR_BUFF_SHIELD_FULL:0 ""
+ # "shield already full"
+ EMPEROR_BUFF_SHIELD_FULL:1 ""
 
- # "Emperor Sibelon picked up a buff capsule - $BUFF$: $EFFECT$. It laid $N$ mines!"
- EMPEROR_CAPSULE_TAKEN_zero:0 ""   # leave it empty if your language has no form of its own for this
- EMPEROR_CAPSULE_TAKEN_one:0 ""   # leave it empty if your language has no form of its own for this
- EMPEROR_CAPSULE_TAKEN_two:0 ""   # leave it empty if your language has no form of its own for this
- EMPEROR_CAPSULE_TAKEN_few:0 ""   # leave it empty if your language has no form of its own for this
- EMPEROR_CAPSULE_TAKEN_many:0 ""   # leave it empty if your language has no form of its own for this
- EMPEROR_CAPSULE_TAKEN_other:0 ""   # every other number
+ # "Emperor Sibelon took a capsule: $BUFF$, $EFFECT$. $N$ mines laid!"
+ EMPEROR_CAPSULE_TAKEN_zero:1 ""   # leave it empty if your language has no form of its own for this
+ EMPEROR_CAPSULE_TAKEN_one:1 ""   # leave it empty if your language has no form of its own for this
+ EMPEROR_CAPSULE_TAKEN_two:1 ""   # leave it empty if your language has no form of its own for this
+ EMPEROR_CAPSULE_TAKEN_few:1 ""   # leave it empty if your language has no form of its own for this
+ EMPEROR_CAPSULE_TAKEN_many:1 ""   # leave it empty if your language has no form of its own for this
+ EMPEROR_CAPSULE_TAKEN_other:1 ""   # every other number
 
  # "Emperor Lordakium is jumping away!"
  EMPEROR_LORD_JUMPS:0 ""
 
- # "Emperor Lordakium is hiding among decoys - shoot to find the real one!"
- EMPEROR_LORD_HIDES:0 ""
+ # "Emperor Lordakium hides among decoys: find the real one!"
+ EMPEROR_LORD_HIDES:1 ""
 
  # "You found the real Emperor Lordakium!"
  EMPEROR_LORD_FOUND_BY_YOU:0 ""
@@ -2497,8 +2508,8 @@ l_language:
  # "$NAME$ found the real Emperor Lordakium!"
  EMPEROR_LORD_FOUND_BY:0 ""
 
- # "A decoy! It blew up harmlessly."
- EMPEROR_DECOY:0 ""
+ # "A decoy!"
+ EMPEROR_DECOY:1 ""
 
  # "ISH!"
  EMPEROR_ISH_NOW:0 ""
@@ -2523,35 +2534,35 @@ l_language:
  # "Mines cannot be deployed at a base."
  MINE_NOT_AT_BASE:0 ""
 
- # "$ITEM$ armed and live."
- MINE_ARMED:0 ""
+ # "$ITEM$ armed."
+ MINE_ARMED:1 ""
 
- # "EMP detonated! Sensors jammed."
- MINE_EMP_HIT:0 ""
+ # "EMP! Sensors jammed."
+ MINE_EMP_HIT:1 ""
 
- # "WARNING: Mobility compromised by SL-M01!"
- STATUS_SLOWED_SLM:0 ""
+ # "Slowed by SL-M01!"
+ STATUS_SLOWED_SLM:1 ""
 
- # "WARNING: Infected by IM-01 Spores!"
- STATUS_INFECTED_IM:0 ""
+ # "Infected by IM-01!"
+ STATUS_INFECTED_IM:1 ""
 
  # "$ITEM$ Mine"
  DEATH_BY_MINE:0 ""
 
- # "Your EMP broke the Singularity II on your ship."
- MINE_EMP_BROKE_SINGULARITY:0 ""
+ # "Your EMP broke the Singularity II."
+ MINE_EMP_BROKE_SINGULARITY:1 ""
 
- # "EMP deployed! Sensor stealth active for 4 seconds."
- MINE_EMP_USED:0 ""
+ # "EMP: you cannot be targeted for 4 s."
+ MINE_EMP_USED:1 ""
 
  # "Smart Bomb is recharging."
  SMART_BOMB_RECHARGING:0 ""
 
- # "Smart Bomb failed: Requires 10 ACM-1 Mines."
- SMART_BOMB_NO_MINES:0 ""
+ # "The Smart Bomb needs 10 ACM-1 Mines."
+ SMART_BOMB_NO_MINES:1 ""
 
- # "Smart Bomb failed: Requires 100 Xenomit."
- SMART_BOMB_NO_XENOMIT:0 ""
+ # "The Smart Bomb needs 100 Xenomit."
+ SMART_BOMB_NO_XENOMIT:1 ""
 
  # "Smart Bomb detonated!"
  SMART_BOMB_USED:0 ""
@@ -2559,74 +2570,74 @@ l_language:
  # "Insta-Shield is recharging."
  INSTA_SHIELD_RECHARGING:0 ""
 
- # "Insta-Shield failed: Requires 10 ACM-1 Mines."
- INSTA_SHIELD_NO_MINES:0 ""
+ # "The Insta-Shield needs 10 ACM-1 Mines."
+ INSTA_SHIELD_NO_MINES:1 ""
 
- # "Insta-Shield failed: Requires 100 Xenomit."
- INSTA_SHIELD_NO_XENOMIT:0 ""
+ # "The Insta-Shield needs 100 Xenomit."
+ INSTA_SHIELD_NO_XENOMIT:1 ""
 
- # "Insta-Shield Activated! Invulnerable for 3 seconds."
- INSTA_SHIELD_USED:0 ""
+ # "Insta-Shield: invulnerable for 3 s."
+ INSTA_SHIELD_USED:1 ""
 
  # pet-engine.js
 
- # "P.E.T. out of fuel! Deactivating."
- PET_OUT_OF_FUEL:1 ""
+ # "P.E.T. out of fuel!"
+ PET_OUT_OF_FUEL:2 ""
 
- # "P.E.T. Repair Complete."
- PET_REPAIR_DONE:0 ""
+ # "P.E.T. repair complete."
+ PET_REPAIR_DONE:1 ""
 
- # "P.E.T. Repairer deactivated: Out of fuel!"
- PET_REPAIRER_NO_FUEL:0 ""
+ # "P.E.T. Repairer: out of fuel!"
+ PET_REPAIRER_NO_FUEL:1 ""
 
- # "Combo Repair activated! Healing for $SECONDS$ seconds."
- PET_COMBO_REPAIR_ON:0 ""
+ # "Combo Repair: healing for $SECONDS$ s."
+ PET_COMBO_REPAIR_ON:1 ""
 
- # "Combo Repair aborted: Out of fuel!"
- PET_COMBO_REPAIR_NO_FUEL:0 ""
+ # "Combo Repair: out of fuel!"
+ PET_COMBO_REPAIR_NO_FUEL:1 ""
 
  # "Combo Repair complete."
  PET_COMBO_REPAIR_DONE:0 ""
 
- # "Combo Guard activated! Mitigation active."
- PET_COMBO_GUARD_ON:0 ""
+ # "Combo Guard active."
+ PET_COMBO_GUARD_ON:1 ""
 
- # "Combo Guard aborted: Out of fuel!"
- PET_COMBO_GUARD_NO_FUEL:0 ""
+ # "Combo Guard: out of fuel!"
+ PET_COMBO_GUARD_NO_FUEL:1 ""
 
- # "Combo Guard completed. Switching to standard Guard Mode."
- PET_COMBO_GUARD_DONE:0 ""
+ # "Combo Guard over: back to Guard Mode."
+ PET_COMBO_GUARD_DONE:1 ""
 
- # "Your P.E.T. reached Level $LEVEL$!"
- PET_REACHED_LEVEL:0 ""
+ # "Your P.E.T. reached level $LEVEL$!"
+ PET_REACHED_LEVEL:1 ""
 
- # "FB-X-CPU Auto-Buy: Purchased 10,000 P.E.T. Fuel for 2,500 Uridium."
- PET_AUTO_BOUGHT:0 ""
+ # "FB-X-CPU: 10,000 P.E.T. Fuel for 2,500 Uridium."
+ PET_AUTO_BOUGHT:1 ""
 
- # "FB-X-CPU Failed: Insufficient Uridium for auto-buy. CPU Deactivated."
- PET_AUTO_BUY_FAILED:0 ""
+ # "FB-X-CPU: not enough Uridium, switched off."
+ PET_AUTO_BUY_FAILED:1 ""
 
- # "Your P.E.T. has been destroyed."
- PET_WAS_DESTROYED:0 ""
+ # "Your P.E.T. was destroyed."
+ PET_WAS_DESTROYED:1 ""
 
  # status-effects.js
 
- # "Sensor stealth dissipated. Ship is targetable."
- EFFECT_STEALTH_GONE:0 ""
+ # "Stealth over: you can be targeted."
+ EFFECT_STEALTH_GONE:1 ""
 
  # "The ice breaks: mobility restored."
  EFFECT_ICE_BROKE:0 ""
 
- # "Mobility restored. Slow effect dissipated."
- EFFECT_SLOW_GONE:0 ""
+ # "Mobility restored."
+ EFFECT_SLOW_GONE:1 ""
 
  # "Infection cured."
  EFFECT_CURED:0 ""
 
  # wiz-x.js
 
- # "WIZ-X: you look like a $FORM$ for $SECONDS$ seconds."
- WIZ_X_LOOKS_LIKE:0 ""
+ # "WIZ-X: you look like a $FORM$ for $SECONDS$ s."
+ WIZ_X_LOOKS_LIKE:1 ""
 
  # language.js
 
@@ -2796,9 +2807,6 @@ l_language:
  # "Whisper with $HOW$."
  CHAT_WHISPER_WITH:0 ""
 
- # "$NAME$ is another player: whispers between players are not possible yet."
- CHAT_NO_WHISPERS_YET:0 ""
-
  # "There is no pilot called $NAME$."
  CHAT_NO_SUCH_PILOT:0 ""
 
@@ -2892,11 +2900,38 @@ l_language:
  # "Rich"
  GROUP_RICH:0 ""
 
+ # "$NAME$ is the group leader now"
+ GROUP_IS_THE_GROUP_LEADER_NOW:0 ""
+
+ # "$NAME$'s group is full"
+ GROUP_S_GROUP_IS_FULL:0 ""
+
+ # "You were removed from the group"
+ GROUP_YOU_WERE_REMOVED:0 ""
+
+ # "The group is over"
+ GROUP_IS_OVER:0 ""
+
+ # "You joined $NAME$'s group"
+ GROUP_YOU_JOINED_S_GROUP:0 ""
+
  # "$NAME$ joined the group"
  GROUP_JOINED_THE_GROUP:0 ""
 
- # "$NAME$ is another player: groups between players are not possible yet"
- GROUP_IS_ANOTHER_PLAYER_GROUPS_BETWEEN_PLAYERS:0 ""
+ # "$NAME$ left the group"
+ GROUP_LEFT_THE_GROUP:0 ""
+
+ # "You lead the group now"
+ GROUP_YOU_LEAD_THE_GROUP_NOW:0 ""
+
+ # "$NAME$ leads the group now"
+ GROUP_LEADS_THE_GROUP_NOW:0 ""
+
+ # "You have left the group"
+ GROUP_YOU_HAVE_LEFT_THE_GROUP:0 ""
+
+ # "$NAME$ logged off"
+ GROUP_LOGGED_OFF:0 ""
 
  # "Player \"$NAME$\" does not exist"
  GROUP_PLAYER_DOES_NOT_EXIST:0 ""
@@ -2910,8 +2945,14 @@ l_language:
  # "$NAME$ is already in your group"
  GROUP_IS_ALREADY_IN_YOUR_GROUP:0 ""
 
+ # "Invitation sent to $NAME$"
+ GROUP_INVITATION_SENT_TO:0 ""
+
  # "$NAME$ is already in a group"
  GROUP_IS_ALREADY_IN_A_GROUP:0 ""
+
+ # "$NAME$ was invited several times: wait a few minutes"
+ GROUP_WAIT_BEFORE_INVITING_AGAIN:1 ""
 
  # "$NAME$ already has your invitation"
  GROUP_ALREADY_HAS_YOUR_INVITATION:0 ""
@@ -2922,14 +2963,11 @@ l_language:
  # "The group is full"
  GROUP_THE_GROUP_IS_FULL:0 ""
 
- # "Invitation sent to $NAME$"
- GROUP_INVITATION_SENT_TO:0 ""
-
  # "$NAME$ declined your invitation"
  GROUP_DECLINED_YOUR_INVITATION:0 ""
 
- # "No group can be made: every group id is in use"
- GROUP_NO_GROUP_CAN_BE_MADE_EVERY:0 ""
+ # "No group can be made right now"
+ GROUP_NO_GROUP_CAN_BE_MADE_EVERY:1 ""
 
  # "$NAME$ could not join: the group is full"
  GROUP_COULD_NOT_JOIN_THE_GROUP_IS:0 ""
@@ -2940,12 +2978,6 @@ l_language:
  # "$NAME$ invites you to a group"
  GROUP_INVITES_YOU_TO_A_GROUP:0 ""
 
- # "$NAME$'s group is full"
- GROUP_S_GROUP_IS_FULL:0 ""
-
- # "You joined $NAME$'s group"
- GROUP_YOU_JOINED_S_GROUP:0 ""
-
  # "$NAME$ lets everyone in the group invite"
  GROUP_LETS_EVERYONE_IN_THE_GROUP_INVITE:0 ""
 
@@ -2955,26 +2987,11 @@ l_language:
  # "$NAME$ was removed from the group"
  GROUP_WAS_REMOVED_FROM_THE_GROUP:0 ""
 
- # "$NAME$ logged off"
- GROUP_LOGGED_OFF:0 ""
-
- # "You have left the group"
- GROUP_YOU_HAVE_LEFT_THE_GROUP:0 ""
-
- # "$NAME$ left the group"
- GROUP_LEFT_THE_GROUP:0 ""
-
  # "The group goes on without you"
  GROUP_THE_GROUP_GOES_ON_WITHOUT_YOU:0 ""
 
- # "$NAME$ leads the group now"
- GROUP_LEADS_THE_GROUP_NOW:0 ""
-
- # "Leaving the group is locked while you are in the gate (Settings > Gameplay)"
- GROUP_LEAVING_THE_GROUP_IS_LOCKED_WHILE:0 ""
-
- # "$NAME$ is the group leader now"
- GROUP_IS_THE_GROUP_LEADER_NOW:0 ""
+ # "Leaving the group is locked in the gate (Settings > Gameplay)"
+ GROUP_LEAVING_THE_GROUP_IS_LOCKED_WHILE:1 ""
 
  # "$NAME$ made you the group leader"
  GROUP_MADE_YOU_THE_GROUP_LEADER:0 ""
@@ -3087,8 +3104,8 @@ l_language:
  # "Send the invitation"
  GROUP_SEND_THE_INVITATION:0 ""
 
- # "Click $NAME$'s row again to hand the lead to them"
- GROUP_CLICK_S_ROW_AGAIN_TO_HAND:0 ""
+ # "Click $NAME$'s row again to hand over the lead"
+ GROUP_CLICK_S_ROW_AGAIN_TO_HAND:1 ""
 
  # "$NAME$ is not in \"$MAP$\""
  GROUP_IS_NOT_IN:0 ""
@@ -3233,8 +3250,8 @@ l_language:
 
  # ai-combat.js
 
- # "You cannot fire on your own company from a safe zone."
- ABILITY_OWN_COMPANY_SAFE:0 ""
+ # "No firing on your own company from a safe zone."
+ ABILITY_OWN_COMPANY_SAFE:1 ""
 
  # "You cannot attack a member of your group."
  FIGHT_NOT_YOUR_GROUP:0 ""
@@ -3242,14 +3259,14 @@ l_language:
  # "You cannot attack your own company on its home maps."
  FIGHT_NOT_YOUR_COMPANY:0 ""
 
- # "On another company's X-1 you may only fire on a pilot who attacked you."
- FIGHT_ON_THEIR_X1:0 ""
+ # "On an enemy X-1 you may only fire on your attackers."
+ FIGHT_ON_THEIR_X1:1 ""
 
  # "Nobody fights in the TDM lobby."
  FIGHT_TDM_LOBBY:0 ""
 
- # "The match has not begun: wait for the fight."
- FIGHT_TDM_WAIT:0 ""
+ # "The match has not begun yet."
+ FIGHT_TDM_WAIT:1 ""
 
  # "You cannot attack your own side."
  FIGHT_TDM_OWN_SIDE:0 ""
@@ -3272,27 +3289,22 @@ l_language:
  # "You destroyed $NAME$'s P.E.T."
  FIGHT_PET_DESTROYED:0 ""
 
- # "Friendly fire: you destroyed $NAME$, a pilot of your own company."
- FIGHT_OWN_DESTROYED:0 ""
+ # "Friendly fire: you destroyed $NAME$."
+ FIGHT_OWN_DESTROYED:1 ""
 
  # "You destroyed $NAME$'s $SHIP$."
  FIGHT_DESTROYED:0 ""
 
  # ai-pvp-battle.js
 
- # "A 4-4 Battle begins in $N$ minutes: $SIDES$."
- BATTLE_44_SOON_zero:0 ""   # leave it empty if your language has no form of its own for this
- BATTLE_44_SOON_one:0 ""   # leave it empty if your language has no form of its own for this
- BATTLE_44_SOON_two:0 ""   # leave it empty if your language has no form of its own for this
- BATTLE_44_SOON_few:0 ""   # leave it empty if your language has no form of its own for this
- BATTLE_44_SOON_many:0 ""   # leave it empty if your language has no form of its own for this
- BATTLE_44_SOON_other:0 ""   # every other number
+ # "A 4-4 Battle begins in $N$ min: $SIDES$."
+ BATTLE_44_SOON:0 ""
 
  # "The 4-4 Battle ($SIDES$) is over."
  BATTLE_44_OVER:0 ""
 
- # "The 4-4 Battle has begun: $SIDES$. Anyone may join on 4-4."
- BATTLE_44_BEGUN:0 ""
+ # "The 4-4 Battle has begun: $SIDES$."
+ BATTLE_44_BEGUN:1 ""
 
  # manage-player-info.js
 
@@ -3319,8 +3331,8 @@ l_language:
  # "Autopilot Ended / Cancelled"
  LOG_AUTOPILOT_ENDED:0 ""
 
- # "Your ship was stuck in a barrier and has been moved clear of it."
- LOG_MOVED_CLEAR:0 ""
+ # "Your ship was moved clear of a barrier."
+ LOG_MOVED_CLEAR:1 ""
 
  # rank-standings.js
 
@@ -3372,8 +3384,8 @@ l_language:
  NAME_IN_HOURS_many:0 ""   # leave it empty if your language has no form of its own for this
  NAME_IN_HOURS_other:0 ""   # every other number
 
- # "Pilot name changed to $NAME$. You can change it again in 30 days."
- NAME_CHANGED:0 ""
+ # "You are now called $NAME$."
+ NAME_CHANGED:1 ""
 
  # "$OTHER$ is now known as $NAME$."
  NAME_NOW_KNOWN_AS:0 ""
@@ -3411,8 +3423,8 @@ l_language:
 
  # save-actions.js
 
- # "The connection was lost before the server had that: try it again."
- SAVE_LOST_ON_THE_WAY:0 ""
+ # "Connection lost: try that again."
+ SAVE_LOST_ON_THE_WAY:1 ""
 
  # "skill tree"
  SAVE_SKILL_TREE:0 ""
@@ -3423,19 +3435,19 @@ l_language:
  # "box stash"
  SAVE_BOX_STASH:0 ""
 
- # "The server has your $WHAT$ otherwise: put back as it has it."
- SAVE_PUT_BACK_WHAT:0 ""
+ # "The server has your $WHAT$ otherwise: put back."
+ SAVE_PUT_BACK_WHAT:1 ""
 
- # "Not connected to the server: try that again in a moment."
- SAVE_NOT_CONNECTED:0 ""
+ # "Not connected: try that again in a moment."
+ SAVE_NOT_CONNECTED:1 ""
 
- # "The server did not accept that ($WHAT$): put back as it has it."
- SAVE_REFUSED:0 ""
+ # "The server refused that ($WHAT$)."
+ SAVE_REFUSED:1 ""
 
  # save-mechanic.js
 
- # "Connection to the server lost: progress is not being saved. Retrying..."
- SAVE_CONNECTION_LOST:0 ""
+ # "Connection lost: progress is not being saved. Retrying..."
+ SAVE_CONNECTION_LOST:1 ""
 
  # "Connection restored. Progress saved."
  SAVE_CONNECTION_BACK:0 ""
@@ -3445,13 +3457,13 @@ l_language:
  # "Your drone repair CPU is used up."
  DRONES_CPU_USED_UP:0 ""
 
- # "Drone repair CPU: $N$ drones repaired at 100% damage ($CHARGES$ left)."
- DRONES_REPAIRED_zero:0 ""   # leave it empty if your language has no form of its own for this
- DRONES_REPAIRED_one:0 ""   # leave it empty if your language has no form of its own for this
- DRONES_REPAIRED_two:0 ""   # leave it empty if your language has no form of its own for this
- DRONES_REPAIRED_few:0 ""   # leave it empty if your language has no form of its own for this
- DRONES_REPAIRED_many:0 ""   # leave it empty if your language has no form of its own for this
- DRONES_REPAIRED_other:0 ""   # every other number
+ # "Drone repair CPU: $N$ drones repaired ($CHARGES$ left)."
+ DRONES_REPAIRED_zero:1 ""   # leave it empty if your language has no form of its own for this
+ DRONES_REPAIRED_one:1 ""   # leave it empty if your language has no form of its own for this
+ DRONES_REPAIRED_two:1 ""   # leave it empty if your language has no form of its own for this
+ DRONES_REPAIRED_few:1 ""   # leave it empty if your language has no form of its own for this
+ DRONES_REPAIRED_many:1 ""   # leave it empty if your language has no form of its own for this
+ DRONES_REPAIRED_other:1 ""   # every other number
 
  # "$N$ charges"
  DRONES_CHARGES_zero:0 ""   # leave it empty if your language has no form of its own for this
@@ -3464,11 +3476,11 @@ l_language:
  # "Drone"
  DRONES_A_DRONE:0 ""
 
- # "Drones destroyed at 100% damage: $DRONES$. Their equipment is back in your inventory."
- DRONES_DESTROYED:0 ""
+ # "Drones destroyed: $DRONES$. Their gear is in your inventory."
+ DRONES_DESTROYED:1 ""
 
- # "Drone destroyed at 100% damage: $DRONE$. Its equipment is back in your inventory."
- DRONE_DESTROYED:0 ""
+ # "Drone destroyed: $DRONE$. Its gear is in your inventory."
+ DRONE_DESTROYED:1 ""
 
  # "Emperor Sibelon"
  ALIEN_NAME_EMPEROR_SIBELON:0 ""

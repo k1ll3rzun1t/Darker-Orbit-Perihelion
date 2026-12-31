@@ -407,45 +407,32 @@ l_language:
 
  # ctb.js
 
- # "Capture the Beacon, round $ROUND$ of $ALL$, begins: $MINUTES$ minutes. The beacons are back in their zones."
- CTB_ROUND_BEGINS:0 ""
+ # "Capture the Beacon: round $ROUND$ of $ALL$ begins ($MINUTES$ min)."
+ CTB_ROUND_BEGINS:1 ""
 
- # "Capture the Beacon, round $ROUND$ of $ALL$, is on: $MINUTES$ minutes left."
- CTB_ROUND_IS_ON:0 ""
+ # "Capture the Beacon, round $ROUND$ of $ALL$: $MINUTES$ min left."
+ CTB_ROUND_IS_ON:1 ""
 
- # "Capture the Beacon, round $ROUND$ of $ALL$, is over: no company won it ($SCORE$)."
- CTB_ROUND_OVER_NO_WINNER:0 ""
+ # "Capture the Beacon, round $ROUND$ of $ALL$: no winner ($SCORE$)."
+ CTB_ROUND_OVER_NO_WINNER:1 ""
 
- # "Capture the Beacon, round $ROUND$ of $ALL$, is over: $COMPANY$ wins ($SCORE$)!"
- CTB_ROUND_OVER_WON:0 ""
+ # "Capture the Beacon, round $ROUND$ of $ALL$: $COMPANY$ wins ($SCORE$)!"
+ CTB_ROUND_OVER_WON:1 ""
 
- # "Capture the Beacon, round $ROUND$ of $ALL$, is over: $COMPANY$ wins ($SCORE$)! Its $PRIZE$ runs $N$ hours longer for every $COMPANY$ pilot."
- CTB_ROUND_OVER_LONGER_zero:0 ""   # leave it empty if your language has no form of its own for this
- CTB_ROUND_OVER_LONGER_one:0 ""   # leave it empty if your language has no form of its own for this
- CTB_ROUND_OVER_LONGER_two:0 ""   # leave it empty if your language has no form of its own for this
- CTB_ROUND_OVER_LONGER_few:0 ""   # leave it empty if your language has no form of its own for this
- CTB_ROUND_OVER_LONGER_many:0 ""   # leave it empty if your language has no form of its own for this
- CTB_ROUND_OVER_LONGER_other:0 ""   # every other number
+ # "Capture the Beacon, round $ROUND$ of $ALL$: $COMPANY$ wins ($SCORE$)! $PRIZE$, $N$ h longer."
+ CTB_ROUND_OVER_LONGER:0 ""
 
- # "Capture the Beacon, round $ROUND$ of $ALL$, is over: $COMPANY$ wins ($SCORE$)! Every $COMPANY$ pilot earns $PRIZE$ for $N$ hours."
- CTB_ROUND_OVER_WINS_zero:0 ""   # leave it empty if your language has no form of its own for this
- CTB_ROUND_OVER_WINS_one:0 ""   # leave it empty if your language has no form of its own for this
- CTB_ROUND_OVER_WINS_two:0 ""   # leave it empty if your language has no form of its own for this
- CTB_ROUND_OVER_WINS_few:0 ""   # leave it empty if your language has no form of its own for this
- CTB_ROUND_OVER_WINS_many:0 ""   # leave it empty if your language has no form of its own for this
- CTB_ROUND_OVER_WINS_other:0 ""   # every other number
+ # "Capture the Beacon, round $ROUND$ of $ALL$: $COMPANY$ wins $PRIZE$ for $N$ h ($SCORE$)!"
+ CTB_ROUND_OVER_WINS:0 ""
 
- # "Jump failed: you cannot jump while carrying a beacon."
- CTB_NO_JUMP:0 ""
+ # "You cannot jump while carrying a beacon."
+ CTB_NO_JUMP:1 ""
 
- # "You cannot stay cloaked while carrying a beacon."
- CTB_NO_CLOAK:0 ""
+ # "No cloak while carrying a beacon."
+ CTB_NO_CLOAK:1 ""
 
  # "Capture the Beacon is not running."
  CTB_NOT_RUNNING:0 ""
-
- # "Capture the Beacon is not open yet to players who join a server."
- CTB_NOT_FOR_VISITORS:1 ""
 
  # "Level $LEVEL$ is needed to take part in Capture the Beacon."
  CTB_LEVEL_NEEDED:0 ""
@@ -456,41 +443,41 @@ l_language:
  # "Your company guards this beacon: it stays in your zone."
  CTB_YOU_GUARD_IT:0 ""
 
- # "This is $COMPANY$'s beacon: only $COMPANY$ pilots can take it."
- CTB_ONLY_ITS_COMPANY:0 ""
+ # "Only $COMPANY$ pilots can take this beacon."
+ CTB_ONLY_ITS_COMPANY:1 ""
 
- # "Only $COMPANY$ or $COMPANY2$ pilots can touch $COMPANY$'s beacon."
- CTB_ONLY_THESE_TWO:0 ""
+ # "Only $COMPANY$ or $COMPANY2$ pilots can touch this beacon."
+ CTB_ONLY_THESE_TWO:1 ""
 
  # "That beacon is being carried."
  CTB_BEING_CARRIED:0 ""
 
+ # "Capture the Beacon: $COMPANY$ scores ($SCORE$)."
+ CTB_SCORES:0 ""
+
+ # "You received $HONOUR$ Honour and $URIDIUM$ Uridium"
+ CTB_YOU_RECEIVED:1 ""
+
+ # "$NAME$ brings $COMPANY$'s beacon home ($SCORE$)!"
+ CTB_BRINGS_HOME:1 ""
+
+ # "You have $COMPANY$'s beacon! Bring it home to $MAP$."
+ CTB_YOU_HAVE:1 ""
+
  # "You returned $COMPANY$'s beacon to your zone on $MAP$."
  CTB_YOU_RETURNED:0 ""
-
- # "You have $COMPANY$'s beacon! Bring it home to your zone on $MAP$."
- CTB_YOU_HAVE:0 ""
 
  # "You dropped $COMPANY$'s beacon."
  CTB_YOU_DROPPED:0 ""
 
- # "You brought $COMPANY$'s beacon home: a point for $COMPANY$!"
- CTB_YOU_BROUGHT_HOME:0 ""
+ # "You brought $COMPANY$'s beacon home!"
+ CTB_YOU_BROUGHT_HOME:1 ""
 
- # "Capture the Beacon: $COMPANY$ scores ($SCORE$)."
- CTB_SCORES:0 ""
+ # "You helped bring a beacon home."
+ CTB_YOU_HELPED:1 ""
 
- # "You received $HONOUR$ honour and $URIDIUM$ Uridium."
- CTB_YOU_RECEIVED:0 ""
-
- # "You helped bring a beacon home: your share of the pay."
- CTB_YOU_HELPED:0 ""
-
- # "Capture the Beacon: $NAME$ brings $COMPANY$'s beacon home -- $COMPANY$ scores ($SCORE$)."
- CTB_BRINGS_HOME:0 ""
-
- # "$COMPANY$'s beacon has returned to $COMPANY2$'s zone."
- CTB_HAS_RETURNED:0 ""
+ # "$COMPANY$'s beacon is back in $COMPANY2$'s zone."
+ CTB_HAS_RETURNED:1 ""
 
  # "Capture the Beacon is played in one round: each round's winning company earns the prize."
  CTB_PLAYED_IN_ONE_ROUND:0 ""
@@ -534,16 +521,11 @@ l_language:
  # "Prize: +$PERCENT$% Credits, Uridium or EP for $HOURS$ h to the winning company"
  EVENT_PRIZE:0 ""
 
- # "$EVENT$ begins in $N$ minutes and runs until $TIME$."
- EVENT_BEGINS_IN_zero:0 ""   # leave it empty if your language has no form of its own for this
- EVENT_BEGINS_IN_one:0 ""   # leave it empty if your language has no form of its own for this
- EVENT_BEGINS_IN_two:0 ""   # leave it empty if your language has no form of its own for this
- EVENT_BEGINS_IN_few:0 ""   # leave it empty if your language has no form of its own for this
- EVENT_BEGINS_IN_many:0 ""   # leave it empty if your language has no form of its own for this
- EVENT_BEGINS_IN_other:0 ""   # every other number
+ # "$EVENT$ begins in $N$ min (until $TIME$)."
+ EVENT_BEGINS_IN:0 ""
 
- # "$EVENT$ has begun! It runs until $TIME$."
- EVENT_HAS_BEGUN_UNTIL:0 ""
+ # "$EVENT$ has begun (until $TIME$)!"
+ EVENT_HAS_BEGUN_UNTIL:1 ""
 
  # "$EVENT$ is on until $TIME$."
  EVENT_IS_ON_UNTIL:0 ""
@@ -551,17 +533,17 @@ l_language:
  # "$EVENT$ is over."
  EVENT_IS_OVER:0 ""
 
- # "$EVENT$ is over: no company won it."
- EVENT_IS_OVER_NO_WINNER:0 ""
+ # "$EVENT$ is over: no winner."
+ EVENT_IS_OVER_NO_WINNER:1 ""
 
  # "$EVENT$ is over: $COMPANY$ wins!"
  EVENT_IS_OVER_WON:0 ""
 
- # "$EVENT$ is over: $COMPANY$ wins! Its $PRIZE$ runs $HOURS$ hours longer for every $COMPANY$ pilot."
- EVENT_IS_OVER_PRIZE_LONGER:0 ""
+ # "$EVENT$ is over: $COMPANY$ wins! $PRIZE$, $HOURS$ h longer."
+ EVENT_IS_OVER_PRIZE_LONGER:1 ""
 
- # "$EVENT$ is over: $COMPANY$ wins! Every $COMPANY$ pilot earns $PRIZE$ for $HOURS$ hours."
- EVENT_IS_OVER_PRIZE:0 ""
+ # "$EVENT$ is over: $COMPANY$ wins $PRIZE$ for $HOURS$ h!"
+ EVENT_IS_OVER_PRIZE:1 ""
 
  # "There are no daily events today."
  LOGIN_NO_EVENTS_TODAY:0 ""
@@ -593,27 +575,27 @@ l_language:
  # "$AMOUNT$ h"
  LOGIN_HOURS_SHORT:0 ""
 
- # "Daily Login Bonus: $ITEMS$ needs Premium status -- not received"
- LOGIN_NEEDS_PREMIUM:0 ""
+ # "$ITEMS$ needs Premium: not received."
+ LOGIN_NEEDS_PREMIUM:1 ""
 
- # "Received: Premium for $N$ days"
- LOGIN_RECEIVED_PREMIUM_zero:0 ""   # leave it empty if your language has no form of its own for this
- LOGIN_RECEIVED_PREMIUM_one:0 ""   # leave it empty if your language has no form of its own for this
- LOGIN_RECEIVED_PREMIUM_two:0 ""   # leave it empty if your language has no form of its own for this
- LOGIN_RECEIVED_PREMIUM_few:0 ""   # leave it empty if your language has no form of its own for this
- LOGIN_RECEIVED_PREMIUM_many:0 ""   # leave it empty if your language has no form of its own for this
- LOGIN_RECEIVED_PREMIUM_other:0 ""   # every other number
+ # "You received $N$ days of Premium"
+ LOGIN_RECEIVED_PREMIUM_zero:1 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_PREMIUM_one:1 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_PREMIUM_two:1 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_PREMIUM_few:1 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_PREMIUM_many:1 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_PREMIUM_other:1 ""   # every other number
 
- # "Received: Rebate for $N$ days"
- LOGIN_RECEIVED_REBATE_zero:0 ""   # leave it empty if your language has no form of its own for this
- LOGIN_RECEIVED_REBATE_one:0 ""   # leave it empty if your language has no form of its own for this
- LOGIN_RECEIVED_REBATE_two:0 ""   # leave it empty if your language has no form of its own for this
- LOGIN_RECEIVED_REBATE_few:0 ""   # leave it empty if your language has no form of its own for this
- LOGIN_RECEIVED_REBATE_many:0 ""   # leave it empty if your language has no form of its own for this
- LOGIN_RECEIVED_REBATE_other:0 ""   # every other number
+ # "You received $N$ days of Rebate"
+ LOGIN_RECEIVED_REBATE_zero:1 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_REBATE_one:1 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_REBATE_two:1 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_REBATE_few:1 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_REBATE_many:1 ""   # leave it empty if your language has no form of its own for this
+ LOGIN_RECEIVED_REBATE_other:1 ""   # every other number
 
- # "Daily Login Bonus, day $DAY$ of $DAYS$: $ITEMS$"
- LOGIN_DAY_OF:0 ""
+ # "Daily Login, day $DAY$ of $DAYS$: you received $ITEMS$"
+ LOGIN_DAY_OF:1 ""
 
  # "Premium status only: received if Premium is running when it is claimed"
  LOGIN_PREMIUM_ONLY:0 ""
@@ -644,34 +626,29 @@ l_language:
 
  # demaner-freighter.js
 
- # "A Demaner Freighter (tier $TIER$) has appeared on $MAP$, with its escort!"
- DF_HAS_APPEARED:0 ""
+ # "A Demaner Freighter (tier $TIER$) has appeared on $MAP$!"
+ DF_HAS_APPEARED:1 ""
 
  # "The Demaner Freighter has jumped to $MAP$."
  DF_HAS_JUMPED_TO:0 ""
 
- # "A Demaner Freighter has jumped onto this map, with its escort!"
- DF_HAS_JUMPED_HERE:0 ""
+ # "A Demaner Freighter has jumped onto this map!"
+ DF_HAS_JUMPED_HERE:1 ""
 
  # "The Demaner Freighter has been destroyed on $MAP$!"
  DF_DESTROYED:0 ""
 
- # "The Demaner Freighter has gone $LAPS$ times round and got away from $MAP$."
- DF_GOT_AWAY:0 ""
+ # "The Demaner Freighter got away from $MAP$."
+ DF_GOT_AWAY:1 ""
 
- # "The Demaner Freighter has gone all the way round and got away from $MAP$."
- DF_GOT_AWAY_ONCE:0 ""
+ # "The Demaner Freighter got away from $MAP$."
+ DF_GOT_AWAY_ONCE:1 ""
 
- # "The Demaner Freighter has left $MAP$: the event is over."
- DF_HAS_LEFT:0 ""
+ # "The Demaner Freighter has left $MAP$: event over."
+ DF_HAS_LEFT:1 ""
 
- # "The first Demaner Freighter comes in $N$ minutes: it circles $MAPS$ gate to gate with its escort. Its top 10 damage dealers get its Booty Boxes."
- DF_FIRST_COMES_IN_zero:0 ""   # leave it empty if your language has no form of its own for this
- DF_FIRST_COMES_IN_one:0 ""   # leave it empty if your language has no form of its own for this
- DF_FIRST_COMES_IN_two:0 ""   # leave it empty if your language has no form of its own for this
- DF_FIRST_COMES_IN_few:0 ""   # leave it empty if your language has no form of its own for this
- DF_FIRST_COMES_IN_many:0 ""   # leave it empty if your language has no form of its own for this
- DF_FIRST_COMES_IN_other:0 ""   # every other number
+ # "The first Demaner Freighter comes in $N$ min ($MAPS$)."
+ DF_FIRST_COMES_IN:0 ""
 
  # event-gifts.js
 
@@ -688,48 +665,48 @@ l_language:
 
  # event-schedule.js
 
- # "$EVENT$: +$HOURS$ h of the +50% EP booster ($HAD$ of $MOST$ h today)."
- EVENT_EP_BOOSTER_ADDED:0 ""
+ # "You received $HOURS$ h of +50% EP ($HAD$ of $MOST$ h today)"
+ EVENT_EP_BOOSTER_ADDED:1 ""
 
- # "$EVENT$: +$HOURS$ h of the +50% Honour booster ($HAD$ of $MOST$ h today)."
- EVENT_HONOUR_BOOSTER_ADDED:0 ""
+ # "You received $HOURS$ h of +50% Honour ($HAD$ of $MOST$ h today)"
+ EVENT_HONOUR_BOOSTER_ADDED:1 ""
 
  # event-vouchers.js
 
- # "$EVENT$: $COUNT$ of its $ALL$ Event Vouchers for now -- more as the event goes on."
- EVENT_VOUCHERS_FOR_NOW:0 ""
+ # "$EVENT$: voucher limit for now ($COUNT$ of $ALL$)."
+ EVENT_VOUCHERS_FOR_NOW:1 ""
 
- # "$EVENT$: you have this event's $ALL$ Event Vouchers -- no more from it."
- EVENT_VOUCHERS_NO_MORE:0 ""
+ # "$EVENT$: Event Voucher limit reached ($ALL$)."
+ EVENT_VOUCHERS_NO_MORE:1 ""
 
- # "You have earned today's $ALL$ Event Vouchers: no more until tomorrow."
- EVENT_VOUCHERS_DAY_FULL:0 ""
+ # "Today's Event Voucher limit reached ($ALL$)."
+ EVENT_VOUCHERS_DAY_FULL:1 ""
 
- # "You earned $COUNT$ Event Vouchers ($FROM$)."
- EVENT_VOUCHERS_EARNED_zero:0 ""   # leave it empty if your language has no form of its own for this
- EVENT_VOUCHERS_EARNED_one:0 ""   # leave it empty if your language has no form of its own for this
- EVENT_VOUCHERS_EARNED_two:0 ""   # leave it empty if your language has no form of its own for this
- EVENT_VOUCHERS_EARNED_few:0 ""   # leave it empty if your language has no form of its own for this
- EVENT_VOUCHERS_EARNED_many:0 ""   # leave it empty if your language has no form of its own for this
- EVENT_VOUCHERS_EARNED_other:0 ""   # every other number
+ # "You received $COUNT$ Event Vouchers"
+ EVENT_VOUCHERS_EARNED_zero:1 ""   # leave it empty if your language has no form of its own for this
+ EVENT_VOUCHERS_EARNED_one:1 ""   # leave it empty if your language has no form of its own for this
+ EVENT_VOUCHERS_EARNED_two:1 ""   # leave it empty if your language has no form of its own for this
+ EVENT_VOUCHERS_EARNED_few:1 ""   # leave it empty if your language has no form of its own for this
+ EVENT_VOUCHERS_EARNED_many:1 ""   # leave it empty if your language has no form of its own for this
+ EVENT_VOUCHERS_EARNED_other:1 ""   # every other number
 
- # "Spaceball: you have this event's $ALL$ Event Vouchers for damage on the ball -- goals and kills still pay."
- EVENT_BALL_DAMAGE_FULL:0 ""
+ # "Spaceball: voucher limit for damage reached ($ALL$)."
+ EVENT_BALL_DAMAGE_FULL:1 ""
 
  # "$MINUTES$ min"
  TIME_MIN:0 ""
 
- # "Today's challenge: $WHAT$, tier $TIER$ of $TIERS$ -- $PAID$ Event Vouchers."
- EVENT_CHALLENGE_TIER_PAID:0 ""
+ # "$WHAT$, tier $TIER$ of $TIERS$: you received $PAID$ Event Vouchers"
+ EVENT_CHALLENGE_TIER_PAID:1 ""
 
- # "Today's challenge: $WHAT$, tier $TIER$ of $TIERS$."
- EVENT_CHALLENGE_TIER:0 ""
+ # "$WHAT$, tier $TIER$ of $TIERS$."
+ EVENT_CHALLENGE_TIER:1 ""
 
- # "$EVENT$ objective: $WHAT$, tier $TIER$ of $TIERS$ -- $PAID$ Event Vouchers."
- EVENT_OBJECTIVE_TIER_PAID:0 ""
+ # "$WHAT$, tier $TIER$ of $TIERS$: you received $PAID$ Event Vouchers"
+ EVENT_OBJECTIVE_TIER_PAID:1 ""
 
- # "$EVENT$ objective: $WHAT$, tier $TIER$ of $TIERS$."
- EVENT_OBJECTIVE_TIER:0 ""
+ # "$WHAT$, tier $TIER$ of $TIERS$."
+ EVENT_OBJECTIVE_TIER:1 ""
 
  # "$ITEM$ ($N$ hours)"
  ITEM_FOR_HOURS_zero:0 ""   # leave it empty if your language has no form of its own for this
@@ -739,8 +716,8 @@ l_language:
  ITEM_FOR_HOURS_many:0 ""   # leave it empty if your language has no form of its own for this
  ITEM_FOR_HOURS_other:0 ""   # every other number
 
- # "Event track, $AT$ Event Vouchers today ($DONE$ of $ALL$): $PRIZE$."
- EVENT_TRACK_REACHED:0 ""
+ # "Event track $DONE$ of $ALL$: you received $PRIZE$"
+ EVENT_TRACK_REACHED:1 ""
 
  # "$ITEM$ or $ITEM2$ ($HOURS$ hours), drawn"
  EVENT_ONE_OF_TWO_HOURS:0 ""
@@ -748,14 +725,14 @@ l_language:
  # "$ITEM$ or $ITEM2$, drawn"
  EVENT_ONE_OF_TWO:0 ""
 
- # "Premium prize ($EVENT$): $PRIZE$."
- EVENT_PREMIUM_PRIZE:0 ""
+ # "You received $PRIZE$ (Premium)"
+ EVENT_PREMIUM_PRIZE:1 ""
 
- # "A 1 in 10,000 find: $EVENT$ gave you the $COLOUR$ title colour! Wear it from Settings > Cosmetics."
- EVENT_VIBRANIUM_FOUND:0 ""
+ # "You received the title colour $COLOUR$ (1 in 10,000)!"
+ EVENT_VIBRANIUM_FOUND:1 ""
 
- # "$EVENT$: the title $TITLE$ goes to $NAME$, $COUNT$ Event Vouchers earned."
- EVENT_TITLE_GOES_TO:0 ""
+ # "$EVENT$: $NAME$ earns the title $TITLE$."
+ EVENT_TITLE_GOES_TO:1 ""
 
  # "Yesterday's daily events"
  EVENT_YESTERDAYS_EVENTS:0 ""
@@ -845,29 +822,29 @@ l_language:
  # "You cannot enter while carrying a beacon."
  EVENT_NO_ENTRY_WITH_BEACON:0 ""
 
- # "The Invasion is over: you are sent back through the gate."
- INV_OVER_SENT_BACK:0 ""
+ # "The Invasion is over: you are sent back."
+ INV_OVER_SENT_BACK:1 ""
 
- # "Invasion: wave 1 is coming in $SECONDS$ seconds!"
- INV_WAVE_1_COMING:0 ""
+ # "Wave 1 in $SECONDS$ s!"
+ INV_WAVE_1_COMING:1 ""
 
- # "Invasion: wave $WAVE$ is coming back in $SECONDS$ seconds!"
- INV_WAVE_COMING_BACK:0 ""
+ # "Wave $WAVE$ again in $SECONDS$ s!"
+ INV_WAVE_COMING_BACK:1 ""
 
- # "Invasion: wave $WAVE$ of $ALL$ (round $ROUND$) - $HOSTILES$ hostiles inbound!"
- INV_WAVE_ROUND_INBOUND:0 ""
+ # "Wave $WAVE$ of $ALL$ (round $ROUND$): $HOSTILES$ hostiles inbound!"
+ INV_WAVE_ROUND_INBOUND:1 ""
 
- # "Invasion: wave $WAVE$ of $ALL$ - $HOSTILES$ hostiles inbound!"
- INV_WAVE_INBOUND:0 ""
+ # "Wave $WAVE$ of $ALL$: $HOSTILES$ hostiles inbound!"
+ INV_WAVE_INBOUND:1 ""
 
  # "Invasion: the event is over -- the free repair home is left."
  INV_RESPAWN_LAPSED:0 ""
 
- # "Invasion: you finished $PLACE$ of $ALL$ with $POINTS$ points, $TIER$ -- $PRIZE$."
- INV_YOU_FINISHED_TIER:0 ""
+ # "Invasion: $PLACE$ of $ALL$, $TIER$. You received $PRIZE$"
+ INV_YOU_FINISHED_TIER:1 ""
 
- # "Invasion: you finished $PLACE$ of $ALL$ with $POINTS$ points -- $PRIZE$."
- INV_YOU_FINISHED:0 ""
+ # "Invasion: $PLACE$ of $ALL$. You received $PRIZE$"
+ INV_YOU_FINISHED:1 ""
 
  # sc-entry.js
 
@@ -876,9 +853,6 @@ l_language:
 
  # "Sector Control is not running."
  SC_NOT_RUNNING:0 ""
-
- # "Sector Control is not open yet to players who join a server."
- SC_NOT_FOR_VISITORS:1 ""
 
  # "Level $LEVEL$ is needed for Sector Control."
  SC_LEVEL_NEEDED:0 ""
@@ -895,29 +869,29 @@ l_language:
  # "Fly to the Sector Control beacon on an X-1 to join."
  SC_FLY_TO_BEACON:0 ""
 
- # "Sector Control: you are on the standby ($LEVELS$). Go on with your play -- you will be warped in when a match forms."
- SC_ON_STANDBY:0 ""
+ # "Sector Control: on standby ($LEVELS$). Play on until a match forms."
+ SC_ON_STANDBY:1 ""
 
- # "Sector Control: to leave, choose the free repair on the death screen."
- SC_LEAVE_BY_REPAIR:0 ""
+ # "To leave, take the free repair on the death screen."
+ SC_LEAVE_BY_REPAIR:1 ""
 
- # "Sector Control: you left the match -- its win is no longer yours."
- SC_YOU_LEFT_MATCH:0 ""
+ # "You left the match: its win is no longer yours."
+ SC_YOU_LEFT_MATCH:1 ""
 
  # "you left the standby."
  SC_LEFT_STANDBY:0 ""
 
- # "Sector Control is over: you are off the standby."
- SC_OVER_OFF_STANDBY:0 ""
+ # "Sector Control is over: you are off standby."
+ SC_OVER_OFF_STANDBY:1 ""
 
  # "you went into $PLACE$ -- you are off the standby."
  SC_WENT_INTO:0 ""
 
- # "you are in a Team Deathmatch match -- you are off the standby."
- SC_IN_TDM:0 ""
+ # "you are in a Team Deathmatch: off standby."
+ SC_IN_TDM:1 ""
 
- # "Sector Control ($LEVELS$): $SIDES$ -- $TICKETS$ tickets each, four points to hold. The fight in $SECONDS$ s."
- SC_MATCH_FORMED:0 ""
+ # "Sector Control: $SIDES$, $TICKETS$ tickets each. Fight in $SECONDS$ s."
+ SC_MATCH_FORMED:1 ""
 
  # "Matches won:"
  SC_MATCHES_WON:0 ""
@@ -1020,17 +994,17 @@ l_language:
 
  # sc-pay.js
 
- # "Sector Control: $BONUS$! +$PAID$ Event Vouchers."
- SC_BONUS_PAID:0 ""
+ # "$BONUS$! You received $PAID$ Event Vouchers"
+ SC_BONUS_PAID:1 ""
 
- # "Sector Control: $BONUS$!"
- SC_BONUS:0 ""
+ # "$BONUS$!"
+ SC_BONUS:1 ""
 
- # "Sector Control: the match paid you $PAID$ Event Vouchers -- the win's and your share of the $TICKETS$ tickets left ($PILOTS$ winners) among them."
- SC_MATCH_PAID_WON:0 ""
+ # "You received $PAID$ Event Vouchers"
+ SC_MATCH_PAID_WON:1 ""
 
- # "Sector Control: the match paid you $PAID$ Event Vouchers."
- SC_MATCH_PAID:0 ""
+ # "You received $PAID$ Event Vouchers"
+ SC_MATCH_PAID:1 ""
 
  # "$PAID$ x streak"
  SC_TIMES_STREAK:0 ""
@@ -1043,17 +1017,17 @@ l_language:
 
  # sector-control.js
 
- # "Sector Control: $COMPANY$ neutralised $COMPANY2$'s point $POINT$."
- SC_NEUTRALISED:0 ""
+ # "$COMPANY$ neutralised $COMPANY2$'s point $POINT$."
+ SC_NEUTRALISED:1 ""
 
- # "Sector Control: $COMPANY$ took point $POINT$!"
- SC_TOOK_POINT_OURS:0 ""
+ # "$COMPANY$ took point $POINT$!"
+ SC_TOOK_POINT_OURS:1 ""
 
- # "Sector Control: $COMPANY$ took point $POINT$."
- SC_TOOK_POINT:0 ""
+ # "$COMPANY$ took point $POINT$."
+ SC_TOOK_POINT:1 ""
 
- # "Sector Control: $COMPANY$ is out of tickets."
- SC_OUT_OF_TICKETS:0 ""
+ # "$COMPANY$ is out of tickets."
+ SC_OUT_OF_TICKETS:1 ""
 
  # "The fight in $SECONDS$ s"
  SC_FIGHT_IN:0 ""
@@ -1089,14 +1063,14 @@ l_language:
 
  # spaceball.js
 
- # "Spaceball: $COMPANY$ scores! ($SCORE$) $BOXES$ Spaceball Boxes spill about your goal, for $COMPANY$ pilots."
- SB_SCORES_BOXES:0 ""
-
  # "Spaceball: $COMPANY$ scores! ($SCORE$)"
  SB_SCORES:0 ""
 
- # "Spaceball has begun on $MAP$: shoot the ball towards your company's gate. The company with the most goals wins the prize."
- SB_HAS_BEGUN:1 ""
+ # "Spaceball: $COMPANY$ scores! ($SCORE$) $BOXES$ boxes at its goal."
+ SB_SCORES_BOXES:1 ""
+
+ # "Spaceball has begun on $MAP$: shoot the ball to your gate!"
+ SB_HAS_BEGUN:2 ""
 
  # tdm-match.js
 
@@ -1112,29 +1086,29 @@ l_language:
  # "Matched by ship: $SHIPS$; by damage: $TIERS$."
  TDM_MM_SHIP_DAMAGE:0 ""
 
- # "Team Deathmatch: $SIDES$, $PILOTS$ a side -- $MODE$: $RULES$."
- TDM_MATCH_FORMED:0 ""
+ # "Team Deathmatch: $SIDES$, $PILOTS$ a side ($MODE$: $RULES$)."
+ TDM_MATCH_FORMED:1 ""
 
  # "$SHIPS$ to $SHIPS2$"
  TDM_SHIPS_TO:0 ""
 
- # "Team Deathmatch: matched by ship ($SHIPS$) and damage ($TIERS$)."
- TDM_MATCHED_SHIP_DAMAGE:0 ""
+ # "Matched by ship ($SHIPS$) and damage ($TIERS$)."
+ TDM_MATCHED_SHIP_DAMAGE:1 ""
 
  # "Team Deathmatch: matched by ship ($SHIPS$)."
  TDM_MATCHED_SHIP:0 ""
 
- # "The match is over: its group breaks up"
- TDM_GROUP_BREAKS_UP:0 ""
+ # "The match's group breaks up"
+ TDM_GROUP_BREAKS_UP:1 ""
 
  # "VS"
  TDM_VS:0 ""
 
- # "Sector Control: $NAME$ destroyed you."
- SC_DESTROYED_YOU:0 ""
+ # "$NAME$ destroyed you."
+ SC_DESTROYED_YOU:1 ""
 
- # "Team Deathmatch: $NAME$ destroyed you. Lives left: $LIVES$."
- TDM_DESTROYED_YOU:0 ""
+ # "$NAME$ destroyed you. Lives left: $LIVES$."
+ TDM_DESTROYED_YOU:1 ""
 
  # "Respawn at your start."
  SC_RESPAWN_AT_START:0 ""
@@ -1151,8 +1125,8 @@ l_language:
  # "The Closing Zone"
  TDM_THE_CLOSING_ZONE:0 ""
 
- # "Team Deathmatch: you are outside the zone -- get back in!"
- TDM_OUTSIDE_ZONE:0 ""
+ # "You are outside the zone: get back in!"
+ TDM_OUTSIDE_ZONE:1 ""
 
  # "a side emptied"
  TDM_HOW_EMPTIED:0 ""
@@ -1160,8 +1134,8 @@ l_language:
  # "the last with tickets"
  TDM_HOW_TICKETS:0 ""
 
- # "$EVENT$: the match is over -- a side has left. No winner ($SCORE$)."
- TDM_END_SIDE_LEFT:0 ""
+ # "$EVENT$: a side has left, no winner ($SCORE$)."
+ TDM_END_SIDE_LEFT:1 ""
 
  # "$EVENT$: $COMPANY$ wins ($HOW$; $SCORE$)."
  TDM_END_WINS:0 ""
@@ -1180,17 +1154,17 @@ l_language:
  # "no more kills than deaths: $HONOUR$ honour and $URIDIUM$ U."
  TDM_PAY_SMALL:0 ""
 
- # "Team Deathmatch: your pay -- $PAY$."
- TDM_YOUR_PAY:0 ""
+ # "You received $PAY$"
+ TDM_YOUR_PAY:1 ""
 
- # "Team Deathmatch: the win -- $HONOUR$ honour and $URIDIUM$ U."
- TDM_THE_WIN:0 ""
+ # "You received $HONOUR$ Honour and $URIDIUM$ Uridium (win)"
+ TDM_THE_WIN:1 ""
 
- # "Team Deathmatch: $PLACE$ of the winning team -- $PRIZE$."
- TDM_TOP_FIVE_PRIZE:0 ""
+ # "$PLACE$ of the winning team: you received $PRIZE$"
+ TDM_TOP_FIVE_PRIZE:1 ""
 
- # "Team Deathmatch: a 1 v 1 v 1 won -- $PRIZE$."
- TDM_TRIO_WON:0 ""
+ # "1 v 1 v 1 won: you received $PRIZE$"
+ TDM_TRIO_WON:1 ""
 
  # "nothing"
  TDM_NOTHING:0 ""
@@ -1198,14 +1172,22 @@ l_language:
  # "only Full Elite pilots may play -- you left the queue."
  TDM_ONLY_FE_LEFT_QUEUE:0 ""
 
- # "Team Deathmatch: not enough pilots of your ships and damage for a $KIND$ match yet ($PILOTS$ a side). Still queued: the damage groups widen every $SECONDS$ s."
- TDM_NOT_ENOUGH_PILOTS:0 ""
+ # "Not enough pilots for a $KIND$ match yet. Still queued."
+ TDM_NOT_ENOUGH_PILOTS:1 ""
 
  # "$EVENT$: fight!"
  TDM_FIGHT:0 ""
 
  # "Map TDM Arena"
  TDM_MAP_ARENA:0 ""
+
+ # tdm-world.js
+
+ # "you left the queue."
+ TDM_YOU_LEFT_QUEUE:0 ""
+
+ # "$WHY$ You cannot queue."
+ TDM_YOU_CANNOT_QUEUE:0 ""
 
  # tdm.js
 
@@ -1215,26 +1197,20 @@ l_language:
  # "Team Deathmatch is for Full Elite pilots: every laser an LF-3 or better, every generator a B02 or a G3N-7900 or better, and eight Iris drones fitted the same."
  TDM_FULL_ELITE_ONLY:0 ""
 
- # "$WHY$ You cannot queue."
- TDM_YOU_CANNOT_QUEUE:0 ""
-
- # "Team Deathmatch: you are queued for $KIND$ ($COMPANIES$). Stay in the zone to keep your place."
- TDM_YOU_ARE_QUEUED:0 ""
+ # "Queued for $KIND$ ($COMPANIES$). Stay in the zone."
+ TDM_YOU_ARE_QUEUED:1 ""
 
  # "Team Deathmatch: $WHAT$"
  TDM_SAYS:0 ""
 
- # "you left the queue."
- TDM_YOU_LEFT_QUEUE:0 ""
+ # "Your match is gone: you are back on your X-1."
+ SC_MATCH_GONE:1 ""
 
- # "Sector Control: your match is gone -- you are sent back to your X-1."
- SC_MATCH_GONE:0 ""
+ # "Your match is gone: you are back in the lobby."
+ TDM_MATCH_GONE:1 ""
 
- # "Team Deathmatch: your match is gone -- you are sent to the lobby."
- TDM_MATCH_GONE:0 ""
-
- # "Team Deathmatch is over: you are sent back to your X-1."
- TDM_OVER_SENT_BACK:0 ""
+ # "Team Deathmatch is over: you are back on your X-1."
+ TDM_OVER_SENT_BACK:1 ""
 
  # "Map TDM Lobby"
  TDM_MAP_LOBBY:0 ""
@@ -1250,8 +1226,8 @@ l_language:
  # "You keep your $LEFT$ $ITEM$."
  EVENT_LEFTOVER_KEPT:0 ""
 
- # "Your $LEFT$ leftover $ITEM$ became $HONOUR$ honour."
- EVENT_LEFTOVER_BECAME_HONOUR:0 ""
+ # "You received $HONOUR$ Honour for $LEFT$ leftover $ITEM$"
+ EVENT_LEFTOVER_BECAME_HONOUR:1 ""
 
  # "$ITEM$ is at its $LIMIT$ limit."
  LOG_AT_ITS_LIMIT:0 ""
@@ -1696,9 +1672,6 @@ l_language:
 
  # "$PERCENT$% hull · next $MAP$ · $SHIPS$ escorts"
  DEW_DF_MINI_HULL:0 ""
-
- # "This server's events are not open yet to players who join it."
- DEW_VISITING:1 ""
 
  # "Daily Events"
  DEW_DAILY_EVENTS:0 ""

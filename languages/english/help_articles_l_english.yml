@@ -215,7 +215,6 @@ l_english:
  HELP_PROTOCOL_LOWERS:0 "It lowers $WHAT$ for as long as it is fitted; the figures are the game's own."
  HELP_PROTOCOL_RAISES:0 "It raises $WHAT$ for as long as it is fitted; the figures are the game's own."
  HELP_THE_PET:0 "the P.E.T."
- HELP_LEVEL:0 "Level"
  HELP_LOWERS_BY:0 "Lowers by"
  HELP_RAISES_BY:0 "Raises by"
  HELP_AN_UNSTABLE_MODULES_FIGURES_ARE_ROLLED:0 "An unstable module's figures are rolled when it is built, and can be rolled again (Restabilize) in the Assembly."

@@ -10,7 +10,7 @@ l_english:
  SET_KEYBOARD:0 "Keyboard"
  SET_AI_CHAT:0 "AI Chat"
  SET_COSMETICS:0 "Cosmetics"
- SET_TOGGLE_3D_VERSION_NYI:0 "Toggle 3D version (NYI)"
+ SET_3D_VERSION_EXPERIMENTAL:0 "3D version (experimental)"
  SET_GRAPHICS_QUALITY:0 "Graphics Quality"
  SET_LOW:0 "Low"
  SET_AVERAGE:0 "Average"

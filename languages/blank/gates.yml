@@ -403,14 +403,14 @@ l_language:
  # "The $ALIEN$ has reversed your controls!"
  KUIPER_ALIEN_REVERSED:0 ""
 
- # "The Emperor Streuner, near death, raises a Streuner Turret twice as strong!"
- KUIPER_TURRET_TWICE:0 ""
+ # "The Emperor Streuner raises a Streuner Turret, twice as strong!"
+ KUIPER_TURRET_TWICE:1 ""
 
- # "The Emperor Streuner, near death, raises a Streuner Turret $COUNT$ times as strong!"
- KUIPER_TURRET_STRONGER:0 ""
+ # "The Emperor Streuner raises a Streuner Turret, x$COUNT$ as strong!"
+ KUIPER_TURRET_STRONGER:1 ""
 
- # "The Emperor Streuner, weakened, raises a Streuner Turret!"
- KUIPER_TURRET:0 ""
+ # "The Emperor Streuner raises a Streuner Turret!"
+ KUIPER_TURRET:1 ""
 
  # galaxy-gate-window.js
 
@@ -420,8 +420,8 @@ l_language:
  # "$GATE$ Gate completed [$TIER$]."
  GG_COMPLETED:0 ""
 
- # "Kronos $PARTS$ recovered."
- GG_KRONOS_PARTS:0 ""
+ # "You received Kronos $PARTS$"
+ GG_KRONOS_PARTS:1 ""
 
  # "Part $PART$"
  GG_PART:0 ""
@@ -542,38 +542,38 @@ l_language:
  # "Level $LEVEL$ required to enter $MAP$"
  MAP_LEVEL_NEEDED:0 ""
 
- # "Jump failed: jump chips do not work in ???."
- MAP_NO_CHIP_ANOMALY:0 ""
+ # "Jump chips do not work in ???."
+ MAP_NO_CHIP_ANOMALY:1 ""
 
- # "Jump failed: there is no leaving Lord of War before the end."
- MAP_NO_CHIP_LOW:0 ""
+ # "You cannot leave Lord of War before the end."
+ MAP_NO_CHIP_LOW:1 ""
 
- # "Jump failed: the Quarantine Zone is left through its gate."
- MAP_NO_CHIP_QZ:0 ""
+ # "The Quarantine Zone is left through its gate."
+ MAP_NO_CHIP_QZ:1 ""
 
- # "Jump failed: the TDM lobby is left through its gate."
- MAP_NO_CHIP_TDM_LOBBY:0 ""
+ # "The TDM lobby is left through its gate."
+ MAP_NO_CHIP_TDM_LOBBY:1 ""
 
- # "Jump failed: a Team Deathmatch match is left by the leave icon in your spawn zone."
- MAP_NO_CHIP_TDM:0 ""
+ # "Leave a match by the icon in your spawn zone."
+ MAP_NO_CHIP_TDM:1 ""
 
- # "Jump failed: there is no leaving the Invasion but by dying, or at its end."
- MAP_NO_CHIP_INVASION:0 ""
+ # "You cannot leave the Invasion before the end."
+ MAP_NO_CHIP_INVASION:1 ""
 
- # "Jump failed: the Advanced Jump CPU does not work in a Galaxy Gate."
- MAP_NO_CHIP_GATE:0 ""
+ # "The Advanced Jump CPU does not work in a Galaxy Gate."
+ MAP_NO_CHIP_GATE:1 ""
 
- # "Jump failed: the Advanced Jump CPU does not work in the 5-X maps."
- MAP_NO_CHIP_5X:0 ""
+ # "The Advanced Jump CPU does not work on the 5-X maps."
+ MAP_NO_CHIP_5X:1 ""
 
- # "Jump failed: the Advanced Jump CPU does not work in the X-BL maps."
- MAP_NO_CHIP_XBL:0 ""
+ # "The Advanced Jump CPU does not work on the X-BL maps."
+ MAP_NO_CHIP_XBL:1 ""
 
- # "Jump failed: Lord of War is entered through its gate on the X-3 maps."
- MAP_LOW_BY_ITS_GATE:0 ""
+ # "Lord of War is entered through its gate on the X-3 maps."
+ MAP_LOW_BY_ITS_GATE:1 ""
 
- # "Jump failed: 5-4 is entered through its gate on 5-2, opened with a Silver Key."
- MAP_54_BY_ITS_GATE:0 ""
+ # "5-4 is entered through its gate on 5-2 (Silver Key)."
+ MAP_54_BY_ITS_GATE:1 ""
 
  # "NO AJP-01 CPU!"
  MAP_NO_CPU:0 ""
@@ -587,47 +587,47 @@ l_language:
  # "Jump Credits: $COUNT$"
  MAP_JUMP_CREDITS_ARE:0 ""
 
- # "Cannot initiate jump during a ship warp!"
- MAP_NOT_DURING_WARP:0 ""
+ # "You cannot jump during a ship warp!"
+ MAP_NOT_DURING_WARP:1 ""
 
- # "Cannot initiate jump while moving!"
- MAP_NOT_MOVING:0 ""
+ # "You cannot jump while moving!"
+ MAP_NOT_MOVING:1 ""
 
- # "Cannot initiate jump while under attack!"
- MAP_NOT_ATTACKED:0 ""
+ # "You cannot jump while under attack!"
+ MAP_NOT_ATTACKED:1 ""
 
- # "Cannot initiate jump while fortified!"
- MAP_NOT_FORTIFIED:0 ""
+ # "You cannot jump while fortified!"
+ MAP_NOT_FORTIFIED:1 ""
 
  # "JUMPING ($SECONDS$S)"
  MAP_JUMPING:0 ""
 
- # "Advanced Jump sequence initiated to $MAP$. Do not move!"
- MAP_JUMP_BEGINS:0 ""
+ # "Jumping to $MAP$. Do not move!"
+ MAP_JUMP_BEGINS:1 ""
 
- # "Movement detected. Jump cancelled!"
- MAP_CANCELLED_MOVED:0 ""
+ # "You moved: jump cancelled."
+ MAP_CANCELLED_MOVED:1 ""
 
- # "Under attack! Jump cancelled."
- MAP_CANCELLED_ATTACKED:0 ""
+ # "Under attack: jump cancelled."
+ MAP_CANCELLED_ATTACKED:1 ""
 
- # "Ship destroyed. Jump cancelled."
- MAP_CANCELLED_DESTROYED:0 ""
+ # "Ship destroyed: jump cancelled."
+ MAP_CANCELLED_DESTROYED:1 ""
 
- # "You are carrying a beacon. Jump cancelled."
- MAP_CANCELLED_BEACON:0 ""
+ # "You carry a beacon: jump cancelled."
+ MAP_CANCELLED_BEACON:1 ""
 
- # "Jump failed: Lord of War is not left or entered by chip."
- MAP_LOW_NOT_BY_CHIP:0 ""
+ # "Lord of War is not left or entered by chip."
+ MAP_LOW_NOT_BY_CHIP:1 ""
 
- # "Insufficient funds! Jump failed."
- MAP_NO_FUNDS:0 ""
+ # "Not enough funds to jump."
+ MAP_NO_FUNDS:1 ""
 
- # "Jump successful. Welcome to $MAP$."
- MAP_JUMPED:0 ""
+ # "Welcome to $MAP$."
+ MAP_JUMPED:1 ""
 
- # "Jumped onto your clan's battle station."
- MAP_ONTO_STATION:0 ""
+ # "Jumped onto your battle station."
+ MAP_ONTO_STATION:1 ""
 
  # eternal-gate.js
 
@@ -655,14 +655,14 @@ l_language:
  # "Laser Fire Rate"
  EG_BOOSTER_LASER_FIRE_RATE:0 ""
 
- # "Your Eternal Black Light Gate is already open: fly to its gate on $MAP$."
- EG_ALREADY_OPEN:0 ""
+ # "Your Eternal Black Light Gate is already open on $MAP$."
+ EG_ALREADY_OPEN:1 ""
 
  # "You are already in the Eternal Black Light Gate."
  EG_ALREADY_IN:0 ""
 
- # "You need an Eternal CPU to open the gate. Craft one at the Assembly."
- EG_NEED_CPU:0 ""
+ # "You need an Eternal CPU (Assembly)."
+ EG_NEED_CPU:1 ""
 
  # "Spend 1 Eternal CPU (you have $COUNT$) to open the Eternal Black Light Gate on $MAP$? You get one life."
  EG_ASK_OPEN:0 ""
@@ -670,38 +670,38 @@ l_language:
  # "Open"
  EG_OPEN:0 ""
 
- # "An Eternal CPU is spent: the Eternal Black Light Gate is open on $MAP$, near the gate from $MAP2$. One life."
- EG_CPU_SPENT:0 ""
+ # "Eternal Black Light Gate open on $MAP$, near the $MAP2$ gate."
+ EG_CPU_SPENT:1 ""
 
- # "Eternal Black Light Gate: the Strokelight Barrage has arrived!"
- EG_BOSS_ARRIVED:0 ""
+ # "The Strokelight Barrage has arrived!"
+ EG_BOSS_ARRIVED:1 ""
 
- # "Open the gate first, with an Eternal CPU (Eternal Black Light window)."
- EG_OPEN_FIRST:0 ""
+ # "Open the gate with an Eternal CPU first."
+ EG_OPEN_FIRST:1 ""
 
  # "Your run is already under way."
  EG_UNDER_WAY_ALREADY:0 ""
 
- # "Eternal Black Light Gate: survive as long as you can - one life. Wave 1 in $SECONDS$ seconds."
- EG_BEGINS:0 ""
+ # "Eternal Black Light Gate: one life. Wave 1 in $SECONDS$ s."
+ EG_BEGINS:1 ""
 
- # "Eternal Black Light Gate: wave $WAVE$ - the waves have stopped coming..."
- EG_WAVES_STOPPED:0 ""
+ # "Wave $WAVE$: the waves have stopped coming..."
+ EG_WAVES_STOPPED:1 ""
 
- # "Eternal Black Light Gate: wave $WAVE$ - something huge is coming..."
- EG_HUGE:0 ""
+ # "Wave $WAVE$: something huge is coming..."
+ EG_HUGE:1 ""
 
- # "Eternal Black Light Gate: wave $WAVE$ - $HOSTILES$ hostiles inbound!"
- EG_WAVE_INBOUND:0 ""
+ # "Wave $WAVE$: $HOSTILES$ hostiles inbound!"
+ EG_WAVE_INBOUND:1 ""
 
- # "The Eternal Black Light Gate has given you all the experience it can ($AMOUNT$): it pays no more experience."
- EG_NO_MORE_EXPERIENCE:0 ""
+ # "Eternal Black Light Gate: Experience limit reached ($AMOUNT$)."
+ EG_NO_MORE_EXPERIENCE:1 ""
 
- # "The Eternal Black Light Gate has given you all the honour it can ($AMOUNT$): it pays no more honour."
- EG_NO_MORE_HONOUR:0 ""
+ # "Eternal Black Light Gate: Honour limit reached ($AMOUNT$)."
+ EG_NO_MORE_HONOUR:1 ""
 
- # "The Eternal Black Light Gate has given you all the credits it can ($AMOUNT$): it pays no more credits."
- EG_NO_MORE_CREDITS:0 ""
+ # "Eternal Black Light Gate: Credits limit reached ($AMOUNT$)."
+ EG_NO_MORE_CREDITS:1 ""
 
  # "$COUNT$ Black Light Shards"
  EG_SHARDS_zero:0 ""   # leave it empty if your language has no form of its own for this
@@ -719,34 +719,34 @@ l_language:
  EG_IACS_many:0 ""   # leave it empty if your language has no form of its own for this
  EG_IACS_other:0 ""   # every other number
 
- # "Eternal Black Light Gate: wave $WAVE$ cleared. $GOT$."
- EG_WAVE_CLEARED:0 ""
+ # "Wave $WAVE$ cleared. $GOT$."
+ EG_WAVE_CLEARED:1 ""
 
- # "The Strokelight Barrage is destroyed! Lap $LAP$ complete: $GOT$."
- EG_BOSS_DOWN:0 ""
+ # "Strokelight Barrage destroyed! Lap $LAP$ complete: $GOT$."
+ EG_BOSS_DOWN:1 ""
 
- # "Two gates have opened: onward into lap $LAP$ (the aliens 80% stronger), or home to $MAP$ with everything you earned and your run saved for later."
- EG_TWO_GATES:0 ""
+ # "Two gates opened: on to lap $LAP$, or home to $MAP$."
+ EG_TWO_GATES:1 ""
 
- # "Eternal Black Light Gate: welcome back - lap $LAP$ - the aliens are x$TIMES$ as strong. Wave $WAVE$ in $SECONDS$ seconds."
- EG_LAP_BEGINS_BACK:0 ""
+ # "Lap $LAP$ (aliens x$TIMES$): wave $WAVE$ in $SECONDS$ s."
+ EG_LAP_BEGINS_BACK:1 ""
 
- # "Eternal Black Light Gate: lap $LAP$ - the aliens are x$TIMES$ as strong. Wave $WAVE$ in $SECONDS$ seconds."
- EG_LAP_BEGINS:0 ""
+ # "Lap $LAP$ (aliens x$TIMES$): wave $WAVE$ in $SECONDS$ s."
+ EG_LAP_BEGINS:1 ""
 
- # "Your Eternal Black Light Gate run is saved after wave $WAVE$: go back in through its gate on $MAP$ for lap $LAP$."
- EG_SAVED:0 ""
+ # "Run saved after wave $WAVE$: go back in on $MAP$ for lap $LAP$."
+ EG_SAVED:1 ""
 
- # "You leave the Eternal Black Light Gate with everything you earned (this run: $SHARDS$, $ACCELERATORS$)."
- EG_YOU_LEAVE:0 ""
+ # "You left the gate. This run: $SHARDS$, $ACCELERATORS$."
+ EG_YOU_LEAVE:1 ""
 
- # "Your $N$ unspent booster points and your boosters are kept."
- EG_POINTS_KEPT_zero:0 ""   # leave it empty if your language has no form of its own for this
- EG_POINTS_KEPT_one:0 ""   # leave it empty if your language has no form of its own for this
- EG_POINTS_KEPT_two:0 ""   # leave it empty if your language has no form of its own for this
- EG_POINTS_KEPT_few:0 ""   # leave it empty if your language has no form of its own for this
- EG_POINTS_KEPT_many:0 ""   # leave it empty if your language has no form of its own for this
- EG_POINTS_KEPT_other:0 ""   # every other number
+ # "$N$ booster points and your boosters are kept."
+ EG_POINTS_KEPT_zero:1 ""   # leave it empty if your language has no form of its own for this
+ EG_POINTS_KEPT_one:1 ""   # leave it empty if your language has no form of its own for this
+ EG_POINTS_KEPT_two:1 ""   # leave it empty if your language has no form of its own for this
+ EG_POINTS_KEPT_few:1 ""   # leave it empty if your language has no form of its own for this
+ EG_POINTS_KEPT_many:1 ""   # leave it empty if your language has no form of its own for this
+ EG_POINTS_KEPT_other:1 ""   # every other number
 
  # "Your boosters are kept."
  EG_BOOSTERS_KEPT:0 ""
@@ -760,25 +760,25 @@ l_language:
  # "This run: $SHARDS$, $ACCELERATORS$."
  EG_THIS_RUN:0 ""
 
- # "Destroyed in the Eternal Black Light Gate at $AT$. The run is over."
- EG_OVER_DIED:0 ""
+ # "Destroyed at $AT$: the run is over."
+ EG_OVER_DIED:1 ""
 
- # "You logged out inside the Eternal Black Light Gate at $AT$: the run is over."
- EG_OVER_LOGOUT:0 ""
+ # "Eternal Black Light Gate: you logged out at $AT$, the run is over."
+ EG_OVER_LOGOUT:1 ""
 
- # "You left the Eternal Black Light Gate at $AT$: the run is over."
- EG_OVER_AWAY:0 ""
+ # "Eternal Black Light Gate: you left at $AT$, the run is over."
+ EG_OVER_AWAY:1 ""
 
- # "The Eternal Black Light Gate run is over."
- EG_OVER:0 ""
+ # "The run is over."
+ EG_OVER:1 ""
 
- # "$N$ unspent booster points went with it."
- EG_POINTS_LOST_zero:0 ""   # leave it empty if your language has no form of its own for this
- EG_POINTS_LOST_one:0 ""   # leave it empty if your language has no form of its own for this
- EG_POINTS_LOST_two:0 ""   # leave it empty if your language has no form of its own for this
- EG_POINTS_LOST_few:0 ""   # leave it empty if your language has no form of its own for this
- EG_POINTS_LOST_many:0 ""   # leave it empty if your language has no form of its own for this
- EG_POINTS_LOST_other:0 ""   # every other number
+ # "$N$ booster points lost."
+ EG_POINTS_LOST_zero:1 ""   # leave it empty if your language has no form of its own for this
+ EG_POINTS_LOST_one:1 ""   # leave it empty if your language has no form of its own for this
+ EG_POINTS_LOST_two:1 ""   # leave it empty if your language has no form of its own for this
+ EG_POINTS_LOST_few:1 ""   # leave it empty if your language has no form of its own for this
+ EG_POINTS_LOST_many:1 ""   # leave it empty if your language has no form of its own for this
+ EG_POINTS_LOST_other:1 ""   # every other number
 
  # "Furthest wave: $WAVE$."
  EG_FURTHEST:0 ""
@@ -786,14 +786,14 @@ l_language:
  # "a Super on every booster"
  EG_A_SUPER_ON_EVERY:0 ""
 
- # "Booster point earned ($COUNT$ to spend): choose a booster in the Eternal Black Light window."
- EG_POINT_EARNED:0 ""
+ # "You received a booster point ($COUNT$ to spend)"
+ EG_POINT_EARNED:1 ""
 
  # "Ultra booster: $BOOSTERS$."
  EG_ULTRA_TAKEN:0 ""
 
- # "Ultra booster: every booster is at its cap."
- EG_ULTRA_ALL_CAPPED:0 ""
+ # "Ultra booster: all are at their cap."
+ EG_ULTRA_ALL_CAPPED:1 ""
 
  # "super"
  EG_TIER_SUPER:0 ""
@@ -807,43 +807,43 @@ l_language:
  # "Booster: $TAKEN$ - $BOOSTER$ now $NOW$."
  EG_BOOSTER_TAKEN:0 ""
 
- # "A booster point saved as a refresh token ($HELD$ held; they are kept between runs)."
- EG_TOKEN_SAVED:0 ""
+ # "You received a refresh token ($HELD$ held)"
+ EG_TOKEN_SAVED:1 ""
 
- # "A booster point saved as $COUNT$ refresh tokens ($HELD$ held; they are kept between runs)."
- EG_TOKENS_SAVED:0 ""
+ # "You received $COUNT$ refresh tokens ($HELD$ held)"
+ EG_TOKENS_SAVED:1 ""
 
- # "Refresh token spent: new boosters on offer ($COUNT$ left)."
- EG_TOKEN_SPENT:0 ""
+ # "New boosters on offer ($COUNT$ refresh tokens left)."
+ EG_TOKEN_SPENT:1 ""
 
- # "The Strokelight Barrage launches a seeker rocket!"
- EG_ROCKET:0 ""
+ # "The Barrage launches a seeker rocket!"
+ EG_ROCKET:1 ""
 
- # "The Strokelight Barrage sends out $COUNT$ to screen it!"
- EG_SCREEN:0 ""
+ # "The Barrage sends out $COUNT$ to screen it!"
+ EG_SCREEN:1 ""
 
- # "The Strokelight Barrage breaks free and comes after you!"
- EG_BREAKS_FREE:0 ""
+ # "The Barrage breaks free and comes after you!"
+ EG_BREAKS_FREE:1 ""
 
  # "The way on is not open."
  GATE_WAY_ON_SHUT:0 ""
 
  # galaxy-gates.js
 
- # "Wave cleared. Prepare for the next phase."
- GG_WAVE_CLEARED:0 ""
+ # "Wave cleared."
+ GG_WAVE_CLEARED:1 ""
 
- # "Gate Cleared! Change formation now if you need to - extraction in 10 seconds."
- GG_CLEARED:0 ""
+ # "Gate cleared! Extraction in 10 s: change formation now."
+ GG_CLEARED:1 ""
 
- # "Extraction complete. Returning to base."
- GG_EXTRACTED:0 ""
+ # "Returning to base."
+ GG_EXTRACTED:1 ""
 
- # "The Devolarium has already been driven off. Head for the exit."
- GG_DEVO_DONE:0 ""
+ # "The Devolarium is gone: head for the exit."
+ GG_DEVO_DONE:1 ""
 
- # "This gate has already been used. Head for the exit."
- GG_USED:0 ""
+ # "This gate is used: head for the exit."
+ GG_USED:1 ""
 
  # "Waves $WAVES$ incoming!"
  GG_WAVES_INCOMING:0 ""
@@ -851,16 +851,16 @@ l_language:
  # "Wave $WAVE$ incoming!"
  GG_WAVE_INCOMING:0 ""
 
- # "$WHY$ - $N$ lives remaining."
- GG_LIFE_LOST_zero:0 ""   # leave it empty if your language has no form of its own for this
- GG_LIFE_LOST_one:0 ""   # leave it empty if your language has no form of its own for this
- GG_LIFE_LOST_two:0 ""   # leave it empty if your language has no form of its own for this
- GG_LIFE_LOST_few:0 ""   # leave it empty if your language has no form of its own for this
- GG_LIFE_LOST_many:0 ""   # leave it empty if your language has no form of its own for this
- GG_LIFE_LOST_other:0 ""   # every other number
+ # "$WHY$: $N$ lives left."
+ GG_LIFE_LOST_zero:1 ""   # leave it empty if your language has no form of its own for this
+ GG_LIFE_LOST_one:1 ""   # leave it empty if your language has no form of its own for this
+ GG_LIFE_LOST_two:1 ""   # leave it empty if your language has no form of its own for this
+ GG_LIFE_LOST_few:1 ""   # leave it empty if your language has no form of its own for this
+ GG_LIFE_LOST_many:1 ""   # leave it empty if your language has no form of its own for this
+ GG_LIFE_LOST_other:1 ""   # every other number
 
- # "$WHY$ - no lives left. The gate has collapsed."
- GG_LAST_LIFE_LOST:0 ""
+ # "$WHY$: no lives left."
+ GG_LAST_LIFE_LOST:1 ""
 
  # "Destroyed inside the gate"
  GG_WHY_DESTROYED:0 ""
@@ -868,8 +868,8 @@ l_language:
  # "You logged out inside a gate"
  GG_WHY_LOGGED_OUT:0 ""
 
- # "Emergency extraction from $GATE$. You are back at base."
- GG_EMERGENCY:0 ""
+ # "You are back at base from $GATE$."
+ GG_EMERGENCY:1 ""
 
  # "$DESIGN$ is already yours: $AMOUNT$ $WHAT$ instead."
  GG_ALREADY_YOURS:0 ""
@@ -880,26 +880,40 @@ l_language:
  # "Event: gate rewards x$N$ (Uridium excluded)."
  GG_EVENT_TIMES:0 ""
 
- # "Galaxy Gate initialising: $GATE$"
- GG_INITIALIZING:1 ""
+ # "Galaxy Gate: $GATE$"
+ GG_INITIALIZING:2 ""
 
  # "GALAXY GATE COMPLETED: $GATE$!"
  GG_GATE_COMPLETED:0 ""
 
- # "$GATE$ was already cleared - settling your reward."
- GG_ALREADY_CLEARED:0 ""
+ # "$GATE$ is already cleared: your reward follows."
+ GG_ALREADY_CLEARED:1 ""
 
  # "Re-establishing link to $GATE$..."
  GG_RELINKING:0 ""
 
- # "The escort breaks off to screen the heavies!"
- GG_ESCORT_BREAKS_OFF:0 ""
+ # "The escort screens the heavies!"
+ GG_ESCORT_BREAKS_OFF:1 ""
 
- # "Escort group $GROUP$ of $ALL$ closes on the Devourer. Its shield is back up."
- GG_ESCORT_CLOSES:0 ""
+ # "Escort group $GROUP$ of $ALL$: the Devourer's shield is up!"
+ GG_ESCORT_CLOSES:1 ""
 
- # "The Devourer's shield is down - hit it now!"
- GG_DEVOURER_SHIELD_DOWN:0 ""
+ # "The Devourer's shield is down!"
+ GG_DEVOURER_SHIELD_DOWN:1 ""
+
+ # group-gates.js
+
+ # "$NAME$ opens this gate for your group: jump in after them."
+ GATE_KEEPER_OPENS:0 ""
+
+ # "The run went on without you."
+ GATE_WENT_ON:0 ""
+
+ # "$NAME$ keeps the gate now: the run goes on."
+ GATE_GOES_ON_WITH:0 ""
+
+ # "You keep the gate now: the run goes on."
+ GATE_IS_YOURS:0 ""
 
  # hades-gate.js
 
@@ -950,41 +964,41 @@ l_language:
  # "Every instance id is taken."
  GATE_NO_ID_FREE:0 ""
 
- # "Hades: you are no longer in the group that opened the instance - it closes, and anyone still inside goes home."
- HADES_NOT_IN_GROUP:0 ""
+ # "You left the group: this Hades instance closes."
+ HADES_NOT_IN_GROUP:1 ""
 
- # "Hades: you left the group - out of the gate."
- HADES_LEFT_GROUP:0 ""
+ # "You left the group: out of the gate."
+ HADES_LEFT_GROUP:1 ""
 
- # "Hades: $EMPEROR$ is still here."
- HADES_EMPEROR_STILL_HERE:0 ""
+ # "$EMPEROR$ is still here."
+ HADES_EMPEROR_STILL_HERE:1 ""
 
- # "Hades: $EMPEROR$ has arrived!"
- HADES_EMPEROR_ARRIVED:0 ""
+ # "$EMPEROR$ has arrived!"
+ HADES_EMPEROR_ARRIVED:1 ""
 
- # "Hades: resuming wave $WAVE$ - $HOSTILES$ hostiles still owed."
- HADES_RESUMING:0 ""
+ # "Wave $WAVE$ goes on: $HOSTILES$ hostiles left."
+ HADES_RESUMING:1 ""
 
- # "Hades: wave $WAVE$ - something huge is coming..."
- HADES_HUGE:0 ""
+ # "Wave $WAVE$: something huge is coming..."
+ HADES_HUGE:1 ""
 
- # "Hades: stage $STAGE$, wave $WAVE$ of $ALL$ - $HOSTILES$ hostiles inbound!"
- HADES_WAVE_INBOUND:0 ""
+ # "Stage $STAGE$, wave $WAVE$ of $ALL$: $HOSTILES$ hostiles inbound!"
+ HADES_WAVE_INBOUND:1 ""
 
- # "Hades: $EMPEROR$ is destroyed - the gate is complete ($TIME$)!"
- HADES_COMPLETE_IN:0 ""
+ # "$EMPEROR$ destroyed: gate complete ($TIME$)!"
+ HADES_COMPLETE_IN:1 ""
 
- # "Hades: $EMPEROR$ is destroyed - the gate is complete!"
- HADES_COMPLETE:0 ""
+ # "$EMPEROR$ destroyed: gate complete!"
+ HADES_COMPLETE:1 ""
 
- # "Change formation now if you need to - rewards and extraction in $SECONDS$ seconds."
- HADES_CHANGE_FORMATION:0 ""
+ # "Extraction in $SECONDS$ s: change formation now."
+ HADES_CHANGE_FORMATION:1 ""
 
- # "Hades: $EMPEROR$ is destroyed ($TIME$)!"
- HADES_EMPEROR_DOWN_IN:0 ""
+ # "$EMPEROR$ destroyed ($TIME$)!"
+ HADES_EMPEROR_DOWN_IN:1 ""
 
- # "Hades: $EMPEROR$ is destroyed!"
- HADES_EMPEROR_DOWN:0 ""
+ # "$EMPEROR$ destroyed!"
+ HADES_EMPEROR_DOWN:1 ""
 
  # "$N$ pilots move on to stage $STAGE$."
  HADES_MOVE_ON_zero:0 ""   # leave it empty if your language has no form of its own for this
@@ -994,79 +1008,79 @@ l_language:
  HADES_MOVE_ON_many:0 ""   # leave it empty if your language has no form of its own for this
  HADES_MOVE_ON_other:0 ""   # every other number
 
- # "Take the Hades gate into the next stage, or the exit home."
- HADES_ON_OR_HOME:0 ""
+ # "Take the Hades gate on, or the exit home."
+ HADES_ON_OR_HOME:1 ""
 
- # "Hades: you were not in the sector when it fell - your gate stays on stage $STAGE$."
- HADES_YOU_WERE_OUT:0 ""
+ # "You were not in the sector: your gate stays on stage $STAGE$."
+ HADES_YOU_WERE_OUT:1 ""
 
- # "Hades: you rolled the $ITEM$ - one for everyone in the gate!"
- HADES_YOU_ROLLED:0 ""
+ # "You rolled the $ITEM$: one for everyone!"
+ HADES_YOU_ROLLED:1 ""
 
- # "Hades: $NAME$ rolled the $ITEM$ - one for everyone in the gate!"
- HADES_ROLLED:0 ""
+ # "$NAME$ rolled the $ITEM$: one for everyone!"
+ HADES_ROLLED:1 ""
 
- # "Hades: stage $STAGE$ - $ALIEN$. Gather in the blue zone; it begins when everyone in the sector is in it (at least $COUNT$)."
- HADES_STAGE_GATHER:0 ""
+ # "Hades, stage $STAGE$: $ALIEN$. Gather in the blue zone (at least $COUNT$)."
+ HADES_STAGE_GATHER:1 ""
 
- # "Your gate is on stage $STAGE$: you were not here when the emperor fell. Take the exit."
- HADES_TAKE_THE_EXIT:0 ""
+ # "Your gate stays on stage $STAGE$: take the exit."
+ HADES_TAKE_THE_EXIT:1 ""
 
  # "Destroyed in Hades"
  HADES_DESTROYED_IN:0 ""
 
- # "Hades: $WHY$ Returning you to base."
- HADES_REFUSED:0 ""
+ # "$WHY$ Back to base."
+ HADES_REFUSED:1 ""
 
- # "Hades, instance $ID$: stage $STAGE$ - $ALIEN$. Gather in the blue zone at the centre; the stage begins when everyone in the sector is in it (at least $COUNT$)."
- HADES_INSTANCE_GATHER:0 ""
+ # "Hades, stage $STAGE$: $ALIEN$. Gather in the blue zone (at least $COUNT$)."
+ HADES_INSTANCE_GATHER:1 ""
 
- # "Hades: back in the gate."
- HADES_BACK_IN:0 ""
+ # "Back in Hades."
+ HADES_BACK_IN:1 ""
 
- # "Hades: joined instance $ID$."
- HADES_JOINED:0 ""
+ # "Joined Hades, instance $ID$."
+ HADES_JOINED:1 ""
 
- # "Hades: $NAME$ opened instance $ID$ for the group - stage $STAGE$, $ALIEN$."
- HADES_OPENED_FOR_GROUP:0 ""
+ # "$NAME$ joined."
+ HADES_OTHER_JOINED:1 ""
 
- # "Hades: only $COUNT$ of $ALL$ gathered within $MINUTES$ minutes - the instance is called off. Your stage is kept."
- HADES_TOO_FEW:0 ""
+ # "$NAME$ opened Hades for the group: stage $STAGE$, $ALIEN$."
+ HADES_OPENED_FOR_GROUP:1 ""
 
- # "Hades: the group left the gate after the emperor fell - the instance is closed. Your stage is kept."
- HADES_GROUP_LEFT:0 ""
+ # "Hades called off: $COUNT$ of $ALL$ came. Your stage is kept."
+ HADES_TOO_FEW:1 ""
 
- # "Hades: someone is back in the gate - the run goes on."
- HADES_SOMEONE_BACK:0 ""
+ # "Hades closed: the group left. Your stage is kept."
+ HADES_GROUP_LEFT:1 ""
 
- # "Hades: everyone is down. $MINUTES$ minutes to get back in, or the run is lost."
- HADES_ALL_DOWN:0 ""
+ # "Hades: someone is back, the run goes on."
+ HADES_SOMEONE_BACK:1 ""
 
- # "Hades: nobody made it back in time - the run is lost. Your stage is kept."
- HADES_LOST:0 ""
+ # "Hades: everyone is down. $MINUTES$ min to get back in."
+ HADES_ALL_DOWN:1 ""
 
- # "Hades: $NAME$ joined instance $ID$."
- HADES_OTHER_JOINED:0 ""
+ # "Hades: the run is lost. Your stage is kept."
+ HADES_LOST:1 ""
 
- # "Hades: everyone is in the zone - stage $STAGE$ begins in $SECONDS$ seconds."
- HADES_ALL_IN:0 ""
+ # "Everyone is in: stage $STAGE$ begins in $SECONDS$ s."
+ HADES_ALL_IN:1 ""
 
- # "Hades: someone left the zone - the start is off."
- HADES_START_OFF:0 ""
+ # "Someone left the blue zone: the start is off."
+ HADES_START_OFF:1 ""
 
- # "Hades: wave $WAVE$ cleared."
- HADES_WAVE_CLEARED:0 ""
+ # "Wave $WAVE$ cleared."
+ HADES_WAVE_CLEARED:1 ""
 
  # kuiper-gate.js
 
- # "You left the Kuiper gate between its maps: no life lost. It goes on from GG ς $STAGE$."
- KUIPER_LEFT_BETWEEN:0 ""
+ # "You left between maps: no life lost. Next: GG ς $STAGE$."
+ KUIPER_LEFT_BETWEEN:1 ""
 
- # "GG ς $STAGE$ cleared! The gate to GG ς $NEXT$ is open, the exit beside it."
- KUIPER_STAGE_CLEARED:0 ""
+ # "GG ς $STAGE$ cleared! The gate to GG ς $NEXT$ is open."
+ KUIPER_STAGE_CLEARED:1 ""
 
- # "GG ς $STAGE$: the next wave in 5 seconds."
- KUIPER_NEXT_WAVE:0 ""
+ # "GG ς $STAGE$: next wave in 5 s."
+ KUIPER_NEXT_WAVE:1 ""
 
  # low-gate.js
 
@@ -1076,107 +1090,107 @@ l_language:
  # "Lord of War takes a group of at least $COUNT$."
  LOW_TAKES_GROUP:0 ""
 
- # "LoW: $NAME$ opened Lord of War for the group (instance $ID$) - jump in through the X-3 gate within $MINUTES$ minutes."
- LOW_OPENED_FOR_GROUP:0 ""
+ # "$NAME$ opened Lord of War for the group: join within $MINUTES$ min."
+ LOW_OPENED_FOR_GROUP:1 ""
 
- # "LoW: no group formed - jump again within $SECONDS$ s to run it solo."
- LOW_NO_GROUP:0 ""
+ # "No group formed: jump again within $SECONDS$ s to go solo."
+ LOW_NO_GROUP:1 ""
 
- # "LoW: you are no longer in the group that opened the instance - it closes, and anyone still inside goes home."
- LOW_NOT_IN_GROUP:0 ""
+ # "You left the group: this Lord of War instance closes."
+ LOW_NOT_IN_GROUP:1 ""
 
- # "LoW: you left the group - out of the gate."
- LOW_LEFT_GROUP:0 ""
+ # "You left the group: out of the gate."
+ LOW_LEFT_GROUP:1 ""
 
- # "LoW: spawn point $POINT$ - $HOSTILES$ hostiles inbound ($NAME$ tripped it)!"
- LOW_POINT_INBOUND_BY:0 ""
+ # "Spawn point $POINT$ ($NAME$): $HOSTILES$ hostiles inbound!"
+ LOW_POINT_INBOUND_BY:1 ""
 
- # "LoW: spawn point $POINT$ - $HOSTILES$ hostiles inbound!"
- LOW_POINT_INBOUND:0 ""
+ # "Spawn point $POINT$: $HOSTILES$ hostiles inbound!"
+ LOW_POINT_INBOUND:1 ""
 
- # "LoW: the Century Falcon is still here."
- LOW_FALCON_STILL_HERE:0 ""
+ # "The Century Falcon is still here."
+ LOW_FALCON_STILL_HERE:1 ""
 
- # "LoW: the Century Falcon has arrived!"
- LOW_FALCON_ARRIVED:0 ""
+ # "The Century Falcon has arrived!"
+ LOW_FALCON_ARRIVED:1 ""
 
- # "LoW: the Falcon calls $COUNT$ Vagrants to its side!"
- LOW_FALCON_CALLS:0 ""
+ # "The Falcon calls $COUNT$ Vagrants!"
+ LOW_FALCON_CALLS:1 ""
 
- # "LoW: resuming the run - $HOSTILES$ hostiles still owed."
- LOW_RESUMING:0 ""
+ # "The run goes on: $HOSTILES$ hostiles left."
+ LOW_RESUMING:1 ""
 
  # "LF-4s, drills, Prometheus and Caucasus lasers"
  GATE_SUN_BOX_LASERS_COUNTED:0 ""
 
- # "LoW: extraction in $SECONDS$ seconds."
- LOW_EXTRACTION:0 ""
+ # "Extraction in $SECONDS$ s."
+ LOW_EXTRACTION:1 ""
 
- # "LoW: the Century Falcon is destroyed! Your Sun Box is beside you - take it before the extraction in $SECONDS$ seconds."
- LOW_FALCON_DOWN_BOX:0 ""
+ # "Century Falcon destroyed! Take your Sun Box: extraction in $SECONDS$ s."
+ LOW_FALCON_DOWN_BOX:1 ""
 
- # "LoW: the Century Falcon is destroyed! Extraction in $SECONDS$ seconds."
- LOW_FALCON_DOWN:0 ""
+ # "Century Falcon destroyed! Extraction in $SECONDS$ s."
+ LOW_FALCON_DOWN:1 ""
 
- # "LoW: spawn point $POINT$ cleared."
- LOW_POINT_CLEARED:0 ""
+ # "Spawn point $POINT$ cleared."
+ LOW_POINT_CLEARED:1 ""
 
- # "LoW: $WHY$ Returning you to base."
- LOW_REFUSED:0 ""
+ # "$WHY$ Back to base."
+ LOW_REFUSED:1 ""
 
- # "LoW: Lord of War, instance $ID$ (group $GROUP$)."
- LOW_INSTANCE_GROUP:0 ""
+ # "Lord of War, instance $ID$ (group $GROUP$)."
+ LOW_INSTANCE_GROUP:1 ""
 
- # "LoW: Lord of War, instance $ID$."
- LOW_INSTANCE:0 ""
+ # "Lord of War, instance $ID$."
+ LOW_INSTANCE:1 ""
 
- # "$COUNT$ more of the group must jump in within $MINUTES$ minutes."
- LOW_MORE_MUST_JUMP:0 ""
+ # "$COUNT$ more of the group needed within $MINUTES$ min."
+ LOW_MORE_MUST_JUMP:1 ""
 
- # "Fly into a spawn point to call its guards; clear them all to bring the relays online."
- LOW_WHAT_TO_DO:0 ""
+ # "Fly into each spawn point and clear its guards."
+ LOW_WHAT_TO_DO:1 ""
 
- # "LoW: back in the gate - resuming the run."
- LOW_BACK_IN:0 ""
+ # "Back in Lord of War."
+ LOW_BACK_IN:1 ""
 
- # "LoW: joined instance $ID$."
- LOW_JOINED:0 ""
+ # "Joined Lord of War, instance $ID$."
+ LOW_JOINED:1 ""
 
- # "LoW cleared in $TIME$."
- LOW_CLEARED_IN:0 ""
+ # "$NAME$ joined."
+ LOW_OTHER_JOINED:1 ""
 
- # "LoW cleared."
- LOW_CLEARED:0 ""
+ # "Lord of War cleared in $TIME$."
+ LOW_CLEARED_IN:1 ""
 
- # "LoW cleared in $TIME$ - run $RUN$."
- LOW_CLEARED_IN_RUN:0 ""
+ # "Lord of War cleared."
+ LOW_CLEARED:1 ""
 
- # "LoW cleared - run $RUN$."
- LOW_CLEARED_RUN:0 ""
+ # "Lord of War cleared in $TIME$ (run $RUN$)."
+ LOW_CLEARED_IN_RUN:1 ""
 
- # "LoW: only $COUNT$ of $ALL$ made it in within $MINUTES$ minutes - the instance is cancelled."
- LOW_TOO_FEW:0 ""
+ # "Lord of War cleared (run $RUN$)."
+ LOW_CLEARED_RUN:1 ""
 
- # "LoW: someone is back in the gate - the run goes on."
- LOW_SOMEONE_BACK:0 ""
+ # "Lord of War called off: $COUNT$ of $ALL$ came."
+ LOW_TOO_FEW:1 ""
 
- # "LoW: everyone was down before spawn point $POINT$ - $NAME$ calls the run off."
- LOW_CALLED_OFF:0 ""
+ # "Lord of War: someone is back, the run goes on."
+ LOW_SOMEONE_BACK:1 ""
 
- # "LoW: everyone is down. $MINUTES$ minutes to get back in through the X-3 gate, or the gate is lost."
- LOW_ALL_DOWN:0 ""
+ # "Everyone was down: $NAME$ calls the run off."
+ LOW_CALLED_OFF:1 ""
 
- # "LoW: nobody made it back in time - the gate is lost. It has to be started again."
- LOW_LOST:0 ""
+ # "Lord of War: everyone is down. $MINUTES$ min to get back in."
+ LOW_ALL_DOWN:1 ""
 
- # "LoW: $NAME$ joined instance $ID$."
- LOW_OTHER_JOINED:0 ""
+ # "Lord of War: the gate is lost."
+ LOW_LOST:1 ""
 
- # "LoW: relay $RELAY$ online - the HQ repairs $PERCENT$% faster."
- LOW_RELAY_ONLINE:0 ""
+ # "Relay $RELAY$ online: the HQ repairs $PERCENT$% faster."
+ LOW_RELAY_ONLINE:1 ""
 
- # "LoW: all relays online. Something big is coming..."
- LOW_ALL_RELAYS:0 ""
+ # "All relays online. Something big is coming..."
+ LOW_ALL_RELAYS:1 ""
 
  # map-5-4.js
 
@@ -1189,8 +1203,8 @@ l_language:
  # "You have no Silver Key."
  M54_NO_KEY:0 ""
 
- # "A Silver Key is used: the gate to 5-4 opens at the top of the map ($COUNT$ left)."
- M54_KEY_USED:0 ""
+ # "Silver Key used ($COUNT$ left): the gate to 5-4 is open at the top."
+ M54_KEY_USED:1 ""
 
  # "the gate is shut: use a Silver Key on 5-2 to open it."
  M54_GATE_SHUT:0 ""
@@ -1198,25 +1212,25 @@ l_language:
  # "You need a Silver Key to open this box!"
  M54_BOX_NEEDS_KEY:0 ""
 
- # "You opened a Silver Booty Box ($COUNT$ Silver Keys left)."
- M54_BOX_OPENED:0 ""
+ # "Silver Booty Box opened ($COUNT$ Silver Keys left)."
+ M54_BOX_OPENED:1 ""
 
  # "$ALIEN$ opens a Pirate Singularity on you!"
  M54_SINGULARITY:0 ""
 
  # qz-gate.js
 
- # "an Immunizer CPU is needed to enter. Craft one at the Assembly from 30 Hybrid Alloy."
- QZ_NEED_CPU:0 ""
+ # "an Immunizer CPU is needed (Assembly)."
+ QZ_NEED_CPU:1 ""
 
- # "it is entered by a group of at least $COUNT$: form a group first."
- QZ_NEED_GROUP:0 ""
+ # "a group of at least $COUNT$ is needed."
+ QZ_NEED_GROUP:1 ""
 
  # "You are in the Quarantine Zone."
  QZ_YOU_ARE_IN:0 ""
 
- # "Use it at the Quarantine Zone rift in the middle of your company's X-7 sector ($MAP$)."
- QZ_USE_AT_RIFT:0 ""
+ # "Use it at the Quarantine Zone gate on $MAP$."
+ QZ_USE_AT_RIFT:1 ""
 
  # "Fly into the Quarantine Zone rift first."
  QZ_FLY_INTO_RIFT:0 ""
@@ -1224,14 +1238,14 @@ l_language:
  # "Quarantine Zone: $WHY$"
  QZ_SAYS:0 ""
 
- # "An Immunizer CPU is used: entering the Quarantine Zone ($COUNT$ left)."
- QZ_CPU_USED:0 ""
+ # "Immunizer CPU used ($COUNT$ left)."
+ QZ_CPU_USED:1 ""
 
- # "Quarantine Zone: you have no pass. You are sent back to X-7."
- QZ_NO_PASS:0 ""
+ # "No pass: you are sent back to X-7."
+ QZ_NO_PASS:1 ""
 
- # "Quarantine Zone: the Gygerim Overlord releases $KRISTALLONS$ and $GYGERTHRALLS$ - its shield is up again!"
- QZ_OVERLORD_RELEASES:0 ""
+ # "$KRISTALLONS$ and $GYGERTHRALLS$ released: the Overlord's shield is up!"
+ QZ_OVERLORD_RELEASES:1 ""
 
  # "$N$ Viral Kristallons"
  QZ_VIRAL_KRISTALLONS_zero:0 ""   # leave it empty if your language has no form of its own for this
@@ -1249,35 +1263,38 @@ l_language:
  QZ_VIRAL_GYGERTHRALLS_many:0 ""   # leave it empty if your language has no form of its own for this
  QZ_VIRAL_GYGERTHRALLS_other:0 ""   # every other number
 
- # "Quarantine Zone: wave $WAVE$ is destroyed - the Gygerim Overlord's shield is down! Close in: its Death Ray finds pilots who keep their distance."
- QZ_SHIELD_DOWN_WAVE:0 ""
+ # "Wave $WAVE$ destroyed: the Overlord's shield is down! Stay close to it."
+ QZ_SHIELD_DOWN_WAVE:1 ""
 
- # "Quarantine Zone: the last Viral Kristallon is destroyed - the Gygerim Overlord's shield is down! Close in: its Death Ray finds pilots who keep their distance."
- QZ_SHIELD_DOWN:0 ""
+ # "The Overlord's shield is down! Stay close to it."
+ QZ_SHIELD_DOWN:1 ""
 
- # "Quarantine Zone: gather in the blue zone to the left of the gate. The run begins when everyone of the group in the sector is in it."
- QZ_GATHER:0 ""
+ # "$NAME$ is in."
+ QZ_CAME_IN:1 ""
 
- # "Quarantine Zone: the Gygerim Overlord is down - leave by the gate on the left."
- QZ_IS_DOWN_LEAVE:0 ""
+ # "Gather in the blue zone left of the gate to begin."
+ QZ_GATHER:1 ""
 
- # "Quarantine Zone: $NAME$'s run - gather in the blue zone to the left of the gate."
- QZ_THEIR_RUN:0 ""
+ # "The Overlord is down: leave by the gate on the left."
+ QZ_IS_DOWN_LEAVE:1 ""
 
- # "Quarantine Zone: back in the run."
- QZ_BACK_IN:0 ""
+ # "$NAME$'s run: gather in the blue zone left of the gate."
+ QZ_THEIR_RUN:1 ""
 
- # "Quarantine Zone: $NAME$ opened the zone for the group. Follow through your X-7 rift with an Immunizer CPU."
- QZ_OPENED_FOR_GROUP:0 ""
+ # "Back in the run."
+ QZ_BACK_IN:1 ""
 
- # "Quarantine Zone: out of the group, out of the zone."
- QZ_OUT_OF_GROUP:0 ""
+ # "$NAME$ opened the Quarantine Zone: follow with an Immunizer CPU."
+ QZ_OPENED_FOR_GROUP:1 ""
 
- # "Quarantine Zone: the Gygerim Overlord is destroyed! Collect your I-Oil box by its wreck, then leave by the gate on the left (the zone seals in $MINUTES$ minutes)."
- QZ_WON:0 ""
+ # "You left the group: out of the zone."
+ QZ_OUT_OF_GROUP:1 ""
 
- # "Quarantine Zone: the group destroyed the Gygerim Overlord."
- QZ_GROUP_WON:0 ""
+ # "Gygerim Overlord destroyed! Take your I-Oil box: the zone seals in $MINUTES$ min."
+ QZ_WON:1 ""
+
+ # "Your group destroyed the Gygerim Overlord!"
+ QZ_GROUP_WON:1 ""
 
  # "Respawn inside the Quarantine Zone, at its gate."
  QZ_RESPAWN_INSIDE:0 ""
@@ -1285,38 +1302,38 @@ l_language:
  # "Quarantine Zone: the respawn inside has lapsed - the free repair home is left."
  QZ_RESPAWN_LAPSED:0 ""
 
- # "Quarantine Zone: the Gygerim Overlord is failing - it is laying ACM mines around itself!"
- QZ_MINES:0 ""
+ # "The Overlord is failing: it lays mines around itself!"
+ QZ_MINES:1 ""
 
- # "Quarantine Zone: the zone is sealed again."
- QZ_SEALED:0 ""
+ # "The Quarantine Zone is sealed again."
+ QZ_SEALED:1 ""
 
- # "Quarantine Zone: $NAME$'s run is called off."
- QZ_CALLED_OFF:0 ""
+ # "$NAME$'s run is called off."
+ QZ_CALLED_OFF:1 ""
 
- # "Quarantine Zone: not enough of the group came - $NAME$'s run is called off."
- QZ_CALLED_OFF_FEW:0 ""
+ # "Not enough pilots: $NAME$'s run is called off."
+ QZ_CALLED_OFF_FEW:1 ""
 
- # "Quarantine Zone: someone is back in - the run goes on."
- QZ_SOMEONE_BACK:0 ""
+ # "Quarantine Zone: someone is back, the run goes on."
+ QZ_SOMEONE_BACK:1 ""
 
- # "Quarantine Zone: nobody of the run is left inside. $MINUTES$ minutes for someone to get back in, or it is lost."
- QZ_ALL_DOWN:0 ""
+ # "Quarantine Zone: everyone is down. $MINUTES$ min to get back in."
+ QZ_ALL_DOWN:1 ""
 
- # "Quarantine Zone: nobody made it back in - the run is lost."
- QZ_LOST:0 ""
+ # "Quarantine Zone: nobody came back, the run is lost."
+ QZ_LOST:1 ""
 
- # "Quarantine Zone: you were destroyed. Respawn inside within $SECONDS$ seconds - the free repair home leaves the zone, and your pass with it."
- QZ_YOU_DIED:0 ""
+ # "Destroyed: respawn inside within $SECONDS$ s to stay in the zone."
+ QZ_YOU_DIED:1 ""
 
- # "Quarantine Zone: the run needs at least $COUNT$ of the group in the zone. Each comes in with an Immunizer CPU of their own."
- QZ_NEEDS_MORE:0 ""
+ # "The run needs at least $COUNT$ pilots, each with an Immunizer CPU."
+ QZ_NEEDS_MORE:1 ""
 
- # "Quarantine Zone: everyone is in - the run begins in $SECONDS$ seconds."
- QZ_ALL_IN:0 ""
+ # "Everyone is in: the run begins in $SECONDS$ s."
+ QZ_ALL_IN:1 ""
 
- # "Quarantine Zone: $COUNT$ Viral Kristallons are loose across the zone, and the Gygerim Overlord waits on the far right in its shield. Destroy them all to break it."
- QZ_BEGINS:0 ""
+ # "Destroy all $COUNT$ Viral Kristallons to drop the Overlord's shield."
+ QZ_BEGINS:1 ""
 
  # "Its master, on the far right, shielded until the Viral Kristallons are destroyed"
  HELP_QZ_ITS_MASTER:0 ""
@@ -1335,22 +1352,22 @@ l_language:
  # "$UNITS$ units outside the sector  -  $DAMAGE$ dmg/s"
  RAD_DEPTH:0 ""
 
- # "Space folds around you: you come out on the far side of the map."
- RAD_FOLDS:0 ""
+ # "Space folds: you come out on the far side."
+ RAD_FOLDS:1 ""
 
  # standard-jumpgate.js
 
- # "Unable to repair - Hull is already full"
- REPAIR_HULL_FULL:0 ""
+ # "The hull is already full."
+ REPAIR_HULL_FULL:1 ""
 
- # "Unable to repair - Insufficient funds"
- REPAIR_NO_FUNDS:0 ""
+ # "Not enough funds to repair."
+ REPAIR_NO_FUNDS:1 ""
 
  # "You spent 1 repair credit"
  REPAIR_SPENT_CREDIT:0 ""
 
- # "You spent $CREDITS$ credits -- enough to repair $HULL$ of $MISSING$ hull."
- REPAIR_SPENT_PART:0 ""
+ # "You spent $CREDITS$ credits: $HULL$ of $MISSING$ hull repaired."
+ REPAIR_SPENT_PART:1 ""
 
  # "You spent $CREDITS$ credits"
  REPAIR_SPENT:0 ""
@@ -1364,26 +1381,26 @@ l_language:
  # "Jumped to sector $SECTOR$"
  GATE_JUMPED_TO:0 ""
 
- # "Sector changed. Advanced Jump cancelled."
- MAP_CANCELLED_SECTOR:0 ""
+ # "Sector changed: jump cancelled."
+ MAP_CANCELLED_SECTOR:1 ""
 
- # "Entering DMZ - Protection Active"
- GATE_DMZ_IN:0 ""
+ # "DMZ protection on."
+ GATE_DMZ_IN:1 ""
 
- # "You opened fire! DMZ Protection disabled."
- GATE_DMZ_FIRED:0 ""
+ # "You opened fire: DMZ protection off."
+ GATE_DMZ_FIRED:1 ""
 
- # "You are carrying a beacon! DMZ Protection disabled."
- GATE_DMZ_BEACON:0 ""
+ # "You carry a beacon: DMZ protection off."
+ GATE_DMZ_BEACON:1 ""
 
- # "Combat initiated! DMZ Protection disabled."
- GATE_DMZ_COMBAT:0 ""
+ # "In combat: DMZ protection off."
+ GATE_DMZ_COMBAT:1 ""
 
- # "Leaving DMZ - Protection Lost"
- GATE_DMZ_OUT:0 ""
+ # "DMZ protection off."
+ GATE_DMZ_OUT:1 ""
 
- # "Jump anomaly: you have arrived in ???."
- GATE_ANOMALY:0 ""
+ # "Jump anomaly: you are in ???."
+ GATE_ANOMALY:1 ""
 
  # "You left ??? and are back at base."
  GATE_LEFT_ANOMALY:0 ""
@@ -1391,14 +1408,14 @@ l_language:
  # "You cannot jump while fortified."
  GATE_NOT_FORTIFIED:0 ""
 
- # "You cannot jump while in combat on a battle map."
- GATE_NOT_IN_COMBAT:0 ""
+ # "You cannot jump while in combat here."
+ GATE_NOT_IN_COMBAT:1 ""
 
- # "One-way jumpgate: there is no return passage."
- GATE_ONE_WAY:0 ""
+ # "One-way jumpgate: no way back."
+ GATE_ONE_WAY:1 ""
 
- # "Jumpgate offline: sector $SECTOR$ is not yet charted."
- GATE_NOT_CHARTED:0 ""
+ # "Jumpgate offline: $SECTOR$ is not charted yet."
+ GATE_NOT_CHARTED:1 ""
 
  # "Jumpgate locked: $WHY$."
  GATE_LOCKED_LEVEL:0 ""
@@ -1424,19 +1441,19 @@ l_language:
  # "Jumpgate locked: $WHY$"
  GATE_LOCKED:0 ""
 
- # "You are too far from the Mission Control station!"
- GATE_TOO_FAR_MISSIONS:0 ""
+ # "Too far from Mission Control!"
+ GATE_TOO_FAR_MISSIONS:1 ""
 
- # "You are too far from the Hangar!"
- GATE_TOO_FAR_HANGAR:0 ""
+ # "Too far from the Hangar!"
+ GATE_TOO_FAR_HANGAR:1 ""
 
  # ai-qz.js
 
- # "Quarantine Zone: $NAME$ is making an Immunizer CPU and will follow."
- QZ_MATE_MAKES_CPU:0 ""
+ # "$NAME$ is making an Immunizer CPU and will follow."
+ QZ_MATE_MAKES_CPU:1 ""
 
- # "Quarantine Zone: $NAME$ has no Immunizer CPU and stays out."
- QZ_MATE_NO_CPU:0 ""
+ # "$NAME$ has no Immunizer CPU and stays out."
+ QZ_MATE_NO_CPU:1 ""
 
  # "Alpha"
  GG_NAME_ALPHA:0 ""

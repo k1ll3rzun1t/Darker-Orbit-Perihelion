@@ -521,6 +521,9 @@ l_language:
  CBS_MODULE_CLICK_TO_REBUILD_many:0 ""   # leave it empty if your language has no form of its own for this
  CBS_MODULE_CLICK_TO_REBUILD_other:0 ""   # every other number
 
+ # "That could not be done."
+ CLAN_NOT_DONE:0 ""
+
  # "$MODULE$ module rebuilt for $N$ repair credits."
  CBS_MODULE_REBUILT_zero:0 ""   # leave it empty if your language has no form of its own for this
  CBS_MODULE_REBUILT_one:0 ""   # leave it empty if your language has no form of its own for this
@@ -529,23 +532,14 @@ l_language:
  CBS_MODULE_REBUILT_many:0 ""   # leave it empty if your language has no form of its own for this
  CBS_MODULE_REBUILT_other:0 ""   # every other number
 
- # "That hull is [$TAG$] $CLAN$'s build."
- CBS_THEIR_HULL:0 ""
+ # "$MODULE$ module fitted: ready in $MINUTES$ min."
+ CBS_MODULE_INSTALLED:1 ""
 
- # "That hull is another clan's build."
- CBS_ANOTHERS_HULL:0 ""
+ # "$STATION$: deflector down for $TIME$. Reward: $REWARD$."
+ CBS_DEFLECTOR_LOWERED:1 ""
 
- # "Slot $SLOT$ only takes a $MODULE$ module."
- CBS_SLOT_TAKES:0 ""
-
- # "$MODULE$ module installed — construction takes $MINUTES$ minutes."
- CBS_MODULE_INSTALLED:0 ""
-
- # "Modules can only be fitted once your clan owns this station."
- CBS_NOT_YOURS_YET:0 ""
-
- # "This station already has a $MODULE$ module."
- CBS_HAS_ONE_ALREADY:0 ""
+ # "Your clan must own this station first."
+ CBS_NOT_YOURS_YET:1 ""
 
  # "NO MODULE"
  CBS_DEFLECTOR_NONE:0 ""
@@ -580,17 +574,14 @@ l_language:
  # "No prime time in this window"
  CBS_NO_PRIME_TIME:0 ""
 
- # "$STATION$: deflector down for $TIME$. Survive it to bank $REWARD$."
- CBS_DEFLECTOR_LOWERED:0 ""
-
  # "$STATION$ is already under construction."
  CBS_BUILDING_ALREADY:0 ""
 
- # "Select a Hull module from the inventory and fit it to slot A to begin construction."
- CBS_HOW_TO_BUILD:0 ""
+ # "Fit a Hull module to slot A to begin building."
+ CBS_HOW_TO_BUILD:1 ""
 
- # "You need to be in a clan with battle station rights to build here."
- CBS_NO_RIGHTS_TO_BUILD:0 ""
+ # "You need battle station rights to build here."
+ CBS_NO_RIGHTS_TO_BUILD:1 ""
 
  # clan-prompts.js
 
@@ -636,43 +627,11 @@ l_language:
  # "Do you wish to cancel this agreement?"
  CLAN_TREATY_CANCEL_ASK:0 ""
 
- # "Your clan is full."
- CLAN_IS_FULL:0 ""
-
- # "$WHO$ accepted $NAME$ into the clan."
- CLAN_NEWS_ACCEPTED:0 ""
-
- # "$WHO$ removed $NAME$ from the clan."
- CLAN_NEWS_REMOVED:0 ""
-
- # "$WHO$ handed the leadership to $NAME$."
- CLAN_NEWS_NEW_LEADER:0 ""
-
- # "$WHO$ deleted the $ROLE$ rank: $N$ members now unranked."
- CLAN_NEWS_ROLE_DELETED_FROM_zero:0 ""   # leave it empty if your language has no form of its own for this
- CLAN_NEWS_ROLE_DELETED_FROM_one:0 ""   # leave it empty if your language has no form of its own for this
- CLAN_NEWS_ROLE_DELETED_FROM_two:0 ""   # leave it empty if your language has no form of its own for this
- CLAN_NEWS_ROLE_DELETED_FROM_few:0 ""   # leave it empty if your language has no form of its own for this
- CLAN_NEWS_ROLE_DELETED_FROM_many:0 ""   # leave it empty if your language has no form of its own for this
- CLAN_NEWS_ROLE_DELETED_FROM_other:0 ""   # every other number
-
- # "$WHO$ deleted the $ROLE$ rank."
- CLAN_NEWS_ROLE_DELETED:0 ""
-
- # "WAR DECLARED: Military conflict initiated against [$TAG$] $CLAN$."
- CLAN_NEWS_WAR:0 ""
-
- # "Diplomacy Update: $TREATY$ request sent to clan [$TAG$] $CLAN$."
- CLAN_NEWS_OFFER_SENT:0 ""
-
  # "Error: Insufficient Uridium to switch companies."
  CLAN_SWITCH_NO_URIDIUM:0 ""
 
  # "Error: the company could not be switched."
  CLAN_SWITCH_FAILED:0 ""
-
- # "$WHO$ gave up the rank of $ROLE$."
- CLAN_NEWS_GAVE_UP_ROLE:0 ""
 
  # "Error: Please select a valid member to transfer leadership to."
  CLAN_PICK_A_LEADER:0 ""
@@ -680,23 +639,11 @@ l_language:
  # "Are you sure you want to resign as leader and transfer absolute control of the clan to $NAME$?\n\nThis will lower your privilege rank down to unranked (\"-\")."
  CLAN_HAND_OVER_SURE:0 ""
 
- # "Clan information: the name must be 1-50 characters and the tag 1-4."
- CLAN_NAME_AND_TAG_LENGTH:0 ""
+ # "Clan name: 1-50 characters. Clan tag: 1-4."
+ CLAN_NAME_AND_TAG_LENGTH:1 ""
 
- # "Clan Information Update: Identity credentials altered to [$TAG$] $CLAN$."
- CLAN_NEWS_NAME:0 ""
-
- # "Clan Information Update: Recruiting threshold adjusted to [$RULE$]."
- CLAN_NEWS_RULE:0 ""
-
- # "Clan: the text cannot be empty."
- CLAN_TEXT_EMPTY:0 ""
-
- # "Clan Description modified."
- CLAN_NEWS_TEXT:0 ""
-
- # "Clan Information Update: Clan logo profile vector updated by Leadership."
- CLAN_NEWS_LOGO:0 ""
+ # "The text cannot be empty."
+ CLAN_TEXT_EMPTY:1 ""
 
  # "Do you wish to change to $COMPANY$?\nRequirements:\n• 5,000 Uridium\n• No active missions\nWARNING: Moving company halves your current Honour!"
  CLAN_SWITCH_ASK:1 ""
@@ -731,14 +678,14 @@ l_language:
  # "Are you sure you want to leave the clan?\n\nYou will lose all current clan privileges and access immediately."
  CLAN_LEAVE_ASK:0 ""
 
- # "Tax Rate: $TAX$/day"
- CLAN_TAX_A_DAY:0 ""
+ # "Select a clan from the list first."
+ CLAN_TREATY_PICK_A_CLAN:1 ""
 
- # "Diplomacy: search for a clan and select it from the dropdown."
- CLAN_TREATY_PICK_A_CLAN:0 ""
+ # "Choose Alliance, NAP or War."
+ CLAN_TREATY_PICK_A_TYPE:1 ""
 
- # "Diplomacy: choose a treaty type (Alliance, NAP or War)."
- CLAN_TREATY_PICK_A_TYPE:0 ""
+ # "You founded the clan [$TAG$] $CLAN$!"
+ CLAN_FOUND_DONE:1 ""
 
  # clans-met-window.js
 
@@ -1088,17 +1035,17 @@ l_language:
  # "Nothing waiting."
  COFFERS_NOTHING_WAITING:0 ""
 
- # "You collected $WHAT$."
- COFFERS_SAID_COLLECTED:0 ""
+ # "That cannot be done."
+ COFFERS_CANNOT:0 ""
+
+ # "You received $WHAT$"
+ COFFERS_SAID_COLLECTED:1 ""
 
  # "Parcel recalled."
  COFFERS_PARCEL_RECALLED:0 ""
 
  # "You sent it to $NAME$."
  COFFERS_SAID_SENT_IT:0 ""
-
- # "That cannot be done."
- COFFERS_CANNOT:0 ""
 
  # "You sent $WHAT$ to $NAME$."
  COFFERS_SAID_SENT:0 ""
@@ -1126,11 +1073,11 @@ l_language:
  COFFERS_NOT_MOVED_many:0 ""   # leave it empty if your language has no form of its own for this
  COFFERS_NOT_MOVED_other:0 ""   # every other number
 
- # "Enter a percentage from 1 to 100 to share out."
- COFFERS_ENTER_PERCENT:0 ""
+ # "Enter a percentage from 1 to 100."
+ COFFERS_ENTER_PERCENT:1 ""
 
- # "You shared $AMOUNT$ out: $EACH$ to each of $MEMBERS$ members."
- COFFERS_SAID_SHARED:0 ""
+ # "You shared out $AMOUNT$: $EACH$ each to $MEMBERS$ members."
+ COFFERS_SAID_SHARED:1 ""
 
  # "That cannot be shared out."
  COFFERS_CANNOT_SHARE:0 ""
@@ -1278,22 +1225,25 @@ l_language:
  # "$WHO$ shared $PERCENT$% of the Coffers' $WHAT$: $EACH$ to each member."
  COFFERS_NEWS_SHARED:0 ""
 
+ # "You received $WHAT$ from the Coffers"
+ COFFERS_SAID_SHARED_YOU:1 ""
+
  # cbs-registry.js
 
- # "Deflector offline, relighting in $MINUTES$ minutes."
- CBS_LOG_OFFLINE:0 ""
+ # "Deflector offline for $MINUTES$ min."
+ CBS_LOG_OFFLINE:1 ""
 
  # "Deflector back online."
  CBS_LOG_ONLINE:0 ""
 
- # "Emergency deflector relight — core critical."
- CBS_LOG_EMERGENCY:0 ""
+ # "Emergency deflector relight."
+ CBS_LOG_EMERGENCY:1 ""
 
- # "$STATION$ has forced its deflector back online."
- CBS_SAID_FORCED:0 ""
+ # "$STATION$ forced its deflector back online."
+ CBS_SAID_FORCED:1 ""
 
- # "$STATION$ destroyed: your share of the spoils is $PERCENT$%."
- CBS_DESTROYED_SHARE:0 ""
+ # "$STATION$ destroyed: your share is $PERCENT$%."
+ CBS_DESTROYED_SHARE:1 ""
 
  # "$MODULE$ module destroyed."
  CBS_LOG_MODULE_DESTROYED:0 ""
@@ -1304,8 +1254,8 @@ l_language:
  # "Destroyed [$TAG$]'s station on $MAP$."
  CBS_LOG_DESTROYED_THEIRS:0 ""
 
- # "$STATION$ has been destroyed and reverted to an unclaimed asteroid."
- CBS_SAID_DESTROYED:0 ""
+ # "$STATION$ has been destroyed."
+ CBS_SAID_DESTROYED:1 ""
 
  # "No such station."
  CBS_NO_SUCH_STATION:0 ""
@@ -1364,11 +1314,174 @@ l_language:
  # "$STATION$ has been claimed by [$TAG$] $CLAN$."
  CBS_SAID_CLAIMED:0 ""
 
- # "Construction complete on $MAP$. Station claimed."
- CBS_LOG_BUILT:0 ""
+ # "Station built on $MAP$."
+ CBS_LOG_BUILT:1 ""
 
- # "$MODULE$ module construction complete."
- CBS_LOG_MODULE_BUILT:0 ""
+ # "$MODULE$ module built."
+ CBS_LOG_MODULE_BUILT:1 ""
+
+ # clan-acts.js
+
+ # "That clan is no more."
+ CLAN_GONE:0 ""
+
+ # "Not enough Credits: an application costs 1,500."
+ CLAN_APPLY_NO_CREDITS:1 ""
+
+ # "Application sent to [$TAG$] $CLAN$ (1,500 C.)."
+ CLAN_APPLY_SENT:1 ""
+
+ # "Not enough Credits: founding a clan costs 300,000."
+ CLAN_FOUND_NO_CREDITS:1 ""
+
+ # "$NAME$ left the clan."
+ CLAN_NEWS_LEFT:0 ""
+
+ # "That application is no longer there."
+ CLAN_APP_GONE:0 ""
+
+ # "Your clan is full."
+ CLAN_IS_FULL:0 ""
+
+ # "$NAME$ is in another clan now."
+ CLAN_APP_IN_ANOTHER:0 ""
+
+ # "$WHO$ accepted $NAME$ into the clan."
+ CLAN_NEWS_ACCEPTED:0 ""
+
+ # "$WHO$ removed $NAME$ from the clan."
+ CLAN_NEWS_REMOVED:0 ""
+
+ # "$WHO$ handed the leadership to $NAME$."
+ CLAN_NEWS_NEW_LEADER:0 ""
+
+ # "$WHO$ gave up the rank of $ROLE$."
+ CLAN_NEWS_GAVE_UP_ROLE:0 ""
+
+ # "Give the rank a name no other has."
+ CLAN_RANK_NAME_TAKEN:0 ""
+
+ # "A clan has at most $N$ ranks."
+ CLAN_RANKS_FULL:0 ""
+
+ # "$WHO$ deleted the $ROLE$ rank: $N$ members now unranked."
+ CLAN_NEWS_ROLE_DELETED_FROM_zero:0 ""   # leave it empty if your language has no form of its own for this
+ CLAN_NEWS_ROLE_DELETED_FROM_one:0 ""   # leave it empty if your language has no form of its own for this
+ CLAN_NEWS_ROLE_DELETED_FROM_two:0 ""   # leave it empty if your language has no form of its own for this
+ CLAN_NEWS_ROLE_DELETED_FROM_few:0 ""   # leave it empty if your language has no form of its own for this
+ CLAN_NEWS_ROLE_DELETED_FROM_many:0 ""   # leave it empty if your language has no form of its own for this
+ CLAN_NEWS_ROLE_DELETED_FROM_other:0 ""   # every other number
+
+ # "$WHO$ deleted the $ROLE$ rank."
+ CLAN_NEWS_ROLE_DELETED:0 ""
+
+ # "The clan is now [$TAG$] $CLAN$."
+ CLAN_NEWS_NAME:1 ""
+
+ # "Clan recruiting is now: $RULE$."
+ CLAN_NEWS_RULE:1 ""
+
+ # "The clan description was changed."
+ CLAN_NEWS_TEXT:1 ""
+
+ # "Picture refused: PNG, JPG or GIF, at most 15 kB."
+ CLAN_LOGO_NOT_TAKEN:1 ""
+
+ # "The clan logo was changed."
+ CLAN_NEWS_LOGO:1 ""
+
+ # "Treasury Payout"
+ CLAN_BANK_TREASURY_PAYOUT:0 ""
+
+ # "Select a member first."
+ CLAN_PAYOUT_NOBODY:1 ""
+
+ # "Enter an amount of Credits."
+ CLAN_PAYOUT_NO_AMOUNT:1 ""
+
+ # "The clan bank does not hold that many Credits."
+ CLAN_PAYOUT_NOT_ENOUGH:1 ""
+
+ # "As $ROLE$ you may pay at most $CAP$ Credits at once."
+ CLAN_PAYOUT_CAP_SAID:1 ""
+
+ # "War declared on [$TAG$] $CLAN$."
+ CLAN_NEWS_WAR:1 ""
+
+ # "[$TAG$] $CLAN$ and [$TAG2$] $CLAN2$ are at war."
+ DIPLO_AT_WAR:0 ""
+
+ # "$TREATY$ request sent to [$TAG$] $CLAN$."
+ CLAN_NEWS_OFFER_SENT:1 ""
+
+ # "That request is no longer there."
+ CLAN_REQUEST_GONE:0 ""
+
+ # "Select a recipient."
+ CLAN_MAIL_NOBODY:1 ""
+
+ # "Enter a subject."
+ CLAN_MAIL_NO_SUBJECT:1 ""
+
+ # "Enter a message."
+ CLAN_MAIL_NO_TEXT:1 ""
+
+ # "That name has a sign in it that names may not have."
+ CLAN_NAME_SIGNS:0 ""
+
+ # "Clan name must be between 1 and 50 characters."
+ CLAN_FOUND_NAME_LENGTH:0 ""
+
+ # "Clan tag must be between 1 and 4 characters."
+ CLAN_FOUND_TAG_LENGTH:0 ""
+
+ # "A clan with this name already exists."
+ CLAN_FOUND_NAME_TAKEN:0 ""
+
+ # "A clan with this tag already exists."
+ CLAN_FOUND_TAG_TAKEN:0 ""
+
+ # "You are in a clan already."
+ CLAN_IN_ONE:0 ""
+
+ # "You are not in a clan."
+ CLAN_IN_NONE:0 ""
+
+ # "You received $CREDITS$ Credits ([$TAG$] joining bonus)"
+ CLAN_SAID_BONUS:1 ""
+
+ # "You received $CREDITS$ Credits from [$TAG$]"
+ CLAN_SAID_PAID:1 ""
+
+ # "[$TAG$] $CLAN$ accepted your application!"
+ CLAN_SAID_ACCEPTED_YOU:1 ""
+
+ # "[$TAG$] $CLAN$ declined your application."
+ CLAN_SAID_DECLINED_YOU:0 ""
+
+ # "$NAME$ applied to join your clan."
+ CLAN_SAID_APPLIED:0 ""
+
+ # "You are no longer in [$TAG$] $CLAN$."
+ CLAN_SAID_REMOVED_YOU:1 ""
+
+ # "The deflector cannot be lowered now."
+ CBS_NOT_LOWERED:0 ""
+
+ # "That hull is [$TAG$] $CLAN$'s build."
+ CBS_THEIR_HULL:0 ""
+
+ # "That hull is another clan's build."
+ CBS_ANOTHERS_HULL:0 ""
+
+ # "That module is no longer in your clan's stock."
+ CBS_NOT_IN_STOCK:0 ""
+
+ # "Slot $SLOT$ only takes a $MODULE$ module."
+ CBS_SLOT_TAKES:0 ""
+
+ # "This station already has a $MODULE$ module."
+ CBS_HAS_ONE_ALREADY:0 ""
 
  # clan-insignia.js
 
@@ -1603,6 +1716,9 @@ l_language:
  # "Account Balance: $BALANCE$ Credits"
  CLAN_BALANCE:0 ""
 
+ # "Tax Rate: $TAX$/day"
+ CLAN_TAX_A_DAY:0 ""
+
  # "Inbox unavailable."
  CLAN_MAIL_NO_INBOX:0 ""
 
@@ -1657,13 +1773,10 @@ l_language:
  # "Clan tax $TAX$"
  CLAN_BANK_TAX:0 ""
 
- # "Clan tax: $CREDITS$ Credits paid to the [$TAG$] clan bank."
- CLAN_TAX_PAID:0 ""
+ # "Clan tax: $CREDITS$ Credits to [$TAG$]."
+ CLAN_TAX_PAID:1 ""
 
  # clan-render-info.js
-
- # "Pending"
- CLAN_PENDING:0 ""
 
  # "$PERCENT$% ($ACTIVE$/$ALL$, $SEMI$ semi-active)"
  CLAN_ACTIVE_AND_SEMI:0 ""
@@ -1987,23 +2100,8 @@ l_language:
  # "a member"
  CLAN_AS_A_MEMBER:0 ""
 
- # "Treasury Payout"
- CLAN_BANK_TREASURY_PAYOUT:0 ""
-
- # "Clan payout: select a member from the dropdown first."
- CLAN_PAYOUT_NOBODY:0 ""
-
- # "Clan payout: enter a positive amount of credits."
- CLAN_PAYOUT_NO_AMOUNT:0 ""
-
- # "Clan payout: the clan treasury does not hold $CREDITS$ credits for $MEMBERS$ members."
- CLAN_PAYOUT_NOT_ENOUGH_ALL:0 ""
-
- # "Clan payout: the clan treasury does not hold that many credits."
- CLAN_PAYOUT_NOT_ENOUGH:0 ""
-
- # "Clan payout: as $ROLE$ you may pay at most $CAP$ Credits a payout."
- CLAN_PAYOUT_CAP_SAID:0 ""
+ # "The clan bank does not hold $CREDITS$ C. for $MEMBERS$ members."
+ CLAN_PAYOUT_NOT_ENOUGH_ALL:1 ""
 
  # "$AMOUNT$ Credits"
  CLAN_CREDITS:0 ""
@@ -2022,50 +2120,11 @@ l_language:
  # "Are you sure you want to pay out $CREDITS$ from the treasury?\n\n$NAME$ will receive $GETS$ after the 10% company transfer fee."
  CLAN_PAY_SURE:1 ""
 
- # "Clan mail: select a recipient."
- CLAN_MAIL_NOBODY:0 ""
-
- # "Clan mail: enter a subject."
- CLAN_MAIL_NO_SUBJECT:0 ""
-
- # "Clan mail: enter a message."
- CLAN_MAIL_NO_TEXT:0 ""
-
  # "Unknown Clan"
  CLAN_UNKNOWN_CLAN:0 ""
 
- # "Clans are not open yet to players who join a server."
- CLAN_JOIN_NOT_THERE:2 ""
-
- # "Error: Insufficient Credits to submit an application. 1,500 Credits required."
- CLAN_APPLY_NO_CREDITS:0 ""
-
- # "Application sent successfully to [$TAG$] $CLAN$. 1,500 C. deducted."
- CLAN_APPLY_SENT:0 ""
-
  # "No clans found matching search parameters."
  CLAN_NONE_FOUND:0 ""
-
- # "Clans are not open yet to players who join a server."
- CLAN_FOUND_NOT_THERE:2 ""
-
- # "Clan name must be between 1 and 50 characters."
- CLAN_FOUND_NAME_LENGTH:0 ""
-
- # "Clan tag must be between 1 and 4 characters."
- CLAN_FOUND_TAG_LENGTH:0 ""
-
- # "A clan with this name already exists."
- CLAN_FOUND_NAME_TAKEN:0 ""
-
- # "A clan with this tag already exists."
- CLAN_FOUND_TAG_TAKEN:0 ""
-
- # "Player account session error."
- CLAN_FOUND_NO_ACCOUNT:0 ""
-
- # "Insufficient credits! Founding a clan requires 300,000 Credits."
- CLAN_FOUND_NO_CREDITS:0 ""
 
  # "Clan Foundation Successful"
  CLAN_FOUNDED_SUBJECT:0 ""
@@ -2075,9 +2134,6 @@ l_language:
 
  # "Clan [$TAG$] $CLAN$ was successfully founded."
  CLAN_NEWS_FOUNDED:0 ""
-
- # "Congratulations! You have successfully founded the clan [$TAG$] $CLAN$."
- CLAN_FOUND_DONE:0 ""
 
  # cbs-combat.js
 
@@ -2102,19 +2158,19 @@ l_language:
  # "$STATION$: module destroyed."
  CBS_YOU_WRECKED_MODULE:0 ""
 
- # "$STATION$ has been destroyed!"
- CBS_YOU_DESTROYED:0 ""
+ # "$STATION$ destroyed!"
+ CBS_YOU_DESTROYED:1 ""
 
  # clan-battlestation.js
 
- # "$STATION$ belongs to [$TAG$]. You cannot access it."
- CBS_NOT_YOURS:0 ""
+ # "$STATION$ belongs to [$TAG$]."
+ CBS_NOT_YOURS:1 ""
 
- # "You need to be in a clan with battle station rights to use this."
- CBS_NO_RIGHTS_TO_USE:0 ""
+ # "You need battle station rights to use this."
+ CBS_NO_RIGHTS_TO_USE:1 ""
 
- # "You are too far from $STATION$!"
- CBS_TOO_FAR:0 ""
+ # "Too far from $STATION$!"
+ CBS_TOO_FAR:1 ""
 
  # ai-cbs-war.js
 
@@ -2175,8 +2231,8 @@ l_language:
  # "Deflector opened for $MINUTES$ minutes."
  CBS_LOG_OPENED:0 ""
 
- # "The siege of $STATION$ is over: it is down."
- CBS_NEWS_SIEGE_WON:0 ""
+ # "The siege of $STATION$ is won."
+ CBS_NEWS_SIEGE_WON:1 ""
 
  # "Called off the siege of $STATION$."
  CBS_NEWS_SIEGE_OFF:0 ""
@@ -2236,19 +2292,16 @@ l_language:
  CLAN_NEWS_MERGED_many:0 ""   # leave it empty if your language has no form of its own for this
  CLAN_NEWS_MERGED_other:0 ""   # every other number
 
- # "A merger into [$TAG$] $CLAN$ was put to the vote: $YES$ of $VOTES$ for. Not carried."
- CLAN_NEWS_MERGER_NO:0 ""
+ # "Merger into [$TAG$] $CLAN$ voted down ($YES$ of $VOTES$ for)."
+ CLAN_NEWS_MERGER_NO:1 ""
 
- # "The members voted $YES$ of $VOTES$ to merge into [$TAG$] $CLAN$; its Leader declined."
- CLAN_NEWS_MERGER_DECLINED:0 ""
+ # "Merger into [$TAG$] $CLAN$: $YES$ of $VOTES$ for, its Leader declined."
+ CLAN_NEWS_MERGER_DECLINED:1 ""
 
  # ai-clan-roles.js
 
  # "Joining bonus"
  CLAN_BANK_JOINING_BONUS:0 ""
-
- # "[$TAG$] paid you a joining bonus of $CREDITS$ Credits."
- CLAN_SAID_BONUS:0 ""
 
  # "Towards a $ITEM$"
  CLAN_BANK_TOWARDS:0 ""
@@ -2292,25 +2345,25 @@ l_language:
  # "not what we look for"
  CLAN_APP_NOT_US:0 ""
 
- # "$WHO$ accepted $NAME$ into the clan, with the Leader's yes."
- CLAN_NEWS_ACCEPTED_YES:0 ""
+ # "$WHO$ accepted $NAME$ into the clan."
+ CLAN_NEWS_ACCEPTED_YES:1 ""
 
  # "$WHO$ declined $NAME$'s application ($WHY$)."
  CLAN_NEWS_DECLINED:0 ""
 
- # "$WHO$ declined $NAME$'s application, on the Leader's word."
- CLAN_NEWS_DECLINED_WORD:0 ""
+ # "$WHO$ declined $NAME$'s application."
+ CLAN_NEWS_DECLINED_WORD:1 ""
 
- # "$NAME$ is now $ROLE$, with the Leader's yes."
- CLAN_NEWS_ROLE_YES:0 ""
+ # "$NAME$ is now $ROLE$."
+ CLAN_NEWS_ROLE_YES:1 ""
 
  # ai-clans.js
 
  # "Clan [$TAG$] $CLAN$ was founded."
  CLAN_NEWS_WAS_FOUNDED:0 ""
 
- # "The clan now wears $SET$ as its rank insignia."
- CLAN_NEWS_INSIGNIA:0 ""
+ # "New rank insignia: $SET$."
+ CLAN_NEWS_INSIGNIA:1 ""
 
  # "the $ROLE$ role retired"
  CLAN_NEWS_ROLE_RETIRED:0 ""
@@ -2336,9 +2389,6 @@ l_language:
  # "Roles: $CHANGES$."
  CLAN_NEWS_ROLES:0 ""
 
- # "$NAME$ applied to join your clan."
- CLAN_SAID_APPLIED:0 ""
-
  # "wants to leave"
  LOYALTY_WANTS_TO_LEAVE:0 ""
 
@@ -2360,9 +2410,6 @@ l_language:
  # "$NAME$ now leads the clan."
  CLAN_NEWS_LEADS:0 ""
 
- # "[$TAG$] $CLAN$ accepted your application. Welcome aboard!"
- CLAN_SAID_ACCEPTED_YOU:0 ""
-
  # "$NAME$ joined the clan."
  CLAN_NEWS_JOINED:0 ""
 
@@ -2381,23 +2428,14 @@ l_language:
  # "$NAME$ left for [$TAG$] $CLAN$."
  CLAN_NEWS_LEFT_FOR:0 ""
 
- # "$NAME$ left the clan."
- CLAN_NEWS_LEFT:0 ""
-
- # "[$TAG$] $CLAN$ declined your application."
- CLAN_SAID_DECLINED_YOU:0 ""
-
  # "$PILOTS$ of its best left for [$TAG$] $CLAN$."
  CLAN_NEWS_BEST_LEFT:0 ""
 
  # "[$TAG$] $CLAN$ poached $NAME$."
  CLAN_NEWS_POACHED:0 ""
 
- # "[$TAG$] $CLAN$ took it badly that you poached $NAME$ (relations a little worse)."
- CLAN_SAID_YOU_POACHED:0 ""
-
- # "[$TAG$] $CLAN$ and [$TAG2$] $CLAN2$ are at war."
- DIPLO_AT_WAR:0 ""
+ # "[$TAG$] $CLAN$ resents you poaching $NAME$."
+ CLAN_SAID_YOU_POACHED:1 ""
 
  # "[$TAG$] $CLAN$ and [$TAG2$] $CLAN2$: the war is over."
  DIPLO_WAR_OVER:0 ""

@@ -73,8 +73,8 @@ l_language:
  # "Obsidian Keys"
  KEYS_OBSIDIAN:0 ""
 
- # "$BOX$: the $ITEM$ again -- $URIDIUM$ Uridium in its place."
- BOX_DUPLICATE:0 ""
+ # "You received $URIDIUM$ Uridium ($ITEM$ already owned)"
+ BOX_DUPLICATE:1 ""
 
  # "Box"
  BOX_WORD:0 ""
@@ -91,8 +91,8 @@ l_language:
  # "Amount: $AMOUNT$"
  TIP_AMOUNT:0 ""
 
- # "The $ITEM$ is sold on $EVENT$ only - see the event calendar."
- SHOP_SOLD_ON_EVENT:0 ""
+ # "The $ITEM$ is sold on $EVENT$ only."
+ SHOP_SOLD_ON_EVENT:1 ""
 
  # "You need $A_KEY$ to open this box!"
  BOX_NEEDS_KEY:0 ""
@@ -100,8 +100,8 @@ l_language:
  # "The $BOX$'s days are over."
  BOX_DAYS_OVER:0 ""
 
- # "$EVENT$ have begun: the boxes are out on the maps."
- BOX_DAYS_BEGUN:0 ""
+ # "$EVENT$ have begun!"
+ BOX_DAYS_BEGUN:1 ""
 
  # "$EVENT$ are over."
  BOX_DAYS_ENDED:0 ""
@@ -326,8 +326,8 @@ l_language:
  # "Freighter Cargo Boxes"
  BOXES_FREIGHTER_CARGO:0 ""
 
- # "Unboxing needs the game server restarted to keep its stash: boxes open as usual until then."
- UBX_NEEDS_RESTART:0 ""
+ # "Unboxing: the stash is off until the server restarts."
+ UBX_NEEDS_RESTART:1 ""
 
  # "$BOX$ stashed ($COUNT$)."
  UBX_BOX_STASHED:0 ""
@@ -338,8 +338,8 @@ l_language:
  # "No $BOXES$ stashed."
  UBX_NONE_STASHED:0 ""
 
- # "Fortune: the box held a second prize!"
- UBX_FORTUNE_SECOND:0 ""
+ # "Fortune: a second prize!"
+ UBX_FORTUNE_SECOND:1 ""
 
  # "$COLOUR$ title colour"
  UBX_TITLE_COLOUR:0 ""
@@ -570,23 +570,23 @@ l_language:
 
  # boss-boxes.js
 
- # "$ALIEN$ destroyed: you were in its top $TOP$ damage dealers -- your $BOX$ dropped by its wreck."
- BOSS_BOX_TOP:0 ""
+ # "Your $BOX$ dropped."
+ BOSS_BOX_TOP:1 ""
 
- # "$ALIEN$ destroyed: you were in its top $TOP$ damage dealers -- your $BOX$ dropped by its wreck on $MAP$."
- BOSS_BOX_TOP_ON:0 ""
+ # "Your $BOX$ dropped on $MAP$."
+ BOSS_BOX_TOP_ON:1 ""
 
- # "$ALIEN$ destroyed: you were in its top $TOP$ damage dealers -- a second $BOX$ dropped by its wreck."
- BOSS_BOX_SECOND:0 ""
+ # "A second $BOX$ dropped for you."
+ BOSS_BOX_SECOND:1 ""
 
- # "$ALIEN$ destroyed: you were in its top $TOP$ damage dealers -- a second $BOX$ dropped by its wreck on $MAP$."
- BOSS_BOX_SECOND_ON:0 ""
+ # "A second $BOX$ dropped for you on $MAP$."
+ BOSS_BOX_SECOND_ON:1 ""
 
- # "$ALIEN$ destroyed: your $BOX$ dropped by its wreck."
- BOSS_BOX_YOURS:0 ""
+ # "Your $BOX$ dropped."
+ BOSS_BOX_YOURS:1 ""
 
- # "$ALIEN$ destroyed: your $BOX$ dropped by its wreck on $MAP$."
- BOSS_BOX_YOURS_ON:0 ""
+ # "Your $BOX$ dropped on $MAP$."
+ BOSS_BOX_YOURS_ON:1 ""
 
  # "You opened your $BOX$."
  BOSS_BOX_OPENED:0 ""
@@ -596,11 +596,11 @@ l_language:
  # "$ITEM$ Discovered!"
  BOX_DISCOVERED:0 ""
 
- # "You received $AMOUNT$ UCB-100 (P.E.T. Salvage Protocol)."
- BOX_UCB_SALVAGED:0 ""
+ # "You received $AMOUNT$ UCB-100"
+ BOX_UCB_SALVAGED:1 ""
 
- # "You received $AMOUNT$ UCB-100."
- BOX_UCB:0 ""
+ # "You received $AMOUNT$ UCB-100"
+ BOX_UCB:1 ""
 
  # "You received $AMOUNT$ $ITEM$"
  BOX_RECEIVED:0 ""
@@ -611,28 +611,28 @@ l_language:
  # "You received $AMOUNT$ Credits"
  BOX_RECEIVED_CREDITS:0 ""
 
- # "You received x$AMOUNT$ Extra Galaxy Gate Energy"
- BOX_RECEIVED_ENERGY:0 ""
+ # "You received $AMOUNT$ Extra Energy"
+ BOX_RECEIVED_ENERGY:1 ""
 
- # "You received $MONEY$ Jackpot Money"
- BOX_RECEIVED_JACKPOT:0 ""
+ # "You received $MONEY$ Jackpot"
+ BOX_RECEIVED_JACKPOT:1 ""
 
- # "Fortune: the box held a second prize!"
- BOX_FORTUNE_SECOND:0 ""
+ # "Fortune: a second prize!"
+ BOX_FORTUNE_SECOND:1 ""
 
  # collection-beam-script.js
 
- # "You need a Green Booty Key or 1,500 Uridium to open this box!"
- BOX_NEEDS_GREEN_KEY_OR_URIDIUM:0 ""
+ # "This box needs a Green Booty Key or 1,500 Uridium!"
+ BOX_NEEDS_GREEN_KEY_OR_URIDIUM:1 ""
 
- # "You need a Green Booty Key to open this box!"
- BOX_NEEDS_GREEN_KEY:0 ""
+ # "This box needs a Green Booty Key!"
+ BOX_NEEDS_GREEN_KEY:1 ""
 
  # "Cargo Full"
  CARGO_FULL:0 ""
 
- # "Collected $ITEM$."
- BOX_COLLECTED:0 ""
+ # "You received $ITEM$"
+ BOX_COLLECTED:1 ""
 
  # "You took $WHO$'s cargo box: -$COST$ Honour"
  CARGO_BOX_TAKEN_OF:1 ""
@@ -643,92 +643,89 @@ l_language:
  # "Jump Vouchers"
  ITEM_JUMP_VOUCHERS:0 ""
 
- # "Fortune: you found a Green Booty Key in the box!"
- BOX_FORTUNE_KEY:0 ""
+ # "You received 1 Green Booty Key (Fortune)"
+ BOX_FORTUNE_KEY:1 ""
 
- # "A rare find: the $COLOUR$ title colour was in the box!"
- BOX_COLOUR_FOUND:0 ""
+ # "You received the title colour $COLOUR$"
+ BOX_COLOUR_FOUND:1 ""
 
- # "Purchased 1x Booty Key for 1,500 Uridium."
- BOX_KEY_BOUGHT:0 ""
+ # "Purchased 1x Booty Key for 1,500 Uridium"
+ BOX_KEY_BOUGHT:1 ""
 
- # "Unboxing failed: Insufficient keys and uridium."
- BOX_NO_KEY_NO_URIDIUM:0 ""
+ # "No Booty Key, and not enough Uridium."
+ BOX_NO_KEY_NO_URIDIUM:1 ""
 
- # "You already own the $DRONE$ drone. Received $URIDIUM$ Uridium!"
- BOX_DRONE_OWNED:0 ""
+ # "You received $URIDIUM$ Uridium ($DRONE$ already owned)"
+ BOX_DRONE_OWNED:1 ""
 
  # "$DRONE$ drone already owned"
  UBX_DRONE_OWNED:0 ""
 
- # "LEGENDARY JACKPOT! You found a complete $DRONE$ Drone!"
- BOX_DRONE_FOUND:0 ""
+ # "You received the $DRONE$ drone"
+ BOX_DRONE_FOUND:1 ""
 
  # "$DRONE$ Drone"
  UBX_GOT_DRONE:0 ""
 
- # "No free drone bay for the $DRONE$ drone. Received $URIDIUM$ Uridium!"
- BOX_NO_DRONE_BAY:0 ""
+ # "You received $URIDIUM$ Uridium (no bay for the $DRONE$)"
+ BOX_NO_DRONE_BAY:1 ""
 
  # "no free bay for the $DRONE$ drone"
  UBX_NO_DRONE_BAY:0 ""
 
- # "You already own the $SHIP$. Received 10,000 Uridium instead!"
- BOX_SHIP_OWNED:0 ""
+ # "You received 10,000 Uridium ($SHIP$ already owned)"
+ BOX_SHIP_OWNED:1 ""
 
  # "the $SHIP$ already owned"
  UBX_SHIP_OWNED:0 ""
 
- # "JACKPOT! You found the $SHIP$!"
- BOX_SHIP_FOUND:0 ""
+ # "You received the $SHIP$"
+ BOX_SHIP_FOUND:1 ""
 
- # "You already own this design. Received 10,000 Uridium instead!"
- BOX_DESIGN_OWNED:0 ""
+ # "You received 10,000 Uridium (design already owned)"
+ BOX_DESIGN_OWNED:1 ""
 
  # "design already owned"
  UBX_DESIGN_OWNED:0 ""
 
- # "JACKPOT! You found the $DESIGN$ design!"
- BOX_DESIGN_FOUND:0 ""
+ # "You received the $DESIGN$ design"
+ BOX_DESIGN_FOUND:1 ""
 
  # "$DESIGN$ design"
  UBX_GOT_DESIGN:0 ""
 
- # "JACKPOT! You found 1x LF-4 Laser!"
- BOX_LF4_FOUND:0 ""
+ # "You received 1 LF-4 Laser"
+ BOX_LF4_FOUND:1 ""
 
- # "JACKPOT! You found 1x CL04K-XL-CPU (50 Uses)!"
- BOX_CLOAK_FOUND:0 ""
+ # "You received 1 CL04K-XL-CPU"
+ BOX_CLOAK_FOUND:1 ""
 
  # "CL04K-XL-CPU (50 uses)"
  UBX_GOT_CLOAK:0 ""
 
- # "You found $COUNT$x $ITEM$!"
- BOX_ITEM_FOUND:0 ""
+ # "You received $COUNT$ $ITEM$"
+ BOX_ITEM_FOUND:1 ""
 
- # "You found a 10h $BOOSTER$ Booster!"
- BOX_BOOSTER_FOUND:0 ""
+ # "You received a 10 h $BOOSTER$ Booster"
+ BOX_BOOSTER_FOUND:1 ""
 
  # "$BOOSTER$ Booster (10h)"
  UBX_GOT_BOOSTER:0 ""
 
- # "You found 1x $DRONE$ Drone Blueprint!"
- BOX_BLUEPRINT_FOUND:0 ""
+ # "You received 1 $DRONE$ Drone Blueprint"
+ BOX_BLUEPRINT_FOUND:1 ""
 
  # "$DRONE$ Drone Blueprint"
  UBX_GOT_BLUEPRINT:0 ""
 
- # "You have collected $COUNT$ $ORE$."
- CARGO_COLLECTED:0 ""
+ # "You received $COUNT$ $ORE$"
+ CARGO_COLLECTED:1 ""
 
- # "P.E.T. Salvage Protocol extracted extra $ITEM$!"
- BOX_SALVAGE_EXTRA:0 ""
+ # "You received $COUNT$ $ITEM$ (P.E.T.)"
+ BOX_PET_COLLECTED:1 ""
 
- # "P.E.T. collected $COUNT$ $ITEM$."
- BOX_PET_COLLECTED:0 ""
+ # "You received $COUNT$ $ITEM$"
+ BOX_YOU_COLLECTED:1 ""
 
- # "You collected $COUNT$ $ITEM$."
- BOX_YOU_COLLECTED:0 ""
-
- # "You collected $COUNT$x $ITEM$."
- BOX_COLLECTED_TIMES:0 ""
+ # "You received $COUNT$ $ITEM$"
+ BOX_COLLECTED_TIMES:1 ""

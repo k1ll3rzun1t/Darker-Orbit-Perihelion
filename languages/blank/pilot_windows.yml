@@ -498,6 +498,18 @@ l_language:
  # "Unknown Pilot"
  PINFO_UNKNOWN_PILOT:0 ""
 
+ # "$NAME$ is not here now. This shows while they are."
+ PINFO_NOT_HERE_SHOWN_WHILE_THEY_ARE:0 ""
+
+ # "Asking $NAME$..."
+ PINFO_ASKING:0 ""
+
+ # "$NAME$ keeps their achievements private."
+ PINFO_KEEPS_THEIR_ACHIEVEMENTS_PRIVATE:0 ""
+
+ # "$NAME$ keeps their skill tree private."
+ PINFO_KEEPS_THEIR_SKILL_TREE_PRIVATE:0 ""
+
  # "Novice"
  COMP_NOVICE:0 ""
 
@@ -633,12 +645,6 @@ l_language:
  # "Hidden from other pilots (Settings > Gameplay)."
  PINFO_HIDDEN_FROM_OTHER_PILOTS_SETTINGS_GAMEPLAY:0 ""
 
- # "$NAME$ keeps their achievements private."
- PINFO_KEEPS_THEIR_ACHIEVEMENTS_PRIVATE:0 ""
-
- # "$NAME$ keeps their skill tree private."
- PINFO_KEEPS_THEIR_SKILL_TREE_PRIVATE:0 ""
-
  # "Username: $NAME$"
  PINFO_USERNAME:0 ""
 
@@ -675,6 +681,9 @@ l_language:
  # "Friendship"
  PINFO_FRIENDSHIP:0 ""
 
+ # "What an AI pilot thinks of you. Between players there is none to show."
+ PINFO_FRIENDSHIP_IS_AN_AI_PILOTS:0 ""
+
  # "Your own profile."
  PINFO_YOUR_OWN_PROFILE:0 ""
 
@@ -702,11 +711,17 @@ l_language:
  # "Friendship: $TIER$"
  PINFO_FRIENDSHIP_IS:0 ""
 
- # "You"
- PINFO_YOU:0 ""
+ # "A player"
+ PINFO_A_PLAYER:0 ""
 
  # "Recognition"
  PINFO_RECOGNITION:0 ""
+
+ # "Another player: they show what they choose to."
+ PINFO_ANOTHER_PLAYER_SHOWS_WHAT_THEY_CHOOSE:0 ""
+
+ # "You"
+ PINFO_YOU:0 ""
 
  # "Your own profile: everything shows."
  PINFO_YOUR_OWN_PROFILE_EVERYTHING_SHOWS:0 ""
@@ -800,6 +815,9 @@ l_language:
 
  # "From $FROM$% its judgement at the auction slips."
  PINFO_FROM_ITS_JUDGEMENT_AT_THE_AUCTION:0 ""
+
+ # "Players are not rated: only AI pilots carry a Competency Rating."
+ PINFO_PLAYERS_ARE_NOT_RATED:0 ""
 
  # "You are not rated: only AI pilots carry a Competency Rating."
  PINFO_YOU_ARE_NOT_RATED_ONLY_AI:0 ""
@@ -929,8 +947,8 @@ l_language:
  # "Confirm"
  PROF_CONFIRM:0 ""
 
- # "Your pilot profile is not set yet. It will open again the next time you enter."
- PROF_YOUR_PILOT_PROFILE_IS_NOT_SET:0 ""
+ # "Pilot profile not set: asked again next time."
+ PROF_YOUR_PILOT_PROFILE_IS_NOT_SET:1 ""
 
  # "Unknown trait."
  PROF_UNKNOWN_TRAIT:0 ""
@@ -985,6 +1003,24 @@ l_language:
 
  # contacts.js
 
+ # "$NAME$ is now a contact"
+ CONTACTS_IS_NOW_A_CONTACT:0 ""
+
+ # "$NAME$ wants to be your contact"
+ CONTACTS_WANTS_TO_BE_YOUR_CONTACT:0 ""
+
+ # "Your contacts are full ($MAX$)"
+ CONTACTS_YOUR_CONTACTS_ARE_FULL:0 ""
+
+ # "$NAME$ accepted your contact request"
+ CONTACTS_ACCEPTED_YOUR_CONTACT_REQUEST:0 ""
+
+ # "$NAME$ declined your contact request"
+ CONTACTS_DECLINED_YOUR_CONTACT_REQUEST:0 ""
+
+ # "$NAME$ removed you from their contacts"
+ CONTACTS_REMOVED_YOU_FROM_THEIR_CONTACTS:0 ""
+
  # "You"
  CONTACTS_YOU:0 ""
 
@@ -999,9 +1035,6 @@ l_language:
 
  # "inactive"
  CONTACTS_WHY_INACTIVE:0 ""
-
- # "$NAME$ is another player: contacts between players are not possible yet"
- CONTACTS_IS_ANOTHER_PLAYER_CONTACTS_BETWEEN_PLAYERS:0 ""
 
  # "Player \"$TRIM$\" does not exist"
  CONTACTS_PLAYER_DOES_NOT_EXIST:0 ""
@@ -1018,17 +1051,14 @@ l_language:
  # "$NAME$ already has your request"
  CONTACTS_ALREADY_HAS_YOUR_REQUEST:0 ""
 
- # "Your contacts are full ($MAX$)"
- CONTACTS_YOUR_CONTACTS_ARE_FULL:0 ""
+ # "You have asked $NAME$ several times today"
+ CONTACTS_ASKED_ENOUGH_TODAY:0 ""
 
  # "$NAME$ declined your request recently"
  CONTACTS_DECLINED_YOUR_REQUEST_RECENTLY:0 ""
 
  # "Contact request sent to $NAME$"
  CONTACTS_CONTACT_REQUEST_SENT_TO:0 ""
-
- # "$NAME$ is now a contact"
- CONTACTS_IS_NOW_A_CONTACT:0 ""
 
  # "Contact request from $NAME$ declined"
  CONTACTS_CONTACT_REQUEST_FROM_DECLINED:0 ""
@@ -1050,15 +1080,6 @@ l_language:
 
  # "$NAME$ sent you a contact request"
  CONTACTS_SENT_YOU_A_CONTACT_REQUEST:0 ""
-
- # "$NAME$ removed you from their contacts"
- CONTACTS_REMOVED_YOU_FROM_THEIR_CONTACTS:0 ""
-
- # "$NAME$ accepted your contact request"
- CONTACTS_ACCEPTED_YOUR_CONTACT_REQUEST:0 ""
-
- # "$NAME$ declined your contact request"
- CONTACTS_DECLINED_YOUR_CONTACT_REQUEST:0 ""
 
  # "Incoming contact request"
  CONTACTS_INCOMING_CONTACT_REQUEST:0 ""
@@ -1185,9 +1206,6 @@ l_language:
 
  # "Blocks the named or selected pilot: their chat is hidden and their requests and invitations refused"
  CONTACTS_BLOCKS_THE_NAMED_OR_SELECTED_PILOT:0 ""
-
- # "$NAME$ is another player: their Pilot Info is not shown to others yet"
- CONTACTS_IS_ANOTHER_PLAYER_THEIR_PILOT_INFO:0 ""
 
  # "The Pilot Info window is not made yet"
  CONTACTS_THE_PILOT_INFO_WINDOW_IS_NOT:0 ""
@@ -1452,28 +1470,19 @@ l_language:
  # "$NAME$ is blocked."
  POPUP_IS_BLOCKED:0 ""
 
- # "$NAME$ is another player: this is not possible between players yet."
- POPUP_IS_ANOTHER_PLAYER_THIS_IS_NOT:0 ""
-
- # "Hide $NAME$'s chat."
- POPUP_HIDE_S_CHAT:0 ""
-
- # "See $NAME$'s chat again."
- POPUP_SEE_S_CHAT_AGAIN:0 ""
-
  # "Tell this server's admins about $NAME$: cheating, a bot, abusive chat and the like."
  POPUP_TELL_THIS_SERVERS_ADMINS_ABOUT_CHEATING:0 ""
 
  # pilot-sheet-window.js
 
- # "Maximum Research Points Reached."
- SHEET_MAXIMUM_RESEARCH_POINTS_REACHED:0 ""
+ # "Maximum Research Points reached."
+ SHEET_MAXIMUM_RESEARCH_POINTS_REACHED:1 ""
 
- # "Exchange successful: Gained 1 Research Point for $COST$ Log Disks."
- SHEET_EXCHANGE_SUCCESSFUL_GAINED_1_RESEARCH_POINT:0 ""
+ # "You received 1 Research Point for $COST$ Log Disks"
+ SHEET_EXCHANGE_SUCCESSFUL_GAINED_1_RESEARCH_POINT:1 ""
 
- # "Insufficient Log Disks. You need $COST$."
- SHEET_INSUFFICIENT_LOG_DISKS_YOU_NEED:0 ""
+ # "Not enough Log Disks: $COST$ needed."
+ SHEET_INSUFFICIENT_LOG_DISKS_YOU_NEED:1 ""
 
  # "Changed recently: you can change it again $WAIT$."
  SHEET_CHANGED_RECENTLY_YOU_CAN_CHANGE_IT:0 ""
@@ -1535,8 +1544,8 @@ l_language:
  # "Attributes"
  SHEET_ATTRIBUTES_ALONE:0 ""
 
- # "Insufficient Uridium. Respec costs $COST$ U."
- SHEET_INSUFFICIENT_URIDIUM_RESPEC_COSTS_U:0 ""
+ # "Not enough Uridium: $COST$ U. needed."
+ SHEET_INSUFFICIENT_URIDIUM_RESPEC_COSTS_U:1 ""
 
  # "Reset Pilot Bio"
  SHEET_RESET_PILOT_BIO:0 ""
@@ -1547,8 +1556,8 @@ l_language:
  # "Reset"
  SHEET_RESET:0 ""
 
- # "Pilot Bio Reset! Refunded $POINTS$ Research Points."
- SHEET_PILOT_BIO_RESET_REFUNDED_RESEARCH_POINTS:0 ""
+ # "You received $POINTS$ Research Points (reset)"
+ SHEET_PILOT_BIO_RESET_REFUNDED_RESEARCH_POINTS:1 ""
 
  # "Ship Hull I"
  SHEET_SHIP_HULL_I:0 ""
@@ -1712,17 +1721,17 @@ l_language:
  # "$POINTS$ RP required in the following:"
  SHEET_RP_REQUIRED_IN_THE_FOLLOWING:0 ""
 
- # "Not enough Research Points available."
- SHEET_NOT_ENOUGH_RESEARCH_POINTS_AVAILABLE:0 ""
+ # "Not enough Research Points."
+ SHEET_NOT_ENOUGH_RESEARCH_POINTS_AVAILABLE:1 ""
 
  # "Prerequisites not met for this skill."
  SHEET_PREREQUISITES_NOT_MET_FOR_THIS_SKILL:0 ""
 
- # "Insufficient Credits or Seprom."
- SHEET_INSUFFICIENT_CREDITS_OR_SEPROM:0 ""
+ # "Not enough Credits or Seprom."
+ SHEET_INSUFFICIENT_CREDITS_OR_SEPROM:1 ""
 
- # "Skill Upgraded: $SKILL$ is now Level $LEVEL$."
- SHEET_SKILL_UPGRADED_IS_NOW_LEVEL:0 ""
+ # "$SKILL$ is now level $LEVEL$."
+ SHEET_SKILL_UPGRADED_IS_NOW_LEVEL:1 ""
 
  # "You are a **$RANK$**. Your rank is calculated as follows:"
  SHEET_YOU_ARE_A:0 ""
@@ -1801,8 +1810,8 @@ l_language:
  # "$AMOUNT$ credits"
  FRIEND_GIFT_CREDITS:0 ""
 
- # "$NAME$ sent you a gift: $GIFT$"
- FRIEND_SENT_GIFT:0 ""
+ # "You received $GIFT$ from $NAME$"
+ FRIEND_SENT_GIFT:1 ""
 
  # ai-knowledge.js
 

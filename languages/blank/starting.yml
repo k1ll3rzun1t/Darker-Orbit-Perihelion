@@ -84,8 +84,8 @@ l_language:
 
  # net-client-mode.js
 
- # "This world's settings were changed. The page is loading again to play by them."
- NET_THIS_WORLDS_SETTINGS_WERE_CHANGED_THE:0 ""
+ # "World settings changed: the page is reloading."
+ NET_THIS_WORLDS_SETTINGS_WERE_CHANGED_THE:1 ""
 
  # net-client.js
 
@@ -174,11 +174,11 @@ l_language:
  # "What happened"
  REPORT_WHAT_HAPPENED:0 ""
 
- # "Your report about $NAME$ was sent to this server's admins."
- REPORT_YOUR_REPORT_ABOUT_WAS_SENT_TO:0 ""
+ # "Your report about $NAME$ was sent."
+ REPORT_YOUR_REPORT_ABOUT_WAS_SENT_TO:1 ""
 
- # "Your report could not be sent. Please try again."
- REPORT_YOUR_REPORT_COULD_NOT_BE_SENT:0 ""
+ # "Report not sent: please try again."
+ REPORT_YOUR_REPORT_COULD_NOT_BE_SENT:1 ""
 
  # "Report another player with /report NAME, or lock their ship and write /report."
  REPORT_HOW:0 ""
@@ -310,9 +310,6 @@ l_language:
 
  # "You no longer have a place on this server: it may have been started again, or somebody else has joined it from this computer. Go back to the main menu and join it again."
  SERVER_YOU_NO_LONGER_HAVE_A_PLACE:0 ""
-
- # "it is not open yet to players who join a server."
- GATE_NOT_FOR_VISITORS:1 ""
 
  # "Server: $TEXT$"
  SERVER_SAYS:0 ""
