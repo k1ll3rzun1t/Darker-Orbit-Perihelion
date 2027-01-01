@@ -20,7 +20,7 @@ This is a beta (v0.9). It can have faults, and it can change.
 |---|---|---|
 | Client | The game | Windows 10 and 11, and Linux, 64-bit. About 1.1 GB. |
 | Server | A server that is always on, without pictures or sound | Ubuntu, 64-bit |
-| DLC: Expansion | Boxes to open, module upgrades, clan coffers, accolade rewards, the IDB-125 battery, the PRC boosters, an inventory window with item rarities, and the Bestiary | The client and the server |
+| DLC: Expansion | Boxes to open, module upgrades, clan coffers, accolade rewards, the IDB-125 battery, the PRC boosters, an inventory window with item rarities, nameplates, and the Bestiary | The client and the server |
 
 ![DLC: Expansion](docs/dlc-expansion.jpg)
 
@@ -42,7 +42,7 @@ English (UK) is the original, and English (US) is made from it by a word list. E
 | English (UK) | 100% | 100% | The original | Kxawzitan |
 | English (US) | 100% | 100% | The original, in American spelling | Made from it by a word list |
 
-The first percentage is of the game's 15,730 texts, its Help and the server dashboard among them. The second is of the 8,753 lines and words the AI pilots talk with. No translation has been started yet.
+The first percentage is of the game's 15,763 texts, its Help and the server dashboard among them. The second is of the 8,753 lines and words the AI pilots talk with. No translation has been started yet.
 
 **Would you like to help?** [Translating the game](docs/LANGUAGES.md) says how. You need a text editor and nothing else.
 

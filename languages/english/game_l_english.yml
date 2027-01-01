@@ -621,6 +621,29 @@ l_english:
  ITIP_SET_LOOK_one:0 "Its own border and effect come with it."
  ITIP_SET_LOOK_other:0 "Own all $COUNT$ designs of this set for its own border and effect: you have $HAVE$."
 
+ # nameplates.js
+ NP_PLATE:0 "Plate"
+ NP_COLOURS:0 "Colours"
+ NP_LIGHT:0 "Light"
+ NP_BITS:0 "Little things"
+ NP_SCENE:0 "Inside"
+ NP_TEXT:1 "A plate round your name. Each design is unlocked with its tooltip border."
+ NP_PART_TEXT:0 "Taken from any design you have unlocked, on the plate you wear."
+ NP_NO_PLATE:0 "No plate"
+ NP_ITS_OWN:0 "The plate's own"
+ NP_SHOW_NAMEPLATES:0 "Show nameplates"
+ NP_LET_OTHERS_SEE:0 "Let others see my nameplate"
+ NP_SHOW_FULL:0 "Full"
+ NP_SHOW_CALM:0 "Calm"
+ NP_SHOW_OFF:0 "Off"
+ NP_SHOW_NAMEPLATES_TEXT:0 "Show nameplates on my screen, mine and other pilots'. Off: none at all. Names, ranks and clan tags always show."
+ NP_LET_OTHERS_SEE_TEXT:0 "Other players see the nameplate I wear, even when I have nameplates off on my own screen."
+ NP_SHOW_OWN_TEXT:1 "How my own nameplate looks to me. Full: as I made it. Calm: its plate and colours, but nothing moves. Off: my name without it."
+ NP_SHOW_OTHERS_TEXT:1 "How other pilots' nameplates look to me. Full: as they made them. Calm: their plates and colours, but nothing moves. Off: their names without them."
+ NP_MY_NAMEPLATE:0 "My nameplate"
+ NP_OTHERS_NAMEPLATES:0 "Other pilots' nameplates"
+ NP_NAMEPLATE:0 "Nameplate"
+
  # quality-card.js
  QCARD_TIP:1 "Each level gained is a try at the next rarity, which gives $GAIN$. A failed try raises the quality, and with it the chance."
  QCARD_TIP_TOP:0 "The highest rarity there is."
@@ -760,7 +783,11 @@ l_english:
  LOOK_HOW_ACHIEVEMENT:1 "with the achievement $NAME$ ($WHAT$)"
  EVENT_SHOP_TITLE_EFFECTS:0 "Title effects"
  EVENT_SHOP_GEMSTONES:0 "Gemstones"
- LOOK_STONE_ABOUT:1 "$STONE$: a border for your item tooltips, its border effect, and a text effect for your title. Yours for good, to wear from Settings > Cosmetics."
+ LOOK_STONE_ABOUT:2 "$STONE$: a border for your item tooltips with its nameplate, its border effect, and a text effect for your title. Yours for good, to wear from Settings > Cosmetics."
+
+ # nameplates.js
+ NP_STANDARD_ISSUE:0 "Standard Issue"
+ NP_COMPANY_COLOURS:0 "Company Colours"
 
  # star-skills.js
  STARS_BUILDER_UP:0 "Builder: star $STAR$ reached!"
@@ -829,6 +856,7 @@ l_english:
  DEATH_UNKNOWN_HAZARD:0 "Unknown Hazard"
 
  # combat-utils.js
+ LOG_COLLECTION_ABORTED:0 "Collection aborted."
  LOG_SILVER_KEYS_one:1 "You received $N$ Silver Key"
  LOG_SILVER_KEYS_other:1 "You received $N$ Silver Keys"
  LOG_YOU_RECEIVED:1 "You received $AMOUNT$ $ITEM$"
@@ -1164,7 +1192,6 @@ l_english:
  RANK_DEMOTED:0 "Demoted to $TITLE$"
 
  # player-ship-movement.js
- LOG_COLLECTION_ABORTED:0 "Collection aborted."
  LOG_AUTOPILOT_ENDED:0 "Autopilot Ended / Cancelled"
  LOG_MOVED_CLEAR:1 "Your ship was moved clear of a barrier."
 

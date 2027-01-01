@@ -523,8 +523,8 @@ l_language:
  # "Expansion"
  WR_DLC_EXPANSION:0 ""
 
- # "Boxes to open, module upgrades, clan coffers, accolade rewards, the IDB-125 battery, the PRC boosters, an inventory window with item rarities, and the Bestiary."
- WR_DLC_EXPANSION_ABOUT:2 ""
+ # "Boxes to open, module upgrades, clan coffers, accolade rewards, the IDB-125 battery, the PRC boosters, an inventory window with item rarities, nameplates, and the Bestiary."
+ WR_DLC_EXPANSION_ABOUT:3 ""
 
  # "Capture the Beacon"
  WR_DAILY_CTB:0 ""
@@ -1581,6 +1581,12 @@ l_language:
 
  # "Two skills that grow by what a pilot does. Their stars give better rarities when building and buying."
  WR_DLC_SKILLS_ABOUT:0 ""
+
+ # "Nameplates"
+ WR_DLC_NAMEPLATES:0 ""
+
+ # "Plates round a pilot's name, unlocked with the borders of the item tooltips. They change nothing but looks."
+ WR_DLC_NAMEPLATES_ABOUT:0 ""
 
  # "Bestiary"
  WR_DLC_BESTIARY:0 ""

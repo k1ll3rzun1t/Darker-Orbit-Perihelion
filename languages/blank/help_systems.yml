@@ -389,8 +389,8 @@ l_language:
  # "Gemstones"
  HELP_GEMSTONES:0 ""
 
- # "A gemstone is three things: a border for your item tooltips, the effect of that border, and a text effect for your title. You can win it whole or a part at a time, and it is yours for good. Wear it from Settings > Cosmetics."
- HELP_GEMSTONES_TEXT:0 ""
+ # "A gemstone is three things: a border for your item tooltips with its nameplate, the effect of that border, and a text effect for your title. You can win it whole or a part at a time, and it is yours for good. Wear it from Settings > Cosmetics."
+ HELP_GEMSTONES_TEXT:1 ""
 
  # "Gemstone"
  HELP_GEMSTONE:0 ""
@@ -401,8 +401,29 @@ l_language:
  # "These go on your title too, in whatever colour it has."
  HELP_TEXT_EFFECTS_TEXT:0 ""
 
- # "Everything you own in one window, how rare each item is, and the borders of the tooltips."
- HELP_INVENTORY_SUMMARY:0 ""
+ # "Nameplates"
+ HELP_NAMEPLATES:0 ""
+
+ # "A nameplate goes round your name, with your rank, clan tag and company on it. It changes nothing but looks."
+ HELP_NAMEPLATES_TEXT:1 ""
+
+ # "**Unlocking:** each design's nameplate comes with its tooltip border. $ISSUE$ and $LIVERY$ are free."
+ HELP_NAMEPLATES_UNLOCK:0 ""
+
+ # "**Wearing one:** in Settings > Cosmetics, under Nameplate. Its colours, its light, the little things on it and what is inside can each come from another design you have."
+ HELP_NAMEPLATES_WEAR:0 ""
+
+ # "**A gemstone's light** and little things come with its border effect."
+ HELP_NAMEPLATES_STONES:0 ""
+
+ # "**On your screen:** Settings > Interface turns nameplates on or off, and shows yours and other pilots' in full or calm. Calm keeps the plate and its colours, but nothing moves. Other pilots' are calm until you change it."
+ HELP_NAMEPLATES_SHOW:1 ""
+
+ # "**On theirs:** \"$SWITCH$\", in the same place, decides whether other players see yours. It works even when you have nameplates off yourself."
+ HELP_NAMEPLATES_TOLD:0 ""
+
+ # "Everything you own in one window, how rare each item is, the borders of the tooltips and the nameplates."
+ HELP_INVENTORY_SUMMARY:1 ""
 
  # "Inventory, on the menu bar"
  HELP_INVENTORY_ON_THE_MENU_BAR:0 ""
@@ -835,6 +856,9 @@ l_language:
 
  # "Click the minimap to fly there on autopilot."
  HELP_CLICK_THE_MINIMAP_TO_FLY_THERE:0 ""
+
+ # "Click ore or a box to fly to it and take it. A booty box takes $SECONDS$ seconds to open, counted down beside it: fly off, and it stays shut."
+ HELP_CLICK_ORE_OR_A_BOX:0 ""
 
  # "Click an alien, a pilot or a battle station to lock on to it. A locked target is what your lasers, rockets and abilities aim at."
  HELP_CLICK_AN_ALIEN_A_PILOT_OR:0 ""
