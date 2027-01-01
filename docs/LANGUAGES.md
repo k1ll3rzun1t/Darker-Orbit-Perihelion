@@ -2,7 +2,7 @@
 
 English (UK) is the original, and English (US) is made from it by a word list. Every other language is made by players, and anybody can help. You need a text editor and nothing else.
 
-All of the game's text is in these files: **24,646 texts**, the Help window's articles and the AI pilots' chat among them. You don't have to do them all, and a part that is done helps at once. [The files](#the-files) says where to begin.
+All of the game's text is in these files: **24,649 texts**, the Help window's articles and the AI pilots' chat among them. You don't have to do them all, and a part that is done helps at once. [The files](#the-files) says where to begin.
 
 ## Start a language
 
@@ -92,7 +92,7 @@ Begin at the top. What is done shows in the game at once, and the rest stays in 
 | `chat_groups` | What the AI pilots say in groups, on orders and at the gates | 1,577 |
 | `chat_events` | What the AI pilots say at events | 823 |
 | `chat_characters` | What the pilots with a character of their own say: each keeps their own way of talking | 608 |
-| `dashboard` | The server dashboard: its pages, its login, and what a server answers there | 983 |
+| `dashboard` | The server dashboard: its pages, its login, and what a server answers there | 986 |
 
 ## The AI pilots' chat
 

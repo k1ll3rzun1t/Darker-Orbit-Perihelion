@@ -48,7 +48,7 @@ The installer ends by printing the server's address and a **set-up code**. To se
 2. Under **Server**, choose **Another address...**, type the server's address and press **Connect**.
 3. Type the set-up code, and choose a username and a password. From then on you log in with those.
 
-Then it asks for the server's name, a password if you want one, the difficulty, the server's age, how many AI pilots there are and which premade clans. **Every other setting** has all the rest. Press **Create the world**, and it is ready in under a minute.
+Then it asks for the server's name, a password if you want one, the difficulty, the server's age, how many AI pilots there are and which premade clans. **Every other setting** has all the rest. Press **Create the world**, and it is ready in under a minute. The name can be changed later, at the top of **Server settings**; who may join and how many, under **Players**, **Who may join**.
 
 - Until you do, players who find the server see that it is under construction.
 - **The server's age and its premade clans are settled there.** Everything else can be changed later, on **World settings** and **Players**.

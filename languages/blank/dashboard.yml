@@ -2098,6 +2098,15 @@ l_language:
  DASH_SAVED_WAIT_WORLD_many:0 ""   # leave it empty if your language has no form of its own for this
  DASH_SAVED_WAIT_WORLD_other:0 ""   # every other number
 
+ # "Server name"
+ DASH_SERVER_NAME:0 ""
+
+ # "What players see in their list of servers. It changes at once."
+ DASH_SERVER_NAME_ABOUT:0 ""
+
+ # "Left empty, it is \"$NAME$\""
+ DASH_LEFT_EMPTY_IT_IS:0 ""
+
  # "Normally $VALUE$, from $LEAST$ to $MOST$"
  DASH_NORMALLY_FROM_TO:0 ""
 
