@@ -1441,6 +1441,21 @@ l_language:
  # "Jumpgate locked: $WHY$"
  GATE_LOCKED:0 ""
 
+ # "Your hull is whole."
+ REPAIR_TIP_WHOLE:0 ""
+
+ # "Repairs $HULL$ hull for 1 repair credit. You have $COUNT$."
+ REPAIR_TIP_CREDIT:0 ""
+
+ # "Repairs $HULL$ hull for $CREDITS$ Credits."
+ REPAIR_TIP_CREDITS:0 ""
+
+ # "Repair station"
+ REPAIR_TIP_TITLE:0 ""
+
+ # "Too far from the trade station!"
+ GATE_TOO_FAR_TRADE:0 ""
+
  # "Too far from Mission Control!"
  GATE_TOO_FAR_MISSIONS:1 ""
 

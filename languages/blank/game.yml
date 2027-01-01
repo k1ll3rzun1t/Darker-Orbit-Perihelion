@@ -25,6 +25,9 @@ l_language:
  # "Shop"
  SHOP_SHOP:0 ""
 
+ # "Voucher code"
+ VOUCHER_CODE:0 ""
+
  # "Premium Shop"
  SHOP_PREMIUM_SHOP:0 ""
 
@@ -1311,6 +1314,9 @@ l_language:
  # "It belongs to your account alone. Give it when you ask for help with your account."
  BAR_PLAYER_ID_IS_FOR:0 ""
 
+ # "Something does not work as it should? Write down what happened: the game adds what its maker needs to know."
+ BAR_REPORT_A_FAULT:0 ""
+
  # "Darker Orbit: Perihelion"
  BAR_THE_GAMES_NAME:0 ""
 
@@ -2370,6 +2376,9 @@ l_language:
 
  # combat-mechanics.js
 
+ # "No target: click an alien or a pilot first."
+ ATTACK_NO_TARGET:0 ""
+
  # "Infected by PIB-100!"
  STATUS_INFECTED_PIB:1 ""
 
@@ -2483,6 +2492,9 @@ l_language:
 
  # "Resuming attack."
  FIGHT_RESUMING:0 ""
+
+ # "No laser fitted. The Shop sells them, the hangar fits them."
+ ATTACK_NO_LASER:1 ""
 
  # "Laser mineral boost depleted!"
  FIGHT_LASER_BOOST_GONE:0 ""
@@ -3572,6 +3584,9 @@ l_language:
 
  # "The server has your $WHAT$ otherwise: put back."
  SAVE_PUT_BACK_WHAT:1 ""
+
+ # "The server checked your figures and put some of them right."
+ SAVE_LEDGER_PUT_BACK:0 ""
 
  # "Not connected: try that again in a moment."
  SAVE_NOT_CONNECTED:1 ""

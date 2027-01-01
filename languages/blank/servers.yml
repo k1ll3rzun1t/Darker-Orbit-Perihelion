@@ -36,6 +36,9 @@ l_language:
  # "The profile could not be made: $WHY$"
  SAID_THE_PROFILE_COULD_NOT_BE_MADE:0 ""
 
+ # "This is not an exported profile."
+ SAID_THIS_IS_NOT_AN_EXPORTED_PROFILE:0 ""
+
  # "Give your server a name of at least 3 letters."
  SAID_GIVE_YOUR_SERVER_A_NAME_OF_AT_LEAST:0 ""
 
@@ -357,8 +360,14 @@ l_language:
  # "That is not an address. It looks like 192.168.1.20, or accounts.example.org:3443."
  SAID_THAT_IS_NOT_AN_ADDRESS_IT_LOOKS_LIKE_3:0 ""
 
+ # "Log in to your account first: a voucher code is used by an account."
+ SAID_LOG_IN_TO_YOUR_ACCOUNT_FIRST_A_VOUCHER:0 ""
+
  # "Log in on this computer first: a public server is listed by its owner."
  SAID_LOG_IN_ON_THIS_COMPUTER_FIRST_A_PUBLIC:0 ""
+
+ # "The world could not be told apart. Please try again."
+ SAID_THE_WORLD_COULD_NOT_BE_TOLD_APART_PLEASE:0 ""
 
  # "Password must be at least 10 characters."
  SAID_PASSWORD_MUST_BE_AT_LEAST_10_CHARACTERS:0 ""
@@ -605,6 +614,24 @@ l_language:
 
  # "It could not be saved."
  SAID_IT_COULD_NOT_BE_SAVED:0 ""
+
+ # "This code does not exist. Please check how it is written."
+ SAID_THIS_CODE_DOES_NOT_EXIST_PLEASE_CHECK_HOW:0 ""
+
+ # "This code has ended."
+ SAID_THIS_CODE_HAS_ENDED:0 ""
+
+ # "This code can be used from $DAY$."
+ SAID_THIS_CODE_CAN_BE_USED_FROM:0 ""
+
+ # "You have used this code already."
+ SAID_YOU_HAVE_USED_THIS_CODE_ALREADY:0 ""
+
+ # "You have used this code on $WORLDS$ servers: that is as many as it can be."
+ SAID_YOU_HAVE_USED_THIS_CODE_ON_SERVERS_THAT:0 ""
+
+ # "This code has been used up."
+ SAID_THIS_CODE_HAS_BEEN_USED_UP:0 ""
 
  # "Your account is banned until $DATE$. See Account for the reason."
  SAID_YOUR_ACCOUNT_IS_BANNED_UNTIL_SEE_ACCOUNT_FOR:0 ""

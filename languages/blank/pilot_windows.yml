@@ -953,8 +953,8 @@ l_language:
  # "Unknown trait."
  PROF_UNKNOWN_TRAIT:0 ""
 
- # "Unlocked by play: $UNLOCK$"
- PROF_UNLOCKED_BY_PLAY:0 ""
+ # "Cannot be chosen yet"
+ PROF_NOT_TO_CHOOSE_YET:0 ""
 
  # "Not with $NAME$: they are opposites."
  PROF_NOT_WITH_THEY_ARE_OPPOSITES:0 ""
@@ -971,8 +971,8 @@ l_language:
  # "Spread $POINTS$ points over your seven attributes, $LEAST$ to $MOST$ each."
  PROF_SPREAD:0 ""
 
- # "They are locked once you confirm, though how you play will shift them slowly over time."
- PROF_THEY_ARE_LOCKED_ONCE_YOU_CONFIRM:0 ""
+ # "They tell other pilots what you are like, and change nothing about your ship. They cannot be changed once you confirm."
+ PROF_THEY_ARE_LOCKED_ONCE_YOU_CONFIRM:1 ""
 
  # "Points left:"
  PROF_POINTS_LEFT:0 ""
@@ -983,17 +983,14 @@ l_language:
  # "Not with $NAME$."
  PROF_NOT_WITH:0 ""
 
- # "Pick up to $MAX$ traits, at least one. The locked ones are unlocked by how you play, and a token will let you set or swap traits later."
- PROF_PICK_UP_TO_TRAITS_AT_LEAST:0 ""
+ # "Pick up to $MAX$ traits, at least one. They cannot be changed yet once you confirm, so take your time. The greyed ones cannot be chosen yet."
+ PROF_PICK_UP_TO_TRAITS_AT_LEAST:1 ""
 
  # "Chosen:"
  PROF_CHOSEN:0 ""
 
- # "Unlocked by play"
- PROF_UNLOCKED_BY_PLAY_2:0 ""
-
- # "Check your profile. Your attributes are locked once you confirm; your traits can be swapped later with a token."
- PROF_CHECK_YOUR_PROFILE_YOUR_ATTRIBUTES_ARE:0 ""
+ # "Check your profile. Nothing in it can be changed yet once you confirm."
+ PROF_CHECK_YOUR_PROFILE_YOUR_ATTRIBUTES_ARE:1 ""
 
  # "Spend every point first."
  PROF_SPEND_EVERY_POINT_FIRST:0 ""

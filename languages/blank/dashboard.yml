@@ -2937,6 +2937,9 @@ l_language:
  # "$WHAT$ for $NUMBER$; the strongest it fires is $MOST$"
  SAID_FOR_THE_STRONGEST_IT_FIRES_IS:0 ""
 
+ # "$WHAT$ again and again at one target"
+ SAID_AGAIN_AND_AGAIN_AT_ONE_TARGET:0 ""
+
  # "$WHAT$: $NUMBER$ hits in $SECONDS$ s; one every $VALUE$ s is what it fires"
  SAID_HITS_IN_S_ONE_EVERY_S_IS_WHAT:0 ""
 
@@ -2954,6 +2957,9 @@ l_language:
 
  # "More than the server paid out"
  SAID_MORE_THAN_THE_SERVER_PAID_OUT:0 ""
+
+ # "Hits that leave no mark"
+ SAID_HITS_THAT_LEAVE_NO_MARK:0 ""
 
  # "A shot stronger than the ship fires"
  SAID_A_SHOT_STRONGER_THAN_THE_SHIP_FIRES:0 ""

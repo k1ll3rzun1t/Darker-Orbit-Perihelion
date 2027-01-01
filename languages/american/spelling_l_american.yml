@@ -419,6 +419,7 @@ l_american:
  PINFO_IT_FADES_BACK_TOWARDS_NOTHING_SLOWLY:0 "It fades back toward nothing: slowly while you keep meeting, faster once you are apart."
  PINFO_TIRED_JUDGEMENT_MISJUDGES_PRICES_OVERSPENDS:0 "Tired judgment ($PERCENT$%): misjudges prices, overspends and bids on a whim."
  PINFO_FROM_ITS_JUDGEMENT_AT_THE_AUCTION:0 "From $FROM$% its judgment at the auction slips."
+ PROF_PICK_UP_TO_TRAITS_AT_LEAST:1 "Pick up to $MAX$ traits, at least one. They cannot be changed yet once you confirm, so take your time. The grayed ones cannot be chosen yet."
  LB_HONOR_POINTS:1 "Honor Points"
  SHEET_EVASIVE_MANEUVERS_I:1 "Evasive Maneuvers I"
  SHEET_INCREASES_HONOR_POINTS_GAINED_BY:1 "Increases Honor points gained by $AMOUNT$%."

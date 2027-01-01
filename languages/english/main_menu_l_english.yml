@@ -8,6 +8,7 @@ l_english:
  MENU_CREDITS_PAGE:0 "Credits"
  MENU_QUIT:0 "Quit"
  MENU_LOADING_PROFILES:0 "Loading profiles…"
+ MENU_IMPORT:0 "Import"
  MENU_NEW_PROFILE:0 "New Profile"
  ACCOUNT_ACCOUNT:0 "Account"
  MENU_RULES_AND_TERMS:0 "Rules and terms"
@@ -30,6 +31,7 @@ l_english:
  MENU_DLCS:0 "DLCs"
  MENU_CHECKING_SERVER:0 "Checking server…"
  MENU_BUILD_WAIT:0 "Build …"
+ FAULT_REPORT_A_FAULT:0 "Report a fault"
  MENU_ESC_TO_GO_BACK:0 "Esc to go back"
 
  # browser-check.html
@@ -166,6 +168,8 @@ l_english:
  MENU_THE_SERVER_COULD_NOT_OPEN_THAT:0 "The server could not open that profile."
  MENU_PRESS_PLAY_AGAIN_TO_GO_AHEAD:0 "$ERROR$ Press Play again to go ahead."
  MENU_THAT_PROFILE_COULD_NOT_BE_EXPORTED:0 "That profile could not be exported: $MESSAGE$"
+ MENU_NOT_AN_EXPORTED_PROFILE:0 "This is not an exported profile."
+ MENU_IMPORTED:0 "$NAME$ is a new profile here now."
  MENU_ERASE_FOR_GOOD:0 "Erase for good?"
  MENU_REALLY_DELETE:0 "Really delete?"
  MENU_DELETING:0 "Deleting…"

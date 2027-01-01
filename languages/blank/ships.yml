@@ -1623,6 +1623,9 @@ l_language:
  # "P.E.T. Deactivated."
  PET_DEACTIVATED:0 ""
 
+ # "You have no P.E.T. yet: the Shop sells one."
+ PET_NONE_YET:0 ""
+
  # "Not enough fuel to launch the P.E.T."
  PET_NO_FUEL:1 ""
 

@@ -17,6 +17,7 @@ l_english:
  ERR_THE_GAME_HIT_AN_ERROR:0 "The game hit an error"
  ERR_DETAILS:0 "Details"
  ERR_COPY:0 "Copy"
+ ERR_REPORT:0 "Report"
  ERR_MUTE_THIS_ERROR:0 "Mute this error"
  ERR_DISMISS:0 "Dismiss"
  ERR_PLACE_IN:0 "$FILE$, line $LINE$, in $WHERE$"
@@ -31,6 +32,13 @@ l_english:
  ERR_IN_THE_SERVERS_LOG:0 "In the server's log"
  ERR_COPIED:0 "Copied"
  ERR_COULD_NOT_COPY:0 "Could not copy"
+
+ # fault-report.js
+ FAULT_COPIED:0 "Copied. Paste it into the page."
+ FAULT_SAY_WHAT:0 "Say what went wrong, and what you were doing when it did. In English, if you can."
+ FAULT_THIS_IS_ALL_OF_IT:0 "This is the whole report. The game sends it nowhere by itself, and your pilot's name and your account are not in it:"
+ FAULT_THE_PAGE_IS_PUBLIC:0 "The page for faults is on GitHub and needs an account there. Everybody can read it, so leave out passwords and email addresses."
+ FAULT_COPY_AND_OPEN_THE_PAGE:0 "Copy and open the page"
 
  # net-client-mode.js
  NET_THIS_WORLDS_SETTINGS_WERE_CHANGED_THE:1 "World settings changed: the page is reloading."

@@ -19,6 +19,9 @@ l_language:
  # "Loading profiles…"
  MENU_LOADING_PROFILES:0 ""
 
+ # "Import"
+ MENU_IMPORT:0 ""
+
  # "New Profile"
  MENU_NEW_PROFILE:0 ""
 
@@ -84,6 +87,9 @@ l_language:
 
  # "Build …"
  MENU_BUILD_WAIT:0 ""
+
+ # "Report a fault"
+ FAULT_REPORT_A_FAULT:0 ""
 
  # "Esc to go back"
  MENU_ESC_TO_GO_BACK:0 ""
@@ -474,6 +480,12 @@ l_language:
 
  # "That profile could not be exported: $MESSAGE$"
  MENU_THAT_PROFILE_COULD_NOT_BE_EXPORTED:0 ""
+
+ # "This is not an exported profile."
+ MENU_NOT_AN_EXPORTED_PROFILE:0 ""
+
+ # "$NAME$ is a new profile here now."
+ MENU_IMPORTED:0 ""
 
  # "Erase for good?"
  MENU_ERASE_FOR_GOOD:0 ""

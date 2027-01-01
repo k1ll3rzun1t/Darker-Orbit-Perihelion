@@ -138,6 +138,20 @@ l_english:
  TDM_IF_WINS:0 "If $COMPANY$ wins:"
  TDM_POINTS_NOTE:0 "Points: 1 for each pilot a company has in a match, 10 for each match it wins. With them its prize moves from EP to Credits, then on to Uridium: no EP at 100 points, Credits and Uridium even at 200, Uridium 75% from 500."
 
+ # voucher-code-window.js
+ LOGIN_HOURS_one:0 "$N$ hour"
+ LOGIN_HOURS_other:0 "$N$ hours"
+ LOGIN_DAYS_one:0 "$N$ day"
+ LOGIN_DAYS_other:0 "$N$ days"
+ VOUCHER_TYPE_A_CODE:0 "Type the code you were given. What it brings goes to the pilot you are playing now."
+ VOUCHER_USE:0 "Use it"
+ VOUCHER_ASKING:0 "Looking it up..."
+ VOUCHER_NO_ANSWER:0 "No answer yet. If nothing arrives, use the code again: it is not lost."
+ VOUCHER_HAD:0 "This pilot has had this code already."
+ VOUCHER_NOT_HERE:0 "This code could not be used in this world. Please try again."
+ VOUCHER_RECEIVED:0 "You received:"
+ VOUCHER_LOG:0 "You received $ITEM$"
+
  # alien-hunt.js
  EVENT_HUNT_ABOUT:0 "$ALIEN$ x$N$ on each of these maps: $MAPS$. They wear a star after their name."
 
@@ -192,10 +206,6 @@ l_english:
  LOGIN_NO_SERVER_EVENTS:0 "No server event is running."
 
  # daily-login.js
- LOGIN_DAYS_one:0 "$N$ day"
- LOGIN_DAYS_other:0 "$N$ days"
- LOGIN_HOURS_one:0 "$N$ hour"
- LOGIN_HOURS_other:0 "$N$ hours"
  LOGIN_DAYS_SHORT:0 "$AMOUNT$ d"
  LOGIN_HOURS_SHORT:0 "$AMOUNT$ h"
  LOGIN_NEEDS_PREMIUM:1 "$ITEMS$ needs Premium: not received."

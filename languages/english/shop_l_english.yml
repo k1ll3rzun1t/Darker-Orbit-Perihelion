@@ -160,8 +160,8 @@ l_english:
  AUCTION_ALL_ITEMS:0 "All Items"
  SHOP_UAP_EXPIRED:1 "Your UAP has expired."
  SHOP_UAP_PAID:1 "UAP: you received 10,000 Uridium"
- SALARY_RECEIVED:1 "You received $AMOUNT$ J. (salary, day $DAY$/28)"
  SALARY_OUTLAW:1 "Outlaws receive no company salary."
+ SALARY_RECEIVED:1 "You received $AMOUNT$ J. (salary, day $DAY$/28)"
  SALARY_COMPANY_CHANGED:1 "Company changed: loyalty salary back to day 1."
 
  # ai-auction.js

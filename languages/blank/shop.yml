@@ -475,11 +475,11 @@ l_language:
  # "UAP: you received 10,000 Uridium"
  SHOP_UAP_PAID:1 ""
 
- # "You received $AMOUNT$ J. (salary, day $DAY$/28)"
- SALARY_RECEIVED:1 ""
-
  # "Outlaws receive no company salary."
  SALARY_OUTLAW:1 ""
+
+ # "You received $AMOUNT$ J. (salary, day $DAY$/28)"
+ SALARY_RECEIVED:1 ""
 
  # "Company changed: loyalty salary back to day 1."
  SALARY_COMPANY_CHANGED:1 ""

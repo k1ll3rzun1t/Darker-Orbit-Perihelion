@@ -554,6 +554,7 @@ l_english:
  PET_KAMIKAZE_DEALT:1 "Kamikaze: up to $DAMAGE$ splash damage!"
  PET_FLAME_GAVE:1 "Sacrificial Flame: +$SHIELD$ shield."
  PET_DEACTIVATED:0 "P.E.T. Deactivated."
+ PET_NONE_YET:0 "You have no P.E.T. yet: the Shop sells one."
  PET_NO_FUEL:1 "Not enough fuel to launch the P.E.T."
  PET_ACTIVATED:0 "P.E.T. Activated."
  PET_NO_URIDIUM_REPAIR:1 "Not enough Uridium to repair the P.E.T."

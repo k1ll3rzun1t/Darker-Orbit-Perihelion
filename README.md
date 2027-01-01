@@ -58,13 +58,13 @@ English (UK) is the original, and English (US) is made from it by a word list. E
 | English (UK) | 100% | 100% | The original | Kxawzitan |
 | English (US) | 100% | 100% | The original, in American spelling | Made from it by a word list |
 
-The first percentage is of the game's 15,799 texts, its Help and the server dashboard among them. The second is of the 8,769 lines and words the AI pilots talk with. No translation has been started yet.
+The first percentage is of the game's 15,877 texts, its Help and the server dashboard among them. The second is of the 8,769 lines and words the AI pilots talk with. No translation has been started yet.
 
 **Would you like to help?** [Translating the game](docs/LANGUAGES.md) says how. You need a text editor and nothing else.
 
 ## Faults and questions
 
-Open an [issue](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/issues) and say what happened, what you expected, and the version shown at the bottom of the main menu.
+Press **Report a fault** at the bottom of the main menu, or the small triangle in the bar at the bottom of the game. It gathers what helps (the version, your system, the last errors), shows you all of it, and opens the page for a new [issue](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/issues) to paste it into. The game sends nothing by itself. Say what happened and what you expected.
 
 - **A fault that gives an advantage, or anything about your account:** do not post it here. Write to the address in the game, under **Rules and terms**, **About**.
 - **Something that happened on a server:** ask that server's owner.

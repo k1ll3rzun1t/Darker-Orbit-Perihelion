@@ -746,8 +746,8 @@ l_language:
  # "Your first hours: your home map, aliens and ore, levels, and where to go next."
  HELP_YOUR_FIRST_HOURS_YOUR_HOME_MAP:0 ""
 
- # "The Phoenix, every pilot's first ship."
- HELP_THE_PHOENIX_EVERY_PILOTS_FIRST_SHIP:0 ""
+ # "The $SHIP$: a new pilot's first ship here."
+ HELP_YOUR_FIRST_SHIP:0 ""
 
  # "First ship"
  HELP_FIRST_SHIP:0 ""
@@ -770,23 +770,29 @@ l_language:
  # "To the next"
  HELP_TO_THE_NEXT:0 ""
 
- # "You fly for one of three companies: MMO, EIC or VRU. Each owns eight maps, X-1 to X-8, and a Black Light map; your company's maps are the safest place to learn. You start on your X-1 beside your home base, in a [[ship:phoenix|Phoenix]]."
- HELP_YOU_FLY_FOR_ONE_OF_THREE:0 ""
+ # "You fly for one of three companies: MMO, EIC or VRU. Each owns eight maps, X-1 to X-8, and a Black Light map; your company's maps are the safest place to learn. You start on your X-1 beside your home base."
+ HELP_YOU_FLY_FOR_ONE_OF_THREE:1 ""
 
  # "Your first hours"
  HELP_YOUR_FIRST_HOURS:0 ""
 
+ # "**You have no laser yet.** Collect ore, sell it at the trade station beside your base, buy a laser and some ammunition in the [[topic:shop|Shop]], and fit the laser in the [[topic:hangar|hangar]]."
+ HELP_NO_LASER_YET:0 ""
+
+ # "**Start with missions.** Fly to Mission Control, one of the stations beside your home base, and press its button. The first missions show you the game and pay for your first equipment. See [[topic:missions|Missions]]."
+ HELP_START_WITH_MISSIONS:1 ""
+
  # "**Fly** by clicking in space; hold the mouse button down to steer. Click the minimap to fly there on autopilot. See [[topic:controls|Controls]]."
  HELP_FLY_BY_CLICKING_IN_SPACE_HOLD:0 ""
 
- # "**Fight** aliens: click one to lock on, then press the laser key to fire. Start with the [[alien:streuner|Streuner]] on your X-1. See [[topic:combat|Combat]]."
- HELP_FIGHT_ALIENS_CLICK_ONE_TO_LOCK:0 ""
+ # "**Fight** aliens: click one to lock on, then press $LASER$ to fire your lasers and $ROCKET$ for a rocket. Start with the [[alien:streuner|Streuner]] on your X-1. See [[topic:combat|Combat]]."
+ HELP_FIGHT_ALIENS_CLICK_ONE_TO_LOCK:1 ""
 
- # "**Collect** ore and boxes by flying over them, and the cargo an alien leaves when it dies. Sell ore at the trade station by docking at your base, or refine it."
- HELP_COLLECT_ORE_AND_BOXES_BY_FLYING:0 ""
+ # "**Fill the action bar.** Open the item bar with the small arrow beside the action bar, pick a category, and drag an item onto a slot. Then its number key uses it."
+ HELP_FILL_THE_ACTION_BAR:0 ""
 
- # "**Missions** pay well for what you would do anyway. Take them at Mission Control, one of your home base's stations. See [[topic:missions|Missions]]."
- HELP_MISSIONS_PAY_WELL_FOR_WHAT_YOU:0 ""
+ # "**Collect** ore and boxes by clicking them, and the cargo an alien leaves when it dies. Sell ore at the trade station beside your base, or refine it. See [[topic:refinery|The Refinery]]."
+ HELP_COLLECT_ORE_AND_BOXES_BY_FLYING:2 ""
 
  # "**Repair** at your base, or by choosing a repair when you are shot down. Near your base you are in a safe zone, where other pilots cannot attack you."
  HELP_REPAIR_AT_YOUR_BASE_OR_BY:0 ""
@@ -871,6 +877,9 @@ l_language:
 
  # "Click a slot on the action bar to use what is in it: an ammunition starts the attack with it, a rocket fires it."
  HELP_CLICK_A_SLOT_ON_THE_ACTION:0 ""
+
+ # "To put something on the action bar, open the item bar with the small arrow beside it, pick a category and drag the item onto a slot. Drag it off the bar to take it away."
+ HELP_DRAG_ONTO_THE_BAR:0 ""
 
  # "Action bar slots 1 to 0"
  HELP_ACTION_BAR_SLOTS_1_TO_0:0 ""
@@ -992,8 +1001,8 @@ l_language:
  # "Your absorption is the average of your shield generators' ratings, raised by the Shield Mechanics skill and some formations:"
  HELP_YOUR_ABSORPTION_IS_THE_AVERAGE_OF:0 ""
 
- # "Shield penetration lowers the absorption of what you hit, so more of your damage reaches the hull. It comes from formations (Moth, Double Arrow, Pincer), modules and the Mimesis's hull."
- HELP_SHIELD_PENETRATION_LOWERS_THE_ABSORPTION_OF:0 ""
+ # "Shield penetration lowers the absorption of what you hit, so more of your damage reaches the hull. It comes from formations (Moth, Double Arrow), modules and the Mimesis's hull."
+ HELP_SHIELD_PENETRATION_LOWERS_THE_ABSORPTION_OF:1 ""
 
  # "Shot down"
  HELP_SHOT_DOWN:0 ""
@@ -1597,6 +1606,111 @@ l_language:
  # "Ore silo"
  HELP_ORE_SILO:0 ""
 
+ # "The Refinery"
+ HELP_THE_REFINERY:0 ""
+
+ # "Turning ore into better ore, and boosting your lasers, rockets, generators and shields with it."
+ HELP_TURNING_ORE_INTO_BETTER_ORE:0 ""
+
+ # "None"
+ HELP_NONE:0 ""
+
+ # "Anywhere, from your hold"
+ HELP_ANYWHERE_FROM_YOUR_HOLD:0 ""
+
+ # "The Refinery turns the ore in your hold into better ore, wherever you are and at no cost. Better ore sells for more, and it can boost your equipment. Open it from the menu bar."
+ HELP_THE_REFINERY_TURNS_THE_ORE:0 ""
+
+ # "Makes one"
+ HELP_MAKES_ONE:0 ""
+
+ # "Out of"
+ HELP_OUT_OF:0 ""
+
+ # "With [[topic:premium|Premium]], ore is refined by itself as soon as you have enough of it. Settings > Gameplay turns that off."
+ HELP_WITH_PREMIUM_ORE_IS_REFINED:0 ""
+
+ # "Boosting your equipment"
+ HELP_BOOSTING_YOUR_EQUIPMENT:0 ""
+
+ # "On the Upgrade tab, drag ore onto your lasers, rockets, generators or shields. Each unit lasts 10 laser shots or 10 rockets, or 10 minutes for generators and shields. Putting a different ore in starts the boost again, and what was left of the old one is lost."
+ HELP_ON_THE_UPGRADE_TAB_DRAG_ORE:0 ""
+
+ # "Ore"
+ HELP_ORE:0 ""
+
+ # "Lasers and rockets gain damage, generators speed, and shields strength. The [[topic:skylab|Skylab]] refines ore for you as well, and can send it to your hold."
+ HELP_LASERS_AND_ROCKETS_GAIN_DAMAGE:0 ""
+
+ # "The Skill Tree"
+ HELP_THE_SKILL_TREE:0 ""
+
+ # "Log Disks, Research Points, and the lasting skills they buy."
+ HELP_LOG_DISKS_RESEARCH_POINTS_AND_SKILLS:0 ""
+
+ # "Skills"
+ HELP_HOW_MANY_SKILLS:0 ""
+
+ # "Research Points at most"
+ HELP_RESEARCH_POINTS_AT_MOST:0 ""
+
+ # "Research Points to spend"
+ HELP_RESEARCH_POINTS_TO_SPEND:0 ""
+
+ # "Log Disks"
+ HELP_LOG_DISKS:0 ""
+
+ # "The next point costs"
+ HELP_THE_NEXT_POINT_COSTS:0 ""
+
+ # "$COUNT$ Log Disks"
+ HELP_SO_MANY_LOG_DISKS:0 ""
+
+ # "The skill tree makes your pilot better for good, in every ship. It is on the Pilot Sheet. Skills are bought with Research Points, and Research Points with Log Disks."
+ HELP_THE_SKILL_TREE_MAKES_YOUR_PILOT:0 ""
+
+ # "Log Disks come from missions, the Galaxy Gates, the daily login bonus, the auction and the Shop. Exchange them for a Research Point with the button under the tree. Each point costs more than the last."
+ HELP_LOG_DISKS_COME_FROM:0 ""
+
+ # "Research Point"
+ HELP_RESEARCH_POINT:0 ""
+
+ # "Costs"
+ HELP_COSTS:0 ""
+
+ # "All up to it"
+ HELP_ALL_UP_TO_IT:0 ""
+
+ # "Learning a skill"
+ HELP_LEARNING_A_SKILL:0 ""
+
+ # "Each level of a skill takes one Research Point and some Credits; from tier 2 it takes Seprom as well, which the Skylab makes. Some skills ask for others first: hold the mouse over one to see what it needs."
+ HELP_EACH_LEVEL_OF_A_SKILL_TAKES:0 ""
+
+ # "First level"
+ HELP_FIRST_LEVEL:0 ""
+
+ # "Seprom"
+ HELP_SEPROM:0 ""
+
+ # "$COUNT$ Credits"
+ HELP_COUNT_OF_CREDITS:0 ""
+
+ # "Resetting"
+ HELP_RESETTING:0 ""
+
+ # "A reset gives every Research Point back to spend again, but not the Credits and Seprom. It costs 1,000 Uridium the first time, and twice as much each time after."
+ HELP_A_RESET_GIVES_EVERY_RESEARCH_POINT:0 ""
+
+ # "Tier $NUMBER$"
+ HELP_TIER_NUMBER:0 ""
+
+ # "Skill"
+ HELP_SKILL:0 ""
+
+ # "At its highest level"
+ HELP_AT_ITS_HIGHEST_LEVEL:0 ""
+
  # "The Hangar"
  HELP_THE_HANGAR:0 ""
 
@@ -1710,9 +1824,6 @@ l_language:
 
  # "Advanced Jump Chip CPU"
  ITEM_ADVANCED_JUMP_CHIP_CPU:0 ""
-
- # "Costs"
- HELP_COSTS:0 ""
 
  # "1 Jump Credit, or 100 Uridium a jumpgate"
  HELP_1_JUMP_CREDIT_OR_100_URIDIUM:0 ""
@@ -4146,6 +4257,12 @@ l_language:
 
  # "**Jackpot Dollars** are rarer still: see [[topic:premium|Premium and Jackpot]]."
  HELP_JACKPOT_DOLLARS_ARE_RARER_STILL_SEE:0 ""
+
+ # "Voucher codes"
+ HELP_VOUCHER_CODES:0 ""
+
+ # "A voucher code is given out now and then, for an event or as a thank-you. Type it with the \"Voucher code\" button at the top of the shop: what it brings goes to the pilot you are playing. You need to be logged in to your account. A code can be used once on a server, and on as many servers as it was made for."
+ HELP_A_VOUCHER_CODE_IS_GIVEN_OUT:1 ""
 
  # "Selling"
  HELP_SELLING:0 ""

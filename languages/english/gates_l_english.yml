@@ -494,6 +494,11 @@ l_english:
  GATE_SHUT:0 "the gate is shut."
  INV_SAYS:0 "Invasion: $WHY$"
  GATE_LOCKED:0 "Jumpgate locked: $WHY$"
+ REPAIR_TIP_WHOLE:0 "Your hull is whole."
+ REPAIR_TIP_CREDIT:0 "Repairs $HULL$ hull for 1 repair credit. You have $COUNT$."
+ REPAIR_TIP_CREDITS:0 "Repairs $HULL$ hull for $CREDITS$ Credits."
+ REPAIR_TIP_TITLE:0 "Repair station"
+ GATE_TOO_FAR_TRADE:0 "Too far from the trade station!"
  GATE_TOO_FAR_MISSIONS:1 "Too far from Mission Control!"
  GATE_TOO_FAR_HANGAR:1 "Too far from the Hangar!"
 

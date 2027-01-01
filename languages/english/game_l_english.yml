@@ -10,6 +10,7 @@ l_english:
  LOG_LOG:0 "Log"
  BOOSTERS_BOOSTERS:0 "Boosters"
  SHOP_SHOP:0 "Shop"
+ VOUCHER_CODE:0 "Voucher code"
  SHOP_PREMIUM_SHOP:0 "Premium Shop"
  SHOP_AUCTION:0 "Auction"
  SHOP_SHIPS:0 "SHIPS"
@@ -450,6 +451,7 @@ l_english:
  BAR_MORE_other:0 "$N$ more"
  BAR_YOUR_PLAYER_ID:0 "Your Player ID"
  BAR_PLAYER_ID_IS_FOR:0 "It belongs to your account alone. Give it when you ask for help with your account."
+ BAR_REPORT_A_FAULT:0 "Something does not work as it should? Write down what happened: the game adds what its maker needs to know."
  BAR_THE_GAMES_NAME:0 "Darker Orbit: Perihelion"
  BAR_VERSION:0 "$STAGE$ version $NUMBER$, “$NAME$”"
  BAR_INSTALLED_AND_ON:0 "Installed and on."
@@ -823,6 +825,7 @@ l_english:
  LOG_BATTLERAYS_HERE:1 "Battlerays sighted in this sector."
 
  # combat-mechanics.js
+ ATTACK_NO_TARGET:0 "No target: click an alien or a pilot first."
  STATUS_INFECTED_PIB:1 "Infected by PIB-100!"
  REPAIR_PRICE_DOUBLED:0 "$CREDITS$ repair credits, or $URIDIUM$ Uridium: doubled by each repair today, back to normal at midnight."
  REPAIR_GATE_WAIT:0 "Repair at the next jumpgate is available again in $TIME$."
@@ -863,6 +866,7 @@ l_english:
  # combat-core.js
  FIGHT_OUT_OF_RANGE:0 "Target out of range."
  FIGHT_RESUMING:0 "Resuming attack."
+ ATTACK_NO_LASER:1 "No laser fitted. The Shop sells them, the hangar fits them."
  FIGHT_LASER_BOOST_GONE:0 "Laser mineral boost depleted!"
  FIGHT_AMMO_GONE:1 "Out of ammunition: $ITEM$"
  LOG_OUT_OF_AMMO:0 "Out of ammunition: $ITEM$"
@@ -1254,6 +1258,7 @@ l_english:
  SAVE_BESTIARY:0 "Bestiary"
  SAVE_BOX_STASH:0 "box stash"
  SAVE_PUT_BACK_WHAT:1 "The server has your $WHAT$ otherwise: put back."
+ SAVE_LEDGER_PUT_BACK:0 "The server checked your figures and put some of them right."
  SAVE_NOT_CONNECTED:1 "Not connected: try that again in a moment."
  SAVE_REFUSED:1 "The server refused that ($WHAT$)."
 

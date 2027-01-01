@@ -38,6 +38,9 @@ l_language:
  # "Copy"
  ERR_COPY:0 ""
 
+ # "Report"
+ ERR_REPORT:0 ""
+
  # "Mute this error"
  ERR_MUTE_THIS_ERROR:0 ""
 
@@ -81,6 +84,23 @@ l_language:
 
  # "Could not copy"
  ERR_COULD_NOT_COPY:0 ""
+
+ # fault-report.js
+
+ # "Copied. Paste it into the page."
+ FAULT_COPIED:0 ""
+
+ # "Say what went wrong, and what you were doing when it did. In English, if you can."
+ FAULT_SAY_WHAT:0 ""
+
+ # "This is the whole report. The game sends it nowhere by itself, and your pilot's name and your account are not in it:"
+ FAULT_THIS_IS_ALL_OF_IT:0 ""
+
+ # "The page for faults is on GitHub and needs an account there. Everybody can read it, so leave out passwords and email addresses."
+ FAULT_THE_PAGE_IS_PUBLIC:0 ""
+
+ # "Copy and open the page"
+ FAULT_COPY_AND_OPEN_THE_PAGE:0 ""
 
  # net-client-mode.js
 

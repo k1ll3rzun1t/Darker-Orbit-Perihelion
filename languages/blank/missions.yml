@@ -80,8 +80,8 @@ l_language:
  # "Your purpose as a Hornet is, in future, to take the fight to the alien scum's home systems, before they can attack us the way they are now: our outer defences have been compromised! Use the Galaxy Gate we've prepped to jump in, raise some hell, and jump back out. We saw traces of a damaged Devolarium's signature emissions; it'll be slow, so you'll want to dart around it as you fight, but mean, so stay sharp!"
  MISSION_STORY_MMO_12:0 ""
 
- # "Dry hells, what is it now? Damn Streuners - can't an old pirate water his plants in peace without something new coming up? I know I promised you a little rest, but something about these Streuners is different from what we've seen before. And that makes me antsy!"
- MISSION_STORY_MMO_13:0 ""
+ # "Here's some advice for free, and I don't give much away: nobody gets old out here on their own. I had a crew once, and they're the only reason I'm still around to complain. Find yourself a clan, sign on, and when trouble comes for your cargo, let it meet all of you."
+ MISSION_STORY_MMO_13:1 ""
 
  # "What? Streuners behaving un-Streunerly? Bah! I'm going to need you to look into containing this problem while we continue the search for Rogue. My gut tells me that we're only just scraping the surface, here, so I want my best people on it. That means you!"
  MISSION_STORY_MMO_4001:0 ""
@@ -389,6 +389,9 @@ l_language:
 
  # "Complete in order:"
  MISSION_DO_COMPLETE_IN_ORDER:0 ""
+
+ # "Drag MCB-50 from the item bar onto the action bar"
+ MISSION_DO_DRAG_MCB_50_FROM_THE_ITEM_BAR_ONTO_THE_ACTION_BAR:0 ""
 
  # "Fight off the Devolarium Attack"
  MISSION_DO_FIGHT_OFF_THE_DEVOLARIUM_ATTACK:0 ""
