@@ -1543,23 +1543,32 @@ l_language:
  # "Transferred $COUNT$ item(s): the $SHIP$ is active."
  BUILDS_TRANSFERRED:1 ""
 
- # "$COUNT$ to sell: $CREDITS$ Credits"
- BUILDS_TO_SELL:0 ""
-
  # "$CREDITS$ Credits"
  BUILDS_CREDITS:0 ""
 
  # "Not for sale"
  BUILDS_NOT_FOR_SALE:0 ""
 
+ # "$COUNT$ to sell: $CREDITS$ Credits"
+ BUILDS_TO_SELL:0 ""
+
+ # "That drone is being upgraded."
+ BUILDS_THAT_DRONE_IS_BEING_UPGRADED:0 ""
+
+ # "Sell"
+ BUILDS_SELL:0 ""
+
+ # "Sell this $DRONE$? Its level and upgrades are lost. What is fitted to it goes back to your inventory."
+ BUILDS_SELL_DRONE:0 ""
+
+ # "Total: $SUM$ Credits"
+ BUILDS_TOTAL_CREDITS:0 ""
+
  # "Unequip an item before selling it."
  BUILDS_UNEQUIP_AN_ITEM_BEFORE_SELLING_IT:0 ""
 
  # "That item is being upgraded."
  BUILDS_THAT_ITEM_IS_BEING_UPGRADED_IN:1 ""
-
- # "Sell"
- BUILDS_SELL:0 ""
 
  # "Sell $N$ items for Credits."
  BUILDS_SELL_ITEMS_zero:0 ""   # leave it empty if your language has no form of its own for this
@@ -1577,8 +1586,8 @@ l_language:
  BUILDS_LEFT_OUT_many:0 ""   # leave it empty if your language has no form of its own for this
  BUILDS_LEFT_OUT_other:0 ""   # every other number
 
- # "Total: $SUM$ Credits"
- BUILDS_TOTAL_CREDITS:0 ""
+ # "You received $CREDITS$ Credits for your $DRONE$"
+ BUILDS_SOLD_DRONE_FOR_CREDITS:0 ""
 
  # "You received $CREDITS$ Credits for $N$ items"
  BUILDS_SOLD_ITEMS_FOR_CREDITS_zero:1 ""   # leave it empty if your language has no form of its own for this
@@ -2185,6 +2194,9 @@ l_language:
 
  # "NO REPAIR CPU"
  SHIP_NO_REPAIR_CPU:0 ""
+
+ # "Drones are repaired with a Drone Repair CPU fitted to the ship you fly. The Shop sells it under Extras."
+ SHIP_REPAIR_CPU_TIP:0 ""
 
  # "NEEDS $CHARGES$ CHARGES"
  SHIP_REPAIR_NEEDS:0 ""

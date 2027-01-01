@@ -879,6 +879,12 @@ l_language:
  # "A drone earns experience from the aliens and pilots its ship destroys. Each level spends the experience it took to reach it."
  HELP_A_DRONE_EARNS_EXPERIENCE_FROM_THE:0 ""
 
+ # "Repair and sale"
+ HELP_DRONES_REPAIR_AND_SALE:0 ""
+
+ # "A drone takes a little damage each time another pilot destroys its ship. At 100% a fitted Drone Repair CPU repairs it; without one it is destroyed, and its gear goes back to your inventory. Pick a drone in the hangar to repair it sooner, or to sell a Flax or an Iris."
+ HELP_A_DRONE_TAKES_DAMAGE:0 ""
+
  # "Designs and formations"
  HELP_DESIGNS_AND_FORMATIONS:0 ""
 

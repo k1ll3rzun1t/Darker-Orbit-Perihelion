@@ -2,7 +2,7 @@
 
 English (UK) is the original, and English (US) is made from it by a word list. Every other language is made by players, and anybody can help. You need a text editor and nothing else.
 
-All of the game's text is in these files: **24,649 texts**, the Help window's articles and the AI pilots' chat among them. You don't have to do them all, and a part that is done helps at once. [The files](#the-files) says where to begin.
+All of the game's text is in these files: **24,655 texts**, the Help window's articles and the AI pilots' chat among them. You don't have to do them all, and a part that is done helps at once. [The files](#the-files) says where to begin.
 
 ## Start a language
 
@@ -71,7 +71,7 @@ Begin at the top. What is done shows in the game at once, and the rest stays in 
 | `pilots` | Ranks, companies, traits and attributes | 181 |
 | `pilot_windows` | The windows about pilots: Pilot Info, Pilot Sheet, Contacts, their moods and names | 652 |
 | `items` | Items, ammunition, gear, abilities, formations and jumpgates: their tooltips, the action bar | 1,310 |
-| `ships` | The shipyard, ship builds, Ship Warp, the P.E.T., the Skylab, refining and the Assembly | 1,066 |
+| `ships` | The shipyard, ship builds, Ship Warp, the P.E.T., the Skylab, refining and the Assembly | 1,070 |
 | `shop` | The shop and the auction | 190 |
 | `boxes` | Boxes: bonus, booty, cargo and event boxes, their keys and prizes, the Unboxing window | 233 |
 | `missions` | Missions: their names, what they ask for, their stories | 2,020 |
@@ -80,7 +80,7 @@ Begin at the top. What is done shows in the game at once, and the rest stays in 
 | `events` | Events: daily, weekly and monthly ones, the calendar, the daily login | 738 |
 | `achievements` | Achievements and titles: their names, what they ask for, their colours | 833 |
 | `world_settings` | A world's settings: New Profile, its Advanced page | 618 |
-| `help_articles` | Help: the window, and the articles about ships, aliens, items, maps and gates | 678 |
+| `help_articles` | Help: the window, and the articles about ships, aliens, items, maps and gates | 680 |
 | `help_systems` | Help: the articles about the game's systems, its events and the DLCs | 1,459 |
 | `help_pilots` | Help: the articles about the AI pilots | 679 |
 | `help_planner` | Help: the Build Planner | 365 |
