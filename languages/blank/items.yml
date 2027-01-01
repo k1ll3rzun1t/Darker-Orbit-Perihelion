@@ -656,9 +656,6 @@ l_language:
  # "Bonus damage doesn’t work for other allied ships."
  TIP_BONUS_DAMAGE_DOESNT_WORK_FOR_OTHER:0 ""
 
- # "Redirect"
- ABILITY_REDIRECT:0 ""
-
  # "Redirects the damage done to the Disruptor to your target."
  TIP_REDIRECT_THE_DAMAGE_DONE_TO_DISRUPTOR:1 ""
 
@@ -671,8 +668,11 @@ l_language:
  # "Reduces the enemy’s maximum shield by 50% temporarily. The enemy regains the shield when the ability is over."
  TIP_REDUCES_THE_ENEMYS_MAXIMUM_SHIELD_BY:1 ""
 
- # "Disrupts the enemy’s lasers’s cooldown at random, for between 3 and 5 seconds."
- TIP_DISRUPTS_THE_ENEMYS_LASERSS_COOLDOWN_RANDOML:1 ""
+ # "Does not work on battle stations."
+ TIP_NOT_ON_BATTLE_STATIONS:0 ""
+
+ # "Disrupts the enemy’s lasers: each shot is followed by a cooldown of between 3 and 5 seconds, at random."
+ TIP_DISRUPTS_THE_ENEMYS_LASERS:0 ""
 
  # "Frozen Claw"
  ABILITY_FROZEN_CLAW:0 ""
@@ -698,11 +698,11 @@ l_language:
  # "Drops a repair pod to heal all allied ships in a medium radius up to 175k HP."
  TIP_DROPS_A_REPAIR_POD_TO_HEAL_2:0 ""
 
- # "Particle Beam"
- ABILITY_PARTICLE_BEAM:0 ""
-
  # "Deals damage similar to Venom’s ability, slows the Hecate down by 10%. Damage: Starts from 8,050 then adds 6,000 each hit, to 40,050. Total damage: 146,300."
  TIP_DEALS_DAMAGE_SIMILAR_TO_VENOMS_ABILITY:1 ""
+
+ # "The beam breaks if the target gets more than $DISTANCE$ away."
+ TIP_BEAM_BREAKS:0 ""
 
  # "Scramble"
  ABILITY_SCRAMBLE:0 ""
@@ -770,20 +770,17 @@ l_language:
  # "Reduces enemy laser damage by 90% to your ship and reduces your laser damage by 25%."
  TIP_REDUCES_ENEMY_LASER_DAMAGE_BY_90:0 ""
 
- # "Rapid Fire"
- ABILITY_RAPID_FIRE:0 ""
-
  # "Instantly loads your rocket launcher with the maximum number of rockets it can fire."
  TIP_INSTANTLY_LOADS_YOUR_ROCKET_LAUNCHER_WITH:0 ""
 
  # "Reduces the rocket launcher cooldown to 1 second."
  TIP_REDUCES_THE_ROCKET_LAUNCHER_COOLDOWN_TO:0 ""
 
- # "Speed Boost"
- ABILITY_SPEED_BOOST:0 ""
-
  # "Increases the user’s speed by 30%. Reduces the user’s laser damage by 5%."
  TIP_INCREASES_THE_USERS_SPEED_BY_30:1 ""
+
+ # "Stays on until you use it again. 10 seconds between switching it on and off."
+ TIP_SPEED_BOOST_SWITCH:0 ""
 
  # "Singularity"
  ABILITY_SINGULARITY:0 ""
@@ -793,6 +790,12 @@ l_language:
 
  # "Total damage: 180,000."
  TIP_TOTAL_DAMAGE_180_000:0 ""
+
+ # "Increases your speed by 50%."
+ TIP_SPEED_BUFF:0 ""
+
+ # "Increases your speed by 30%. Comes with the Vengeance’s Lightning design."
+ TIP_AFTERBURNER:0 ""
 
  # "Standard Formation"
  FORMATION_STANDARD:0 ""
@@ -2013,6 +2016,9 @@ l_language:
  # "Scramble needs your shield up."
  ABILITY_SCRAMBLE_NEEDS_SHIELD:0 ""
 
+ # "Rapid Fire needs a rocket launcher."
+ ABILITY_RAPID_FIRE_NEEDS_LAUNCHER:0 ""
+
  # "$ABILITY$ needs a target."
  ABILITY_NEEDS_TARGET:0 ""
 
@@ -2022,14 +2028,23 @@ l_language:
  # "$ABILITY$ needs an enemy."
  ABILITY_NEEDS_ENEMY:0 ""
 
+ # "$ABILITY$ does not work on a battle station."
+ ABILITY_NOT_ON_STATIONS:0 ""
+
  # "Target is out of range."
  ABILITY_OUT_OF_RANGE:0 ""
+
+ # "$ABILITY$ switched off."
+ ABILITY_SWITCHED_OFF:0 ""
 
  # "$ABILITY$ activated on $NAME$."
  ABILITY_ACTIVATED_ON:0 ""
 
  # "$ABILITY$ activated."
  ABILITY_ACTIVATED:0 ""
+
+ # "Your Particle Beam broke: the target is too far away."
+ ABILITY_BEAM_BROKE:0 ""
 
  # "Ultimate Cloak has worn off."
  ABILITY_CLOAK_WORN_OFF:0 ""

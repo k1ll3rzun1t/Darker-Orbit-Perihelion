@@ -2390,6 +2390,9 @@ l_language:
  # "$THEME$ $SHIP$"
  DESIGN_ITS_NAME_TURNED:0 ""
 
+ # "$ABILITY$ (every $COOLDOWN$)"
+ DESIGN_ABILITY_EVERY:0 ""
+
  # "$ABILITY$ ($TIME$, every $COOLDOWN$)"
  DESIGN_ABILITY_TIMES:0 ""
 

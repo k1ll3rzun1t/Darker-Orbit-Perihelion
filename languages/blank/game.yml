@@ -1068,6 +1068,33 @@ l_language:
  # "Damage straight to your hull each second, a little more every time."
  BAR_DAMAGE_STRAIGHT_TO_YOUR_HULL_EACH:0 ""
 
+ # "Particle Beam"
+ ABILITY_PARTICLE_BEAM:0 ""
+
+ # "Damage straight to your hull each second, more every time."
+ BAR_BEAM_ON_YOU:0 ""
+
+ # "The beam breaks if you get more than $DISTANCE$ away."
+ BAR_BEAM_BREAKS:0 ""
+
+ # "Lasers disabled"
+ BAR_LASERS_OFF:0 ""
+
+ # "Your lasers do not fire."
+ BAR_YOUR_LASERS_DO_NOT_FIRE:0 ""
+
+ # "Lasers disrupted"
+ BAR_LASERS_DISRUPTED:0 ""
+
+ # "Your lasers wait between $LEAST$ and $MOST$ seconds after each shot."
+ BAR_LASERS_WAIT:0 ""
+
+ # "Shields in disarray"
+ BAR_SHIELDS_IN_DISARRAY:0 ""
+
+ # "Maximum shield -$PCT$. What you lost comes back when it ends."
+ BAR_DISARRAY:0 ""
+
  # "Fire drawn"
  BAR_FIRE_DRAWN:0 ""
 
@@ -1154,6 +1181,30 @@ l_language:
 
  # "Speed Buff"
  BAR_SPEED_BUFF:0 ""
+
+ # "Afterburner"
+ ABILITY_AFTERBURNER:0 ""
+
+ # "Speed Boost"
+ ABILITY_SPEED_BOOST:0 ""
+
+ # "Your lasers do $PCT$ less damage."
+ BAR_YOUR_LASERS_DO_LESS:0 ""
+
+ # "Rapid Fire"
+ ABILITY_RAPID_FIRE:0 ""
+
+ # "Your rocket launcher is full again $SECONDS$ s after each burst."
+ BAR_RAPID_FIRE:0 ""
+
+ # "Redirect"
+ ABILITY_REDIRECT:0 ""
+
+ # "Your target takes the damage done to you."
+ BAR_REDIRECT:0 ""
+
+ # "Your beam holds your target."
+ BAR_BEAM_HOLDS:0 ""
 
  # "Scramble"
  BAR_SCRAMBLE:0 ""

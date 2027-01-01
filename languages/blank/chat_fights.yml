@@ -4045,6 +4045,27 @@ l_language:
  # "you're marked {name}"
  SAY_ABILITY_CAST_ATTACK_11:0 ""
 
+ # "beam's on you {name}, run"
+ SAY_ABILITY_CAST_ATTACK_18:0 ""
+
+ # "hold still {name}, it's only a little beam"
+ SAY_ABILITY_CAST_ATTACK_19:0 ""
+
+ # "keep shooting me {name}, you're shooting yourself"
+ SAY_ABILITY_CAST_ATTACK_20:0 ""
+
+ # "that's your own damage {name} {lol}"
+ SAY_ABILITY_CAST_ATTACK_21:0 ""
+
+ # "half your shield gone {name}"
+ SAY_ABILITY_CAST_ATTACK_22:0 ""
+
+ # "trouble with your lasers {name}?"
+ SAY_ABILITY_CAST_ATTACK_23:0 ""
+
+ # "frozen. don't go anywhere {name}"
+ SAY_ABILITY_CAST_ATTACK_24:0 ""
+
  # "try surviving that {name}"
  SAY_ABILITY_CAST_ATTACK_12:0 ""
 
@@ -4097,6 +4118,12 @@ l_language:
 
  # "scrambled, burning shield, push"
  SAY_ABILITY_CAST_GUARD_11:0 ""
+
+ # "rapid fire, everything I've got"
+ SAY_ABILITY_CAST_GUARD_18:0 ""
+
+ # "launcher's hot, cover me"
+ SAY_ABILITY_CAST_GUARD_19:0 ""
 
  # "{ability} on"
  SAY_ABILITY_CAST_GUARD_12:0 ""
@@ -4180,6 +4207,12 @@ l_language:
  # "recon up, I see everything"
  SAY_ABILITY_CAST_MOVE_5:0 ""
 
+ # "afterburner, try to keep up"
+ SAY_ABILITY_CAST_MOVE_12:0 ""
+
+ # "speed buff on, go go"
+ SAY_ABILITY_CAST_MOVE_13:0 ""
+
  # "recon on, cloakers beware"
  SAY_ABILITY_CAST_MOVE_6:0 ""
 
@@ -4226,6 +4259,21 @@ l_language:
 
  # "marked? come and get me then"
  SAY_ABILITY_HIT_REPLY_9:0 ""
+
+ # "get that beam off me {name}"
+ SAY_ABILITY_HIT_REPLY_17:0 ""
+
+ # "wait, I'm hitting myself?!"
+ SAY_ABILITY_HIT_REPLY_18:0 ""
+
+ # "where did my shield go"
+ SAY_ABILITY_HIT_REPLY_19:0 ""
+
+ # "my lasers! what did you do {name}"
+ SAY_ABILITY_HIT_REPLY_20:0 ""
+
+ # "I can't move {name}"
+ SAY_ABILITY_HIT_REPLY_21:0 ""
 
  # "cheap trick {name}"
  SAY_ABILITY_HIT_REPLY_10:0 ""

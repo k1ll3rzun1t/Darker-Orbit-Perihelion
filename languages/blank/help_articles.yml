@@ -243,6 +243,9 @@ l_language:
  # "Cooldown"
  HELP_COOLDOWN:0 ""
 
+ # "Until switched off"
+ HELP_UNTIL_SWITCHED_OFF:0 ""
+
  # "Up to $TIME$"
  HELP_UP_TO:0 ""
 
@@ -285,8 +288,8 @@ l_language:
  # "A design for the [[ship:$ID$|$SHIP$]]: it changes the ship's look. The hull's figures stay the same. Put it on in the hangar."
  HELP_DESIGN_FOR:0 ""
 
- # "While it is worn the Centurion has $ABILITY$: on the hotbar's Abilities category."
- HELP_DESIGN_ABILITY:0 ""
+ # "While it is worn the $SHIP$ has $ABILITY$: on the hotbar's Abilities category."
+ HELP_DESIGN_ABILITY:1 ""
 
  # "Nothing in the game hands this design out at present."
  HELP_NOTHING_IN_THE_GAME_HANDS_THIS:0 ""
@@ -1531,6 +1534,12 @@ l_language:
 
  # "The Ability designs' abilities are the Spectrum's, Diminisher's, Aegis's, Citadel's and Spearhead's, for shorter and with their own cooldowns -- and the Speed Buff, +50% speed for 3 seconds, is the Centurion's alone."
  HELP_ABOUT_SHIP_CENTURION_TIPS_2:0 ""
+
+ # "The Hecate is a fighter with fifteen lasers and sixteen generators. Its one ability, the Particle Beam, goes past an enemy's shield: six strikes straight to the hull, 146,300 damage in five seconds, while the Hecate itself flies 10% slower. Keep within 1,000 of the target, or the beam breaks."
+ HELP_ABOUT_SHIP_HECATE_OVERVIEW_1:0 ""
+
+ # "It comes only from the [[topic:events|Chromin Rush]], in a run that offers it."
+ HELP_ABOUT_SHIP_HECATE_OVERVIEW_2:0 ""
 
  # "The Orcus is a hunter with a lighter hull than the Goliath's and a slower one, but it doubles the bonuses of its ship modules. Their damage bonuses count against aliens only, never against pilots or stations, and their drawbacks are not doubled."
  HELP_ABOUT_SHIP_ORCUS_OVERVIEW_1:0 ""

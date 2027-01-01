@@ -651,6 +651,18 @@ l_language:
  # "Speed x$TIMES$ (in the figures)."
  HELP_SPEED_X_IN_THE_FIGURES:0 ""
 
+ # "Speed x$TIMES$, its own lasers x$TIMES2$ (in the figures)."
+ HELP_SPEED_BOOST:0 ""
+
+ # "Strikes its target $COUNT$ times, $DAMAGE$ in all; its own speed x$TIMES$ meanwhile (in the figures)."
+ HELP_PARTICLE_BEAM:0 ""
+
+ # "Its rocket launcher is full again $SECONDS$ s after each burst (not counted in the figures)."
+ HELP_RAPID_FIRE:0 ""
+
+ # "Its target takes the damage done to it (not counted in the figures)."
+ HELP_REDIRECT:0 ""
+
  # "Held still (speed 0, in the figures); the damage it takes x$TIMES$."
  HELP_HELD_STILL_SPEED_0_IN_THE:0 ""
 
