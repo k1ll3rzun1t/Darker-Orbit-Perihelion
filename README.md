@@ -26,6 +26,22 @@ This is a beta (v0.9). It can have faults, and it can change.
 
 Everybody who plays together needs the same version. The game tells you when there is a newer one.
 
+## What your PC needs
+
+| | Minimum | Recommended |
+|---|---|---|
+| **System** | Windows 10 or 11, or Linux (64-bit) | The same |
+| **Processor** | Intel Core i5-4570 or i3-6100 | AMD Ryzen 5 5600 or Intel Core i3-12100F |
+| **Memory** | 8 GB | 16 GB |
+| **Graphics** | Intel UHD Graphics 630 | GeForce GTX 1650 or Radeon RX 6400 |
+| **Disk** | 3 GB free | 5 GB free, on an SSD |
+| **Screen and settings** | 1280 × 720, Low | 1920 × 1080 or 2560 × 1440, High |
+| **What to expect** | About 60 frames a second, and about 30 in the largest fights | 100 frames a second or more |
+
+Or anything faster. These figures were measured on one PC and worked out for the others, so please [say so](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/issues) if yours runs the game better or worse.
+
+Memory matters most. The main menu warns you when your PC has too little to spare, and closing your web browser usually helps.
+
 ## Host a server
 
 | I want to | Guide |
@@ -42,7 +58,7 @@ English (UK) is the original, and English (US) is made from it by a word list. E
 | English (UK) | 100% | 100% | The original | Kxawzitan |
 | English (US) | 100% | 100% | The original, in American spelling | Made from it by a word list |
 
-The first percentage is of the game's 15,793 texts, its Help and the server dashboard among them. The second is of the 8,769 lines and words the AI pilots talk with. No translation has been started yet.
+The first percentage is of the game's 15,799 texts, its Help and the server dashboard among them. The second is of the 8,769 lines and words the AI pilots talk with. No translation has been started yet.
 
 **Would you like to help?** [Translating the game](docs/LANGUAGES.md) says how. You need a text editor and nothing else.
 

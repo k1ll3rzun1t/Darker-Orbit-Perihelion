@@ -202,6 +202,11 @@ l_english:
  BAR_LOSS:0 "LOSS"
  HELP_SEARCH_THE_WIKI:0 "Search the wiki"
 
+ # memory-page.js
+ MENU_LOW_MEMORY_TEXT:0 "This computer has $LEFT$ GB of memory to spare for the game, which needs about $NEED$ GB. The game may run slowly, or stop while you play. Close other programs, such as your web browser, then check again."
+ MEMORY_AGAIN:0 "The game's server stopped unexpectedly and was started again. What you did in its last moments may be missing."
+ MEMORY_NOW:0 "Only $LEFT$ MB of memory is left on this computer, and the game could stop. Your progress is being saved. Close other programs."
+
  # standing.js
  STANDING_GREEN:0 "No outstanding issues."
  STANDING_YELLOW:0 "Minor infractions. Nothing is blocked."

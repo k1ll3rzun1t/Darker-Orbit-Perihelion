@@ -64,6 +64,15 @@ l_language:
  # "Kept on this computer, for every profile. The game uses the same volumes."
  MENU_SETTINGS_KEPT:0 ""
 
+ # "Low memory"
+ MENU_LOW_MEMORY:0 ""
+
+ # "Check again"
+ MENU_CHECK_AGAIN:0 ""
+
+ # "Play anyway"
+ MENU_PLAY_ANYWAY:0 ""
+
  # "Close the game? Your pilot is saved already."
  MENU_QUIT_ASK:0 ""
 
