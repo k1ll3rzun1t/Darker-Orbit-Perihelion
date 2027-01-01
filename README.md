@@ -24,7 +24,7 @@ This is a beta (v0.9). It can have faults, and it can change.
 
 ![DLC: Expansion](docs/dlc-expansion.jpg)
 
-Everybody who plays together needs the same version. The game tells you when there is a newer one.
+Everybody who plays together needs the same version. The game tells you when there is a newer one, and its launcher fetches only what is new.
 
 ## What your PC needs
 
@@ -58,7 +58,7 @@ English (UK) is the original, and English (US) is made from it by a word list. E
 | English (UK) | 100% | 100% | The original | Kxawzitan |
 | English (US) | 100% | 100% | The original, in American spelling | Made from it by a word list |
 
-The first percentage is of the game's 15,886 texts, its Help and the server dashboard among them. The second is of the 8,769 lines and words the AI pilots talk with. No translation has been started yet.
+The first percentage is of the game's 15,889 texts, its Help and the server dashboard among them. The second is of the 8,769 lines and words the AI pilots talk with. No translation has been started yet.
 
 **Would you like to help?** [Translating the game](docs/LANGUAGES.md) says how. You need a text editor and nothing else.
 

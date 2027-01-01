@@ -2,7 +2,7 @@
 
 English (UK) is the original, and English (US) is made from it by a word list. Every other language is made by players, and anybody can help. You need a text editor and nothing else.
 
-All of the game's text is in these files: **24,655 texts**, the Help window's articles and the AI pilots' chat among them. You don't have to do them all, and a part that is done helps at once. [The files](#the-files) says where to begin.
+All of the game's text is in these files: **24,658 texts**, the Help window's articles and the AI pilots' chat among them. You don't have to do them all, and a part that is done helps at once. [The files](#the-files) says where to begin.
 
 ## Start a language
 
@@ -64,7 +64,7 @@ Begin at the top. What is done shows in the game at once, and the rest stays in 
 | `main_menu` | The main menu | 301 |
 | `common` | Words that every page has | 30 |
 | `starting` | The loading screen, and the connection to a server | 115 |
-| `account` | Accounts: logging in, the account page | 180 |
+| `account` | Accounts: logging in, the account page | 183 |
 | `servers` | What the servers answer | 292 |
 | `game` | The small windows of the game, its log and its messages | 1,283 |
 | `settings` | The Settings window: its pages, its explanations, the keys, Cosmetics | 410 |

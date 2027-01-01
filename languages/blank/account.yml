@@ -32,6 +32,12 @@ l_language:
  # "A newer version of the game is out"
  ACCOUNT_A_NEWER_VERSION_OF_THE_GAME:0 ""
 
+ # "It is being downloaded, in a window of its own. The game closes by itself when it is ready. Your world is saved first."
+ ACCOUNT_THE_UPDATE_IS_ON_ITS_WAY:0 ""
+
+ # "Update"
+ ACCOUNT_UPDATE:0 ""
+
  # "Get it"
  ACCOUNT_GET_IT:0 ""
 
@@ -535,6 +541,9 @@ l_language:
 
  # "Please accept the rules and terms."
  ACCOUNT_PLEASE_ACCEPT_THE_RULES_AND_TERMS:0 ""
+
+ # "The game does not answer."
+ ACCOUNT_THE_GAMES_SERVER_DOES_NOT:0 ""
 
  # "You are logged out."
  ACCOUNT_YOU_ARE_LOGGED_OUT:0 ""
