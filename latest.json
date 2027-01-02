@@ -1,21 +1,21 @@
 {
  "game": {
-  "label": "Beta v0.9.2",
-  "version": "0.9.2",
-  "build": "72a673e887",
-  "id": "74a73572b6774cef",
-  "at": 1798843886610,
-  "get": "https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/tag/client-v0.9.2",
+  "label": "Beta v0.9.3",
+  "version": "0.9.3",
+  "build": "5eec7d0c29",
+  "id": "e380145162c19058",
+  "at": 1798854100023,
+  "get": "https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/tag/client-v0.9.3",
   "list": {
    "windows": {
-    "url": "https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/client-v0.9.2/darker-orbit-perihelion-0.9.2-windows.files",
-    "size": 467206,
-    "sha256": "15253fb9a315a8a7b64f40dcaa7867103103d961cb4725b2329dcab2bd0813fe"
+    "url": "https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/client-v0.9.3/darker-orbit-perihelion-0.9.3-windows.files",
+    "size": 467406,
+    "sha256": "cc3aed671023b959bf487244b7bd8c29ce4abd76297c76b7cf5969de241af55e"
    },
    "linux": {
-    "url": "https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/client-v0.9.2/darker-orbit-perihelion-0.9.2-linux.files",
-    "size": 466861,
-    "sha256": "996446d46cc2a3f212b9cdc38addd417035ae943b819b7372f6280c675c06898"
+    "url": "https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/client-v0.9.3/darker-orbit-perihelion-0.9.3-linux.files",
+    "size": 467053,
+    "sha256": "bc3f7eae4d1bc4d277ef05374634b8ae24cfc0f00671cbd9cd1f2fcea08e3acb"
    }
   },
   "files": [
@@ -30,83 +30,83 @@
     "for": "**Linux: get this one.** It downloads the game, or updates it"
    },
    {
-    "name": "darker-orbit-perihelion-0.9.2-windows.files",
-    "size": 467206,
+    "name": "darker-orbit-perihelion-0.9.3-windows.files",
+    "size": 467406,
     "for": "For the launcher. You do not need it"
    },
    {
-    "name": "darker-orbit-perihelion-0.9.2-windows.parts",
-    "size": 2060705,
+    "name": "darker-orbit-perihelion-0.9.3-windows.parts",
+    "size": 1815679,
     "for": "For the launcher. You do not need it"
    },
    {
-    "name": "darker-orbit-perihelion-0.9.2-linux.files",
-    "size": 466861,
+    "name": "darker-orbit-perihelion-0.9.3-linux.files",
+    "size": 467053,
     "for": "For the launcher. You do not need it"
    },
    {
-    "name": "darker-orbit-perihelion-0.9.2-linux.parts",
-    "size": 171798262,
+    "name": "darker-orbit-perihelion-0.9.3-linux.parts",
+    "size": 107,
     "for": "For the launcher. You do not need it"
    }
   ]
  },
  "dlc": {
   "expansion": {
-   "label": "v0.9.2",
-   "version": "0.9.2",
-   "for": "0.9.2",
+   "label": "v0.9.3",
+   "version": "0.9.3",
+   "for": "0.9.3",
    "build": "076f93d1e1",
-   "id": "b1ffde8d998b6b71",
-   "at": 1798843886696,
-   "get": "https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/tag/expansion-v0.9.2",
+   "id": "318aa0ffb6dc2a17",
+   "at": 1798854100153,
+   "get": "https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/tag/expansion-v0.9.3",
    "list": {
     "all": {
-     "url": "https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/expansion-v0.9.2/darker-orbit-perihelion-expansion-0.9.2.files",
-     "size": 10776,
-     "sha256": "6105365a1d75095f10c7aa6ec685ac460485921bab15f185fc88d1e4419c8a8a"
+     "url": "https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/expansion-v0.9.3/darker-orbit-perihelion-expansion-0.9.3.files",
+     "size": 10787,
+     "sha256": "f04d9a13da32f3086db89f1dc6cd52f0b4f985d9574913d2f386859857bdeba2"
     }
    },
    "files": [
     {
-     "name": "darker-orbit-perihelion-expansion-0.9.2-windows-setup.exe",
-     "size": 7100858,
+     "name": "darker-orbit-perihelion-expansion-0.9.3-windows-setup.exe",
+     "size": 7100936,
      "for": "Windows"
     },
     {
-     "name": "darker-orbit-perihelion-expansion_0.9.2_all.deb",
-     "size": 6120030,
+     "name": "darker-orbit-perihelion-expansion_0.9.3_all.deb",
+     "size": 6120118,
      "for": "Ubuntu, Debian, Mint"
     },
     {
-     "name": "darker-orbit-perihelion-expansion-0.9.2.tar.gz",
-     "size": 6108723,
+     "name": "darker-orbit-perihelion-expansion-0.9.3.tar.gz",
+     "size": 6108787,
      "for": "Other Linux, and servers"
     },
     {
-     "name": "darker-orbit-perihelion-expansion-0.9.2.files",
-     "size": 10776,
+     "name": "darker-orbit-perihelion-expansion-0.9.3.files",
+     "size": 10787,
      "for": "For the launcher. You do not need it"
     },
     {
-     "name": "darker-orbit-perihelion-expansion-0.9.2.parts",
-     "size": 5686029,
+     "name": "darker-orbit-perihelion-expansion-0.9.3.parts",
+     "size": 7509,
      "for": "For the launcher. You do not need it"
     }
    ]
   }
  },
  "server": {
-  "label": "Beta v0.9.2",
-  "version": "0.9.2",
-  "build": "72a673e887",
-  "id": "74a73572b6774cef",
-  "at": 1798843886610,
-  "get": "https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/tag/server-v0.9.2",
+  "label": "Beta v0.9.3",
+  "version": "0.9.3",
+  "build": "5eec7d0c29",
+  "id": "e380145162c19058",
+  "at": 1798854100023,
+  "get": "https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/tag/server-v0.9.3",
   "files": [
    {
     "name": "dorr-server.tar.gz",
-    "size": 5679547,
+    "size": 5693976,
     "for": "Ubuntu, 64-bit"
    }
   ]
