@@ -22,7 +22,7 @@ In what follows, `you@192.168.0.50` is your name on the server and its address a
 
 ### 1. Copy it to the server, from your own PC
 
-Download `dorr-server.tar.gz` from [its page](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/tag/server-v0.9.3). In the folder it is in:
+Download `dorr-server.tar.gz` from [its page](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/tag/server-v0.9.4). In the folder it is in:
 
 ```
 scp dorr-server.tar.gz you@192.168.0.50:

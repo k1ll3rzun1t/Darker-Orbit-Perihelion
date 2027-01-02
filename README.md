@@ -16,16 +16,16 @@ This is a beta (v0.9). It can have faults, and it can change.
 
 | Part | For | Download |
 |---|---|---|
-| **Client** Beta v0.9.3 | **Windows 10 and 11: get this one.** It downloads the game, or updates it | [darker-orbit-perihelion-setup.exe](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/client-v0.9.3/darker-orbit-perihelion-setup.exe), 988 KB |
-|  | **Linux: get this one.** It downloads the game, or updates it | [darker-orbit-perihelion-linux-setup.sh](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/client-v0.9.3/darker-orbit-perihelion-linux-setup.sh), 27 KB |
-| **Server** Beta v0.9.3 | Ubuntu, 64-bit | [dorr-server.tar.gz](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/server-v0.9.3/dorr-server.tar.gz), 6 MB |
-| **DLC: Expansion** v0.9.3 | Windows | [darker-orbit-perihelion-expansion-0.9.3-windows-setup.exe](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/expansion-v0.9.3/darker-orbit-perihelion-expansion-0.9.3-windows-setup.exe), 7 MB |
-|  | Ubuntu, Debian, Mint | [darker-orbit-perihelion-expansion_0.9.3_all.deb](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/expansion-v0.9.3/darker-orbit-perihelion-expansion_0.9.3_all.deb), 6 MB |
-|  | Other Linux, and servers | [darker-orbit-perihelion-expansion-0.9.3.tar.gz](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/expansion-v0.9.3/darker-orbit-perihelion-expansion-0.9.3.tar.gz), 6 MB |
+| **Client** Beta v0.9.4 | **Windows 10 and 11: get this one.** It downloads the game, or updates it | [darker-orbit-perihelion-setup.exe](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/client-v0.9.4/darker-orbit-perihelion-setup.exe), 988 KB |
+|  | **Linux: get this one.** It downloads the game, or updates it | [darker-orbit-perihelion-linux-setup.sh](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/client-v0.9.4/darker-orbit-perihelion-linux-setup.sh), 27 KB |
+| **Server** Beta v0.9.4 | Ubuntu, 64-bit | [dorr-server.tar.gz](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/server-v0.9.4/dorr-server.tar.gz), 6 MB |
+| **DLC: Expansion** v0.9.4 | Windows | [darker-orbit-perihelion-expansion-0.9.4-windows-setup.exe](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/expansion-v0.9.4/darker-orbit-perihelion-expansion-0.9.4-windows-setup.exe), 7 MB |
+|  | Ubuntu, Debian, Mint | [darker-orbit-perihelion-expansion_0.9.4_all.deb](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/expansion-v0.9.4/darker-orbit-perihelion-expansion_0.9.4_all.deb), 6 MB |
+|  | Other Linux, and servers | [darker-orbit-perihelion-expansion-0.9.4.tar.gz](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/download/expansion-v0.9.4/darker-orbit-perihelion-expansion-0.9.4.tar.gz), 6 MB |
 
 **You have the game already?** Start its launcher and press **Update**.
 
-How to install each: [Client](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/tag/client-v0.9.3), [Server](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/tag/server-v0.9.3), [DLC: Expansion](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/tag/expansion-v0.9.3).
+How to install each: [Client](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/tag/client-v0.9.4), [Server](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/tag/server-v0.9.4), [DLC: Expansion](https://github.com/k1ll3rzun1t/Darker-Orbit-Perihelion/releases/tag/expansion-v0.9.4).
 
 ![DLC: Expansion](docs/dlc-expansion.jpg)
 
