@@ -205,6 +205,9 @@ l_language:
  # "Group window: nano-hull on hull, XP bars"
  SET_GROUP_WINDOW_NANO_HULL_ON_HULL_XP:0 ""
 
+ # "Interface size"
+ SET_INTERFACE_SIZE:0 ""
+
  # "Config Interface"
  SET_CONFIG_INTERFACE:0 ""
 
@@ -844,6 +847,9 @@ l_language:
 
  # "Removes every key from the server's file (server/chat-ai.local.json), at once: pilots answer from the scripted chat until a key is added. A key set in the server's environment (GEMINI_API_KEY or ANTHROPIC_API_KEY) is outside the game and stays."
  SET_REMOVES_EVERY_KEY_FROM_THE_SERVERS:0 ""
+
+ # "How large the windows, bars, tooltips and messages are. The map and the ships stay as they are. A window too large for your screen is made as large as fits."
+ SET_INTERFACE_SIZE_INFO:0 ""
 
  # "Windows can be dragged. When off, every window is locked where it is."
  SET_WINDOWS_CAN_BE_DRAGGED_WHEN_OFF:0 ""

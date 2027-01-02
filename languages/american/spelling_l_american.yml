@@ -256,7 +256,6 @@ l_american:
  HELP_A_PILOT_BELOW_ZERO_HONOUR_IS:0 "A pilot below zero honor is ranked an Outlaw. Below $HONOUR$ they are fair game: destroying one costs nothing, whoever you are and wherever they are."
  HELP_THE_WAY_BACK_WHILE_YOU_OWE:0 "**The way back.** While you owe honor, every kill's honor is multiplied, so that climbing back to zero takes about $HOURS$ hours of steady alien hunting from any depth (less with honor boosters, skills and formations). It only starts $HOURS2$ hours after your last offense, counts kills only (not missions or gates), and stops at zero."
  HELP_DESTROY_PILOTS_OF_THE_OTHER_COMPANIES_2:0 "Destroy pilots of the other companies, sometimes on a named map or flying a named ship. See [[topic:honour-pvp|Honor and PvP]] for what a pilot kill pays and costs."
- HELP_A_MISSION_PAYS_THE_MOMENT_ITS:0 "A mission pays the moment its last task is done. A Quest Booster doubles what it pays in Credits, Uridium, experience, honor, ore, vouchers and ammunition, though not one-off items such as ships or lasers."
  HELP_YOUR_FAVOURITES:0 "Your favorites"
  HELP_FAVOURITE_SHIPS:0 "Favorite ships"
  HELP_A_SHIP_YOU_ARE_NOT_FLYING:0 "A ship you are not flying stays where you left it. The Warp Controls change you into another one without a trip to the shipyard. They show your favorites: mark a ship with the star in the shipyard, up to 12."

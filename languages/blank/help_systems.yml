@@ -1285,8 +1285,8 @@ l_language:
  # "Inside a Galaxy Gate, a kill counts only for a mission that names that gate, except in Hades and the Devolarium Attack."
  HELP_INSIDE_A_GALAXY_GATE_A_KILL:0 ""
 
- # "A mission pays the moment its last task is done. A Quest Booster doubles what it pays in Credits, Uridium, experience, honour, ore, vouchers and ammunition, though not one-off items such as ships or lasers."
- HELP_A_MISSION_PAYS_THE_MOMENT_ITS:0 ""
+ # "A mission pays the moment its last task is done. A Quest Booster doubles all it pays, equipment and materials too, though not ships, drones, designs or blueprints."
+ HELP_A_MISSION_PAYS_THE_MOMENT_ITS:1 ""
 
  # "Kinds of mission"
  HELP_KINDS_OF_MISSION:0 ""

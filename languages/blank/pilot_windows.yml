@@ -169,8 +169,8 @@ l_language:
  # "Buy Log-Disks with Uridium"
  SHEET_BUY_LOG_DISKS_WITH_URIDIUM:0 ""
 
- # "Reset Skills 1000 Uridium"
- SHEET_RESET_SKILLS_1000_URIDIUM:0 ""
+ # "Reset Skills 1,000 Uridium"
+ SHEET_RESET_SKILLS_1000_URIDIUM:1 ""
 
  # "YOUR RANK"
  SHEET_YOUR_RANK:0 ""

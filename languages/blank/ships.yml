@@ -2227,6 +2227,12 @@ l_language:
  # "USE"
  SHIP_USE:0 ""
 
+ # "Auto-Buy CPU: not enough Uridium for $AMMO$."
+ SHIP_AUTO_BUY_NO_URIDIUM:0 ""
+
+ # "Auto-Buy CPU: not enough Credits for $AMMO$."
+ SHIP_AUTO_BUY_NO_CREDITS:0 ""
+
  # "You received $AMOUNT$ $AMMO$ (Auto-Buy CPU)"
  SHIP_AUTO_BOUGHT:1 ""
 
@@ -2294,6 +2300,9 @@ l_language:
 
  # "$MODULE$ is now level $LEVEL$."
  SKYLAB_UPGRADED:1 ""
+
+ # "$N$ an hour"
+ SKYLAB_AN_HOUR:0 ""
 
  # "Demand $DEMAND$ is over the supply of $SUPPLY$: every powered module runs at $PERCENT$%. Upgrade the Solar Module or switch a module off."
  SKYLAB_DEMAND_OVER:0 ""

@@ -2,7 +2,7 @@
 
 English (UK) is the original, and English (US) is made from it by a word list. Every other language is made by players, and anybody can help. You need a text editor and nothing else.
 
-All of the game's text is in these files: **24,658 texts**, the Help window's articles and the AI pilots' chat among them. You don't have to do them all, and a part that is done helps at once. [The files](#the-files) says where to begin.
+All of the game's text is in these files: **24,664 texts**, the Help window's articles and the AI pilots' chat among them. You don't have to do them all, and a part that is done helps at once. [The files](#the-files) says where to begin.
 
 ## Start a language
 
@@ -67,11 +67,11 @@ Begin at the top. What is done shows in the game at once, and the rest stays in 
 | `account` | Accounts: logging in, the account page | 183 |
 | `servers` | What the servers answer | 292 |
 | `game` | The small windows of the game, its log and its messages | 1,283 |
-| `settings` | The Settings window: its pages, its explanations, the keys, Cosmetics | 410 |
+| `settings` | The Settings window: its pages, its explanations, the keys, Cosmetics | 412 |
 | `pilots` | Ranks, companies, traits and attributes | 181 |
 | `pilot_windows` | The windows about pilots: Pilot Info, Pilot Sheet, Contacts, their moods and names | 652 |
-| `items` | Items, ammunition, gear, abilities, formations and jumpgates: their tooltips, the action bar | 1,310 |
-| `ships` | The shipyard, ship builds, Ship Warp, the P.E.T., the Skylab, refining and the Assembly | 1,070 |
+| `items` | Items, ammunition, gear, abilities, formations and jumpgates: their tooltips, the action bar | 1,311 |
+| `ships` | The shipyard, ship builds, Ship Warp, the P.E.T., the Skylab, refining and the Assembly | 1,073 |
 | `shop` | The shop and the auction | 190 |
 | `boxes` | Boxes: bonus, booty, cargo and event boxes, their keys and prizes, the Unboxing window | 233 |
 | `missions` | Missions: their names, what they ask for, their stories | 2,020 |

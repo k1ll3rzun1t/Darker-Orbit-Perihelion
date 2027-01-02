@@ -442,7 +442,7 @@ l_english:
  HELP_A_CLOCK_COMPLETE_WITHIN_5_MINUTES:0 "A clock (\"Complete within 5 minutes\") fails the mission at zero. A stopwatch (\"Stay in 1-4 for 2 minutes\") counts up while you keep to it."
  HELP_A_WARNING_DO_NOT_DIE_FAILS:0 "A warning (\"Do not die\") fails the mission if it happens."
  HELP_INSIDE_A_GALAXY_GATE_A_KILL:0 "Inside a Galaxy Gate, a kill counts only for a mission that names that gate, except in Hades and the Devolarium Attack."
- HELP_A_MISSION_PAYS_THE_MOMENT_ITS:0 "A mission pays the moment its last task is done. A Quest Booster doubles what it pays in Credits, Uridium, experience, honour, ore, vouchers and ammunition, though not one-off items such as ships or lasers."
+ HELP_A_MISSION_PAYS_THE_MOMENT_ITS:1 "A mission pays the moment its last task is done. A Quest Booster doubles all it pays, equipment and materials too, though not ships, drones, designs or blueprints."
  HELP_KINDS_OF_MISSION:0 "Kinds of mission"
  HELP_MISSIONS_DAILY_DAILY_MISSIONS:0 "[[missions:daily|Daily Missions]]"
  HELP_ON_OFFER_AGAIN_EVERY_DAY_WITH:0 "On offer again every day, with three bounties."

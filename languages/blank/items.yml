@@ -1874,6 +1874,9 @@ l_language:
  # "$ITEM$ deactivated."
  BAR_CPU_OFF:1 ""
 
+ # "$ITEM$: choose what it buys first, with USE in the hangar."
+ BAR_CPU_NOTHING_PICKED:0 ""
+
  # "Jump CPU used ($COUNT$ left)."
  BAR_JUMP_CPU_USED:1 ""
 
@@ -3537,8 +3540,8 @@ l_language:
  # "Grab this unique package with most rare and useful boosters for just a handful of pennies. You'll get: DMG-B02 Damage Booster (+10% damage, 10 hours, works for the group), SHD-B02 Shield Booster (+25% shield, 10 hours, works for the group) and HP-B02 Hitpoints Booster (+10% hitpoints, 10 hours, works for the group), with an incredible discount! On sale one day a week."
  ITEM_ABOUT_SBP_01:0 ""
 
- # "+100% quest rewards, Prometheus lasers included, for 3 days. Can only be bought once."
- ITEM_ABOUT_QB_B01:0 ""
+ # "+100% quest rewards, equipment and materials included, for 3 days. Can only be bought once."
+ ITEM_ABOUT_QB_B01:1 ""
 
  # "+25% shield power for 10 h."
  ITEM_ABOUT_SHD_B01:0 ""
