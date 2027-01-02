@@ -830,6 +830,9 @@ l_language:
 
  # galaxy-gates.js
 
+ # "This gate is not open for you: leave by the exit."
+ GG_NOT_OPEN:0 ""
+
  # "Wave cleared."
  GG_WAVE_CLEARED:1 ""
 

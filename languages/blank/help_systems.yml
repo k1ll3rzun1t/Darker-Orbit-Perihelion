@@ -794,8 +794,8 @@ l_language:
  # "**Collect** ore and boxes by clicking them, and the cargo an alien leaves when it dies. Sell ore at the trade station beside your base, or refine it. See [[topic:refinery|The Refinery]]."
  HELP_COLLECT_ORE_AND_BOXES_BY_FLYING:2 ""
 
- # "**Repair** at your base, or by choosing a repair when you are shot down. Near your base you are in a safe zone, where other pilots cannot attack you."
- HELP_REPAIR_AT_YOUR_BASE_OR_BY:0 ""
+ # "**Repair** at your base, or by choosing a repair when you are shot down. Near your base you are in a safe zone, where other pilots cannot attack you. Aliens leave you alone there too, unless you have just shot at them."
+ HELP_REPAIR_AT_YOUR_BASE_OR_BY:1 ""
 
  # "**Equip** better lasers, generators and extras from the Shop, and fit them in the hangar. Your drones carry more of each."
  HELP_EQUIP_BETTER_LASERS_GENERATORS_AND_EXTRAS:0 ""
@@ -1747,8 +1747,11 @@ l_language:
  # "**Shift and left click** to select several items at once."
  HELP_SHIFT_AND_LEFT_CLICK_TO_SELECT:0 ""
 
- # "**Drag** several items of one kind together, lasers or generators, but never a mix of both."
- HELP_DRAG_SEVERAL_ITEMS_OF_ONE_KIND:0 ""
+ # "**Hold the left button and drag** across the slots to select everything you pass over, on all your drones too. Hold Shift to add to what is selected."
+ HELP_DRAG_TO_SELECT:0 ""
+
+ # "**Drag any selected item** to a free slot to fit them all, or to the inventory to take them all off. Items of different kinds can go together: each finds a slot of its own kind, one drone after the other."
+ HELP_DRAG_SELECTED:1 ""
 
  # "At first only your ship's tab shows. As you gather drones, and later the P.E.T., their tabs appear too."
  HELP_AT_FIRST_ONLY_YOUR_SHIPS_TAB:0 ""

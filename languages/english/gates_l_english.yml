@@ -283,6 +283,7 @@ l_english:
  GATE_WAY_ON_SHUT:0 "The way on is not open."
 
  # galaxy-gates.js
+ GG_NOT_OPEN:0 "This gate is not open for you: leave by the exit."
  GG_WAVE_CLEARED:1 "Wave cleared."
  GG_CLEARED:1 "Gate cleared! Extraction in 10 s: change formation now."
  GG_EXTRACTED:1 "Returning to base."
